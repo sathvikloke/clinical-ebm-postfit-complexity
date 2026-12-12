@@ -1,0 +1,2 @@
+{"all_converged": true, "max_objective_gap_vs_reference": 4.106754239324717e-05, "pytest": {"exit_code": 0, "files": ["tests/test_smart_term_reweighting_synthetic.py", "tests/test_smart_term_reweighting_repair.py"], "summary": "92 passed in 1.17s"}, "synthetic_optimizer_fits": 16}
+EXIT 0

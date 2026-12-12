@@ -1,0 +1,210 @@
+{
+  "created_utc": "2026-12-01T05:41:57.101146+00:00",
+  "exposure": "Specified after Claude v6 point results and previous v4 external outcomes and v5 development results were inspected. Exploratory post-result descriptive analysis, not confirmation.",
+  "config": {
+    "study_id": "smart_recipe_analysis_v6",
+    "source_execution_commit": "36bb27d",
+    "source_root": "artifacts/smart_recipe_shrinkage/v6",
+    "output_root": "artifacts/smart_recipe_analysis/v6",
+    "tracked_output_root": "docs/results/smart_recipe_analysis_v6",
+    "source_F2_sha256": "37ae657661dafefd4e25aa90c4994612dc77e5db55f8f844b21d779df40f1469",
+    "source_master_sha256": "55cdc1ee1ae3e851fd56e16b9487d58f77fc8fdacb8659012b4ef1be7c69ffb9",
+    "source_config_sha256": "571784e17b68e5de3de19e459be9ca9d99a27de59a00c47e331c5d35c8cc3a70",
+    "groups_path": "artifacts/smart_reciprocal/v1/intake/private/groups.parquet",
+    "groups_sha256": "415e51ec9362dbcae7227ad4c6415428c1eaa5927db18bd4bd094e700ce1fd74",
+    "splits_path": "artifacts/smart_reciprocal/v1/intake/private/splits.parquet",
+    "splits_sha256": "6956f2c5fea1ac878f682a6d3858576c6eeea9bfb08049176842e30f3ea39edc",
+    "record_count": 4026,
+    "event_count": 210,
+    "vector_groups": 4023,
+    "repeats": [
+      2027,
+      2028,
+      2029
+    ],
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "full_arms": [
+      "GLOBAL",
+      "RAW_ZERO",
+      "RAW_ADAPT",
+      "RAW_1SE_BASELINE",
+      "ADD_F",
+      "HGB4_F"
+    ],
+    "half_arms": [
+      "GLOBAL",
+      "RAW_ZERO",
+      "RAW_ADAPT",
+      "RAW_1SE_BASELINE",
+      "ADD_F",
+      "HGB4_F"
+    ],
+    "contrasts": [
+      [
+        "RAW_1SE_BASELINE",
+        "GLOBAL"
+      ],
+      [
+        "RAW_ADAPT",
+        "GLOBAL"
+      ],
+      [
+        "RAW_1SE_BASELINE",
+        "RAW_ADAPT"
+      ],
+      [
+        "RAW_ZERO",
+        "GLOBAL"
+      ],
+      [
+        "RAW_ADAPT",
+        "RAW_ZERO"
+      ],
+      [
+        "RAW_1SE_BASELINE",
+        "RAW_ZERO"
+      ],
+      [
+        "RAW_1SE_BASELINE",
+        "ADD_F"
+      ],
+      [
+        "RAW_1SE_BASELINE",
+        "HGB4_F"
+      ],
+      [
+        "RAW_ADAPT",
+        "ADD_F"
+      ],
+      [
+        "RAW_ADAPT",
+        "HGB4_F"
+      ]
+    ],
+    "primary": {
+      "family": "full",
+      "candidate": "RAW_1SE_BASELINE",
+      "comparator": "GLOBAL",
+      "view": "calibrated",
+      "metric": "bce"
+    },
+    "metrics": [
+      "pauc",
+      "ap",
+      "auroc",
+      "bce",
+      "brier"
+    ],
+    "views": [
+      "raw",
+      "calibrated"
+    ],
+    "policy_rates": [
+      "sensitivity",
+      "specificity",
+      "ppv",
+      "npv",
+      "flagged_fraction"
+    ],
+    "aggregation": "Evaluate each original fold separately; mean both half metrics within fold for half lane; equal five-fold mean then equal three-repeat mean. Do not average probabilities or drop undefined folds.",
+    "bootstrap": {
+      "draws": 10000,
+      "seed": 2026113006,
+      "chunk_size": 128,
+      "distribution": "Unstratified multinomial: sample G exact-vector group IDs with replacement G times per draw using numpy default_rng. Sorted unique group order. Every row in a sampled group gets its multiplicity. Same draw everywhere.",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "minimum_valid_draws": 9900,
+      "redraw_invalid": false
+    },
+    "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval",
+    "exposure": "Specified after Claude v6 point results and previous v4 external outcomes and v5 development results were inspected. Exploratory post-result descriptive analysis, not confirmation.",
+    "limits": "Fixed scores only; does not propagate fitting, hyperparameter/alpha selection, overlapping training-set dependence, historical adaptive selection or unknown patient/site clustering. No nominal population coverage or multiplicity control claimed.",
+    "additional_summaries": "All225 fixed-alpha point profiles,45selectionreceipts,360repeated-foldsummarypoints,frozenpolicies,45half-stabilitycontexts;20trainingamountinteractionbands. No newsubgroup/alpha/modelselection.",
+    "forbidden": [
+      "model_fitting",
+      "model_loading",
+      "new_inference",
+      "external_data_access",
+      "p_values",
+      "probability_of_winning",
+      "retuning",
+      "manuscript"
+    ],
+    "verification": {
+      "point_vs_sklearn_abs": 1e-10,
+      "point_vs_producer_abs": 1e-10,
+      "weighted_reference_abs": 1e-10,
+      "weighted_reference_draws": 3
+    },
+    "source_master_path": "docs/superpowers/plans/2026-11-29-claude-smart-recipe-shrinkage-v6.md",
+    "source_config_path": "configs/smart_recipe_shrinkage_v6.json",
+    "training_amount_candidates": [
+      "RAW_ADAPT",
+      "RAW_1SE_BASELINE"
+    ],
+    "stability_arms": [
+      "GLOBAL",
+      "RAW_ADAPT",
+      "RAW_1SE_BASELINE"
+    ],
+    "expected": {
+      "contexts": 45,
+      "cells": 270,
+      "profiles": 225,
+      "controls": 90,
+      "point_metric_checks": 4950,
+      "metric_contrast_bands": 200,
+      "policy_contrast_bands": 100,
+      "arm_bands": 120,
+      "repeat_points": 360,
+      "training_amount_bands": 20
+    },
+    "analysis_plan_path": "docs/superpowers/plans/2026-11-30-codex-smart-recipe-analysis-v6.md",
+    "source_integrity_path": "artifacts/smart_recipe_analysis/v6/verification/source_integrity_independent.json",
+    "source_index_count": 774
+  },
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "24.0.0"
+  },
+  "sources": {
+    "configs/smart_recipe_analysis_v6.json": "40c037046b7fe7161ba62a862cff5b75d26dc5bdd5cfe9a0b46c3f0b7c5f24d5",
+    "docs/superpowers/plans/2026-11-30-codex-smart-recipe-analysis-v6.md": "ec764b3cd5c7f8c8fa2d825a070fb328542fb6bd5713cae44b0966dced7c0803",
+    "scripts/smart_recipe_analysis_v6.py": "de0b853e146bd6e224fde6631209ed4afcb107bce6ddc4f41b9b9d950b5a0bb1",
+    "src/ecg_smart_analysis_v4/metrics.py": "de55349a4ad9791919666fc8cc89206e36ed9dc30e638e164aefef125cf5f01b",
+    "src/ecg_smart_attenuation_analysis_v5/pipeline.py": "bde365a6a6f3162a35220ce5b21ad3b2f88d571aeea79d7e3ab435eaa6d38d42",
+    "src/ecg_smart_attenuation_analysis_v5/statistics.py": "6c5fe80114267214401a15279b2e986eb6d7d00b4831866a34352c1d54c27c05",
+    "src/ecg_smart_recipe_analysis_v6/__init__.py": "e5967fb6e5d6d9d83cc7e811eb9af22e8ecd7cbe3308cc77677f0c95e9fcc518",
+    "src/ecg_smart_recipe_analysis_v6/pipeline.py": "1ac631400b2c4a04af7fe09582e7668e43786c122be41c6ec46f3c051a4332e3",
+    "tests/test_smart_recipe_analysis_v6.py": "9d174781b4e98bd7a72f886ce7983fa686257969b51215db7f5f0bdca640e2b1",
+    "tests/test_smart_attenuation_analysis_v5_statistics.py": "69aef71323c1d831f22cf18d35c99d14856cb17492117c0641248a08415b5526",
+    "tests/test_smart_attenuation_analysis_v5_pipeline.py": "5d94e311efec1b9473668c25714bfcaada067819f58b70b7d90cb5400588c3fc"
+  },
+  "source_package": {
+    "ARTIFACT_INDEX.json": "b83dd26cbe1ab8e0e5b291fecb9c25694e6d7e30af6bfd7dae739116186e8353",
+    "freezes/F2.json": "37ae657661dafefd4e25aa90c4994612dc77e5db55f8f844b21d779df40f1469",
+    "completion.json": "1789f4aed57b45e331b99e60535144ecb5f5304f17aaa8ccaf48b1a54769d8e6",
+    "CODEX_RETURN.md": "e0aef7eb3d972ef86752aa488658c119493b87680307c60809ba654ff99b6c48",
+    "intake/identity_graph.json": "55ae6411175734ad319dc1bbf7a3936131b38517f6c6150b918dc6efb749af57",
+    "intake/control_inventory.jsonl": "6030b3a5a0744d9c94cd6e63be6a5d8b234c2c8f540ec9bf83a9928a0f7a7f46",
+    "intake/source_manifest.jsonl": "3cb97d388de3026c0f198c35e2fffbfee976aba53026b3d241ea05ddca93336f",
+    "independent_check/corruption_postclosure.json": "94316af7391889dac116cd689de1de87a9b63b4f913ba314ea00a4776756da82",
+    "independent_check/package.json": "fc16a0898d1d1c164893bd12a72630fe174d4a35bc9fa5be0431de6a71e48747"
+  },
+  "synthetic_receipt_sha256": "6b704c124849222620e41c4ee8028619eccde9de2312c53c3ba57cf67064155b",
+  "source_integrity_sha256": "b5fac5a2574229f7679d616a6450773d3d9f9b3a9bbef3c02f6932396c4a9353"
+}

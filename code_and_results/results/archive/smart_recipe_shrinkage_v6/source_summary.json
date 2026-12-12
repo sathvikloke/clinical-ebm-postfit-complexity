@@ -1,0 +1,1113 @@
+{
+  "parents": 45,
+  "categories": {
+    "new_parent_new_clones_new_profiles": 12,
+    "reuse_parent_new_clones_new_profiles": 1,
+    "reuse_parent_reuse_v5_clones_and_profiles": 32
+  },
+  "rows": [
+    {
+      "parent_id": "full/r2027/f0",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2027/f1",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2027/f2",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2027/f3",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2027/f4",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2028/f0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_capacity_alignment_v3",
+      "source_completion": "artifacts/smart_capacity_alignment/v3/cells/r2028/f0/NAT_F_K50_B16/completion.json",
+      "source_completion_sha256": "0b1fcfe388debc250ee992a215c3ebb67c444532a19528bc2e041aeb55a26aa1",
+      "model_sha256": "2b1138291b1881469346fd429b832865b74d08fc6da55090dc6962bd8fd60b28",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "full/r2028/f1",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2028/f2",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2028/f3",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_capacity_alignment_v3",
+      "source_completion": "artifacts/smart_capacity_alignment/v3/cells/r2028/f3/NAT_F_K50_B16/completion.json",
+      "source_completion_sha256": "27c32ce3aae6411a4d7ff9ce165469939b07fa5f4fb9a7a734f40d5d59cd2bcf",
+      "model_sha256": "2502e222bf70b92b96f18543ba12af34d90ea5f29a092bde1d10a0ea6ad46290",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "full/r2028/f4",
+      "category": "reuse_parent_new_clones_new_profiles",
+      "source_campaign": "smart_capacity_alignment_v3",
+      "source_completion": "artifacts/smart_capacity_alignment/v3/cells/r2028/f4/NAT_F_K50_B16/completion.json",
+      "source_completion_sha256": "d37d7afea82ece241c1b49031130b3477ecf22adfacd02e058217e4cf7410b28",
+      "model_sha256": "f2402e9a49b7bf1a38640cdf18b3fdf8b2bcbde9d80d5c945501c7f2b14b08f4",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2029/f0",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2029/f1",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2029/f2",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2029/f3",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "full/r2029/f4",
+      "category": "new_parent_new_clones_new_profiles",
+      "source_campaign": null,
+      "source_completion": null,
+      "source_completion_sha256": null,
+      "model_sha256": null,
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": null,
+      "v5_F2_sha256": null
+    },
+    {
+      "parent_id": "half/r2027/f0/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2027/f0/h0/completion.json",
+      "source_completion_sha256": "6a62209d2fd8fa6b8c856ce36cf2a4ee84a63397f26a7978079926bbce501117",
+      "model_sha256": "92c1afb80ec7ca01eecae66b19b7839cd6d467acb9ebe3ca30def7b1b61ba117",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2027/f0/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2027/f0/h1/completion.json",
+      "source_completion_sha256": "84f7ea4f218f3e1d18fcc39f750a42f17a37c0141d44c8c994cafbd10495e32d",
+      "model_sha256": "16af88a1ce5157cbf969be0ea377fbf9a8a28209f86987f772407b2617af054c",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2027/f1/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2027/f1/h0/completion.json",
+      "source_completion_sha256": "807d95ab3f07472a9aca90f8f8a5cb250a89916526c61042f010383b177fa058",
+      "model_sha256": "28f8840524440b4b3165fe70194c2f30e70f7f55de65b965fb417e09214db80d",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2027/f1/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2027/f1/h1/completion.json",
+      "source_completion_sha256": "076f251d221097a6d76003f032627144e9ee76c389ae85dced2bf09e50361e36",
+      "model_sha256": "5fae1d64cd66d00246d6d8cbb151940b3b2e2b70ea64b505fb22d55a18d8d1ca",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2027/f2/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2027/f2/h0/completion.json",
+      "source_completion_sha256": "8e245b854cd2e5dcd6d501732d45ccc75abce2a483cec2dbbdc6ecd80b08c2d9",
+      "model_sha256": "92afd81f9ea714148c514f996cd131c5a9421aaa7481662229fa22be6d95a1d4",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2027/f2/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2027/f2/h1/completion.json",
+      "source_completion_sha256": "8f2a57c30f5c123e725b835fa1f5e915cc5d5eb7ff16f7e4b7083f3efcbad113",
+      "model_sha256": "bd333f21ac9fdd3d7b982a483ff6348eec7c339bad30e1e66a45053c8ec97bf1",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2027/f3/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2027/f3/h0/completion.json",
+      "source_completion_sha256": "cebc0d311238586fdb22885b9c62c100a9922b842245fc0d1c626eb07d7d65c1",
+      "model_sha256": "0fc5ab52487205fe511ea1c074bbb84883db74f41e66df7f2a6f0ac8328bb6a1",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2027/f3/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2027/f3/h1/completion.json",
+      "source_completion_sha256": "6b0bccd84b561e8a73f51126a03305efa26706c9f9db8c4d4618c1aaf336065d",
+      "model_sha256": "a1725a06d21f89ffca635696e57135eb08a88db808e942f664d17f3b5f337dd2",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2027/f4/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2027/f4/h0/completion.json",
+      "source_completion_sha256": "eda2c9248ba39ec09abead4369d2ce266eff09a777f02243b6c634c5f7f466f5",
+      "model_sha256": "ad3261b29b269cc31db503db3f52f48937273378f656e84814914370d017714e",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2027/f4/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2027/f4/h1/completion.json",
+      "source_completion_sha256": "c8ccf52e3e838883f4d6a2821b28d4ab7b283db5efd1d7a771d032ccc14b60c7",
+      "model_sha256": "e6144561ce2f78957d333632518bcc931bea5665442b0ab333b01999e3d16d54",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2028/f0/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2028/f0/h0/completion.json",
+      "source_completion_sha256": "ef7d22d1224eea5a77e0ab8556db0b76f6dbb9e2b97ad6b3dade300f391eeb9c",
+      "model_sha256": "bde5366db8c5c3b351c6fbe45b047c5322abd6bb6c9da05bb2ca2f8822b51ef2",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2028/f0/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2028/f0/h1/completion.json",
+      "source_completion_sha256": "59eae5ab00823df1e65ecc18d689467b10e6bbe3a84e5a53d77d31a73702a7a2",
+      "model_sha256": "037ff8c9b3b9e46dc33f2fb8ed9f655f494a6dbba590893b06763caa921c53af",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2028/f1/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2028/f1/h0/completion.json",
+      "source_completion_sha256": "c1730b2c805a8f868584d2513a32ca00fb709307e2e0d73e7b7963311ea41305",
+      "model_sha256": "b924214518dc597a2d39539e97ed8620c0a0e9e94670b2abb8fa103066863326",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2028/f1/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2028/f1/h1/completion.json",
+      "source_completion_sha256": "6aa614ddeead2de2330906f36a3dd5653f0d1d84cf8c8a7b5ae3183a5d9009b6",
+      "model_sha256": "a6175b0799b5f3ed696f9a0930d54685c294c2052bd620cae1d029533a53a1ee",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2028/f2/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2028/f2/h0/completion.json",
+      "source_completion_sha256": "3d3d134602fff17a63f362094ffad474fb0a18495686c13e8ff983ea66699520",
+      "model_sha256": "6a46c58b54ca7b948ac1479d0546164f37870f2edc7e6c2ddcb193d22b02c783",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2028/f2/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2028/f2/h1/completion.json",
+      "source_completion_sha256": "457bc9135c4113933ed017424b6fff0aca6c176a67d34d3b38d005a5ba90bc78",
+      "model_sha256": "1f63d87aac0ee0a47a94d1dc6030e0814f7f104bb90348d177f285a3c8249bc9",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2028/f3/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2028/f3/h0/completion.json",
+      "source_completion_sha256": "6080a1fb61116850574fd8cda478fdacf45a9a60f5d4b9e6117faff5e647bfda",
+      "model_sha256": "84963513a1a5c67b4bb998e99a9fced17c9bbde0e8be6f9d1b03e16c782acc6b",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2028/f3/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2028/f3/h1/completion.json",
+      "source_completion_sha256": "4ea1cd2f8acd082ec739fd787562906e5521c36eb6e4c201279259e78f5bd47d",
+      "model_sha256": "ec8461eee9ddcbf6415e7d229783e25283589d1428bd0ba4b9ab46488c75e3ca",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2028/f4/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2028/f4/h0/completion.json",
+      "source_completion_sha256": "c14c8badbfe8d108c891f03307bb20108b7b1cea509342a1abcee858f80bb8f3",
+      "model_sha256": "88e4a69a6e7153fc58bdbe726ba706f2d40c15a999b8f76b68fc042430268e5f",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2028/f4/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2028/f4/h1/completion.json",
+      "source_completion_sha256": "c220d871cbc4f2a56ea5ecc5d7ca72cda4fb1f36b7d0c99c2fd269c3807b61d7",
+      "model_sha256": "08d68e5640a51d2fa48cdbdeb4943ead9726159d561a4296a738aec096b61ee0",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2029/f0/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2029/f0/h0/completion.json",
+      "source_completion_sha256": "355bde8791c22e20af13263fb6b7ee9426a5c66419c110f34889497051d5dc31",
+      "model_sha256": "2945f8e72a26a39edfd08c66130cf3ee1bd562fc8e3feaefdac3ac5a1e33f98f",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2029/f0/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2029/f0/h1/completion.json",
+      "source_completion_sha256": "09d84aec781cea174f92d12ed5698e198a26f9d35c9eac35b27eec48560f1b9a",
+      "model_sha256": "f24384b6704f9d5a12dbe9b7ff824fa2b0f07e7c5de0ade7ee5322402c051dab",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2029/f1/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2029/f1/h0/completion.json",
+      "source_completion_sha256": "a6e1ec75de968333af9ef985b6a0da29a65245a47b92651b22f17f4d3f8556ba",
+      "model_sha256": "8cd9ad7fcbde8152c4e0169f79502d9c8eee25bebe026e4fb76b63f14e8c5d92",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2029/f1/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2029/f1/h1/completion.json",
+      "source_completion_sha256": "fc29267eba36e44d0924aad47590fe5a440f8dac4204b133c457f2258cfa6f31",
+      "model_sha256": "d7925bcd1ab97e7befc430a18b97c98c0ab1b9cc7060167e7758a838d4bd1f5a",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2029/f2/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2029/f2/h0/completion.json",
+      "source_completion_sha256": "ca763e9437050601b7aebcf46b2fb5b6a3e2cd25fe77e6e7e18405d561fe280b",
+      "model_sha256": "3dfc90db280942c590cc1cd097c305f6ae62b0373784d8fab84199fd9803919a",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2029/f2/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2029/f2/h1/completion.json",
+      "source_completion_sha256": "de20ec188f38e164ffa84bb5b8c9e46bd4c0ba283a59618f3f42fc05274dc5dd",
+      "model_sha256": "c340e283ec5583605f50ff44270c097b6a0e08b66896fea90f48142d529aaa43",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2029/f3/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2029/f3/h0/completion.json",
+      "source_completion_sha256": "1f7e9cf38aefc7d185502233a59798704da2f49cf7333ed9df0d761c16405bad",
+      "model_sha256": "e254bf37322a88db418b8387992ccacbecf37ab939d3d3e3bf49635ba60195eb",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2029/f3/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2029/f3/h1/completion.json",
+      "source_completion_sha256": "c4e810eed8ddd1352825c37ca2e360ca6eb46c9197adfd61a42a78ac121ab182",
+      "model_sha256": "01868c643b2cc84a2dbe1a842db81df565892c0d0134246a9648b2957289bede",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2029/f4/h0",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2029/f4/h0/completion.json",
+      "source_completion_sha256": "3c049a2e23c0ffc32b9df407b1fab509d900509a9f6492a4937f56b5b8a0d291",
+      "model_sha256": "3cb3fe1f075b63dba4427912e2cad7b294d193660623341607bc9b326773cc32",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    },
+    {
+      "parent_id": "half/r2029/f4/h1",
+      "category": "reuse_parent_reuse_v5_clones_and_profiles",
+      "source_campaign": "smart_validation_v4",
+      "source_completion": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r2029/f4/h1/completion.json",
+      "source_completion_sha256": "a7377e72952504ecc174ee4ed650b6f2da3d649d0ed3370b9c388f29f4adeff4",
+      "model_sha256": "7132b5bbd7bf1a786148977fdaf32580f487e0100c0fd9530a27c067320e6b0c",
+      "fixed_recipe": {
+        "bins": 16,
+        "k": 50,
+        "kind": "ebm",
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "parent_signature_match": {
+        "bag_seeds": true,
+        "bags_digest": true,
+        "feature_digest": true,
+        "groups_digest": true,
+        "labels_digest": true,
+        "matrix_digest": true,
+        "params_digest": true,
+        "rows_digest": true,
+        "seed": true
+      },
+      "v5_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3"
+    }
+  ],
+  "controls": 90,
+  "fixed_recipe": {
+    "bins": 16,
+    "k": 50,
+    "kind": "ebm",
+    "max_bins": 128,
+    "reg_lambda": 1.0
+  }
+}

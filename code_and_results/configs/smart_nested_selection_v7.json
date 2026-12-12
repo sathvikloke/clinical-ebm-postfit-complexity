@@ -1,0 +1,334 @@
+{
+  "study_id": "smart_nested_selection_v7",
+  "date_local": "2026-12-02",
+  "status_at_specification": "SPECIFIED_NOT_IMPLEMENTED_NOT_RUN",
+  "source_state_commit": "b0598f6",
+  "execution_owner": "Claude",
+  "analysis_interpretation_owner": "Codex",
+  "master": "docs/superpowers/plans/2026-12-02-claude-smart-nested-selection-v7.md",
+  "purpose": "Exploratory controlled comparison of internal calibration nesting and selection rules using one immutable final prediction menu.",
+  "source": {
+    "root": "artifacts/smart_recipe_shrinkage/v6",
+    "execution_commit": "36bb27d",
+    "F2_sha256": "37ae657661dafefd4e25aa90c4994612dc77e5db55f8f844b21d779df40f1469",
+    "master_sha256": "55cdc1ee1ae3e851fd56e16b9487d58f77fc8fdacb8659012b4ef1be7c69ffb9",
+    "config_sha256": "571784e17b68e5de3de19e459be9ca9d99a27de59a00c47e331c5d35c8cc3a70",
+    "manifest": "artifacts/smart_recipe_shrinkage/v6/intake/source_manifest.jsonl"
+  },
+  "data": {
+    "derivation": "artifacts/public_readiness/acs/SMART_Derivation_dataset.csv",
+    "sha256": "f0f0ee9906af1c5c70ef2195d1ff5f68f26ff7e302aad28a3251ef66efba0e91",
+    "rows": 4026,
+    "events": 210,
+    "label": "Outcome_Occlusion_MI",
+    "feature_manifest": "artifacts/smart_reciprocal/v1/intake/feature_manifest.json",
+    "feature_manifest_sha256": "0238d751bbe8eabe865031d54ab0107451f7625c74ed9ceec6dfddacecbbb398",
+    "ordered_features": "full_predictors74",
+    "groups": 4023,
+    "group_meaning": "original exact full74 predictor vectors; not verified patient/site IDs",
+    "external_scoring": false,
+    "external_rows_read": false,
+    "new_data_training": false
+  },
+  "partitions": {
+    "repeats": [
+      2027,
+      2028,
+      2029
+    ],
+    "outer_folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "halves": [
+      0,
+      1
+    ],
+    "calibration_folds": 3,
+    "inherit_original_memberships": true,
+    "sources": [
+      "artifacts/smart_reciprocal/v1/intake/private/groups.parquet",
+      "artifacts/smart_reciprocal/v1/intake/private/splits.parquet",
+      "artifacts/smart_interactions/v1/intake/private/half_assignments.parquet"
+    ],
+    "seed_and_bags": "Frozen v3/v2 seed salt smart_repair_dev_v2, original sorted row indices, purpose learner/bag, bag indices0-3; explicit first six-fold StratifiedGroupKFold split. Never use v6 salt.",
+    "new_inner_folds_per_original_calibration_complement": 3,
+    "nested_assignment_helper": "ecg_smart_interactions.data.grouped_folds(ds, D_j, n_splits=3, seed=s)",
+    "nested_assignment_seed": "ecg_smart_interactions.core.derive_seed(repeat, D_j, final_calibration_assignment, subsample_index=0)",
+    "original_splits_modified": false,
+    "scope": "For half contexts all new work remains within that original half."
+  },
+  "recipe": {
+    "kind": "ebm",
+    "k": 50,
+    "bins": 16,
+    "max_bins": 128,
+    "reg_lambda": 1.0,
+    "effective_constructor": "ecg_smart_validation_v4.final.build and fit_on_rows, frozen v3 REG constructor; resolve and hash every effective default",
+    "outer_bags": 4,
+    "inner_bags": 0,
+    "max_rounds": 5000,
+    "early_stopping_rounds": 100,
+    "early_stopping_tolerance": 1e-05,
+    "learning_rate": 0.015,
+    "max_leaves": 2,
+    "min_samples_leaf": 20,
+    "min_hessian": 0.0001,
+    "smoothing_rounds": 75,
+    "interaction_smoothing_rounds": 75,
+    "greedy_ratio": 10,
+    "cyclic_progress": false,
+    "missing": "separate",
+    "class_weight": null,
+    "n_jobs": 1,
+    "validation_size": 0.15,
+    "validation_note": "Explicit group-safe bags determine membership, not implicit row splitting"
+  },
+  "alphas": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "score": "z_base + (alpha - 1) * I_raw; z_base is complete original model logit",
+  "sigmoid": {
+    "implementation": "historical v5 sigmoid_fit / sklearn _SigmoidCalibration",
+    "clip": 1e-15,
+    "formula": "expit(-(a * logit(clip(p)) + b))",
+    "preserve_smoothing_sign_solver_flags": true,
+    "new_final_calibrators": 0
+  },
+  "grids": [
+    "RAW_BCE",
+    "LEGACY_CAL",
+    "NEST_CAL"
+  ],
+  "selectors": {
+    "RAW_BCE_MIN": {
+      "grid": "RAW_BCE",
+      "rule": "minimum",
+      "status": "new"
+    },
+    "LEGACY_CAL_MIN": {
+      "grid": "LEGACY_CAL",
+      "rule": "minimum",
+      "status": "reused",
+      "source_arm": "RAW_ADAPT"
+    },
+    "LEGACY_CAL_ABS1SE": {
+      "grid": "LEGACY_CAL",
+      "rule": "absolute_1se",
+      "status": "reused",
+      "source_arm": "RAW_1SE_BASELINE"
+    },
+    "LEGACY_CAL_PAIRED": {
+      "grid": "LEGACY_CAL",
+      "rule": "paired_allowance",
+      "status": "new"
+    },
+    "NEST_CAL_MIN": {
+      "grid": "NEST_CAL",
+      "rule": "minimum",
+      "status": "new"
+    },
+    "NEST_CAL_PAIRED": {
+      "grid": "NEST_CAL",
+      "rule": "paired_allowance",
+      "status": "new"
+    }
+  },
+  "rules": {
+    "minimum": "smallest alpha with equal mean of three fold BCE <= minimum mean + 1e-12",
+    "paired_allowance": "best is minimum-rule alpha; d_j(alpha)=L(alpha,j)-L(best,j); eligible iff mean(d)<=std(d,ddof=1)/sqrt(3)+1e-12; choose largest eligible alpha",
+    "absolute_1se": "immutable historical RAW_1SE_BASELINE alias; never change its rule",
+    "tie_tolerance": 1e-12,
+    "allowance_is_inferential": false
+  },
+  "arms": [
+    "RAW_BCE_MIN",
+    "LEGACY_CAL_MIN",
+    "LEGACY_CAL_ABS1SE",
+    "LEGACY_CAL_PAIRED",
+    "NEST_CAL_MIN",
+    "NEST_CAL_PAIRED",
+    "GLOBAL",
+    "ADD_F",
+    "HGB4_F"
+  ],
+  "matrix": {
+    "contexts": 45,
+    "full_contexts": 15,
+    "half_contexts": 30,
+    "new_ebm_identities": 405,
+    "new_sigmoid_identities": 675,
+    "reused_original_clones": 135,
+    "reused_final_parents": 45,
+    "new_final_parent_fits": 0,
+    "new_final_sigmoid_fits": 0,
+    "new_baseline_fits": 0,
+    "outer_inference_calls": 0,
+    "external_inference_calls": 0,
+    "inner_oof_panels": 135,
+    "training_loss_entries": 2025,
+    "selector_records": 270,
+    "new_selector_records": 180,
+    "reused_selector_records": 90,
+    "profiles": 225,
+    "profile_view_cells": 450,
+    "arm_cells": 405,
+    "full_arm_cells": 135,
+    "half_arm_cells": 270,
+    "arm_view_cells": 810,
+    "control_cells": 90
+  },
+  "cost_reporting": {
+    "incremental_new_ebm": 405,
+    "incremental_new_sigmoid": 675,
+    "legacy_complete_menu_ebm": 180,
+    "nested_complete_menu_ebm": 585,
+    "each_complete_menu_sigmoid": 900,
+    "note": "Algorithm reproduction costs differ from this cache-assisted incremental execution."
+  },
+  "analysis_reserved_to_codex": {
+    "primary": {
+      "candidate": "NEST_CAL_MIN",
+      "comparator": "LEGACY_CAL_MIN",
+      "family": "full",
+      "view": "calibrated",
+      "metric": "bce"
+    },
+    "contrasts": [
+      [
+        "NEST_CAL_MIN",
+        "LEGACY_CAL_MIN"
+      ],
+      [
+        "NEST_CAL_MIN",
+        "GLOBAL"
+      ],
+      [
+        "NEST_CAL_PAIRED",
+        "GLOBAL"
+      ],
+      [
+        "NEST_CAL_PAIRED",
+        "LEGACY_CAL_PAIRED"
+      ],
+      [
+        "NEST_CAL_PAIRED",
+        "NEST_CAL_MIN"
+      ],
+      [
+        "LEGACY_CAL_PAIRED",
+        "LEGACY_CAL_MIN"
+      ],
+      [
+        "RAW_BCE_MIN",
+        "LEGACY_CAL_MIN"
+      ],
+      [
+        "NEST_CAL_MIN",
+        "HGB4_F"
+      ],
+      [
+        "NEST_CAL_MIN",
+        "ADD_F"
+      ],
+      [
+        "NEST_CAL_PAIRED",
+        "HGB4_F"
+      ],
+      [
+        "NEST_CAL_PAIRED",
+        "ADD_F"
+      ],
+      [
+        "LEGACY_CAL_ABS1SE",
+        "GLOBAL"
+      ],
+      [
+        "LEGACY_CAL_MIN",
+        "GLOBAL"
+      ],
+      [
+        "LEGACY_CAL_PAIRED",
+        "GLOBAL"
+      ],
+      [
+        "RAW_BCE_MIN",
+        "GLOBAL"
+      ]
+    ],
+    "families": [
+      "full",
+      "half"
+    ],
+    "views": [
+      "raw",
+      "calibrated"
+    ],
+    "metrics": [
+      "pauc",
+      "ap",
+      "auroc",
+      "bce",
+      "brier"
+    ],
+    "pauc_max_fpr": 0.1,
+    "aggregation": "Evaluate each original fold separately; mean both half metrics within fold for half lane; equal five-fold mean then equal three-repeat mean. Do not average probabilities or drop undefined folds.",
+    "bootstrap": {
+      "draws": 10000,
+      "seed": 2026113006,
+      "chunk_size": 128,
+      "distribution": "Unstratified multinomial: sample G exact-vector group IDs with replacement G times per draw using numpy default_rng. Sorted unique group order. Every row in a sampled group gets its multiplicity. Same draw everywhere.",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "minimum_valid_draws": 9900,
+      "redraw_invalid": false
+    },
+    "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval",
+    "limits": "Fixed scores only; does not propagate fitting, hyperparameter/alpha selection, overlapping training-set dependence, historical adaptive selection or unknown patient/site clustering. No nominal population coverage or multiplicity control claimed.",
+    "policies": "Existing calibrated thresholds only; no redesign. Aggregate saved policy counts and rates if included.",
+    "training_amount_candidates": [
+      "NEST_CAL_MIN",
+      "NEST_CAL_PAIRED",
+      "LEGACY_CAL_PAIRED",
+      "RAW_BCE_MIN"
+    ],
+    "superiority_requires": "A benefit over legacy alone is insufficient if the method is worse than GLOBAL; preserve all tradeoffs and adverse directions. No statistical significance or publication guarantee."
+  },
+  "operations": {
+    "output_root": "artifacts/smart_nested_selection/v7",
+    "tracked_root": "docs/results/smart_nested_selection_v7",
+    "max_workers": 4,
+    "threads_per_fit": 1,
+    "wall_hours_max": 6,
+    "max_attempts_per_identity": 2,
+    "max_ebm_starts": 810,
+    "max_sigmoid_starts": 1350,
+    "paid_compute": false,
+    "push": false,
+    "owner_of_real_fit_submission": "one Claude coordinator",
+    "status_ready": "EXECUTION_READY_FOR_CODEX"
+  },
+  "prohibited": [
+    "external data access",
+    "final outer outcome computation by Claude",
+    "new final fits or inference",
+    "changing final cutoffs or calibrators",
+    "term-head experiment",
+    "new alpha or architecture search",
+    "outcome-based retries",
+    "rewriting old freezes",
+    "manuscript drafting"
+  ],
+  "exposure": "Specified after v4 external outcomes and v5/v6 development results. New execution rules frozen before v7, but exploratory rather than independently confirmatory.",
+  "causal_limit": "Nested upstream learners use about4/9T vs2/3T historically; changed selection performance cannot isolate label-dependence removal from changed calibration-training inputs."
+}

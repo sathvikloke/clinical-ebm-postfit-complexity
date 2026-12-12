@@ -1,0 +1,50 @@
+{
+ "context_task_seconds_sum": 3.137939583044499,
+ "coordinator_sessions": [
+  "0c82cf51-fa0d-4cb8-a034-22934cef5f0f",
+  "13cb35d0-e15e-4c70-a129-08b89d4b55e3",
+  "46945338-0b93-42b2-be97-68c921bc6a63"
+ ],
+ "ebm_fit_cpu_seconds_sum": 851.3607189999996,
+ "ebm_fit_wall_seconds_max": 15.025287415948696,
+ "ebm_fit_wall_seconds_median": 1.825403499940876,
+ "ebm_fit_wall_seconds_sum": 854.0154763371684,
+ "ebm_fits": 404,
+ "first_fit_start_utc": "2026-12-02T15:37:37Z",
+ "fit_span_seconds": 387.6713716983795,
+ "inner_fit_rows_median": 716.0,
+ "inner_task_seconds_sum": 1142.7534100442426,
+ "last_fit_end_utc": "2026-12-02T15:44:05Z",
+ "last_run_state": {
+  "f0_sha256": "10119cb1ca19df3f84ffbd3b5de7616bbaa6d668e501b97d3778e6d5f12322c3",
+  "failed": 1,
+  "finished_utc": "2026-12-02T15:42:46Z",
+  "heartbeat_utc": "2026-12-02T15:42:46Z",
+  "host": "Sathviks-MacBook-Pro-2.local",
+  "inflight": 1,
+  "ok": 438,
+  "pid": 29988,
+  "queued": 0,
+  "seconds": 283.1360008716583,
+  "session": "13cb35d0-e15e-4c70-a129-08b89d4b55e3",
+  "started_utc": "2026-12-02T15:38:03Z",
+  "workers": 4
+ },
+ "logical_cost": {
+  "each_complete_menu_sigmoid": 900,
+  "legacy_complete_menu_ebm": 180,
+  "nested_complete_menu_ebm": 585,
+  "note": "cache-assisted incremental execution; a new deployment of the nested procedure needs 45 parents + 135 clones + 405 inner clones and 900 sigmoids",
+  "this_run_incremental_ebm": 404,
+  "this_run_incremental_sigmoid": 670
+ },
+ "native_bags_per_fit": [
+  4
+ ],
+ "sigmoid_fits": 670,
+ "sigmoid_wall_seconds_sum": 0.4088244509184733,
+ "storage_bytes_private_root": 572243898,
+ "threads_per_fit": 1,
+ "worker_peak_rss_mb_max": 266.171875,
+ "workers_max": 4
+}

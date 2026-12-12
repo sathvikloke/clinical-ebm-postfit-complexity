@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-30T00:09:46.653674+00:00",
+  "command": "PYTHONPATH=src .venv/bin/python -m pytest tests/test_smart_analysis_v4_metrics.py tests/test_smart_analysis_v4_pipeline.py -q",
+  "exit_code": 0,
+  "passed": 51,
+  "duration_seconds": 1.37,
+  "output": "51 passed in 1.37s",
+  "data_scope": "synthetic arrays and source/runtime metadata only; no external outcomes",
+  "source_hashes": {
+    "src/ecg_smart_analysis_v4/metrics.py": "de55349a4ad9791919666fc8cc89206e36ed9dc30e638e164aefef125cf5f01b",
+    "src/ecg_smart_analysis_v4/__init__.py": "31949c26ba56d3644ceb5fcd86469a573c8e468041044d4fc591ce11c54bc21c",
+    "src/ecg_smart_analysis_v4/pipeline.py": "2962b1b4cfd36a55a1dc7a8fa5135bc52831ce1ad8d1b060602c1c040377f727",
+    "tests/test_smart_analysis_v4_pipeline.py": "40f75f885502e8a5ff7b045c33b11457e3210d770099f3d2ab67ead76064b2e2",
+    "tests/test_smart_analysis_v4_metrics.py": "4efeef9a86066ec7e91811f9c1cc9c10043c9e3ce05d5e9dbd4712240df432ec"
+  }
+}

@@ -1,0 +1,66 @@
+figure,source,key,lane,view,alpha,value,baseline_value_alpha1,delta,display_y,display_unit,context,global_training_gap,s_best_allowance,allowance_minus_gap,baseline_eligible,RAW_ADAPT_alpha,RAW_1SE_BASELINE_alpha,allowance_to_positive_gap,zero_gap,display_x_panel_a,display_y_panel_a,display_strip_offset_panel_b
+A,fixed_alpha_summary.csv,"lane=full,alpha=0.0,view=raw,metric=bce",full,raw,0.0,0.1359393623423141,0.1296993410987735,0.0062400212435406,6.2400212435406,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=full,alpha=0.25,view=raw,metric=bce",full,raw,0.25,0.1314964960681823,0.1296993410987735,0.0017971549694087,1.7971549694087001,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=full,alpha=0.5,view=raw,metric=bce",full,raw,0.5,0.1289704828466842,0.1296993410987735,-0.0007288582520892,-0.7288582520892,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=full,alpha=0.75,view=raw,metric=bce",full,raw,0.75,0.1283626070046689,0.1296993410987735,-0.0013367340941046,-1.3367340941046,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=full,alpha=1.0,view=raw,metric=bce",full,raw,1.0,0.1296993410987735,0.1296993410987735,0.0,0.0,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=full,alpha=0.0,view=calibrated,metric=bce",full,calibrated,0.0,0.1275097140759963,0.1269421532700529,0.0005675608059434,0.5675608059434,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=full,alpha=0.25,view=calibrated,metric=bce",full,calibrated,0.25,0.1254359949342195,0.1269421532700529,-0.0015061583358333,-1.5061583358333,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=full,alpha=0.5,view=calibrated,metric=bce",full,calibrated,0.5,0.1249383209495194,0.1269421532700529,-0.0020038323205334,-2.0038323205334,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=full,alpha=0.75,view=calibrated,metric=bce",full,calibrated,0.75,0.1255642419761853,0.1269421532700529,-0.0013779112938675,-1.3779112938675,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=full,alpha=1.0,view=calibrated,metric=bce",full,calibrated,1.0,0.1269421532700529,0.1269421532700529,0.0,0.0,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=half,alpha=0.0,view=raw,metric=bce",half,raw,0.0,0.1450264745839531,0.1351905878670029,0.0098358867169501,9.8358867169501,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=half,alpha=0.25,view=raw,metric=bce",half,raw,0.25,0.1403654788198381,0.1351905878670029,0.0051748909528351,5.174890952835099,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=half,alpha=0.5,view=raw,metric=bce",half,raw,0.5,0.1371386301841884,0.1351905878670029,0.0019480423171854,1.9480423171854,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=half,alpha=0.75,view=raw,metric=bce",half,raw,0.75,0.1353945823436747,0.1351905878670029,0.0002039944766717,0.2039944766717,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=half,alpha=1.0,view=raw,metric=bce",half,raw,1.0,0.1351905878670029,0.1351905878670029,0.0,0.0,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=half,alpha=0.0,view=calibrated,metric=bce",half,calibrated,0.0,0.1378147034914621,0.1327749362435016,0.0050397672479605,5.0397672479605,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=half,alpha=0.25,view=calibrated,metric=bce",half,calibrated,0.25,0.1348325512030884,0.1327749362435016,0.0020576149595868,2.0576149595868,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=half,alpha=0.5,view=calibrated,metric=bce",half,calibrated,0.5,0.1331120522477054,0.1327749362435016,0.0003371160042038,0.3371160042038,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=half,alpha=0.75,view=calibrated,metric=bce",half,calibrated,0.75,0.1325144422081899,0.1327749362435016,-0.0002604940353116,-0.2604940353116,delta BCE x 1e-3,,,,,,,,,,,,
+A,fixed_alpha_summary.csv,"lane=half,alpha=1.0,view=calibrated,metric=bce",half,calibrated,1.0,0.1327749362435016,0.1327749362435016,0.0,0.0,delta BCE x 1e-3,,,,,,,,,,,,
+B,conservative_contexts.csv,context=full/r2027/f0,full,,,,,,,,full/r2027/f0,0.0016011653555308,0.01602609493758,0.0144249295820491,True,0.5,1.0,10.009019294741256,False,1.6011653555308,16.02609493758,-0.13
+B,conservative_contexts.csv,context=full/r2027/f1,full,,,,,,,,full/r2027/f1,0.0,0.0006162446915695,0.0006162446915695,True,1.0,1.0,,True,0.0,0.6162446915695,
+B,conservative_contexts.csv,context=full/r2027/f2,full,,,,,,,,full/r2027/f2,0.0,0.0087683482063738,0.0087683482063738,True,1.0,1.0,,True,0.0,8.768348206373801,
+B,conservative_contexts.csv,context=full/r2027/f3,full,,,,,,,,full/r2027/f3,0.0012240505822493,0.0056501231194963,0.0044260725372469,True,0.5,1.0,4.615922905010726,False,1.2240505822493,5.6501231194963,0.0
+B,conservative_contexts.csv,context=full/r2027/f4,full,,,,,,,,full/r2027/f4,0.0009331447071554,0.0119488792991987,0.0110157345920432,True,0.5,1.0,12.804958553129914,False,0.9331447071554,11.9488792991987,0.13
+B,conservative_contexts.csv,context=full/r2028/f0,full,,,,,,,,full/r2028/f0,0.0003007891271486,0.0025552081771587,0.00225441905001,True,0.75,1.0,8.495015100383482,False,0.3007891271486,2.5552081771586996,0.13
+B,conservative_contexts.csv,context=full/r2028/f1,full,,,,,,,,full/r2028/f1,0.000513784460819,0.0122752932208814,0.0117615087600623,True,0.75,1.0,23.89191218689965,False,0.513784460819,12.2752932208814,-0.13
+B,conservative_contexts.csv,context=full/r2028/f2,full,,,,,,,,full/r2028/f2,0.0008248544254389,0.0085505275398804,0.0077256731144414,True,0.5,1.0,10.366104946736254,False,0.8248544254389,8.550527539880399,0.0
+B,conservative_contexts.csv,context=full/r2028/f3,full,,,,,,,,full/r2028/f3,0.0016461520703076,0.0070841040423374,0.0054379519720297,True,0.5,1.0,4.303432331749061,False,1.6461520703076,7.0841040423374,-0.13
+B,conservative_contexts.csv,context=full/r2028/f4,full,,,,,,,,full/r2028/f4,0.0,0.0119354879773534,0.0119354879773534,True,1.0,1.0,,True,0.0,11.9354879773534,
+B,conservative_contexts.csv,context=full/r2029/f0,full,,,,,,,,full/r2029/f0,0.0,0.0085024449138188,0.0085024449138188,True,1.0,1.0,,True,0.0,8.502444913818799,
+B,conservative_contexts.csv,context=full/r2029/f1,full,,,,,,,,full/r2029/f1,0.0021068415591887,0.013707104072288,0.0116002625130992,True,0.25,1.0,6.50599662442878,False,2.1068415591887,13.707104072287999,0.13
+B,conservative_contexts.csv,context=full/r2029/f2,full,,,,,,,,full/r2029/f2,0.0004769858046785,0.0036223585289184,0.0031453727242398,True,0.75,1.0,7.59426903985105,False,0.47698580467850005,3.6223585289184,0.0
+B,conservative_contexts.csv,context=full/r2029/f3,full,,,,,,,,full/r2029/f3,0.0,0.0177818174899114,0.0177818174899114,True,1.0,1.0,,True,0.0,17.7818174899114,
+B,conservative_contexts.csv,context=full/r2029/f4,full,,,,,,,,full/r2029/f4,0.0008199617003309,0.0054446677870776,0.0046247060867466,True,0.75,1.0,6.64014890558881,False,0.8199617003309,5.4446677870776,-0.13
+B,conservative_contexts.csv,context=half/r2027/f0/h0,half,,,,,,,,half/r2027/f0/h0,0.0005886241395003,0.007827410972786,0.0072387868332856,True,0.75,1.0,13.297808308421862,False,0.5886241395003,7.827410972785999,-0.13
+B,conservative_contexts.csv,context=half/r2027/f0/h1,half,,,,,,,,half/r2027/f0/h1,0.0024337575790909,0.0061680446032703,0.0037342870241793,True,0.5,1.0,2.5343709892314186,False,2.4337575790909,6.1680446032703005,0.0
+B,conservative_contexts.csv,context=half/r2027/f1/h0,half,,,,,,,,half/r2027/f1/h0,0.0,0.0016068140592199,0.0016068140592199,True,1.0,1.0,,True,0.0,1.6068140592199,
+B,conservative_contexts.csv,context=half/r2027/f1/h1,half,,,,,,,,half/r2027/f1/h1,0.0,0.0120346905311481,0.0120346905311481,True,1.0,1.0,,True,0.0,12.034690531148101,
+B,conservative_contexts.csv,context=half/r2027/f2/h0,half,,,,,,,,half/r2027/f2/h0,0.0,0.0152910899045076,0.0152910899045076,True,1.0,1.0,,True,0.0,15.291089904507599,
+B,conservative_contexts.csv,context=half/r2027/f2/h1,half,,,,,,,,half/r2027/f2/h1,0.0,0.0075143553824771,0.0075143553824771,True,1.0,1.0,,True,0.0,7.5143553824771,
+B,conservative_contexts.csv,context=half/r2027/f3/h0,half,,,,,,,,half/r2027/f3/h0,0.0,0.0071348346283028,0.0071348346283028,True,1.0,1.0,,True,0.0,7.1348346283028,
+B,conservative_contexts.csv,context=half/r2027/f3/h1,half,,,,,,,,half/r2027/f3/h1,0.0004341842694433,0.0202154690374023,0.0197812847679589,True,0.75,1.0,46.559653262707606,False,0.43418426944329996,20.2154690374023,0.13
+B,conservative_contexts.csv,context=half/r2027/f4/h0,half,,,,,,,,half/r2027/f4/h0,0.0006906378307559,0.0217285465496878,0.0210379087189318,True,0.5,1.0,31.461564342490288,False,0.6906378307559,21.7285465496878,0.0
+B,conservative_contexts.csv,context=half/r2027/f4/h1,half,,,,,,,,half/r2027/f4/h1,0.0013870014536122,0.003370459025808,0.0019834575721957,True,0.5,1.0,2.430032799915407,False,1.3870014536122,3.370459025808,0.13
+B,conservative_contexts.csv,context=half/r2028/f0/h0,half,,,,,,,,half/r2028/f0/h0,0.0002624916952543,0.0181553878561422,0.0178928961608878,True,0.75,1.0,69.16557050899263,False,0.2624916952543,18.1553878561422,-0.13
+B,conservative_contexts.csv,context=half/r2028/f0/h1,half,,,,,,,,half/r2028/f0/h1,0.0,0.0150252224451925,0.0150252224451925,True,1.0,1.0,,True,0.0,15.025222445192501,
+B,conservative_contexts.csv,context=half/r2028/f1/h0,half,,,,,,,,half/r2028/f1/h0,0.0004190643907311,0.0070544920486039,0.0066354276578727,True,0.75,1.0,16.83390954859,False,0.4190643907311,7.0544920486039,0.0
+B,conservative_contexts.csv,context=half/r2028/f1/h1,half,,,,,,,,half/r2028/f1/h1,0.0008288484850839,0.0074788955752777,0.0066500470901937,True,0.75,1.0,9.023236103906015,False,0.8288484850839,7.4788955752777,0.13
+B,conservative_contexts.csv,context=half/r2028/f2/h0,half,,,,,,,,half/r2028/f2/h0,0.0,0.0209011906773538,0.0209011906773538,True,1.0,1.0,,True,0.0,20.901190677353803,
+B,conservative_contexts.csv,context=half/r2028/f2/h1,half,,,,,,,,half/r2028/f2/h1,0.0,0.015213057065141,0.015213057065141,True,1.0,1.0,,True,0.0,15.213057065141001,
+B,conservative_contexts.csv,context=half/r2028/f3/h0,half,,,,,,,,half/r2028/f3/h0,9.148379178189336e-06,0.0119842565987585,0.0119751082195803,True,0.75,1.0,1309.9868692948564,False,0.009148379178189336,11.984256598758499,0.0
+B,conservative_contexts.csv,context=half/r2028/f3/h1,half,,,,,,,,half/r2028/f3/h1,0.0102436377717665,0.0118531948695885,0.0016095570978219,True,0.0,1.0,1.157127490612578,False,10.2436377717665,11.8531948695885,0.0
+B,conservative_contexts.csv,context=half/r2028/f4/h0,half,,,,,,,,half/r2028/f4/h0,0.0,0.0069230206134938,0.0069230206134938,True,1.0,1.0,,True,0.0,6.9230206134938,
+B,conservative_contexts.csv,context=half/r2028/f4/h1,half,,,,,,,,half/r2028/f4/h1,0.0,0.0088612780004388,0.0088612780004388,True,1.0,1.0,,True,0.0,8.8612780004388,
+B,conservative_contexts.csv,context=half/r2029/f0/h0,half,,,,,,,,half/r2029/f0/h0,0.0038722318917715,0.0192947022509911,0.0154224703592195,True,0.25,1.0,4.982837492762746,False,3.8722318917715,19.2947022509911,-0.13
+B,conservative_contexts.csv,context=half/r2029/f0/h1,half,,,,,,,,half/r2029/f0/h1,0.0,0.0095993660775148,0.0095993660775148,True,1.0,1.0,,True,0.0,9.5993660775148,
+B,conservative_contexts.csv,context=half/r2029/f1/h0,half,,,,,,,,half/r2029/f1/h0,0.0008853785128996,0.0023251283770573,0.0014397498641576,True,0.75,1.0,2.626140507343367,False,0.8853785128996,2.3251283770573,0.13
+B,conservative_contexts.csv,context=half/r2029/f1/h1,half,,,,,,,,half/r2029/f1/h1,0.0,0.0122164743114774,0.0122164743114774,True,1.0,1.0,,True,0.0,12.216474311477398,
+B,conservative_contexts.csv,context=half/r2029/f2/h0,half,,,,,,,,half/r2029/f2/h0,0.0004816167442386,0.0098733839366321,0.0093917671923934,True,0.75,1.0,20.500499732913894,False,0.48161674423859996,9.8733839366321,0.13
+B,conservative_contexts.csv,context=half/r2029/f2/h1,half,,,,,,,,half/r2029/f2/h1,0.0010326610392658,0.0064609405473497,0.0054282795080838,True,0.75,1.0,6.256593695006904,False,1.0326610392658,6.460940547349701,0.0
+B,conservative_contexts.csv,context=half/r2029/f3/h0,half,,,,,,,,half/r2029/f3/h0,0.0032505318513088,0.001239780718123,-0.0020107511331858,False,0.0,0.5,0.3814085739919182,False,3.2505318513088,1.239780718123,-0.13
+B,conservative_contexts.csv,context=half/r2029/f3/h1,half,,,,,,,,half/r2029/f3/h1,0.0,0.011881574935343,0.011881574935343,True,1.0,1.0,,True,0.0,11.881574935343,
+B,conservative_contexts.csv,context=half/r2029/f4/h0,half,,,,,,,,half/r2029/f4/h0,0.0009090761076429,0.002291345699533,0.00138226959189,True,0.75,1.0,2.520521307587659,False,0.9090761076429,2.2913456995329997,-0.13
+B,conservative_contexts.csv,context=half/r2029/f4/h1,half,,,,,,,,half/r2029/f4/h1,0.0006101499161459,0.0125252104424746,0.0119150605263286,True,0.75,1.0,20.52808680461947,False,0.6101499161459,12.5252104424746,-0.13

@@ -1,0 +1,44 @@
+{
+  "kind": "v6_F2",
+  "created_utc": "2026-11-30T04:37:23Z",
+  "f0_sha256": "188f4799abd40025e32be802c5645ca91d560dceca83da218ebffc1daaa0ccb8",
+  "amendments": {
+    "F0_AMENDMENT_A1.json": "90cadf695f32cfffd196d3203cbf0b2fd4fb09926afedaf6b8231b833a740910"
+  },
+  "artifact_index_sha256": "b83dd26cbe1ab8e0e5b291fecb9c25694e6d7e30af6bfd7dae739116186e8353",
+  "coverage": {
+    "counts": {
+      "ebm_completed": 51,
+      "sigmoid_completed": 260,
+      "contexts_accepted": 45,
+      "profiles": 225,
+      "cells": 270,
+      "controls": 90,
+      "selectors": 45
+    },
+    "expected": {
+      "ebm_completed": 51,
+      "sigmoid_completed": 260,
+      "contexts_accepted": 45,
+      "profiles": 225,
+      "cells": 270,
+      "controls": 90,
+      "selectors": 45
+    },
+    "producer_errors": 0,
+    "checker_failed": 0,
+    "corruption_all_pass": true,
+    "lane_B_closed": true,
+    "questions": {
+      "Q1": "contrasts.csv RAW_ADAPT minus GLOBAL (full, half)",
+      "Q2": "contrasts.csv RAW_1SE_BASELINE rows; selected_alpha.csv",
+      "Q3": "contrasts.csv ap/pauc/brier; policy_counts.csv; policy_rates.csv",
+      "Q4": "contrasts.csv vs ADD_F and HGB4_F",
+      "Q5": "data_eligibility.csv (Lane B)",
+      "Q6": "verification.json"
+    },
+    "disposition": "EXECUTION_READY_FOR_CODEX"
+  },
+  "disposition": "EXECUTION_READY_FOR_CODEX",
+  "external_access": false
+}

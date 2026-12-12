@@ -1,0 +1,22 @@
+family,stratum,repeat,rows,positives,negatives,fold_positives,fold_negatives,support_status
+age,age_lt_65,2027,2625,115,2510,"[23, 21, 23, 28, 20]","[509, 502, 491, 506, 502]",SUPPORTED
+age,age_ge_65,2027,1387,93,1294,"[19, 13, 22, 15, 24]","[251, 264, 268, 252, 259]",SUPPORTED
+age,age_missing,2027,14,2,12,"[0, 1, 0, 1, 0]","[1, 7, 1, 3, 0]",INSUFFICIENT_SUPPORT
+compact_missing,compact_complete,2027,4012,208,3804,"[42, 34, 45, 43, 44]","[760, 766, 759, 758, 761]",SUPPORTED
+compact_missing,compact_any_missing,2027,14,2,12,"[0, 1, 0, 1, 0]","[1, 7, 1, 3, 0]",INSUFFICIENT_SUPPORT
+full_missing,full_complete,2027,3443,184,3259,"[34, 30, 42, 40, 38]","[644, 662, 649, 659, 645]",SUPPORTED
+full_missing,full_any_missing,2027,583,26,557,"[8, 5, 3, 4, 6]","[117, 111, 111, 102, 116]",SUPPORTED
+age,age_lt_65,2028,2625,115,2510,"[25, 23, 18, 21, 28]","[505, 482, 497, 513, 513]",SUPPORTED
+age,age_ge_65,2028,1387,93,1294,"[16, 14, 21, 24, 18]","[257, 281, 268, 243, 245]",SUPPORTED
+age,age_missing,2028,14,2,12,"[0, 0, 1, 1, 0]","[0, 8, 0, 3, 1]",INSUFFICIENT_SUPPORT
+compact_missing,compact_complete,2028,4012,208,3804,"[41, 37, 39, 45, 46]","[762, 763, 765, 756, 758]",SUPPORTED
+compact_missing,compact_any_missing,2028,14,2,12,"[0, 0, 1, 1, 0]","[0, 8, 0, 3, 1]",INSUFFICIENT_SUPPORT
+full_missing,full_complete,2028,3443,184,3259,"[38, 30, 34, 38, 44]","[659, 654, 660, 644, 642]",SUPPORTED
+full_missing,full_any_missing,2028,583,26,557,"[3, 7, 6, 8, 2]","[103, 117, 105, 115, 117]",SUPPORTED
+age,age_lt_65,2029,2625,115,2510,"[32, 24, 17, 22, 20]","[497, 511, 486, 490, 526]",SUPPORTED
+age,age_ge_65,2029,1387,93,1294,"[14, 24, 15, 19, 21]","[260, 244, 283, 271, 236]",SUPPORTED
+age,age_missing,2029,14,2,12,"[0, 0, 1, 1, 0]","[0, 2, 6, 2, 2]",INSUFFICIENT_SUPPORT
+compact_missing,compact_complete,2029,4012,208,3804,"[46, 48, 32, 41, 41]","[757, 755, 769, 761, 762]",SUPPORTED
+compact_missing,compact_any_missing,2029,14,2,12,"[0, 0, 1, 1, 0]","[0, 2, 6, 2, 2]",INSUFFICIENT_SUPPORT
+full_missing,full_complete,2029,3443,184,3259,"[41, 41, 30, 38, 34]","[652, 646, 668, 638, 655]",SUPPORTED
+full_missing,full_any_missing,2029,583,26,557,"[5, 7, 3, 4, 7]","[105, 111, 107, 125, 109]",SUPPORTED

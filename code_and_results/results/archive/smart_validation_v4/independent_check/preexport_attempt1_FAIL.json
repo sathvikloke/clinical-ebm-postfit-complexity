@@ -1,0 +1,1789 @@
+{
+  "stage": "preexport",
+  "utc": "2026-11-29T07:35:40.354691+00:00",
+  "status": "FAIL",
+  "n_checks": 215,
+  "n_fail": 7,
+  "records": [
+    {
+      "check": "V09.F0.SOURCES",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.F0.INPUTS",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.PRESERVATION",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.FEATURES",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.INVENTORY.SLOTS",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_ADAPT.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 1
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_C_ADAPT.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 5
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_K10_B16.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 1
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.ADD_F.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 3
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_F.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 18
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_C.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 5
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_F.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "FAIL",
+      "observed": "CheckFail('sigmoid refit')",
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_C.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": null
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_ADAPT.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 18
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_C_ADAPT.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 23
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_K10_B16.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 2
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.ADD_F.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 3
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_F.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 2
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_C.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 3
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_F.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": null
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_C.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": null
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_ADAPT.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 23
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_C_ADAPT.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 20
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_K10_B16.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 3
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.ADD_F.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 1
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_F.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "FAIL",
+      "observed": "CheckFail('sigmoid refit')",
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_C.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 2
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_F.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "FAIL",
+      "observed": "CheckFail('sigmoid refit')",
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_C.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "FAIL",
+      "observed": "CheckFail('sigmoid refit')",
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.ACCEPTED_UNIQUE",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2027.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2027.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2027.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2027.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2027.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2028.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2028.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2028.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2028.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2028.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2029.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2029.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2029.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2029.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2029.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2027.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2027.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2027.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2027.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2027.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2028.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2028.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2028.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2028.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2028.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2029.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2029.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2029.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2029.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2029.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2027.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2027.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2027.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2027.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2027.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2028.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2028.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2028.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2028.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2028.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2029.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2029.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "FAIL",
+      "observed": "CheckFail('half sigmoid')",
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2029.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "FAIL",
+      "observed": "CheckFail('half missing')",
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2029.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2029.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2027.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2027.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2027.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2027.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2027.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2028.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2028.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2028.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2028.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2028.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2029.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2029.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2029.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2029.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2029.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.COVERAGE",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "FAIL",
+      "observed": "CheckFail(\"stability coverage: missing [('STAB_ADD_F', 2029, 2, 0)]\")",
+      "evidence": null
+    },
+    {
+      "check": "V04.LEDGER.RECOUNT",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "start_events": 1448,
+        "completed": 1448,
+        "failed": 0,
+        "interrupted": 0
+      },
+      "evidence": null
+    },
+    {
+      "check": "V04.LEDGER.ACCEPTED",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V04.CAPS",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V06.LATENCY.PROTOCOL",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    }
+  ],
+  "shared_dependencies": [
+    "ecg_smart_interactions.data",
+    "ecg_smart_interactions.plan.Manifests",
+    "ecg_smart_reciprocal.data._parse_numeric/row_vector_hashes",
+    "sklearn _SigmoidCalibration/roc_auc_score/average_precision_score",
+    "joblib"
+  ],
+  "not_performed": [
+    "refitting",
+    "bag regeneration (needs frozen v2 seed helper)",
+    "latency re-measurement",
+    "external outcome access or any external metric"
+  ],
+  "accepted_fits": 1448,
+  "stability_cells": 119
+}

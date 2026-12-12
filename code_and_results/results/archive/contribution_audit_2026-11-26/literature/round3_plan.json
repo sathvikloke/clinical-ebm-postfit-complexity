@@ -1,0 +1,16 @@
+{
+  "frozen_utc": "2026-11-27",
+  "basis": "documented gaps after rounds 1-2: few eligible primary methods papers for F3 (3+19), F4 (2+11), F7 (6+12) and F2 (8+4); many round-1/2 records lacked legitimate open full text (publisher 403); revised queries target methods literature that maps to candidate problems and use services with open full text (Europe PMC OA subset; arXiv)",
+  "per_query_records": 12,
+  "screened_distinct_max": 160,
+  "queries": {
+    "F1_omi_acs_ecg": [["epmc", "(\"occlusion myocardial infarction\" OR \"acute coronary occlusion\") AND (electrocardiogram OR ECG) AND OPEN_ACCESS:y"], ["epmc", "(\"ST-segment\" OR \"STEMI criteria\") AND \"occlusion\" AND (\"machine learning\" OR algorithm) AND OPEN_ACCESS:y"]],
+    "F2_representation_feature_selection": [["arxiv", "abs:\"feature acquisition\" AND abs:cost AND abs:medical"], ["arxiv", "abs:\"feature selection\" AND abs:\"tabular\" AND abs:benchmark"], ["epmc", "electrocardiogram AND (\"feature importance\" OR \"permutation importance\" OR SHAP) AND (ischemia OR \"myocardial infarction\") AND OPEN_ACCESS:y"]],
+    "F3_calibration_selective": [["arxiv", "abs:calibration AND abs:\"gradient boosting\""], ["arxiv", "abs:\"selective classification\" AND abs:tabular"], ["epmc", "\"calibration\" AND (\"random forest\" OR \"gradient boosting\") AND \"clinical prediction\" AND OPEN_ACCESS:y"], ["arxiv", "abs:\"isotonic\" AND abs:\"Platt\" AND abs:calibration"]],
+    "F4_missing_corrupted": [["arxiv", "abs:\"missing values\" AND abs:\"gradient boosting\" AND abs:imputation"], ["arxiv", "abs:\"missing features\" AND abs:\"test time\""], ["arxiv", "abs:\"missing indicator\" AND abs:prediction"], ["epmc", "\"missing data\" AND \"prediction model\" AND (\"deployment\" OR \"at prediction time\") AND OPEN_ACCESS:y"]],
+    "F5_label_efficiency_pretraining": [["arxiv", "abs:TabPFN AND (abs:medical OR abs:clinical)"], ["arxiv", "abs:\"electrocardiogram\" AND abs:\"self-supervised\" AND abs:\"label\""]],
+    "F6_auxiliary_privileged_label_noise": [["arxiv", "abs:\"privileged information\" AND abs:distillation AND abs:tabular"], ["arxiv", "abs:\"auxiliary task\" AND abs:\"tabular\""]],
+    "F7_interpretable_additive": [["arxiv", "abs:\"explainable boosting\" OR abs:\"GA2M\""], ["arxiv", "abs:\"generalized additive\" AND abs:\"gradient boosting\" AND abs:interpretab"], ["arxiv", "abs:\"neural additive\" AND abs:tabular"], ["epmc", "\"explainable boosting machine\" AND OPEN_ACCESS:y"]],
+    "F8_evaluation_transport_datasets": [["arxiv", "abs:\"partial AUC\" AND abs:optimization"], ["epmc", "electrocardiogram AND (\"external validation\" OR \"external test\") AND \"myocardial infarction\" AND OPEN_ACCESS:y"], ["arxiv", "abs:\"tabular\" AND abs:\"tree-based\" AND abs:\"deep learning\" AND abs:benchmark"]]
+  }
+}

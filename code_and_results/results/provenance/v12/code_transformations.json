@@ -1,0 +1,216 @@
+{
+ "generation": "v12",
+ "scope": "Comment and docstring removal in maintained release copies. Original bytes stay retrievable: migrated files at commit 13da308 (as-executed snapshot) and archive scripts at baseline d6d04fc.",
+ "rules": {
+  "preserved": "shebang, encoding declarations, type/noqa/pragma/pylint/fmt/isort/mypy directives, copyright/license/SPDX text",
+  "removed": "explanatory comments; module, class and function docstrings (a docstring that was the only body statement becomes pass)",
+  "checks": "compile(source, filename, 'exec', dont_inherit=True) without execution; ast.dump equality after removing docstrings from the original and normalizing location attributes; scan for __doc__/doctest use"
+ },
+ "limitations": "AST equality is a structural check, not proof of identical behavior: __doc__ and help text change when docstrings are removed. None of the eight files reads __doc__ or uses doctest.",
+ "files": [
+  {
+   "original_path": "src/ecg_two_component_v9/pipeline.py @ 13da308 (as-executed snapshot)",
+   "original_sha256": "3400a220706f28500f1e19407bbd59e64c126b435a445d190aa24e07e7223c50",
+   "release_path": "src/ecg_two_component_v9/pipeline.py",
+   "cleaned_sha256": "17a1d9bd30029ed7b21f45234bc4bc7e8c3c1b77e709b4e5db318a63ebe8643a",
+   "transformations": [
+    "remove_explanatory_comments"
+   ],
+   "removed_comment_lines": [
+    125,
+    146,
+    209,
+    282,
+    436,
+    538
+   ],
+   "removed_docstring_line_ranges": [],
+   "preserved_directives": [],
+   "residual_comments": [],
+   "residual_docstrings": 0,
+   "syntax_compile_without_execution": "PASS",
+   "ast_equal_after_docstring_normalization": true,
+   "doc_introspection_uses": false,
+   "original_research_path": "src/ecg_two_component_v9/pipeline.py",
+   "original_research_sha256": "3400a220706f28500f1e19407bbd59e64c126b435a445d190aa24e07e7223c50"
+  },
+  {
+   "original_path": "src/ecg_regularized_head_v10/pipeline.py @ 13da308 (as-executed snapshot)",
+   "original_sha256": "d41cc68a93cc8007642a2e37b0c3a1083b45cba2131ab13c1806b6b9d23b9119",
+   "release_path": "src/ecg_regularized_head_v10/pipeline.py",
+   "cleaned_sha256": "7238111d245b65b9e50f3aeaa13b73bed7599d015aa33974e0d495a337c661fb",
+   "transformations": [
+    "remove_explanatory_comments"
+   ],
+   "removed_comment_lines": [
+    112,
+    185,
+    247,
+    454,
+    525
+   ],
+   "removed_docstring_line_ranges": [],
+   "preserved_directives": [],
+   "residual_comments": [],
+   "residual_docstrings": 0,
+   "syntax_compile_without_execution": "PASS",
+   "ast_equal_after_docstring_normalization": true,
+   "doc_introspection_uses": false,
+   "original_research_path": "src/ecg_regularized_head_v10/pipeline.py",
+   "original_research_sha256": "d41cc68a93cc8007642a2e37b0c3a1083b45cba2131ab13c1806b6b9d23b9119"
+  },
+  {
+   "original_path": "scripts/verify_two_component_analysis_v9.py @ 13da308 (as-executed snapshot)",
+   "original_sha256": "3e7935d7deca848dab5469ef0633a2d4c1aa44d0161de5c95dffdd6d2ea74346",
+   "release_path": "scripts/verify_two_component_analysis_v9.py",
+   "cleaned_sha256": "d2b8cb5a6c5784f3a86170a73eaf1f8659138cb64906a5eb7b395dd0001203b9",
+   "transformations": [
+    "remove_explanatory_comments",
+    "remove_docstrings"
+   ],
+   "removed_comment_lines": [
+    31,
+    143,
+    248,
+    390,
+    391,
+    392
+   ],
+   "removed_docstring_line_ranges": [
+    [
+     1,
+     6
+    ]
+   ],
+   "preserved_directives": [],
+   "residual_comments": [],
+   "residual_docstrings": 0,
+   "syntax_compile_without_execution": "PASS",
+   "ast_equal_after_docstring_normalization": true,
+   "doc_introspection_uses": false,
+   "original_research_path": "scripts/verify_two_component_analysis_v9.py",
+   "original_research_sha256": "3e7935d7deca848dab5469ef0633a2d4c1aa44d0161de5c95dffdd6d2ea74346"
+  },
+  {
+   "original_path": "tests/test_two_component_analysis_v9_inputs.py @ 13da308 (as-executed snapshot)",
+   "original_sha256": "3f17382fb09915a36041d45fb61d19a7ccb0a3a3a0cb18189c06d5026be72e91",
+   "release_path": "tests/test_two_component_analysis_v9_inputs.py",
+   "cleaned_sha256": "3c71302760517a37589a2ab70281ae5e139190e82fecc25d78403cd7332a70c6",
+   "transformations": [
+    "remove_docstrings"
+   ],
+   "removed_comment_lines": [],
+   "removed_docstring_line_ranges": [
+    [
+     1,
+     1
+    ]
+   ],
+   "preserved_directives": [],
+   "residual_comments": [],
+   "residual_docstrings": 0,
+   "syntax_compile_without_execution": "PASS",
+   "ast_equal_after_docstring_normalization": true,
+   "doc_introspection_uses": false,
+   "original_research_path": "tests/test_two_component_analysis_v9_inputs.py",
+   "original_research_sha256": "3f17382fb09915a36041d45fb61d19a7ccb0a3a3a0cb18189c06d5026be72e91"
+  },
+  {
+   "original_path": "results/archive/smart_prototype_repair_2026-12-01/receipts/build_verification.py @ d6d04fc",
+   "original_sha256": "17786d26f2cf3cc7f77f6332f0dae35b20d36659a46efc71d4888c18f5ee005a",
+   "release_path": "results/historical_reproduction/smart_prototype_repair_2026-12-01/receipts/build_verification.py",
+   "cleaned_sha256": "13ae3fbe992a37405bc24f09b391e096b7787fe2a7196fe72d72d4f5f12d48ae",
+   "transformations": [
+    "remove_explanatory_comments",
+    "remove_docstrings"
+   ],
+   "removed_comment_lines": [
+    33,
+    39,
+    51,
+    66,
+    102
+   ],
+   "removed_docstring_line_ranges": [
+    [
+     1,
+     3
+    ]
+   ],
+   "preserved_directives": [],
+   "residual_comments": [],
+   "residual_docstrings": 0,
+   "syntax_compile_without_execution": "PASS",
+   "ast_equal_after_docstring_normalization": true,
+   "doc_introspection_uses": false
+  },
+  {
+   "original_path": "results/archive/smart_prototype_repair_2026-12-01/reproduction/compare_16_cases.py @ d6d04fc",
+   "original_sha256": "fd5656ca9cf6a9f9fa115b7c49e8de66b57df7c2f38fe37cbd540ba6df6c1bc4",
+   "release_path": "results/historical_reproduction/smart_prototype_repair_2026-12-01/reproduction/compare_16_cases.py",
+   "cleaned_sha256": "160a243108b040d0d6928a4efa72d6a2497fcd7a1142eb4ce0a25ac7d28328cc",
+   "transformations": [
+    "remove_docstrings"
+   ],
+   "removed_comment_lines": [],
+   "removed_docstring_line_ranges": [
+    [
+     1,
+     1
+    ]
+   ],
+   "preserved_directives": [],
+   "residual_comments": [],
+   "residual_docstrings": 0,
+   "syntax_compile_without_execution": "PASS",
+   "ast_equal_after_docstring_normalization": true,
+   "doc_introspection_uses": false
+  },
+  {
+   "original_path": "results/archive/smart_prototype_repair_2026-12-01/reproduction/reproduce_paths.py @ d6d04fc",
+   "original_sha256": "389e4091348e9f2c302292b0a6b00c69d133af882ebdbc9a7f90ce3ae257acb9",
+   "release_path": "results/historical_reproduction/smart_prototype_repair_2026-12-01/reproduction/reproduce_paths.py",
+   "cleaned_sha256": "2bb775f91e45691fdbf3fb86cc726aa91cc6020e654bf8c459b1f8053aa1a6ee",
+   "transformations": [
+    "remove_docstrings"
+   ],
+   "removed_comment_lines": [],
+   "removed_docstring_line_ranges": [
+    [
+     1,
+     8
+    ]
+   ],
+   "preserved_directives": [],
+   "residual_comments": [],
+   "residual_docstrings": 0,
+   "syntax_compile_without_execution": "PASS",
+   "ast_equal_after_docstring_normalization": true,
+   "doc_introspection_uses": false
+  },
+  {
+   "original_path": "results/archive/smart_prototype_repair_2026-12-01/reproduction/sweep_repair2.py @ d6d04fc",
+   "original_sha256": "bc4b8106bb6acdc2c3bb875a20a9f94dae558f12e1cd52418eaa4a12b7cfdcb7",
+   "release_path": "results/historical_reproduction/smart_prototype_repair_2026-12-01/reproduction/sweep_repair2.py",
+   "cleaned_sha256": "c2abb5ad6a950c866bce7654e3a21a1fee814891733ebc34a5ccaad6929259c8",
+   "transformations": [
+    "remove_docstrings"
+   ],
+   "removed_comment_lines": [],
+   "removed_docstring_line_ranges": [
+    [
+     1,
+     4
+    ]
+   ],
+   "preserved_directives": [],
+   "residual_comments": [],
+   "residual_docstrings": 0,
+   "syntax_compile_without_execution": "PASS",
+   "ast_equal_after_docstring_normalization": true,
+   "doc_introspection_uses": false
+  }
+ ],
+ "unchanged_new_python_files": 97,
+ "pre_existing_observation": "17 older active-tree files (from release commit 52597bb) pass __doc__ to argparse while their docstrings were removed in that earlier cleanup, so their --help description is now empty. Not changed in V12."
+}

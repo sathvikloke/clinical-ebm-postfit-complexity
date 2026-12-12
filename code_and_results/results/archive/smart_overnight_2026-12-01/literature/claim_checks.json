@@ -1,0 +1,143 @@
+{
+ "reviewer": "SELF-REVIEW by the extracting agent (Lane O1). Not independent; the coordinator may add a separate check.",
+ "method": "Each claim re-checked against the primary passage (cached text, rendered PDF page, or figure image) at the stated locator; result records whether the passage supports the extracted statement, not merely that a URL exists.",
+ "checked_utc": "2026-12-02T04:29:03Z",
+ "n_items": 15,
+ "counts": {
+  "CORRECTED": 1,
+  "VERIFIED": 11,
+  "VERIFIED_ABSTRACT_ONLY": 1,
+  "VERIFIED_WITH_SCOPE_LIMIT": 1,
+  "VERIFIED_WITH_WORDING_CORRECTION": 1
+ },
+ "items": [
+  {
+   "id": "CC01",
+   "gap": "G3",
+   "source": "O04 (L16)",
+   "claim": "SMART OMI branch A: acute culprit lesion in LAD/LCX/RCA or primary branches with TIMI 0-1, adjudicated after reviewing records within 30 days of the index encounter by two blinded reviewers (kappa 0.771), third reviewer resolving disagreements.",
+   "locator": "P0001 Methods 'Clinical outcomes' para 1 (text line 57)",
+   "result": "VERIFIED",
+   "method": "direct re-read of passage"
+  },
+  {
+   "id": "CC02",
+   "gap": "G3",
+   "source": "O04, O02, O06 (L16)",
+   "claim": "Branch B: TIMI 2 with >70% narrowing and peak troponin 5-10 ng/ml; fourth-generation (not high-sensitivity) assay.",
+   "locator": "Methods 'Clinical outcomes' para 1; Results 'Algorithm derivation and testing' para 1 (line 17); Reporting Summary p. 3; registry OMI outcome",
+   "result": "VERIFIED_WITH_WORDING_CORRECTION",
+   "correction": "Assay generation appears only in the Results paragraph, not in Methods; Methods say 'severe' narrowing while the Reporting Summary and registry say 'significant'."
+  },
+  {
+   "id": "CC03",
+   "gap": "G3",
+   "source": "O04 (L16)",
+   "claim": "Type 2 MI and pre-existing subacute coronary occlusion are labelled negative for ACS and OMI; confirmed prehospital STEMI excluded.",
+   "locator": "Methods 'Clinical outcomes' para 2; 'Study design and data collection' para 1",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC04",
+   "gap": "G2",
+   "source": "O01, O03 (L16)",
+   "claim": "The official supplement set consists of Extended Data Figs 1-8 and one Supplementary Information item (Reporting Summary); no supplementary tables or Source Data.",
+   "locator": "Nature article page data-track labels; Europe PMC supplementaryFiles ZIP listing (27 files)",
+   "result": "VERIFIED",
+   "note": "Two independent routes agree."
+  },
+  {
+   "id": "CC05",
+   "gap": "G2",
+   "source": "O01, O02, O04 (L16)",
+   "claim": "No Brier score, log loss, calibration slope/intercept or reliability plot is reported in Figs 2 and 4, Extended Data Figs 1-8 or the Reporting Summary.",
+   "locator": "Fig 2, Fig 4, ED Fig 6, ED Fig 8 images viewed; ED Figs 1-5, 7 captions; Reporting Summary pp. 1-3 viewed",
+   "result": "VERIFIED_WITH_SCOPE_LIMIT",
+   "correction": "ED Figs 1-5 and 7 judged from captions only (conceptual, example ECGs, mechanistic illustration). Peer review file not inspected."
+  },
+  {
+   "id": "CC06",
+   "gap": "G2",
+   "source": "O04 (L16)",
+   "claim": "Calibration is stated as a procedure without method details in the paper.",
+   "locator": "Methods 'Machine learning methods' para 2 (line 68)",
+   "result": "VERIFIED",
+   "note": "Method detail (isotonic, 5-fold) is historical code evidence, not re-verified."
+  },
+  {
+   "id": "CC07",
+   "gap": "G1",
+   "source": "O09 (ISL)",
+   "claim": "ISL describes the one-standard-error rule as choosing the smallest model whose estimated test error is within one SE of the minimum, motivated by preferring the simplest of roughly equally good models; no origin attribution in that passage.",
+   "locator": "ISL 1st ed. Sec 6.1.3, p. 214 (PDF p. 229)",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC08",
+   "gap": "G4",
+   "source": "O12 (L02 PMLR)",
+   "claim": "The interaction-regularization statement is a belief/conjecture and is identical in the AISTATS proceedings version.",
+   "locator": "PMLR Sec 6.3 p. 7; arXiv v3 Sec 6.3",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC09",
+   "gap": "G4",
+   "source": "O15 (L09 published)",
+   "claim": "First-packet description of L09 includes a bootstrap 'instability index'.",
+   "locator": "Published Abstract; Sec 3.2.3-3.2.4; Sec 5.4",
+   "result": "CORRECTED",
+   "correction": "Published version names the individual-level measure MAPE; 'instability index' survives only as the 'classification instability index' (Sec 5.4)."
+  },
+  {
+   "id": "CC10",
+   "gap": "G4",
+   "source": "O14 (L04 KDD)",
+   "claim": "KDD 2022 GAM Changer edits fitted GAM shape functions without retraining and reports metrics on validation samples during editing.",
+   "locator": "arXiv 2206.15465 Sec 3.1 (isotonic monotone edit), Sec 3.2 (Metric Panel)",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC11",
+   "gap": "G4",
+   "source": "O11 + cached L01 text",
+   "claim": "L01 Algorithm 1 includes pairwise interaction terms among the reweighted terms, builds LASSO features from training-set term contributions, and selects lambda on the test set.",
+   "locator": "arXiv 2311.07452 v1 Algorithm 1 steps 1-5 (text lines 194-221); Sec 2 line 175",
+   "result": "VERIFIED",
+   "note": "Footnote 3 (line 187) ignores pairs only in an illustrative equation; Algorithm 1 includes them explicitly."
+  },
+  {
+   "id": "CC12",
+   "gap": "G5",
+   "source": "O17",
+   "claim": "Fang et al. 2026 cover EBM main effects only, defer interaction terms, and report severe undercoverage of bootstrap EBM intervals in their synthetic study.",
+   "locator": "arXiv 2601.18857 v2 Sec 6 (PDF p. 8) and Sec 7 (PDF p. 9)",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC13",
+   "gap": "G5",
+   "source": "O19",
+   "claim": "iRF defines stable interactions as those recovered in more than half of bootstrap replicates.",
+   "locator": "PNAS 2018 abstract (OpenAlex)",
+   "result": "VERIFIED_ABSTRACT_ONLY"
+  },
+  {
+   "id": "CC14",
+   "gap": "G6",
+   "source": "O05",
+   "claim": "The SMART repository contains no data dictionary, units file or license; data and notebook were re-uploaded several times between 2023-01-26 and 2023-03-01.",
+   "locator": "GitHub API tree (6fa548e), repo license null, commit list (16 commits)",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC15",
+   "gap": "G6",
+   "source": "O02",
+   "claim": "All cohorts enrolled patients transported between May 1, 2013 and June 29, 2022.",
+   "locator": "Reporting Summary p. 2 'Recruitment'; p. 3 'Data collection'",
+   "result": "VERIFIED"
+  }
+ ],
+ "author_limitations_vs_reader_concerns": "Author-stated limitations are recorded in extractions.jsonl fields; reader concerns appear only in residual_uncertainty and qualifications.md."
+}

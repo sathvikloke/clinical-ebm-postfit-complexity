@@ -1,0 +1,267 @@
+{
+  "stage": "postexport",
+  "utc": "2026-11-29T07:40:08.984377+00:00",
+  "status": "PASS",
+  "n_checks": 30,
+  "n_fail": 0,
+  "records": [
+    {
+      "check": "V09.F1.INVENTORY_CURRENT",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXT.SOURCE_HASH",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V08.FLAGS",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "within_dup_rows": 0,
+        "cross_overlap_rows": 0
+      },
+      "evidence": null
+    },
+    {
+      "check": "V08.MASKS",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.NAT_F_ADAPT.r2027",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.NAT_C_ADAPT.r2027",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.NAT_F_K10_B16.r2027",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.ADD_F.r2027",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB24_F.r2027",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB24_C.r2027",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB4_F.r2027",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB4_C.r2027",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.NAT_F_ADAPT.r2028",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.NAT_C_ADAPT.r2028",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.NAT_F_K10_B16.r2028",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.ADD_F.r2028",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB24_F.r2028",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB24_C.r2028",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB4_F.r2028",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB4_C.r2028",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.NAT_F_ADAPT.r2029",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.NAT_C_ADAPT.r2029",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.NAT_F_K10_B16.r2029",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.ADD_F.r2029",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB24_F.r2029",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB24_C.r2029",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB4_F.r2029",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.HGB4_C.r2029",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.ALIASES_IDENTICAL",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.EXPORT.COUNT",
+      "stage": "postexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    }
+  ],
+  "shared_dependencies": [
+    "ecg_smart_interactions.data",
+    "ecg_smart_interactions.plan.Manifests",
+    "ecg_smart_reciprocal.data._parse_numeric/row_vector_hashes",
+    "sklearn _SigmoidCalibration/roc_auc_score/average_precision_score",
+    "joblib"
+  ],
+  "not_performed": [
+    "refitting",
+    "bag regeneration (needs frozen v2 seed helper)",
+    "latency re-measurement",
+    "external outcome access or any external metric"
+  ],
+  "rows": 3287,
+  "exports": 24
+}

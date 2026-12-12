@@ -1,0 +1,182 @@
+{
+  "created_utc": "2026-11-30T03:06:27.056347+00:00",
+  "exposure": "Specified after all reported v5 point results and earlier external outcomes were inspected. Exploratory post-result descriptive analysis; not confirmatory prespecification.",
+  "config": {
+    "study_id": "smart_attenuation_analysis_v5",
+    "source_execution_commit": "d451660",
+    "source_root": "artifacts/smart_interaction_attenuation/v5",
+    "output_root": "artifacts/smart_attenuation_analysis/v5",
+    "tracked_output_root": "docs/results/smart_attenuation_analysis_v5",
+    "source_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3",
+    "source_master_sha256": "cb7cdca7a6d5b9afd859b4f78bedb7d988f9945fa5d969c2dde32e1b5020cb4e",
+    "source_config_sha256": "8498b59f88fed0c0d4080033a30a0e2afae14bd402a4febe997e84928d6fd110",
+    "groups_path": "artifacts/smart_reciprocal/v1/intake/private/groups.parquet",
+    "groups_sha256": "415e51ec9362dbcae7227ad4c6415428c1eaa5927db18bd4bd094e700ce1fd74",
+    "splits_path": "artifacts/smart_reciprocal/v1/intake/private/splits.parquet",
+    "splits_sha256": "6956f2c5fea1ac878f682a6d3858576c6eeea9bfb08049176842e30f3ea39edc",
+    "record_count": 4026,
+    "event_count": 210,
+    "vector_groups": 4023,
+    "repeats": [
+      2027,
+      2028,
+      2029
+    ],
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "full_arms": [
+      "GLOBAL",
+      "RAW_ZERO",
+      "PURE_ZERO",
+      "RAW_ADAPT",
+      "PURE_ADAPT",
+      "ADD_F",
+      "HGB24_F",
+      "HGB4_F"
+    ],
+    "half_arms": [
+      "GLOBAL",
+      "RAW_ZERO",
+      "PURE_ZERO",
+      "RAW_ADAPT",
+      "PURE_ADAPT",
+      "ADD_F",
+      "HGB4_F"
+    ],
+    "contrasts": [
+      [
+        "PURE_ADAPT",
+        "GLOBAL"
+      ],
+      [
+        "RAW_ADAPT",
+        "GLOBAL"
+      ],
+      [
+        "PURE_ADAPT",
+        "RAW_ADAPT"
+      ],
+      [
+        "PURE_ZERO",
+        "GLOBAL"
+      ],
+      [
+        "RAW_ZERO",
+        "GLOBAL"
+      ],
+      [
+        "PURE_ADAPT",
+        "PURE_ZERO"
+      ],
+      [
+        "RAW_ADAPT",
+        "RAW_ZERO"
+      ],
+      [
+        "PURE_ADAPT",
+        "ADD_F"
+      ],
+      [
+        "PURE_ADAPT",
+        "HGB24_F"
+      ],
+      [
+        "PURE_ADAPT",
+        "HGB4_F"
+      ]
+    ],
+    "primary": {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "GLOBAL",
+      "view": "calibrated",
+      "metric": "bce"
+    },
+    "metrics": [
+      "pauc",
+      "ap",
+      "auroc",
+      "bce",
+      "brier"
+    ],
+    "views": [
+      "raw",
+      "calibrated"
+    ],
+    "policy_rates": [
+      "sensitivity",
+      "specificity",
+      "ppv",
+      "npv",
+      "flagged_fraction"
+    ],
+    "aggregation": "Evaluate each original fold separately; mean both half metrics within fold for half lane; equal five-fold mean then equal three-repeat mean. Do not average probabilities or drop undefined folds.",
+    "bootstrap": {
+      "draws": 10000,
+      "seed": 2026112905,
+      "chunk_size": 128,
+      "distribution": "Unstratified multinomial: sample G exact-vector group IDs with replacement G times per draw using numpy default_rng. Sorted unique group order. Every row in a sampled group gets its multiplicity. Same draw everywhere.",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "minimum_valid_draws": 9900,
+      "redraw_invalid": false
+    },
+    "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval",
+    "exposure": "Specified after all reported v5 point results and earlier external outcomes were inspected. Exploratory post-result descriptive analysis; not confirmatory prespecification.",
+    "limits": "Fixed scores only; does not propagate fitting, hyperparameter/alpha selection, overlapping training-set dependence, historical adaptive selection or unknown patient/site clustering. No nominal population coverage or multiplicity control claimed.",
+    "additional_summaries": "All fixed-alpha point curves, repeated-fold points, frozen policies and half-sample descriptive stability. No new subgroup intervals or alpha selection.",
+    "forbidden": [
+      "model_fitting",
+      "model_loading",
+      "new_inference",
+      "external_data_access",
+      "p_values",
+      "probability_of_winning",
+      "retuning",
+      "manuscript"
+    ],
+    "verification": {
+      "point_vs_sklearn_abs": 1e-10,
+      "point_vs_producer_abs": 1e-10,
+      "weighted_reference_abs": 1e-10,
+      "weighted_reference_draws": 3,
+      "subgroup_support_min_per_class": 20
+    }
+  },
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "24.0.0"
+  },
+  "sources": {
+    "configs/smart_attenuation_analysis_v5.json": "2e59e977cf4ed20fccd7b353adecc59ea0afa92316601d84546c9fee2f1ddd18",
+    "docs/superpowers/plans/2026-11-29-codex-smart-attenuation-analysis-v5.md": "1c32585ecf1b7551425c0c3eac36878dfe5e2b1f06c52ff4a7b7fed1c213d9aa",
+    "scripts/smart_attenuation_analysis_v5.py": "6ab3d54f52c84f417548b47f2011ce6e633ac3776ab6330bc74128631f6d21af",
+    "src/ecg_smart_analysis_v4/metrics.py": "de55349a4ad9791919666fc8cc89206e36ed9dc30e638e164aefef125cf5f01b",
+    "src/ecg_smart_attenuation_analysis_v5/__init__.py": "5b1df0db382fc0520562cd4078553ac0f2b1d44ec874a4c37c0eac7f3c238cfa",
+    "src/ecg_smart_attenuation_analysis_v5/pipeline.py": "bde365a6a6f3162a35220ce5b21ad3b2f88d571aeea79d7e3ab435eaa6d38d42",
+    "src/ecg_smart_attenuation_analysis_v5/statistics.py": "6c5fe80114267214401a15279b2e986eb6d7d00b4831866a34352c1d54c27c05",
+    "tests/test_smart_attenuation_analysis_v5_pipeline.py": "5d94e311efec1b9473668c25714bfcaada067819f58b70b7d90cb5400588c3fc",
+    "tests/test_smart_attenuation_analysis_v5_statistics.py": "69aef71323c1d831f22cf18d35c99d14856cb17492117c0641248a08415b5526"
+  },
+  "source_package": {
+    "ARTIFACT_INDEX.json": "46afcafc8b984d96a34da6a97d9889055382ba659dd51f317b4bca701d679d27",
+    "freezes/F2.json": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3",
+    "completion.json": "047ce877f38075b1b858dc5ee1c27c45c2b45e4b286b9c9b25d008b219e7d59f",
+    "intake/expected_graph.json": "d19eda678e0153106c73dbfcbbf1571744cb9cbc616c4fcb4cbc0fd905d1418d",
+    "intake/control_inventory.jsonl": "7ec20fd60cd3c2db022c7b095364ff424ce1183cc131f95c92c5c7c21eac9b26"
+  },
+  "synthetic_receipt_sha256": "5eb42d5fbef84c676c4f7296e445b33afb7a1e18e6fba41aa649ca1c8fb4fafc",
+  "source_integrity_sha256": "63bdbe9578f9162ffa527456bc89cec752a98cafa639e8d0be3cecb2430b010e"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "audit_id": "ecg_contribution_audit_2026_11_26",
+  "created_utc": "2026-11-27",
+  "sources": [
+    "EVENTS.jsonl",
+    "logs/access_log.jsonl",
+    "diagnostics/D3_profile.json",
+    "diagnostics/D3_call_inventory.csv",
+    "diagnostics/D3_mutation_check.json",
+    "diagnostics/D4_timing_samples.csv",
+    "diagnostics/D4_environment.json",
+    "COVERAGE.json"
+  ],
+  "training_fits": {"permitted": 0, "executed": 0, "note": "No estimator, calibrator, imputer, scaler, spline or threshold was fitted. Inference calls are not fits."},
+  "population": {
+    "rows": 4026,
+    "events": 210,
+    "exact_duplicate_groups": 4023,
+    "duplicate_caveat": "One group of 4 rows, each with all 74 predictors missing and no events; rows are source-reported patients with no identifiers to verify independence",
+    "repeats_note": "3 repeats x 5 outer folds re-partition the same 4,026 rows; they are not new patients"
+  },
+  "D1": {"model_calls": 0, "rows_described": 4026, "outputs": {"feature_rows": 74, "compact_members": 25}},
+  "D2": {
+    "model_calls": 0,
+    "inputs": "30 frozen OOF files (10 arms x 3 repeats)",
+    "expected_rows": {"calibration_bins": 270, "probability_quality": 30, "stratum_support": 21, "stratum_metrics": 210, "error_overlap": 18},
+    "observed_rows": {"calibration_bins": 270, "probability_quality": 30, "stratum_support": 21, "stratum_metrics": 210, "error_overlap": 18},
+    "dispositions": "INSUFFICIENT_SUPPORT rows (age_missing and compact_any_missing; 2 events per repeat) and FOLD_SINGLE_CLASS fold-first values are retained rows, not missing results or zeros",
+    "reconciles": true
+  },
+  "D3": {
+    "permitted_ceiling": {"perturbed": 675, "baseline": 45},
+    "scientific_matrix": {"baseline_reproductions": 45, "applicable_perturbations": 495, "not_applicable_combinations": 180},
+    "executed_calls": {
+      "profile_run": {"baseline": 1, "perturbed": 15, "model": "F_HGB r2027 f0", "utc": "2026-11-27T01:38:52Z", "seeds": "identical to the full run"},
+      "full_run": {"baseline": 45, "perturbed": 495},
+      "total": {"baseline": 46, "perturbed": 510}
+    },
+    "difference_reason": "The d3-profile command (spec section 'profile the first representative diagnostic') repeated the first model's 1 baseline and 15 perturbation calls before the full run. Its 15 private probability files were overwritten by the full run with values from identical seeds.",
+    "scope_deviation": "The 46 actual baseline calls exceed the spec's 45-baseline figure by one call. This is disclosed and is not a separate comparison. Perturbation calls (510) stay within the 675 ceiling.",
+    "scientific_selection_changed": false,
+    "independent_comparisons_added": 0,
+    "baseline_reproduction_max_abs_diff": 9.992007221626409e-16,
+    "model_objects_loaded": 46
+  },
+  "D4": {
+    "permitted": {"timed": 720, "warmup": 120, "replacement_blocks_max": 1},
+    "executed_calls": {"timed": 720, "warmup": 120, "stability_outside_timing": 48, "replacement_blocks": 0},
+    "summary_rows": 24,
+    "models": "12 saved models (C_GAM, R_GAM, C_HGB, F_HGB at outer fold 0 of repeats 2027, 2028, 2029) x batch sizes {1, 128}",
+    "difference_reason": "The 48 stability calls (one before and one after each model/batch timing block) are outside the timed region and verify finite, stable probabilities; they are not timing samples",
+    "scientific_selection_changed": false,
+    "model_objects_loaded": 12
+  },
+  "D5": {"model_objects_loaded": 45, "prediction_calls": 0, "transform_calls": 45, "note": "predictor-only preprocessing transforms on saved R_GAM, S_A_GAM and S_B_GAM models; no outcomes"},
+  "D6": {
+    "independent_checks_historical": {"n_checks": 52, "n_failed": 0, "receipt": "verification/D6_verification.json"},
+    "synthetic_tests": 10,
+    "model_calls": 0
+  },
+  "totals": {
+    "saved_model_loads": 103,
+    "prediction_calls": {"D3": 556, "D4_timed": 720, "D4_warmup": 120, "D4_stability": 48},
+    "access_log_entries": 167,
+    "access_log_scope": "Covers only the diagnostics runner (scripts/contribution_audit.py). It does not monitor literature readers or other processes on the machine."
+  },
+  "reconciles_with_coverage": "COVERAGE.json D3 and D4 rows quote these same figures",
+  "discrepancies_retained": ["D3 baseline 46 vs spec 45 (profile run)"]
+}

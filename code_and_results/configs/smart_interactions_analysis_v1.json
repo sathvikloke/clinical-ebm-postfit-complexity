@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "study_id": "smart_interactions_v1",
+  "owner": "Codex",
+  "status": "SPECIFIED_BEFORE_CAMPAIGN_OUTCOMES_NOT_YET_EXECUTED",
+  "execution_config": "configs/smart_interactions_v1.json",
+  "freeze": "bind this file, execution config, complete source/runtime, final model and threshold digests before external predictor loading",
+  "external_source_sha256": "dc35bc719624b16487e9a0863eaf13e162f3e2eceeae1640c2999b46b516071d",
+  "population": "all released external rows; 3287 rows and209 events are published metadata to reconcile by Codex, not counts Claude may compute",
+  "exposure": "Adaptive method selection followed known development outcomes and public literature. BI-1 exposed source header/notebook previews, actual range-response bytes unlogged and outcome visibility unknown. No claim of wholly untouched data; do not revisit previews. No project external model performance known before freeze.",
+  "primary_candidate": "C_FREQ10",
+  "primary_score": "calibrated probability from each separate repeat model",
+  "point_aggregation": "compute metric separately in each of three repeats and average metric differences; never average predictions for primary inference; random comparator is arithmetic mean of three control metrics within each repeat",
+  "primary_metric": "sklearn standardized roc_auc_score(max_fpr=0.1)",
+  "primary_family": [
+    {
+      "id": "frequency_vs_FAST",
+      "comparator": "C_FAST10",
+      "lower_bound": 0
+    },
+    {
+      "id": "frequency_vs_mean_rank",
+      "comparator": "C_MEAN10",
+      "lower_bound": 0
+    },
+    {
+      "id": "frequency_vs_random_mean",
+      "comparator": [
+        "C_RAND10_A",
+        "C_RAND10_B",
+        "C_RAND10_C"
+      ],
+      "lower_bound": 0
+    },
+    {
+      "id": "frequency_vs_additive",
+      "comparator": "C_EBM0",
+      "lower_bound": 0
+    },
+    {
+      "id": "frequency_vs_compact_HGB_retention",
+      "comparator": "C_HGB_NATIVE",
+      "lower_bound": -0.01
+    }
+  ],
+  "engineering_tolerance_notice": "The -.01 pAUC retention tolerance is an explicitly chosen engineering decision aid, not a clinically justified noninferiority margin or proof of equivalent patient safety.",
+  "inference": {
+    "draws": 10000,
+    "seed": 2026112601,
+    "sampling_unit": "full74 exact-predictor-vector clusters; preserve all member rows and row-weighted metrics",
+    "strata": "cluster label signature: allpositive, allnegative, mixed; sample original number of clusters with replacement within each nonempty stratum",
+    "pairing": "identical resampled rows and multiplicities for every arm, repeat, raw/calibrated view and contrast",
+    "point_estimate": "original released row-weighted sample, not mean of bootstrap estimates",
+    "intervals": "descriptive95% percentile interval (2.5%,97.5%); primary directional decisions use1st percentile lower bound for Bonferroni family size5",
+    "quantile_method": "numpy.quantile method=linear",
+    "undefined": "record each invalid draw and reason; do not silently filter or change sampling until significance; if fewer than9900/10000 defined draws, no inferential decision and report boundary failure; otherwise report valid count and conditional-on-defined percentile interval",
+    "limitations": "finite cohort and fitted models conditional uncertainty; does not include full training-process uncertainty; exact groups cannot guarantee patient independence without identifiers",
+    "guarantee": "Bootstrap family-adjusted decision convention, not exact finite-sample family-wise coverage guarantee."
+  },
+  "secondary": {
+    "metrics": [
+      "pauc",
+      "ap",
+      "auroc",
+      "bce clipped1e-15",
+      "brier"
+    ],
+    "views": [
+      "raw",
+      "calibrated"
+    ],
+    "comparisons": "all fixed primary arms with per-repeat and mean metrics; FREQ10 vs F_HGB_NATIVE; FAST10 vs EBM0/HGB; EBM0 vs HGB; all unadjusted descriptive intervals clearly secondary",
+    "policy": "frozen development-derived thresholds only; TP,FP,TN,FN,sensitivity,specificity,PPV,NPV,flagged_fraction; undefined denominators marked undefined",
+    "subgroups": "Age<65,Age>=65,Age missing; full74 complete/missing; compact25 complete/missing; >=20positive and20negative for subgroup metric display, otherwise counts only; descriptive, no threshold changes",
+    "duplicate_sensitivity": "label-blind removal of exact full74 cross-development feature overlaps, primary retains all; within-external cluster handling retained",
+    "no_ensemble_primary": true,
+    "no_test_based_model_selection": true
+  },
+  "development_review": {
+    "scope": "all prescribed mechanical point results; prior development exposure and repeated use disclosed",
+    "half_sample_stability": "complementary halves independent in rows within each outer partition; fivefold and repeat partitions overlap, so aggregate distributions are dependent descriptive results; no test using15folds or105pairwise comparisons as independent n",
+    "frequency_benefit": "assess primary differences jointly with AP/BCE/Brier, half-sample predictive agreement, pairing reproducibility, model cost and adequacy; internal selector frequencies alone cannot validate stability",
+    "secondary_routes": "ordinary FAST sparse performance, additive baseline correction, or calibrated-risk improvement may motivate an accurately labeled methods result, but do not retroactively replace primary frequency hypothesis",
+    "no_claim_from_one_positive_cell": true
+  },
+  "decision": {
+    "frequency_specific_predictive_support": "first four family-adjusted directional lower bounds exceed0, with all other metrics and failure modes disclosed; fifth establishes only engineering retention if passed",
+    "reproducibility_claim": "development half-sample pair/prediction evidence only; no formal stability guarantee; requires performance trade-off stated and future confirmation",
+    "mixed_result": "identify exactly which comparisons support which limited statement; no generic success label",
+    "no_supported_gain": "retain full package, close tested recipe, make any proposed new experiment explicit and prospective",
+    "publication": "IEEE BIBM methods feasibility assessed after results and literature reconciliation; no acceptance or IF promise; manuscript deferred"
+  },
+  "claude_boundary": "Claude never loads external outcomes or computes external performance, bootstrap, confidence intervals, p-values, outcome subgroups or final scientific interpretation. It exports frozen predictions, aggregates development-only prescribed calculations, and hands ownership to Codex."
+}

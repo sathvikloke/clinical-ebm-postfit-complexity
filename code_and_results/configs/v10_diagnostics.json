@@ -1,0 +1,64 @@
+{
+  "study_id": "v10_diagnostics",
+  "assignment": "regularized_head_v10_2026_12_06",
+  "lane": "D1_P1",
+  "definition_version": "v10_d1_2026_12_06_a",
+  "contract": "docs/superpowers/plans/2026-12-06-v10-diagnostics-and-packaging.md",
+  "timing": {
+    "acknowledgment_utc": "2026-12-06T07:38:08Z",
+    "cleanup_reserve_utc": "2026-12-06T16:08:08Z",
+    "deadline_utc": "2026-12-06T16:38:08Z"
+  },
+  "private_root": "artifacts/manuscript_strengthening/v10/diagnostics",
+  "portable_root": "docs/results/manuscript_strengthening_v10/diagnostics",
+  "r1_f0_path": "artifacts/regularized_head/v10/freezes/F0.json",
+  "forbidden_prefixes": [
+    "artifacts/regularized_head",
+    "docs/results/regularized_head_v10",
+    "src/ecg_regularized_head_v10"
+  ],
+  "sources": {
+    "analysis_config": {"path": "configs/two_component_analysis_v9.json", "sha256": "cbcf2af9c3b33445d06f3d4fc416295cc9c23e33714b3a6b6f4a207245d46bff"},
+    "analysis_inputs": {"path": "docs/results/two_component_calibration_v9/ANALYSIS_INPUTS.json", "sha256": "4a480543af7cb87ef90b1b2cbcacbbec6f272dbe2b02a4ea9c016abd5e41b40b"},
+    "analysis_freeze": {"path": "artifacts/two_component_analysis/v9/ANALYSIS_FREEZE.json", "sha256": "b4fb2775c7ba2048db115b66fb2df2e31cfb08c40feaef7bb117cbe6652330ef"},
+    "context_registry": {"path": "artifacts/two_component_calibration/v9/intake/context_registry.jsonl", "sha256": "003793a61745d0e930564cc59d9a61e3b1bf77f34b7a519218c8ca937989df7e"},
+    "v9_active": {"path": "artifacts/two_component_calibration/v9/seal/ACTIVE.json", "sha256": "b2c68bfd0910ad997a4f048461e12a435f6314b09a3ac9c37bde08fad62fe595"},
+    "portable_index": {"path": "docs/results/two_component_analysis_v9/ARTIFACT_INDEX.json", "sha256": "479fdbb096c3f47e64b5921d6beb67f7fd02d229811332f736a4e12524eda37c"},
+    "portable_completion": {"path": "docs/results/two_component_analysis_v9/CODEX_COMPLETION.json", "sha256": "3ffc55cea602cdd20c44be54d18ce72d556621a850fd4bae368473afeb3f4852"},
+    "selector_frequency_v8": {"path": "docs/results/public_selection_analysis_v8/tables/selector_frequency.csv", "sha256": "cfe852f77a7b0832b76ab2a28bfe370f45222be323627b98cb14fcf767d25f12"},
+    "selected_alpha_v7": {"path": "docs/results/smart_nested_analysis_v7/selected_alpha.csv", "sha256": "e6b69120aee8a52f0f6c2a54ea7b739d88ccda55aa4c2a03bf2156983a1fc1b2"}
+  },
+  "v9_root": "artifacts/two_component_calibration/v9",
+  "v9_tables_root": "docs/results/two_component_analysis_v9",
+  "packaged_tables": ["primary.csv", "half_minus_full.csv", "arm_summary.csv", "contrasts.csv", "relative_bce.csv", "policy_summary.csv", "policy_contrasts.csv", "repeat_metrics.csv", "dataset_inventory.csv", "coefficient_summary.csv", "conditioning_summary.csv", "profile_counts.csv"],
+  "reconciliation_tables": ["cell_metrics.csv", "primary.csv", "repeat_metrics.csv", "half_minus_full.csv"],
+  "blocks": {
+    "smart_transport": {"reference": "EXACT_NEST_CAL_MIN", "families": ["full"], "folds": 1, "halves": {"full": 1}, "contexts": 3},
+    "ctg": {"reference": "EXACT_NEST_CAL_PAIRED", "families": ["full", "half"], "folds": 5, "halves": {"full": 1, "half": 2}, "contexts": 45},
+    "arrhythmia": {"reference": "EXACT_NEST_CAL_PAIRED", "families": ["full", "half"], "folds": 5, "halves": {"full": 1, "half": 2}, "contexts": 45},
+    "diabetes": {"reference": "EXACT_NEST_CAL_PAIRED", "families": ["full", "half"], "folds": 5, "halves": {"full": 1, "half": 2}, "contexts": 45},
+    "smart_development": {"reference": "EXACT_NEST_CAL_MIN", "families": ["full", "half"], "folds": 5, "halves": {"full": 1, "half": 2}, "contexts": 45}
+  },
+  "candidate": "FREE_MI",
+  "repeats": [2027, 2028, 2029],
+  "expected_contexts": 183,
+  "definitions": {
+    "probability_clip": 1e-15,
+    "loss": "ell(y,p)=-y*log(p*)-(1-y)*log1p(-p*), p*=clip(p,1e-15,1-1e-15); d=ell(FREE_MI)-ell(selected exact)",
+    "context_weight": "w_c=1/(R*F*H); per-repeat R=1; SMART transport F=H=1",
+    "family_relative_percent": "100*D/L_reference after aggregation",
+    "class_decomposition": "W_y=sum_c w_c n_cy/n_c; E_y=sum_c w_c sum_i 1(y_i=y) d_ci/n_c",
+    "concentration": "P_i=sum_c (w_c/n_c) max(d,0); N_i=sum_c (w_c/n_c) max(-d,0); rank P_i descending, ties by private canonical key ascending",
+    "concentration_q": [0.01, 0.05, 0.10, 0.20],
+    "quantiles": [0.01, 0.05, 0.25, 0.50, 0.75, 0.95, 0.99],
+    "quantile_method": "linear",
+    "standardized_bin_edges": ["-inf", -4, -2, -1, 0, 1, 2, 4, "inf"],
+    "confidence_tau": [0.90, 0.99],
+    "reconciliation_tolerance": 1e-10
+  },
+  "alpha_values": [0.0, 0.25, 0.5, 0.75, 1.0],
+  "interval_label": "Descriptive pointwise 95% group-reweighting range conditional on saved models, splits and choices; not full-training or confirmatory population uncertainty",
+  "exposure": "All evaluation outcomes were previously exposed by the completed v9 analysis. The diagnostic freeze is execution control, not fresh blinding.",
+  "counters_required_zero": ["model_fits", "model_inference", "new_ridge_outcome_joins", "new_resampling"],
+  "codex_status": "CODEX_INTERPRETATION_PENDING"
+}

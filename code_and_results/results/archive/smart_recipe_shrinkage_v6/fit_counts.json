@@ -1,0 +1,23 @@
+{
+  "requested": {
+    "ebm": 51,
+    "sigmoid": 260
+  },
+  "ebm": {
+    "started": 51,
+    "completed": 51,
+    "failed": 0,
+    "wall_seconds_sum": 141.36332141421735,
+    "cpu_seconds_sum": 141.244743,
+    "internal_bag_instances": 204,
+    "parent_fits": 12
+  },
+  "sigmoid": {
+    "started": 260,
+    "completed": 260,
+    "failed": 0,
+    "wall_seconds_sum": 0.181339506409131,
+    "cpu_seconds_sum": 0.0
+  },
+  "units": "EBM identities, internal bags, sigmoid identities, profiles and logical cells are distinct units"
+}

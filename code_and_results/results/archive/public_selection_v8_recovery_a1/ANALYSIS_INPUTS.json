@@ -1,0 +1,155 @@
+{
+ "kind": "v8_A1_analysis_input_manifest",
+ "note": "paths and hashes only; contents stay local; no outcome analysis performed by Claude",
+ "public": {
+  "ctg": {
+   "labels": {
+    "path": "artifacts/public_selection/v8/intake/ctg/private/evaluation_labels.parquet",
+    "sha256": "d266cfe786bf02213d6da7972064dcedc6795e2a1ba18f46329ca019054ff644",
+    "schema": [
+     "row_key",
+     "y"
+    ],
+    "rows": 2126
+   },
+   "cohort": {
+    "path": "artifacts/public_selection/v8/intake/ctg/private/cohort.parquet",
+    "sha256": "08016815170978b66e73d30c4d52863c73b0b2ba6267a6ceb561f67bfc2f37a8",
+    "rows": 2126,
+    "key": "row_key"
+   },
+   "memberships": {
+    "path": "artifacts/public_selection/v8/intake/ctg/private/memberships.parquet",
+    "sha256": "ade486fa4f624607410c2fe433871137d0762b1d8a33c13c6167190a896e2dfd",
+    "schema": [
+     "row",
+     "ctx",
+     "role",
+     "hgb_fold",
+     "cal_fold",
+     "inner_j0",
+     "inner_j1",
+     "inner_j2"
+    ],
+    "rows": 95670,
+    "contexts": 45,
+    "relation": "row = zero-based position in cohort.parquet (row_key there); role 'eval' marks the outer evaluation rows of each context; both halves of an outer fold share the same eval rows"
+   },
+   "predictions": {
+    "root": "artifacts/public_selection/v8/private/ctg/contexts",
+    "resolve_via": "artifacts/public_selection/v8/recovery_a1/lanes/ctg/exports/arm_references.csv (prediction_path column)",
+    "schema": [
+     "row_key",
+     "raw",
+     "calibrated",
+     "policy_positive"
+    ]
+   },
+   "endpoint": "clinical method transfer; expert non-normal fetal monitoring class, not neonatal outcome"
+  },
+  "diabetes": {
+   "labels": {
+    "path": "artifacts/public_selection/v8/intake/diabetes/private/evaluation_labels.parquet",
+    "sha256": "e1573ec4d347d9ce8c73cf00c96ae692cb3a5641c3d60ef3c83f42047e904518",
+    "schema": [
+     "row_key",
+     "y"
+    ],
+    "rows": 20000
+   },
+   "cohort": {
+    "path": "artifacts/public_selection/v8/intake/diabetes/private/cohort.parquet",
+    "sha256": "9a5e69ac414e4db6cbbba4fbb0efbe9ec39daab3eaeebf389f424267ddee64dc",
+    "rows": 20000,
+    "key": "row_key"
+   },
+   "memberships": {
+    "path": "artifacts/public_selection/v8/intake/diabetes/private/memberships.parquet",
+    "sha256": "c2c98288b2bedd81d42bb7ded740717077fb1376d3f30e347ac177112ee81906",
+    "schema": [
+     "row",
+     "ctx",
+     "role",
+     "hgb_fold",
+     "cal_fold",
+     "inner_j0",
+     "inner_j1",
+     "inner_j2"
+    ],
+    "rows": 900000,
+    "contexts": 45,
+    "relation": "row = zero-based position in cohort.parquet (row_key there); role 'eval' marks the outer evaluation rows of each context; both halves of an outer fold share the same eval rows"
+   },
+   "predictions": {
+    "root": "artifacts/public_selection/v8/private/diabetes/contexts",
+    "resolve_via": "artifacts/public_selection/v8/recovery_a1/lanes/diabetes/exports/arm_references.csv (prediction_path column)",
+    "schema": [
+     "row_key",
+     "raw",
+     "calibrated",
+     "policy_positive"
+    ]
+   },
+   "endpoint": "clinical method transfer; retrospective discharge-record readmission; feature availability at discharge not verified"
+  },
+  "arrhythmia": {
+   "labels": {
+    "path": "artifacts/public_selection/v8/intake/arrhythmia/private/evaluation_labels.parquet",
+    "sha256": "845b01b9d414e08c58105ec4e353daa5edcb2be63ed316c99a7decc0ea6371e2",
+    "schema": [
+     "row_key",
+     "y"
+    ],
+    "rows": 430
+   },
+   "cohort": {
+    "path": "artifacts/public_selection/v8/intake/arrhythmia/private/cohort.parquet",
+    "sha256": "1aea25100c375fe5e76a921f861e0184aaab34ab3dc2323bd285047cead72498",
+    "rows": 430,
+    "key": "row_key"
+   },
+   "memberships": {
+    "path": "artifacts/public_selection/v8/intake/arrhythmia/private/memberships.parquet",
+    "sha256": "0ae9b4ac3bab930ee5cf913ca071209a60e5ba001c696fcc19988bac95d38e59",
+    "schema": [
+     "row",
+     "ctx",
+     "role",
+     "hgb_fold",
+     "cal_fold",
+     "inner_j0",
+     "inner_j1",
+     "inner_j2"
+    ],
+    "rows": 19350,
+    "contexts": 45,
+    "relation": "row = zero-based position in cohort.parquet (row_key there); role 'eval' marks the outer evaluation rows of each context; both halves of an outer fold share the same eval rows"
+   },
+   "predictions": {
+    "root": "artifacts/public_selection/v8/private/arrhythmia/contexts",
+    "resolve_via": "artifacts/public_selection/v8/recovery_a1/lanes/arrhythmia/exports/arm_references.csv (prediction_path column)",
+    "schema": [
+     "row_key",
+     "raw",
+     "calibrated",
+     "policy_positive"
+    ]
+   },
+   "endpoint": "clinical method transfer; normal versus specified ECG classes; class16 excluded prospectively; not OMI"
+  }
+ },
+ "smart_transport": {
+  "outcome_source": {
+   "path": "artifacts/public_readiness/acs/SMART_External_validation_dataset.csv",
+   "sha256": "dc35bc719624b16487e9a0863eaf13e162f3e2eceeae1640c2999b46b516071d",
+   "target": "Outcome_Occlusion_MI",
+   "row_key_contract": "smart_external:{i} = zero-based data-row ordinal i of the release CSV (3,287 rows)",
+   "outcome_column_read_by_claude": false
+  },
+  "predictions": {
+   "root": "artifacts/public_selection/v8/private/smart_transport/contexts/full",
+   "resolve_via": "artifacts/public_selection/v8/recovery_a1/lanes/smart_transport/exports/arm_references.csv",
+   "controls": "ADD_F/HGB4_F keep their v4 paths (external_row column = same ordinal)"
+  }
+ }
+}

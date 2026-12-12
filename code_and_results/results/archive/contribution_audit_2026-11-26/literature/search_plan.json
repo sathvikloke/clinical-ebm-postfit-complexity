@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "frozen_utc": "2026-11-26",
+  "execution_date": "2026-11-26",
+  "owner": "Claude coordinator (contribution audit)",
+  "services": {
+    "europe_pmc_rest": "https://www.ebi.ac.uk/europepmc/webservices/rest/search (covers MEDLINE/PubMed, PMC and indexed preprints incl. medRxiv/bioRxiv); full text via /{PMCID}/fullTextXML for open-access PMC records",
+    "arxiv_api": "http://export.arxiv.org/api/query; full text via https://arxiv.org/html/<id> or the arXiv PDF",
+    "openalex": "https://api.openalex.org (citation graph for round two: referenced_works and cites: filters)",
+    "publisher_pages": "legitimate open publisher HTML (e.g., PMLR, OpenReview, CVF, ACL Anthology, Nature/Frontiers/MDPI/PLOS OA)"
+  },
+  "year_coverage": "2015 through execution date; priority 2023 onward; older foundational and closest-comparator studies retained",
+  "date_fields": "first-publication date, version date and retrieval date recorded separately when known; an index page date is not assumed to be the publication date",
+  "families": {
+    "F1_omi_acs_ecg": {
+      "name": "OMI/ACS ECG prediction",
+      "queries": [
+        "\"occlusion myocardial infarction\" AND (ECG OR electrocardiogram) AND (\"machine learning\" OR \"deep learning\" OR \"artificial intelligence\")",
+        "\"acute coronary occlusion\" AND electrocardiogram AND (algorithm OR model OR \"artificial intelligence\")",
+        "\"acute coronary syndrome\" AND electrocardiogram AND (\"machine learning\" OR \"deep learning\") AND prediction",
+        "(NSTEMI OR \"non-ST-elevation\") AND electrocardiogram AND occlusion AND (\"machine learning\" OR \"deep learning\" OR \"artificial intelligence\")",
+        "STEMI AND electrocardiogram AND (\"deep learning\" OR \"machine learning\") AND detection",
+        "\"chest pain\" AND electrocardiogram AND (\"machine learning\" OR \"deep learning\") AND (\"emergency department\" OR prehospital)"
+      ]
+    },
+    "F2_representation_feature_selection": {
+      "name": "ECG representation and feature selection",
+      "queries": [
+        "electrocardiogram AND \"feature selection\" AND (\"machine learning\" OR classification) AND (ischemia OR infarction OR cardiac)",
+        "electrocardiogram AND (\"handcrafted features\" OR \"engineered features\" OR \"expert features\") AND \"deep learning\" AND comparison",
+        "\"reduced lead\" OR \"lead subset\" OR \"single lead\" AND electrocardiogram AND \"deep learning\" AND 12-lead",
+        "electrocardiogram AND (\"ST segment\" OR \"T wave\") AND features AND \"machine learning\" AND (ischemia OR \"myocardial infarction\")",
+        "electrocardiogram AND (\"hybrid\" OR \"fusion\") AND (\"handcrafted\" OR \"knowledge\") AND \"deep learning\"",
+        "\"vectorcardiogram\" OR \"spatial QRS-T angle\" AND \"machine learning\" AND prediction"
+      ]
+    },
+    "F3_calibration_selective": {
+      "name": "Calibration and selective prediction",
+      "queries": [
+        "electrocardiogram AND \"deep learning\" AND (calibration OR \"calibrated\") AND (uncertainty OR probability)",
+        "(\"selective prediction\" OR \"selective classification\" OR abstention OR \"reject option\") AND (electrocardiogram OR ECG OR clinical)",
+        "electrocardiogram AND (\"uncertainty estimation\" OR \"uncertainty quantification\") AND classification",
+        "\"conformal prediction\" AND (electrocardiogram OR ECG OR \"clinical prediction\")",
+        "\"clinical prediction model\" AND calibration AND (\"machine learning\" OR \"logistic regression\") AND comparison",
+        "recalibration AND \"clinical prediction model\" AND (\"external validation\" OR \"dataset shift\")"
+      ]
+    },
+    "F4_missing_corrupted": {
+      "name": "Robustness to missing or corrupted measurements",
+      "queries": [
+        "electrocardiogram AND (\"missing leads\" OR \"lead dropout\" OR \"missing channels\") AND \"deep learning\"",
+        "electrocardiogram AND (noise OR artifact OR \"signal quality\") AND robustness AND \"deep learning\"",
+        "\"missing data\" AND \"clinical prediction model\" AND (imputation OR \"missing indicator\") AND \"machine learning\"",
+        "\"missingness\" AND (\"gradient boosting\" OR \"tree-based\") AND (imputation OR \"native missing\") AND prediction",
+        "(\"modality dropout\" OR \"missing modality\" OR \"feature dropout\") AND robustness AND (clinical OR physiological)",
+        "\"test-time missing\" OR \"missing at prediction time\" AND \"prediction model\""
+      ]
+    },
+    "F5_label_efficiency_pretraining": {
+      "name": "Label efficiency and pretraining",
+      "queries": [
+        "electrocardiogram AND \"self-supervised\" AND (\"label efficiency\" OR \"few labels\" OR \"limited labels\")",
+        "electrocardiogram AND \"foundation model\"",
+        "electrocardiogram AND contrastive AND pretraining AND downstream",
+        "electrocardiogram AND \"transfer learning\" AND (\"small dataset\" OR \"limited data\")",
+        "electrocardiogram AND (\"semi-supervised\" OR \"pseudo-label\")",
+        "\"tabular\" AND (\"foundation model\" OR \"in-context learning\" OR TabPFN) AND \"small data\" AND (medical OR clinical)"
+      ]
+    },
+    "F6_auxiliary_privileged_label_noise": {
+      "name": "Auxiliary or privileged supervision and label uncertainty",
+      "queries": [
+        "(\"learning using privileged information\" OR \"privileged information\") AND (medical OR clinical OR physiological)",
+        "electrocardiogram AND (\"multi-task\" OR multitask OR \"auxiliary task\") AND \"deep learning\"",
+        "electrocardiogram AND (\"label noise\" OR \"noisy labels\")",
+        "\"knowledge distillation\" AND (electrocardiogram OR ECG)",
+        "(\"auxiliary labels\" OR \"auxiliary supervision\") AND (\"clinical prediction\" OR EHR OR medical) AND \"deep learning\"",
+        "(\"label uncertainty\" OR \"reference standard\" OR \"imperfect reference\") AND (\"myocardial infarction\" OR \"coronary\") AND \"machine learning\""
+      ]
+    },
+    "F7_interpretable_additive": {
+      "name": "Interpretable additive or interaction models",
+      "queries": [
+        "(\"explainable boosting machine\" OR \"EBM\") AND (clinical OR medical) AND prediction",
+        "(\"generalized additive model\" OR GAM OR GA2M) AND \"interpretable\" AND (clinical OR medical) AND \"machine learning\"",
+        "(\"neural additive model\" OR \"additive neural\") AND interpretability",
+        "electrocardiogram AND (interpretable OR explainable) AND \"machine learning\" AND (features OR additive)",
+        "electrocardiogram AND (saliency OR \"Grad-CAM\" OR attribution) AND (evaluation OR clinician OR usability)",
+        "(\"logistic regression\" AND \"machine learning\") AND \"clinical prediction\" AND (\"systematic review\" OR comparison OR benchmark)"
+      ]
+    },
+    "F8_evaluation_transport_datasets": {
+      "name": "Rigorous comparative evaluation, transportability and dataset construction",
+      "queries": [
+        "electrocardiogram AND \"deep learning\" AND \"external validation\" AND (performance OR generalization)",
+        "electrocardiogram AND (dataset OR database) AND (public OR open) AND 12-lead AND (benchmark OR release)",
+        "(\"dataset shift\" OR transportability OR \"distribution shift\") AND \"clinical prediction model\"",
+        "electrocardiogram AND (\"data leakage\" OR \"patient-level split\" OR \"subject-wise\") AND evaluation",
+        "\"partial AUC\" OR \"partial area under\" AND (clinical OR diagnostic) AND (evaluation OR classifier)",
+        "\"tabular data\" AND (\"gradient boosting\" OR \"tree-based\") AND (\"deep learning\" OR \"neural networks\") AND benchmark"
+      ]
+    }
+  },
+  "rounds": {
+    "round_1": {"queries_per_family_max": 6, "screened_distinct_max": 240, "per_query_records_pulled": 15, "per_family_screen_cap": 30},
+    "round_2": {"source": "backward (referenced_works) and forward (cites:) citations of the closest 20 papers via OpenAlex", "screened_distinct_max": 200},
+    "round_3": {"revised_queries_per_family_max": 4, "screened_distinct_max": 160, "purpose": "documented gaps only"},
+    "total_screened_max": 600,
+    "deduplication": "normalized DOI, then PMID/PMCID/arXiv id, then normalized title + first author + year; preprint and journal versions linked by work_id; deduplicated across rounds"
+  },
+  "inclusion": {
+    "eligible_primary": "original empirical study, algorithm with relevant experiments, benchmark, dataset paper, or directly applicable theoretical result connected to at least one family's decision question",
+    "supporting_registry_only": "reviews, editorials, guidelines, manufacturer documentation, official dataset pages (separate source registry; not counted)",
+    "cross_domain": "only when assumptions/experiments map explicitly to a candidate problem",
+    "excluded": "no identifiable connection to decision questions (reason recorded); withdrawn/retracted kept traceable"
+  },
+  "reading_states": ["DISCOVERED", "SCREENED_EXCLUDED", "ABSTRACT_ONLY", "FULLTEXT_RETRIEVED_NOT_EXTRACTED", "FULLTEXT_EXTRACTED", "FULLTEXT_EXTRACTION_CHECKED"],
+  "counted_states": ["FULLTEXT_EXTRACTED", "FULLTEXT_EXTRACTION_CHECKED"],
+  "retrieval_routes_per_inaccessible_pivotal_paper": ["publisher legitimate full text", "author or institutional repository", "recognized public archive (PMC/Europe PMC/arXiv/medRxiv)"],
+  "stopping_rules": [
+    "stop when 200 qualifying extractions are complete or the screened eligible pool (after all three bounded rounds) is exhausted",
+    "never exceed 600 screened distinct works",
+    "an inaccessible paper gets at most three legitimate retrieval routes, then a recorded access block",
+    "no irrelevant studies added to reach the count; shortfall marked LITERATURE_TARGET_UNMET"
+  ],
+  "privacy": "queries contain topic terms and public bibliographic metadata only; no patient rows or project predictions"
+}

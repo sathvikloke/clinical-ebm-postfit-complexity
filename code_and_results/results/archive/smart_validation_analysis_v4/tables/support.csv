@@ -1,0 +1,10 @@
+population,n,events,nonevents,metrics_eligible,alias,reason
+all,3287,209,3078,True,,
+no_derivation_overlap,3287,209,3078,True,all,
+age_lt65,2075,140,1935,True,,
+age_ge65,1212,69,1143,True,,
+age_missing,0,0,0,False,,below prescribed original-population event/nonevent support
+full_complete,2639,186,2453,True,,
+full_missing,648,23,625,True,,
+compact_complete,3287,209,3078,True,all,
+compact_missing,0,0,0,False,,below prescribed original-population event/nonevent support

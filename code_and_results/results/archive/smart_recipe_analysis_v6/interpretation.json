@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-01T05:47:48.777281+00:00",
+  "date_local": "2026-11-30",
+  "status": "ANALYSIS_AND_INTERPRETATION_COMPLETE",
+  "source_execution_commit": "36bb27d",
+  "analysis_code_commit": "4bf4fb4",
+  "analysis_freeze_sha256": "8da540f8bd99fee54e143d16cbd6d9259eea8a0b820635e1e2af33dd11225ba1",
+  "report": "docs/results/SMART_RECIPE_SHRINKAGE_V6_CODEX_ANALYSIS_2026-11-30.md",
+  "primary": "RAW_1SE_BASELINE full calibrated BCE minus GLOBAL is exactly zero; full arrays and all 10,000 draws are identical.",
+  "secondary": "RAW_ADAPT has favorable full-data point means on all five metrics versus GLOBAL/HGB4, with descriptive ranges crossing zero; half-data BCE is adverse versus GLOBAL and the paired BCE interaction persists.",
+  "contribution": "Mixed exploratory methods evidence; no robust general superiority or independently validated clinical benefit.",
+  "decision": "Close v6; retire the conservative-selector superiority claim; retain the small RAW full-data development gain and matched data-regime sensitivity finding. Assess distinct contribution before manuscript drafting; no automatic v7.",
+  "new_model_computation_assigned": false,
+  "manuscript_started": false,
+  "independent_numerical_review": "PASS",
+  "clinical_benefit_established": false
+}

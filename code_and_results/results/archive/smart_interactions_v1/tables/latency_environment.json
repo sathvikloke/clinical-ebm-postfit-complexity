@@ -1,0 +1,19 @@
+{
+  "boundary": "numeric predictor input -> raw probability -> clipped logit -> sigmoid calibrated risk; excludes ECG acquisition, vendor feature extraction, chart review, patient management",
+  "clock": "time.perf_counter_ns",
+  "cpu_count": 14,
+  "loadavg_end": [
+    6.27001953125,
+    7.03564453125,
+    7.47314453125
+  ],
+  "loadavg_start": [
+    6.27001953125,
+    7.03564453125,
+    7.47314453125
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

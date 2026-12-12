@@ -1,0 +1,154 @@
+{
+ "created_utc": "2026-12-02T06:04:56Z",
+ "all_pass": true,
+ "checks": [
+  {
+   "check": "assignment sha256",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "diagnosis package files match its receipt",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "diagnosis package unmodified in working tree",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "docs/results/smart_overnight_2026-12-01 unmodified in working tree",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "docs/results/smart_methods_evidence_2026-12-01 unmodified in working tree",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "docs/results/smart_recipe_shrinkage_v6 unmodified in working tree",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "historical hash at 1e08642: src/ecg_smart_term_reweighting_prototype/optimizer.py",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "historical hash at 1e08642: tests/test_smart_term_reweighting_synthetic.py",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "historical hash at 1e08642: scripts/smart_term_reweighting_synthetic.py",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "overnight receipt still records the 1e08642 optimizer hash (not rewritten)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure files match source_map output hashes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "renderer hash matches source_map",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure source fixed_alpha_summary.csv hash",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure source conservative_contexts.csv hash",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure source conservative_summary.csv hash",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure A has 20 points (2 lanes x 2 views x 5 alphas)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure B has 45 contexts; zero-gap contexts carry no finite ratio",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "latest post-fix pytest receipt exit 0",
+   "pass": true,
+   "detail": "pytest_POST_FIX_cycle0.txt"
+  },
+  {
+   "check": "pre-fix attempt-2 receipt exit 1 (regressions failed on 1e08642)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "runner default-path refusal exit 2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "16 toy cases: identical termination/iterations and objective diff 0",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "16 toy cases all converged with KKT <= 1e-7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "old step0 NaN/inf cases timed out",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "repaired harness: no case timed out",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "repaired harness: unsuccessful LP stubs are indeterminate",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no CRLF in owned text files",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no trailing whitespace in owned md/py/json/csv",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no email addresses in owned files",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "scope": {
+  "clinical_fits": 0,
+  "clinical_inference_calls": 0,
+  "clinical_outcome_reads": 0,
+  "new_statistical_analyses": 0,
+  "model_pickles_loaded": 0,
+  "statistical_scripts_rerun": 0
+ }
+}

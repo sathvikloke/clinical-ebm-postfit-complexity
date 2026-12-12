@@ -1,0 +1,234 @@
+{
+  "candidates": {
+    "cards": 6,
+    "experiment_cards": 3,
+    "launched": 0,
+    "max": 6,
+    "max_experiment_cards": 3,
+    "status": "COMPLETE"
+  },
+  "data_inventory": {
+    "datasets": 20,
+    "files": [
+      "data_inventory/datasets.csv",
+      "data_inventory/candidate_dataset_matrix.csv",
+      "data_inventory/source_graph.md",
+      "data_inventory/access_gaps.md"
+    ],
+    "omi_reference_sources": 2,
+    "status": "COMPLETE"
+  },
+  "diagnostics": [
+    {
+      "expected": "74 predictors; 25 compact",
+      "item": "D1.feature_support",
+      "limits": "45 of 74 meanings UNVERIFIED in inspected sources; caps observed not documented",
+      "observed": "74; 25",
+      "output_sha256": {
+        "diagnostics/D1_feature_support.csv": "db57b5c1bb161bb7777a5b16a208c57f3bcb6a478679498c3586286febce972f"
+      },
+      "outputs": [
+        "diagnostics/D1_feature_support.csv"
+      ],
+      "status": "COMPLETE",
+      "verification": "D6: D1_74_predictors, D1_compact_25, missing+nonmissing"
+    },
+    {
+      "expected": "full and compact bins + top-10 patterns",
+      "item": "D1.missingness_support",
+      "limits": "",
+      "observed": "both inputs",
+      "output_sha256": {
+        "diagnostics/D1_missingness_support.csv": "c16eede3260e019179351243392adedcd522960f28a4603035f964b161101817"
+      },
+      "outputs": [
+        "diagnostics/D1_missingness_support.csv"
+      ],
+      "status": "COMPLETE",
+      "verification": "D6 bin sums 4026/210"
+    },
+    {
+      "expected": "4,023 groups; boundary check",
+      "item": "D1.duplicate_support",
+      "limits": "only duplicate group = 4 all-missing rows",
+      "observed": "4,023 groups; isolated in 15/15 folds",
+      "output_sha256": {
+        "diagnostics/D1_duplicate_support.json": "3fc84defe9225c2b04acdfb5d9a92a8a4d589a5a1572ac0c356c55822fbd61ba"
+      },
+      "outputs": [
+        "diagnostics/D1_duplicate_support.json"
+      ],
+      "status": "COMPLETE",
+      "verification": "D6 reconciliation"
+    },
+    {
+      "expected": "10 arms x 3 repeats x 9 bins = 270",
+      "item": "D2.calibration_bins",
+      "limits": "",
+      "observed": "270",
+      "output_sha256": {
+        "diagnostics/D2_calibration_bins.csv": "3682ca95a0101451a8493d927fa5e8f9310a920f5526d414f6ee312280f0a3c8"
+      },
+      "outputs": [
+        "diagnostics/D2_calibration_bins.csv"
+      ],
+      "status": "COMPLETE",
+      "verification": "D6 independent bin recount (30 checks)"
+    },
+    {
+      "expected": "30 arm-repeat rows",
+      "item": "D2.probability_quality",
+      "limits": "",
+      "observed": "30",
+      "output_sha256": {
+        "diagnostics/D2_probability_quality.csv": "b70aa589083357146b1043f9f6adbf0505402698f93cbdb559963e1f81460906"
+      },
+      "outputs": [
+        "diagnostics/D2_probability_quality.csv"
+      ],
+      "status": "COMPLETE",
+      "verification": "D6 recompute wACE/BCE/Brier"
+    },
+    {
+      "expected": "7 strata x 3 repeats support; 10 arms metrics",
+      "item": "D2.strata",
+      "limits": "age_missing and compact_any_missing INSUFFICIENT_SUPPORT (2 events); fold-first FOLD_SINGLE_CLASS where applicable",
+      "observed": "21 support rows; 210 metric rows",
+      "output_sha256": {
+        "diagnostics/D2_stratum_metrics.csv": "8b4d8f48bf33238d0bb4adf74578daa080a995eb20c174854f46a738912d5376",
+        "diagnostics/D2_stratum_support.csv": "21556b9536d5ea747148d631d682c32321a1ab47ced1317dcacbcd7c2237a73f"
+      },
+      "outputs": [
+        "diagnostics/D2_stratum_support.csv",
+        "diagnostics/D2_stratum_metrics.csv"
+      ],
+      "status": "COMPLETE",
+      "verification": "D6 pooled stratum recompute"
+    },
+    {
+      "expected": "3 pairs x 3 repeats x 2 error types = 18",
+      "item": "D2.error_overlap",
+      "limits": "policies differ in operating point",
+      "observed": "18",
+      "output_sha256": {
+        "diagnostics/D2_error_overlap.csv": "6b0e187aaab8973d0cb05a5681261cb4440cc4ca67f2a7c771064d935c7e7bda"
+      },
+      "outputs": [
+        "diagnostics/D2_error_overlap.csv"
+      ],
+      "status": "COMPLETE",
+      "verification": "D6 overlap reconciliation"
+    },
+    {
+      "expected": "45 baseline + 495 applicable perturbed calls (ceiling 675)",
+      "item": "D3.block_perturbation",
+      "limits": "a prior d3-profile run repeated the first model's 1+15 calls with identical seeds (total 46+510)",
+      "observed": "45 + 495; 180 NOT_APPLICABLE_NO_INPUTS",
+      "output_sha256": {
+        "diagnostics/D3_call_inventory.csv": "5bb7405f295d19040e7b59b4c07a62c6f455165cdb64e792f319757baf7d9395",
+        "diagnostics/D3_fold_perturbations.csv": "8819715be052141347346eac49e1c6ef06843a10dae715647cdaaaaba6478938",
+        "diagnostics/D3_group_map.json": "98d1143f58effcfb1544c6e77ce2f56fa007bf5c02beca30ba45877a6a85ddee",
+        "diagnostics/D3_mutation_check.json": "f3819b40bea3a797fd4fd8f72f0192c65a85ab1737efa943c5946bf601f36035",
+        "diagnostics/D3_overall_effects.csv": "2cbec7f7d7720cbf647e5bb891c7bb49385338e9366753e28d24b2df7ff1d3a2",
+        "diagnostics/D3_repeat_effects.csv": "447f5421d59389e841b4ca40e4f4fdbbb1876591048e2c415efb4ba9ec4b9fc0"
+      },
+      "outputs": [
+        "diagnostics/D3_group_map.json",
+        "diagnostics/D3_call_inventory.csv",
+        "diagnostics/D3_fold_perturbations.csv",
+        "diagnostics/D3_repeat_effects.csv",
+        "diagnostics/D3_overall_effects.csv",
+        "diagnostics/D3_mutation_check.json"
+      ],
+      "status": "COMPLETE",
+      "verification": "D6: reference = matching frozen fold metric; perturbed recompute; two-stage aggregation; models unmutated"
+    },
+    {
+      "expected": "720 timed + 120 warm-up",
+      "item": "D4.timing",
+      "limits": "load average ~5.6 from concurrent non-inference work; one 12.2 ms C_GAM outlier retained; no replacement block used",
+      "observed": "720 + 120 (+48 stability calls outside timing)",
+      "output_sha256": {
+        "diagnostics/D4_environment.json": "942c5edd847d57a33546b8a06af9eb8cf00ffce1159192a9edd9905327383637",
+        "diagnostics/D4_timing_samples.csv": "4c948922b0817e9feed7766afad1d8615bf32b4a16dfe8f54f81f549ee7e7727",
+        "diagnostics/D4_timing_summary.csv": "0011d5db697d8c0ff8b57702a55d322ec0fb9c8e5ecf074f3d59d276ae581a36"
+      },
+      "outputs": [
+        "diagnostics/D4_timing_samples.csv",
+        "diagnostics/D4_timing_summary.csv",
+        "diagnostics/D4_environment.json"
+      ],
+      "status": "COMPLETE",
+      "verification": "D6 summary recompute from all samples"
+    },
+    {
+      "expected": "reconciliation note; predictor-only inspection",
+      "item": "D5.control_reconciliation",
+      "limits": "",
+      "observed": "45 models inspected",
+      "output_sha256": {
+        "diagnostics/D5_control_reconciliation.md": "51209e9605595e8be6fd1f269b3f9ae677c8b069385dcb489917d9c5946b01fb",
+        "diagnostics/D5_term_inspection.json": "acb7f42476093fed10a0a83729ca7f82124bb3b2369af612f49bbebf2334ba78"
+      },
+      "outputs": [
+        "diagnostics/D5_control_reconciliation.md",
+        "diagnostics/D5_term_inspection.json"
+      ],
+      "status": "COMPLETE",
+      "verification": "exact term reconstruction (atol=rtol=0) in 45 models"
+    },
+    {
+      "expected": "independent checks + synthetic tests + decision inputs",
+      "item": "D6.verification",
+      "limits": "",
+      "observed": "52 checks, 0 failed (historical); closeout re-check 52/52; 10 synthetic tests",
+      "output_sha256": {
+        "diagnostics/D6_DECISION_INPUTS.md": "9592b68383a864466280ded2b24d091b614627213eb7aefc0c971dddcfd181a7",
+        "verification/D6_verification.json": "efcd9097778c68913fc3732c818f2ca94e40c870a0ae457b47001cf7c2f42543",
+        "verification/D6_verification_closeout.json": "3c1ee0e208f16413067b66785997e8de340427dbd3d5e887a8c0c4e8fc0236da",
+        "verification/execution_accounting.json": "5e3e42a8e69b8196d205d3ebf6727f7b24ce4aba6b61714d385a17b2c34cc8a4"
+      },
+      "outputs": [
+        "verification/D6_verification.json",
+        "verification/D6_verification_closeout.json",
+        "diagnostics/D6_DECISION_INPUTS.md",
+        "verification/execution_accounting.json"
+      ],
+      "status": "COMPLETE",
+      "verification": "self"
+    }
+  ],
+  "literature": {
+    "cards": 50,
+    "cards_for_counted": 48,
+    "check_verdicts": {
+      "CHECK_PASS": 46,
+      "CHECK_PASS_WITH_CORRECTIONS": 24
+    },
+    "checked_records": 70,
+    "counted_checked": 68,
+    "counted_primary_fulltext": 207,
+    "eligibility": {
+      "PRIMARY_ELIGIBLE": 261,
+      "SUPPORT_REGISTRY": 9
+    },
+    "incomplete_counted_candidates": [],
+    "missing_from_readers": [],
+    "problems": [
+      "P0010: same work as P0182 (10.1016/j.jelectrocard.2026.154453); counted once"
+    ],
+    "reading_states": {
+      "ABSTRACT_ONLY": 50,
+      "DISCOVERED": 7,
+      "FULLTEXT_EXTRACTED": 139,
+      "FULLTEXT_EXTRACTION_CHECKED": 70,
+      "FULLTEXT_RETRIEVED_NOT_EXTRACTED": 4
+    },
+    "registry_rows": 270,
+    "rows": 270,
+    "utc": "2026-11-27T02:51:30.185580Z"
+  },
+  "package_state": "READY_FOR_CODEX_REVIEW",
+  "spec_sha256": "b6b9920b486f264f51184ee0511643911768d3c8135ff4dd220ae6bc78c65427",
+  "utc": "2026-11-27T02:54:12.872787Z"
+}

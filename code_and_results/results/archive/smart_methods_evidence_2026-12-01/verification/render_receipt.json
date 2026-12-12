@@ -1,0 +1,39 @@
+{
+ "commands": [
+  {
+   "cmd": ".venv/bin/python scripts/smart_methods_evidence/render.py",
+   "exit_code": 0,
+   "runs": 3,
+   "note": "run 1 + two layout-only re-renders after visual inspection (annotation overlap, clipped label, crowded ticks); numeric selections unchanged"
+  },
+  {
+   "cmd": ".venv/bin/python scripts/smart_methods_evidence/build_methods.py",
+   "exit_code": 0,
+   "runs": 1
+  }
+ ],
+ "renderer_sha256": "ce674605f95e7dcca49cb59cdfbc2fb200db9192c388a99b5e039b9c0a89922e",
+ "builder_sha256": "7d2ec2108715eb012055cb6c76b95ebfa76b0c3be2d44da93a3ae74818caa5b3",
+ "figure_count": 3,
+ "figure_points": 38,
+ "table_rows": 12,
+ "table_cells": 60,
+ "outputs": {
+  "figures/captions.md": "b4afd06c2cb22f7c220642182bd2b1bec0e9d55973662d1d495cda242fceca1e",
+  "figures/fig1_bce_vs_global.png": "df7905560976d8df867223b1045b95a54547d190741e971ca7dc87735e1f03c8",
+  "figures/fig1_bce_vs_global.svg": "6ad0e543303fa2c23ade5e7b35d9b9846b05df2f1ae0b668abb5c31b82d0fc91",
+  "figures/fig2_contrasts_vs_hgb4.png": "857b917d0e37ccda982968806e1ac25c305dd726881cd035874cbd40cc592247",
+  "figures/fig2_contrasts_vs_hgb4.svg": "da52b90d3033af4065e5f74eefbc6e16d212dd2f799a5c6aab7be9d7adf43e62",
+  "figures/fig3_training_setting_contrast.png": "b208caf21a2248e5f652e6d16cf6cea31c6348266902b6c7dba360a1defb5c45",
+  "figures/fig3_training_setting_contrast.svg": "7d90046792619c36b40d3138e9a2fcf8ed22def5261b618de0b35e472b92b2b7",
+  "figures/plot_inputs.csv": "aa17a0ae2ef84c7fce48ec75f7f6fc4702e79246ce6da909c057a95fc19b96c1",
+  "figures/source_map.json": "dc26ac7ee228c59229107e9b1be820c0eb57db1e684da6dd2b5b556b13d9c5eb",
+  "tables/calibrated_results.csv": "fa7be13c2d318642e79d4904978d849f9d820a78149307914da376edb0e961f4",
+  "tables/calibrated_results.md": "4b3162a1eaa66270a955444b0746550552c87034c8d17ee6edde507593e7e500",
+  "tables/source_map.json": "56ed31c75f6c74e74fd3f2f8f53c2e93d23628c38081c4afdbff7b6ce9eda03c"
+ },
+ "inputs_unchanged_before_after": true,
+ "exceptions": [],
+ "visual_inspection": "each PNG inspected: fixed title/annotation overlap and clipped panel-B label (run 2); crowded BCE ticks and clipped pAUC labels (run 3); final images show both directions, zero reference, unjittered exact zeros, legends and band note",
+ "post_normalization": "CSV line endings normalized CRLF->LF; SVG/MD/JSON trailing whitespace stripped (content otherwise unchanged)"
+}

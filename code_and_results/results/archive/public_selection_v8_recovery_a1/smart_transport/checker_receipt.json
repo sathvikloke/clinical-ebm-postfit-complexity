@@ -1,0 +1,111 @@
+{
+ "aggregate": {
+  "a1_identities_checked": 39,
+  "arm_paths_resolved": 0,
+  "arm_refs_checked": 0,
+  "bags_checked": 39,
+  "contexts_checked": 3,
+  "finite_prediction_files": 0,
+  "fits_checked": 39,
+  "gradients_evaluated": 105,
+  "hgb_same": 0,
+  "max_calibrator_application_diff": 0.0,
+  "max_grid_abs_diff": 0.0,
+  "max_platt_gradient": 3.330992213414175e-06,
+  "max_profile_algebra_diff": 0.0,
+  "non_first_fold_bags": 0,
+  "prediction_files_checked": 0,
+  "reload_model_calls": 0,
+  "reload_parents_checked": 0,
+  "reload_seconds": 0.0,
+  "selectors_checked": 18,
+  "sigmoids_checked": 105
+ },
+ "checker_sha256": "3289cd111205f0dbdd1ae68de4692194b4e00ac30de79d80344105fc9d7a7586",
+ "context_results": [
+  {
+   "ctx": "smart_transport/full/r2027",
+   "ok": true
+  },
+  {
+   "ctx": "smart_transport/full/r2028",
+   "ok": true
+  },
+  {
+   "ctx": "smart_transport/full/r2029",
+   "ok": true
+  }
+ ],
+ "contexts_required": 3,
+ "contexts_with_freeze": 3,
+ "expected": {
+  "arm_refs": 27,
+  "contexts": 3
+ },
+ "f0_chain": {
+  "F0_common": "669d52b56e5a8e1b07790883d560cd62d37924785be663b75df1d56bcf83b293",
+  "F0_lane": "7d41b41f696dc1948004db909e12e3c77b042dff61fd32339ce4b1e6f6cef8b6",
+  "runtime": {
+   "interpret": "0.7.8",
+   "numpy": "2.1.3",
+   "pandas": "2.2.3",
+   "python": "3.13.9",
+   "sklearn": "1.6.1"
+  },
+  "sources_checked": 22
+ },
+ "failures": [],
+ "feature_key_note": "config feature_key 'full_predictors74' is absent from the manifest; the manifest's 74-name 'full_predictors' list was used (same list the producer used)",
+ "historical_training_probe": "not saved by the original producer (absent before serialization); A1 reload reproduces the saved predictor-only exports instead and cannot establish what an unsaved in-memory model produced",
+ "input_manifest_digest": "5b15ab33ca6ffc2e27a0931a03182170256839b48ba1a9323abcecfb19427bc7",
+ "input_manifest_files": 323,
+ "integrity_pass": true,
+ "label_access": {
+  "evaluation_labels_joined_to_predictions": false,
+  "final_heldout_metrics_computed": false,
+  "public_cohort_labels_read_for": [],
+  "smart_derivation_labels_read_for": [
+   "training-side recomputation"
+  ],
+  "smart_external_outcome_read": false
+ },
+ "lane": "smart_transport",
+ "matrix_complete": true,
+ "models_fitted": 0,
+ "original_checker_sha256": "4cd37f860ee5dae2e7b3796e7b3a5caab8ef413a5a435e319875c9b3fbfc51ee",
+ "ready_for_codex_analysis": true,
+ "seconds": 12.316442966461182,
+ "sigmoid_gradient_gate": {
+  "bound_changed": false,
+  "bound_inf_norm": 1e-05,
+  "contexts_with_exceedance": 0,
+  "diagnosis": null,
+  "evaluated": 105,
+  "exceedances": [],
+  "exceeding": 0,
+  "max_gradient": null
+ },
+ "sigmoid_gradient_gate_pass": true,
+ "smart_scoring": {
+  "a1_identities_checked": 0,
+  "arm_paths_resolved": 27,
+  "arm_refs_checked": 27,
+  "bags_checked": 0,
+  "contexts_checked": 0,
+  "finite_prediction_files": 15,
+  "fits_checked": 0,
+  "hgb_same": 0,
+  "max_calibrator_application_diff": 0.0,
+  "max_grid_abs_diff": 0.0,
+  "max_platt_gradient": 0.0,
+  "max_profile_algebra_diff": 5.551115123125783e-16,
+  "non_first_fold_bags": 0,
+  "prediction_files_checked": 15,
+  "reload_model_calls": 6,
+  "reload_parents_checked": 3,
+  "reload_seconds": 0.2163987159729004,
+  "selectors_checked": 0,
+  "sigmoids_checked": 0
+ },
+ "utc_start": "2026-12-04T00:14:23Z"
+}

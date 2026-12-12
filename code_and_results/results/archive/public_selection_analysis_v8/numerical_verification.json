@@ -1,0 +1,130 @@
+{
+  "smart_transport": {
+    "completion": {
+      "utc": "2026-12-04T03:59:27.962834+00:00",
+      "lane": "smart_transport",
+      "status": "NUMERICAL_ANALYSIS_COMPLETE_INTERPRETATION_PENDING",
+      "evidence_status": "verified",
+      "cells": 27,
+      "cell_metric_values": 270,
+      "arm_metric_summaries": 90,
+      "contrast_metric_summaries": 150,
+      "relative_bce_summaries": 30,
+      "weight_sha256": "bdc964e15f793b6d6eb6294cb9e167dda07dcf886c51fc0b40c5a785ab4838f4",
+      "elapsed_seconds": 28.93630270799622,
+      "new_fits": 0,
+      "new_inference": 0,
+      "reference_pass": true,
+      "freeze_sha256": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a"
+    },
+    "point": {
+      "passed": true,
+      "checks": 270,
+      "max_abs_error": 3.885780586188048e-16
+    },
+    "weighted": {
+      "passed": true,
+      "checks": 1620,
+      "weighted_draws": 3,
+      "original_points": true,
+      "max_abs_error": 3.885780586188048e-16,
+      "reference": "sklearn weighted metrics; direct policy counts; independently replayed shared group RNG; equal context means"
+    }
+  },
+  "ctg": {
+    "completion": {
+      "utc": "2026-12-04T04:00:01.891814+00:00",
+      "lane": "ctg",
+      "status": "NUMERICAL_ANALYSIS_COMPLETE_INTERPRETATION_PENDING",
+      "evidence_status": "verified",
+      "cells": 450,
+      "cell_metric_values": 4500,
+      "arm_metric_summaries": 200,
+      "contrast_metric_summaries": 360,
+      "relative_bce_summaries": 72,
+      "weight_sha256": "347d9b61f34999865b1fa42a4a8eb72554330dbba913e75b7191e6efa726ad34",
+      "elapsed_seconds": 42.29857479198836,
+      "new_fits": 0,
+      "new_inference": 0,
+      "reference_pass": true,
+      "freeze_sha256": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a"
+    },
+    "point": {
+      "passed": true,
+      "checks": 4500,
+      "max_abs_error": 5.551115123125783e-16
+    },
+    "weighted": {
+      "passed": true,
+      "checks": 3600,
+      "weighted_draws": 3,
+      "original_points": true,
+      "max_abs_error": 3.3306690738754696e-16,
+      "reference": "sklearn weighted metrics; direct policy counts; independently replayed shared group RNG; equal context means"
+    }
+  },
+  "arrhythmia": {
+    "completion": {
+      "utc": "2026-12-04T03:59:38.929190+00:00",
+      "lane": "arrhythmia",
+      "status": "NUMERICAL_ANALYSIS_COMPLETE_INTERPRETATION_PENDING",
+      "evidence_status": "verified",
+      "cells": 450,
+      "cell_metric_values": 4500,
+      "arm_metric_summaries": 200,
+      "contrast_metric_summaries": 360,
+      "relative_bce_summaries": 72,
+      "weight_sha256": "77e3e86e9488d4ded36f22d6a74ec9244e06ea5a1449ea96e13b58369a8d8eed",
+      "elapsed_seconds": 19.336009624879807,
+      "new_fits": 0,
+      "new_inference": 0,
+      "reference_pass": true,
+      "freeze_sha256": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a"
+    },
+    "point": {
+      "passed": true,
+      "checks": 4500,
+      "max_abs_error": 4.440892098500626e-16
+    },
+    "weighted": {
+      "passed": true,
+      "checks": 3600,
+      "weighted_draws": 3,
+      "original_points": true,
+      "max_abs_error": 4.440892098500626e-16,
+      "reference": "sklearn weighted metrics; direct policy counts; independently replayed shared group RNG; equal context means"
+    }
+  },
+  "diabetes": {
+    "completion": {
+      "utc": "2026-12-04T04:07:10.664049+00:00",
+      "lane": "diabetes",
+      "status": "NUMERICAL_ANALYSIS_COMPLETE_INTERPRETATION_PENDING",
+      "evidence_status": "as_executed_numerical_gate_failed",
+      "cells": 450,
+      "cell_metric_values": 4500,
+      "arm_metric_summaries": 200,
+      "contrast_metric_summaries": 360,
+      "relative_bce_summaries": 72,
+      "weight_sha256": "dcc845af70cb06c464789b9bfccf89525c701f166c2b87faf2b620577488dd4c",
+      "elapsed_seconds": 471.0681815831922,
+      "new_fits": 0,
+      "new_inference": 0,
+      "reference_pass": true,
+      "freeze_sha256": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a"
+    },
+    "point": {
+      "passed": true,
+      "checks": 4500,
+      "max_abs_error": 1.9984014443252818e-15
+    },
+    "weighted": {
+      "passed": true,
+      "checks": 3600,
+      "weighted_draws": 3,
+      "original_points": true,
+      "max_abs_error": 5.551115123125783e-16,
+      "reference": "sklearn weighted metrics; direct policy counts; independently replayed shared group RNG; equal context means"
+    }
+  }
+}

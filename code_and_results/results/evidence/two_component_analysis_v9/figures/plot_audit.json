@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "full_training": {
+    "rows": 23,
+    "exact_source_fields_checked": 759,
+    "status": "pass"
+  },
+  "full_half": {
+    "rows": 24,
+    "exact_source_fields_checked": 784,
+    "status": "pass"
+  },
+  "compact_comparison": {
+    "rows": 18,
+    "exact_source_fields_checked": 594,
+    "status": "pass"
+  },
+  "all_five_full_blocks_present": true,
+  "all_four_half_blocks_present": true,
+  "relative_mean_ratio_atol": 1e-10,
+  "paired_half_minus_full_atol": 1e-12,
+  "source_ranges_copied_without_recomputation": true,
+  "negative_relative_effect_favors_FREE_MI": true,
+  "positive_paired_effect_less_favorable_in_half": true,
+  "compact_native_dimensions_inches": {
+    "operation": [
+      7.15,
+      2.5
+    ],
+    "comparison": [
+      7.15,
+      3.0
+    ]
+  },
+  "compact_minimum_text_size_pt": 8,
+  "compact_uncertainty_ranges_not_clipped": true,
+  "compact_shared_linear_x_scale": true,
+  "compact_estimate_column_all_rows": true,
+  "compact_estimate_label_decimal_places": 3,
+  "visual_inspection": "Not assessed by this numerical audit; prior review is VISUAL_INSPECTION.md and the style amendment is FIGURE_STYLE_AMENDMENT_2026-12-06.md"
+}

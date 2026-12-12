@@ -1,0 +1,1177 @@
+{
+ "renderer": "scripts/smart_methods_evidence/render.py",
+ "renderer_sha256": "ce674605f95e7dcca49cb59cdfbc2fb200db9192c388a99b5e039b9c0a89922e",
+ "outputs": [
+  "figures/fig1_bce_vs_global.svg",
+  "figures/fig1_bce_vs_global.png",
+  "figures/fig2_contrasts_vs_hgb4.svg",
+  "figures/fig2_contrasts_vs_hgb4.png",
+  "figures/fig3_training_setting_contrast.svg",
+  "figures/fig3_training_setting_contrast.png"
+ ],
+ "inputs": {
+  "docs/results/smart_recipe_analysis_v6/tables/arm_bands.csv": {
+   "sha256": "08602c8c918f0ca32b1476290767014f9789c010a6f120f966b5be6fcd9d3286",
+   "bytes": 24067
+  },
+  "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv": {
+   "sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "bytes": 43378
+  },
+  "docs/results/smart_recipe_analysis_v6/tables/relative_bce_bands.csv": {
+   "sha256": "2c0d6abef36561f174d87bcce084e358146a2b6908009e1e7f618f4540631978",
+   "bytes": 2208
+  },
+  "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv": {
+   "sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "bytes": 5595
+  }
+ },
+ "band_note": "Pointwise 2.5th\u201397.5th percentile fixed-prediction group-reweighting bands; not population confidence intervals.",
+ "mappings": [
+  {
+   "figure": "fig1",
+   "panel": "A",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_ADAPT",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "bce"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -0.0009178607504642,
+    "band_lower": -0.0020336562771381,
+    "band_upper": 0.0001906589438889
+   },
+   "display_values": {
+    "point": -0.0009178607504642,
+    "band_lower": -0.0020336562771381,
+    "band_upper": 0.0001906589438889
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig1",
+   "panel": "B",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/relative_bce_bands.csv",
+   "source_sha256": "2c0d6abef36561f174d87bcce084e358146a2b6908009e1e7f618f4540631978",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_ADAPT",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "relative_bce_reduction",
+    "definition": "(GLOBAL-candidate)/GLOBAL"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0072305434154062,
+    "band_lower": -0.0015269073534534,
+    "band_upper": 0.0160390410927648
+   },
+   "display_values": {
+    "point": 0.72305434154062,
+    "band_lower": -0.15269073534534,
+    "band_upper": 1.6039041092764799
+   },
+   "display_transformation": "fraction \u00d7 100 (percent)",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig1",
+   "panel": "A",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_ADAPT",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "bce"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0014988363620497,
+    "band_lower": 0.0006729055774869,
+    "band_upper": 0.0023224894089222
+   },
+   "display_values": {
+    "point": 0.0014988363620497,
+    "band_lower": 0.0006729055774869,
+    "band_upper": 0.0023224894089222
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig1",
+   "panel": "B",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/relative_bce_bands.csv",
+   "source_sha256": "2c0d6abef36561f174d87bcce084e358146a2b6908009e1e7f618f4540631978",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_ADAPT",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "relative_bce_reduction",
+    "definition": "(GLOBAL-candidate)/GLOBAL"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -0.0112885489118292,
+    "band_lower": -0.0181312690374418,
+    "band_upper": -0.0048762508513995
+   },
+   "display_values": {
+    "point": -1.12885489118292,
+    "band_lower": -1.8131269037441802,
+    "band_upper": -0.48762508513995
+   },
+   "display_transformation": "fraction \u00d7 100 (percent)",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig1",
+   "panel": "A",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "bce"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0,
+    "band_lower": 0.0,
+    "band_upper": 0.0
+   },
+   "display_values": {
+    "point": 0.0,
+    "band_lower": 0.0,
+    "band_upper": 0.0
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig1",
+   "panel": "B",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/relative_bce_bands.csv",
+   "source_sha256": "2c0d6abef36561f174d87bcce084e358146a2b6908009e1e7f618f4540631978",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "relative_bce_reduction",
+    "definition": "(GLOBAL-candidate)/GLOBAL"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0,
+    "band_lower": 0.0,
+    "band_upper": 0.0
+   },
+   "display_values": {
+    "point": 0.0,
+    "band_lower": 0.0,
+    "band_upper": 0.0
+   },
+   "display_transformation": "fraction \u00d7 100 (percent)",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig1",
+   "panel": "A",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "bce"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -2.5124451448949037e-05,
+    "band_lower": -0.0001181329602144,
+    "band_upper": 6.840937679944072e-05
+   },
+   "display_values": {
+    "point": -2.5124451448949037e-05,
+    "band_lower": -0.0001181329602144,
+    "band_upper": 6.840937679944072e-05
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig1",
+   "panel": "B",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/relative_bce_bands.csv",
+   "source_sha256": "2c0d6abef36561f174d87bcce084e358146a2b6908009e1e7f618f4540631978",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "relative_bce_reduction",
+    "definition": "(GLOBAL-candidate)/GLOBAL"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0001892258596371,
+    "band_lower": -0.0005186044555098,
+    "band_upper": 0.0008909868194945
+   },
+   "display_values": {
+    "point": 0.01892258596371,
+    "band_lower": -0.05186044555098,
+    "band_upper": 0.08909868194945
+   },
+   "display_transformation": "fraction \u00d7 100 (percent)",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "bce",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_ADAPT",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "bce"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -7.792482929808164e-05,
+    "band_lower": -0.0041687255183615,
+    "band_upper": 0.0040185413256397
+   },
+   "display_values": {
+    "point": -7.792482929808164e-05,
+    "band_lower": -0.0041687255183615,
+    "band_upper": 0.0040185413256397
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "bce",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_ADAPT",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "bce"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0002195280678229,
+    "band_lower": -0.0029631772797801,
+    "band_upper": 0.0034249469506815
+   },
+   "display_values": {
+    "point": 0.0002195280678229,
+    "band_lower": -0.0029631772797801,
+    "band_upper": 0.0034249469506815
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "bce",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "bce"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0008399359211661,
+    "band_lower": -0.0033026294638955,
+    "band_upper": 0.0050126671841791
+   },
+   "display_values": {
+    "point": 0.0008399359211661,
+    "band_lower": -0.0033026294638955,
+    "band_upper": 0.0050126671841791
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "bce",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "bce"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -0.0013044327456758,
+    "band_lower": -0.0042585966686803,
+    "band_upper": 0.0017036577699934
+   },
+   "display_values": {
+    "point": -0.0013044327456758,
+    "band_lower": -0.0042585966686803,
+    "band_upper": 0.0017036577699934
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "brier",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_ADAPT",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "brier"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -1.067799616973064e-05,
+    "band_lower": -0.0010408456783662,
+    "band_upper": 0.0010089261226282
+   },
+   "display_values": {
+    "point": -1.067799616973064e-05,
+    "band_lower": -0.0010408456783662,
+    "band_upper": 0.0010089261226282
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "brier",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_ADAPT",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "brier"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0001538047187305,
+    "band_lower": -0.0007109187084952,
+    "band_upper": 0.0010251677837562
+   },
+   "display_values": {
+    "point": 0.0001538047187305,
+    "band_lower": -0.0007109187084952,
+    "band_upper": 0.0010251677837562
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "brier",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "brier"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.000204056154881,
+    "band_lower": -0.0008522906993844,
+    "band_upper": 0.0012613929467657
+   },
+   "display_values": {
+    "point": 0.000204056154881,
+    "band_lower": -0.0008522906993844,
+    "band_upper": 0.0012613929467657
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "brier",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "brier"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -0.0003612609245132,
+    "band_lower": -0.001143523135329,
+    "band_upper": 0.0004243745323773
+   },
+   "display_values": {
+    "point": -0.0003612609245132,
+    "band_lower": -0.001143523135329,
+    "band_upper": 0.0004243745323773
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "ap",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_ADAPT",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "ap"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0025318583972058,
+    "band_lower": -0.019958387342125,
+    "band_upper": 0.0257314820744059
+   },
+   "display_values": {
+    "point": 0.0025318583972058,
+    "band_lower": -0.019958387342125,
+    "band_upper": 0.0257314820744059
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "ap",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_ADAPT",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "ap"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0088047188292313,
+    "band_lower": -0.0088742278824741,
+    "band_upper": 0.0284024949190785
+   },
+   "display_values": {
+    "point": 0.0088047188292313,
+    "band_lower": -0.0088742278824741,
+    "band_upper": 0.0284024949190785
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "ap",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "ap"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -0.0027490512476123,
+    "band_lower": -0.0253810554910974,
+    "band_upper": 0.020953125991517
+   },
+   "display_values": {
+    "point": -0.0027490512476123,
+    "band_lower": -0.0253810554910974,
+    "band_upper": 0.020953125991517
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "ap",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "ap"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0118456497522689,
+    "band_lower": -0.005371336538913,
+    "band_upper": 0.031071105853359
+   },
+   "display_values": {
+    "point": 0.0118456497522689,
+    "band_lower": -0.005371336538913,
+    "band_upper": 0.031071105853359
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "auroc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_ADAPT",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "auroc"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0028070417905886,
+    "band_lower": -0.0073866977320618,
+    "band_upper": 0.0129083194012172
+   },
+   "display_values": {
+    "point": 0.0028070417905886,
+    "band_lower": -0.0073866977320618,
+    "band_upper": 0.0129083194012172
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "auroc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_ADAPT",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "auroc"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0086613767900614,
+    "band_lower": -0.0008115309578417,
+    "band_upper": 0.0184668703267835
+   },
+   "display_values": {
+    "point": 0.0086613767900614,
+    "band_lower": -0.0008115309578417,
+    "band_upper": 0.0184668703267835
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "auroc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "auroc"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0011313179277513,
+    "band_lower": -0.0094067634959778,
+    "band_upper": 0.0114322553888359
+   },
+   "display_values": {
+    "point": 0.0011313179277513,
+    "band_lower": -0.0094067634959778,
+    "band_upper": 0.0114322553888359
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "auroc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "auroc"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0078291712481491,
+    "band_lower": -0.0016465287461325,
+    "band_upper": 0.0176428921600285
+   },
+   "display_values": {
+    "point": 0.0078291712481491,
+    "band_lower": -0.0016465287461325,
+    "band_upper": 0.0176428921600285
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "pauc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_ADAPT",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "pauc"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0066696625996117,
+    "band_lower": -0.0047834857430289,
+    "band_upper": 0.0182789722980258
+   },
+   "display_values": {
+    "point": 0.0066696625996117,
+    "band_lower": -0.0047834857430289,
+    "band_upper": 0.0182789722980258
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "pauc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_ADAPT",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "pauc"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0131901500155547,
+    "band_lower": 0.0034273210469509,
+    "band_upper": 0.0229975532889114
+   },
+   "display_values": {
+    "point": 0.0131901500155547,
+    "band_lower": 0.0034273210469509,
+    "band_upper": 0.0229975532889114
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "pauc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "full",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "pauc"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0047510555436908,
+    "band_lower": -0.0067197647453382,
+    "band_upper": 0.0162513228551496
+   },
+   "display_values": {
+    "point": 0.0047510555436908,
+    "band_lower": -0.0067197647453382,
+    "band_upper": 0.0162513228551496
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig2",
+   "facet": "pauc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv",
+   "source_sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "selection_key": {
+    "family": "half",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "HGB4_F",
+    "view": "calibrated",
+    "metric": "pauc"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0146209958920893,
+    "band_lower": 0.0050145016061684,
+    "band_upper": 0.0242425651547314
+   },
+   "display_values": {
+    "point": 0.0146209958920893,
+    "band_lower": 0.0050145016061684,
+    "band_upper": 0.0242425651547314
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig3",
+   "facet": "bce",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv",
+   "source_sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "selection_key": {
+    "candidate": "RAW_ADAPT",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "bce",
+    "definition": "(half candidate-half GLOBAL)-(full candidate-full GLOBAL)"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.002416697112514,
+    "band_lower": 0.0011808655376401,
+    "band_upper": 0.0036610855891667
+   },
+   "display_values": {
+    "point": 0.002416697112514,
+    "band_lower": 0.0011808655376401,
+    "band_upper": 0.0036610855891667
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig3",
+   "facet": "bce",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv",
+   "source_sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "selection_key": {
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "bce",
+    "definition": "(half candidate-half GLOBAL)-(full candidate-full GLOBAL)"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -2.5124451448949037e-05,
+    "band_lower": -0.0001181329602144,
+    "band_upper": 6.840937679944072e-05
+   },
+   "display_values": {
+    "point": -2.5124451448949037e-05,
+    "band_lower": -0.0001181329602144,
+    "band_upper": 6.840937679944072e-05
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig3",
+   "facet": "brier",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv",
+   "source_sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "selection_key": {
+    "candidate": "RAW_ADAPT",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "brier",
+    "definition": "(half candidate-half GLOBAL)-(full candidate-full GLOBAL)"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0007253819753314,
+    "band_lower": 0.0003454346531384,
+    "band_upper": 0.0011075764720274
+   },
+   "display_values": {
+    "point": 0.0007253819753314,
+    "band_lower": 0.0003454346531384,
+    "band_upper": 0.0011075764720274
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig3",
+   "facet": "brier",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv",
+   "source_sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "selection_key": {
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "brier",
+    "definition": "(half candidate-half GLOBAL)-(full candidate-full GLOBAL)"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -4.417818963001197e-06,
+    "band_lower": -2.460078243819875e-05,
+    "band_upper": 1.543927748832631e-05
+   },
+   "display_values": {
+    "point": -4.417818963001197e-06,
+    "band_lower": -2.460078243819875e-05,
+    "band_upper": 1.543927748832631e-05
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig3",
+   "facet": "ap",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv",
+   "source_sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "selection_key": {
+    "candidate": "RAW_ADAPT",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "ap",
+    "definition": "(half candidate-half GLOBAL)-(full candidate-full GLOBAL)"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -0.0081627861945906,
+    "band_lower": -0.0137066115797624,
+    "band_upper": -0.0019738191604284
+   },
+   "display_values": {
+    "point": -0.0081627861945906,
+    "band_lower": -0.0137066115797624,
+    "band_upper": -0.0019738191604284
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig3",
+   "facet": "ap",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv",
+   "source_sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "selection_key": {
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "ap",
+    "definition": "(half candidate-half GLOBAL)-(full candidate-full GLOBAL)"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0001590543732651,
+    "band_lower": -0.0003112679083902,
+    "band_upper": 0.0006946523802129
+   },
+   "display_values": {
+    "point": 0.0001590543732651,
+    "band_lower": -0.0003112679083902,
+    "band_upper": 0.0006946523802129
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig3",
+   "facet": "auroc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv",
+   "source_sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "selection_key": {
+    "candidate": "RAW_ADAPT",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "auroc",
+    "definition": "(half candidate-half GLOBAL)-(full candidate-full GLOBAL)"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -0.0007207780933354,
+    "band_lower": -0.0037960381207961,
+    "band_upper": 0.0024450571717407
+   },
+   "display_values": {
+    "point": -0.0007207780933354,
+    "band_lower": -0.0037960381207961,
+    "band_upper": 0.0024450571717407
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig3",
+   "facet": "auroc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv",
+   "source_sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "selection_key": {
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "auroc",
+    "definition": "(half candidate-half GLOBAL)-(full candidate-full GLOBAL)"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0001227402275896,
+    "band_lower": -0.0001679918581177,
+    "band_upper": 0.0004221251858142
+   },
+   "display_values": {
+    "point": 0.0001227402275896,
+    "band_lower": -0.0001679918581177,
+    "band_upper": 0.0004221251858142
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig3",
+   "facet": "pauc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv",
+   "source_sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "selection_key": {
+    "candidate": "RAW_ADAPT",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "pauc",
+    "definition": "(half candidate-half GLOBAL)-(full candidate-full GLOBAL)"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": -0.0032054713095472,
+    "band_lower": -0.0063272808805378,
+    "band_upper": -0.0002758724875256
+   },
+   "display_values": {
+    "point": -0.0032054713095472,
+    "band_lower": -0.0063272808805378,
+    "band_upper": -0.0002758724875256
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  {
+   "figure": "fig3",
+   "facet": "pauc",
+   "source_path": "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv",
+   "source_sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "selection_key": {
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "pauc",
+    "definition": "(half candidate-half GLOBAL)-(full candidate-full GLOBAL)"
+   },
+   "source_fields": [
+    "point",
+    "band_lower",
+    "band_upper"
+   ],
+   "original_values": {
+    "point": 0.0001439816229081,
+    "band_lower": -0.0003005012145504,
+    "band_upper": 0.0005545658634906
+   },
+   "display_values": {
+    "point": 0.0001439816229081,
+    "band_lower": -0.0003005012145504,
+    "band_upper": 0.0005545658634906
+   },
+   "display_transformation": "none",
+   "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  }
+ ]
+}

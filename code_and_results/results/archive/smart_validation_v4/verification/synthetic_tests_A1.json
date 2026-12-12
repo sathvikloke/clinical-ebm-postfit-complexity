@@ -1,0 +1,86 @@
+{
+ "utc": "2026-11-29T07:38:18Z",
+ "amendment": "A1",
+ "test_file_sha256": "4e9fa3f6e4a9ffaa2ccb45b8b430f3ad948546a8d1dcc731a77712c28f5e82f4",
+ "n": 19,
+ "n_fail": 0,
+ "cases": [
+  {
+   "test": "test_hierarchical_differs_from_global_and_fixed_gets_own_winner",
+   "status": "PASS"
+  },
+  {
+   "test": "test_invalid_inner_tables_fail[missing]",
+   "status": "PASS"
+  },
+  {
+   "test": "test_invalid_inner_tables_fail[duplicate]",
+   "status": "PASS"
+  },
+  {
+   "test": "test_invalid_inner_tables_fail[nonfinite]",
+   "status": "PASS"
+  },
+  {
+   "test": "test_calibration_known_coefficients_clipping_and_full_precision_cutoff",
+   "status": "PASS"
+  },
+  {
+   "test": "test_threshold_ties_and_sentinel",
+   "status": "PASS"
+  },
+  {
+   "test": "test_group_crossing_folds_rejected_and_parent_rows_in_clone_rejected",
+   "status": "PASS"
+  },
+  {
+   "test": "test_explicit_pair_list_refused_by_builder",
+   "status": "PASS"
+  },
+  {
+   "test": "test_final_adapter_has_no_eval_branch_and_alias_logic",
+   "status": "PASS"
+  },
+  {
+   "test": "test_hgb24_and_additive_finals",
+   "status": "PASS"
+  },
+  {
+   "test": "test_stability_cell_and_pair_conventions",
+   "status": "PASS"
+  },
+  {
+   "test": "test_external_reader_parse_time_allowlist",
+   "status": "PASS"
+  },
+  {
+   "test": "test_label_blind_flags_and_masks",
+   "status": "PASS"
+  },
+  {
+   "test": "test_hgb4_bridge_classification_on_corrupted_copies",
+   "status": "PASS"
+  },
+  {
+   "test": "test_checker_rejects_adversarial_corruptions",
+   "status": "PASS"
+  },
+  {
+   "test": "test_independent_two_stage_matches_producer_rule",
+   "status": "PASS"
+  },
+  {
+   "test": "test_cli_help",
+   "status": "PASS"
+  },
+  {
+   "test": "test_producer_verifier_accepts_clean_and_rejects_corrupted",
+   "status": "PASS"
+  },
+  {
+   "test": "test_amendment_a1_sigmoid_optimum_check",
+   "status": "PASS"
+  }
+ ],
+ "note": "original pre-F0 receipt verification/synthetic_tests.json retained unchanged"
+}

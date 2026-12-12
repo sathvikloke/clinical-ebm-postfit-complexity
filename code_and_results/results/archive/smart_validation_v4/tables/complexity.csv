@@ -1,0 +1,25 @@
+arm,repeat,physical_owner,model_bytes_joblib,calibrator_bytes_json,requested_k,n_main,n_pairs,nonzero_mains,nonzero_pairs,total_cells,pair_cells,hgb_trees,hgb_total_nodes,hgb_total_leaves,n_features,serialization
+NAT_F_ADAPT,2027,v4:NAT_F_ADAPT:r2027,497243,74,10.0,74.0,10.0,74.0,10.0,7184.0,2560.0,,,,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+NAT_C_ADAPT,2027,v4:NAT_C_ADAPT:r2027,699707,73,10.0,25.0,10.0,25.0,10.0,11839.0,10240.0,,,,25,joblib.dump default (no compression); calibrator stored as JSON parameters
+NAT_F_K10_B16,2027,v4:NAT_F_ADAPT:r2027,497243,74,10.0,74.0,10.0,74.0,10.0,7184.0,2560.0,,,,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+ADD_F,2027,v4:ADD_F:r2027,624011,74,0.0,74.0,0.0,74.0,0.0,8919.0,0.0,,,,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB24_F,2027,v4:HGB24_F:r2027,863766,73,,,,,,,,200.0,12200.0,6200.0,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB24_C,2027,v4:HGB24_C:r2027,237760,73,,,,,,,,200.0,2600.0,1400.0,25,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB4_F,2027,v1:F_HGB_NATIVE:r2027,118284,73,,,,,,,,200.0,2600.0,1400.0,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB4_C,2027,v1:C_HGB_NATIVE:r2027,68583,73,,,,,,,,200.0,2600.0,1400.0,25,joblib.dump default (no compression); calibrator stored as JSON parameters
+NAT_F_ADAPT,2028,v4:NAT_F_ADAPT:r2028,1360491,73,50.0,74.0,50.0,74.0,50.0,21719.0,12800.0,,,,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+NAT_C_ADAPT,2028,v4:NAT_C_ADAPT:r2028,3104123,73,50.0,25.0,50.0,25.0,50.0,54325.0,51200.0,,,,25,joblib.dump default (no compression); calibrator stored as JSON parameters
+NAT_F_K10_B16,2028,v4:NAT_F_K10_B16:r2028,772219,72,10.0,74.0,10.0,74.0,10.0,11479.0,2560.0,,,,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+ADD_F,2028,v4:ADD_F:r2028,624011,73,0.0,74.0,0.0,74.0,0.0,8919.0,0.0,,,,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB24_F,2028,v4:HGB24_F:r2028,326166,74,,,,,,,,200.0,2600.0,1400.0,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB24_C,2028,v4:HGB24_C:r2028,237760,73,,,,,,,,200.0,2600.0,1400.0,25,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB4_F,2028,v1:F_HGB_NATIVE:r2028,119913,74,,,,,,,,200.0,2600.0,1400.0,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB4_C,2028,v1:C_HGB_NATIVE:r2028,69621,73,,,,,,,,200.0,2600.0,1400.0,25,joblib.dump default (no compression); calibrator stored as JSON parameters
+NAT_F_ADAPT,2029,v4:NAT_F_ADAPT:r2029,3515787,73,50.0,74.0,50.0,74.0,50.0,60119.0,51200.0,,,,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+NAT_C_ADAPT,2029,v4:NAT_C_ADAPT:r2029,3006107,73,50.0,25.0,50.0,25.0,50.0,52799.0,51200.0,,,,25,joblib.dump default (no compression); calibrator stored as JSON parameters
+NAT_F_K10_B16,2029,v4:NAT_F_K10_B16:r2029,772379,74,10.0,74.0,10.0,74.0,10.0,11479.0,2560.0,,,,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+ADD_F,2029,v4:ADD_F:r2029,349035,73,0.0,74.0,0.0,74.0,0.0,4624.0,0.0,,,,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB24_F,2029,v4:HGB24_F:r2029,505366,71,,,,,,,,200.0,5800.0,3000.0,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB24_C,2029,v4:HGB24_C:r2029,237760,74,,,,,,,,200.0,2600.0,1400.0,25,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB4_F,2029,v1:F_HGB_NATIVE:r2029,203670,71,,,,,,,,200.0,5800.0,3000.0,74,joblib.dump default (no compression); calibrator stored as JSON parameters
+HGB4_C,2029,v1:C_HGB_NATIVE:r2029,68586,74,,,,,,,,200.0,2600.0,1400.0,25,joblib.dump default (no compression); calibrator stored as JSON parameters

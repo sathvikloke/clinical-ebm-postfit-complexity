@@ -1,0 +1,11 @@
+metric,view,contrast,v5_adaptive_full,v6_fixed_full,v5_fixed_half,v6_fixed_half,note
+bce,raw,RAW_ADAPT minus GLOBAL,-0.0008544011260681,4.178792914120995e-05,0.0009444203448969,0.0009444203448969116,"historical context only; not merged, not selected, not fresh validation"
+bce,calibrated,RAW_ADAPT minus GLOBAL,-0.0009401383200332,-0.0009178607504642834,0.0014988363620497,0.0014988363620497631,"historical context only; not merged, not selected, not fresh validation"
+brier,raw,RAW_ADAPT minus GLOBAL,6.248184108357975e-05,0.00029104479126946414,0.0004166129675281,0.00041661296752813727,"historical context only; not merged, not selected, not fresh validation"
+brier,calibrated,RAW_ADAPT minus GLOBAL,-0.0001262837246657,-0.00021473415105076102,0.0005106478242807,0.0005106478242807371,"historical context only; not merged, not selected, not fresh validation"
+ap,raw,RAW_ADAPT minus GLOBAL,0.0010877424520385,0.005280909644818236,-0.0028818765497724,-0.002881876549772433,"historical context only; not merged, not selected, not fresh validation"
+ap,calibrated,RAW_ADAPT minus GLOBAL,0.0010877424520385,0.005280909644818236,-0.0028818765497724,-0.002881876549772433,"historical context only; not merged, not selected, not fresh validation"
+auroc,raw,RAW_ADAPT minus GLOBAL,0.0026487692685721,0.0016757238628372455,0.0009549457695017,0.0009549457695017769,"historical context only; not merged, not selected, not fresh validation"
+auroc,calibrated,RAW_ADAPT minus GLOBAL,0.0026487692685721,0.0016757238628372455,0.0009549457695017,0.0009549457695017769,"historical context only; not merged, not selected, not fresh validation"
+pauc,raw,RAW_ADAPT minus GLOBAL,0.0005715147787159,0.0019186070559209067,-0.0012868642536261,-0.0012868642536261335,"historical context only; not merged, not selected, not fresh validation"
+pauc,calibrated,RAW_ADAPT minus GLOBAL,0.0005715147787159,0.0019186070559209067,-0.0012868642536261,-0.0012868642536261335,"historical context only; not merged, not selected, not fresh validation"

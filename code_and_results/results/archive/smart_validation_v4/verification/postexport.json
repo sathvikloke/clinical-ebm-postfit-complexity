@@ -1,0 +1,153 @@
+{
+  "checks": [
+    {
+      "arm": "NAT_F_ADAPT",
+      "repeat": 2027,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "NAT_C_ADAPT",
+      "repeat": 2027,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "NAT_F_K10_B16",
+      "repeat": 2027,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "ADD_F",
+      "repeat": 2027,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB24_F",
+      "repeat": 2027,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB24_C",
+      "repeat": 2027,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB4_F",
+      "repeat": 2027,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB4_C",
+      "repeat": 2027,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "NAT_F_ADAPT",
+      "repeat": 2028,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "NAT_C_ADAPT",
+      "repeat": 2028,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "NAT_F_K10_B16",
+      "repeat": 2028,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "ADD_F",
+      "repeat": 2028,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB24_F",
+      "repeat": 2028,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB24_C",
+      "repeat": 2028,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB4_F",
+      "repeat": 2028,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB4_C",
+      "repeat": 2028,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "NAT_F_ADAPT",
+      "repeat": 2029,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "NAT_C_ADAPT",
+      "repeat": 2029,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "NAT_F_K10_B16",
+      "repeat": 2029,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "ADD_F",
+      "repeat": 2029,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB24_F",
+      "repeat": 2029,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB24_C",
+      "repeat": 2029,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB4_F",
+      "repeat": 2029,
+      "status": "PASS",
+      "problems": []
+    },
+    {
+      "arm": "HGB4_C",
+      "repeat": 2029,
+      "status": "PASS",
+      "problems": []
+    }
+  ],
+  "n_pass": 24,
+  "n_expected": 24,
+  "max_reproduction_diff": 0.0,
+  "aliases_identical": true,
+  "complete": true
+}

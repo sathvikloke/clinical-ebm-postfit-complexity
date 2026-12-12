@@ -1,0 +1,193 @@
+{
+ "packet": "smart_methods_evidence_2026-12-01",
+ "created_utc": "2026-12-01T06:29Z",
+ "n_files": 36,
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 3679,
+   "sha256": "91be2c44b2171579883cc971ac46b139c115e9c3205166bc954c930acb807a55"
+  },
+  {
+   "path": "coverage.csv",
+   "bytes": 4242,
+   "sha256": "31262357ef08c3be055a71d44f563103a8a2691b2a8f45de817dad3710744ca9"
+  },
+  {
+   "path": "experiment_proposals/CARD_A_term_specific_reweighting.md",
+   "bytes": 3164,
+   "sha256": "e9ab31bfa09946382457b0d888c4a1daa46ba9b2fa7bb7295965f443da65ef95"
+  },
+  {
+   "path": "figures/captions.md",
+   "bytes": 1923,
+   "sha256": "b4afd06c2cb22f7c220642182bd2b1bec0e9d55973662d1d495cda242fceca1e"
+  },
+  {
+   "path": "figures/fig1_bce_vs_global.png",
+   "bytes": 101529,
+   "sha256": "df7905560976d8df867223b1045b95a54547d190741e971ca7dc87735e1f03c8"
+  },
+  {
+   "path": "figures/fig1_bce_vs_global.svg",
+   "bytes": 91242,
+   "sha256": "6ad0e543303fa2c23ade5e7b35d9b9846b05df2f1ae0b668abb5c31b82d0fc91"
+  },
+  {
+   "path": "figures/fig2_contrasts_vs_hgb4.png",
+   "bytes": 105333,
+   "sha256": "857b917d0e37ccda982968806e1ac25c305dd726881cd035874cbd40cc592247"
+  },
+  {
+   "path": "figures/fig2_contrasts_vs_hgb4.svg",
+   "bytes": 113010,
+   "sha256": "da52b90d3033af4065e5f74eefbc6e16d212dd2f799a5c6aab7be9d7adf43e62"
+  },
+  {
+   "path": "figures/fig3_training_setting_contrast.png",
+   "bytes": 94829,
+   "sha256": "b208caf21a2248e5f652e6d16cf6cea31c6348266902b6c7dba360a1defb5c45"
+  },
+  {
+   "path": "figures/fig3_training_setting_contrast.svg",
+   "bytes": 113708,
+   "sha256": "7d90046792619c36b40d3138e9a2fcf8ed22def5261b618de0b35e472b92b2b7"
+  },
+  {
+   "path": "figures/plot_inputs.csv",
+   "bytes": 13610,
+   "sha256": "aa17a0ae2ef84c7fce48ec75f7f6fc4702e79246ce6da909c057a95fc19b96c1"
+  },
+  {
+   "path": "figures/source_map.json",
+   "bytes": 36253,
+   "sha256": "dc26ac7ee228c59229107e9b1be820c0eb57db1e684da6dd2b5b556b13d9c5eb"
+  },
+  {
+   "path": "gaps_and_proposals.md",
+   "bytes": 5794,
+   "sha256": "23c3d696d4409ae99155185a6bdf58d54965f2ae3e4c58a0ef10f938ba37a02a"
+  },
+  {
+   "path": "intake.json",
+   "bytes": 1338,
+   "sha256": "95f932a19c3d583013dd94de43099b9431db5c57ab0214d3ab0caa45e355b59e"
+  },
+  {
+   "path": "literature/LITERATURE_RETURN.md",
+   "bytes": 9589,
+   "sha256": "1520f71e412ee1a2f7ef482d4a3a80fe6707cbf14bd66442f9966140e0abf633"
+  },
+  {
+   "path": "literature/claim_checks.json",
+   "bytes": 2942,
+   "sha256": "917bdf31ed9431cb9a3787807dbc63d48b16e20e9ecde2eddfdcae0bcfdaeaa4"
+  },
+  {
+   "path": "literature/closest_work_matrix.csv",
+   "bytes": 20637,
+   "sha256": "9ccf8b2504434f67cabf5affc864153791e47e92bdd0c1e35693c80a628ab0b0"
+  },
+  {
+   "path": "literature/closest_work_notes.md",
+   "bytes": 9882,
+   "sha256": "7dbed10cd05759600b39543dfb94f9ceff443cb3c4f9a75fb0df160df987227e"
+  },
+  {
+   "path": "literature/contradictions.md",
+   "bytes": 5555,
+   "sha256": "b80b492b3047b10ef72d90b96c17fc9c2afdf1943bddeb95ac42e5e472fe33e5"
+  },
+  {
+   "path": "literature/extractions.jsonl",
+   "bytes": 42335,
+   "sha256": "4a5725ecae3cbf930863add8dee633def7ef580fb5737ab8e4456f45134d7173"
+  },
+  {
+   "path": "literature/papers.csv",
+   "bytes": 18006,
+   "sha256": "cad1fe1b8b028c6a8a8dc9d3da420153e0cfc662adbf3c1a67ee421ba2953e34"
+  },
+  {
+   "path": "literature/proposal_inputs.md",
+   "bytes": 5075,
+   "sha256": "01adb8e6e093c2185a2bff4b3941c00f2553d86d30d3df53735764b06364a5af"
+  },
+  {
+   "path": "literature/search_scope.json",
+   "bytes": 9300,
+   "sha256": "2cb70dbbc88d0e7e2dfd9bfae99a76e24e7547ad49e07a6e57bb4d978edd7ce7"
+  },
+  {
+   "path": "methods/claims_to_sources.csv",
+   "bytes": 4588,
+   "sha256": "b62708932c14b47994ead049c0ba58c0a640b7ba2b41a6d273e165e7f0444525"
+  },
+  {
+   "path": "methods/comparator_matrix.csv",
+   "bytes": 9830,
+   "sha256": "95eab1c3b149c585373027511494fd0fb774ff7a602367050b97fd70c081655c"
+  },
+  {
+   "path": "methods/data_lineage.csv",
+   "bytes": 3115,
+   "sha256": "0d6b2f4316b6d3fd363815466d8e35198721a0dff3075de95ed3b22733b6128c"
+  },
+  {
+   "path": "methods/facts.csv",
+   "bytes": 9566,
+   "sha256": "53d1c2c8f1b1f1da156c24ab1ffc8205a7486b37ffd286d6ba46b8870152d84a"
+  },
+  {
+   "path": "methods/method_fact_cards.md",
+   "bytes": 9552,
+   "sha256": "23ed8b2f4a47669a51053621002779ffc335f5926bdb83a3e20f8274584f3760"
+  },
+  {
+   "path": "return.md",
+   "bytes": 6226,
+   "sha256": "9b60e9c96122a8c6564014e6eb85b27cce04879278e5c8318e51500193f3e1dc"
+  },
+  {
+   "path": "tables/calibrated_results.csv",
+   "bytes": 5521,
+   "sha256": "fa7be13c2d318642e79d4904978d849f9d820a78149307914da376edb0e961f4"
+  },
+  {
+   "path": "tables/calibrated_results.md",
+   "bytes": 2758,
+   "sha256": "4b3162a1eaa66270a955444b0746550552c87034c8d17ee6edde507593e7e500"
+  },
+  {
+   "path": "tables/source_map.json",
+   "bytes": 57609,
+   "sha256": "56ed31c75f6c74e74fd3f2f8f53c2e93d23628c38081c4afdbff7b6ce9eda03c"
+  },
+  {
+   "path": "verification/input_lineage.json",
+   "bytes": 4505,
+   "sha256": "e186d761b5000707f0a62a24b1952fc11fd72e63e7488abb989cfc70d98e0af1"
+  },
+  {
+   "path": "verification/lane_c_completion.json",
+   "bytes": 685,
+   "sha256": "9f6b0ad303bb14b3639456c74c57309c62ceee0226923f1708d210bd758ba3e9"
+  },
+  {
+   "path": "verification/render_receipt.json",
+   "bytes": 2376,
+   "sha256": "64c47c5c56464faf5dd031817fe8347bae90b7a216db989e906faaa5accb87a5"
+  },
+  {
+   "path": "verification.json",
+   "bytes": 939,
+   "sha256": "79d37edfbb4346d0d18298cad3bef1f616e80948db9dbbe6d7631599e36d05de"
+  }
+ ],
+ "scripts": {
+  "scripts/smart_methods_evidence/render.py": "ce674605f95e7dcca49cb59cdfbc2fb200db9192c388a99b5e039b9c0a89922e",
+  "scripts/smart_methods_evidence/build_methods.py": "7d2ec2108715eb012055cb6c76b95ebfa76b0c3be2d44da93a3ae74818caa5b3",
+  "tests/test_smart_methods_evidence_render.py": "e6e9c15f17de206ae647321ee349dbe2e4d6ef8be3cd55d10257979037704a41"
+ },
+ "note": "regenerated after timestamp correction; supersedes the receipt in cb56f9e"
+}

@@ -1,0 +1,213 @@
+{
+  "by_block": {
+    "arrhythmia": {
+      "clone_fit_rows_sum": 20640,
+      "clone_held_rows_sum": 10320,
+      "clones_authenticated": 135,
+      "contexts": 45,
+      "encoders_authenticated": 180,
+      "final_parents_authenticated": 45,
+      "full": 15,
+      "half": 30,
+      "n_train_total": 10320
+    },
+    "ctg": {
+      "clone_fit_rows_sum": 102048,
+      "clone_held_rows_sum": 51024,
+      "clones_authenticated": 135,
+      "contexts": 45,
+      "encoders_authenticated": 180,
+      "final_parents_authenticated": 45,
+      "full": 15,
+      "half": 30,
+      "n_train_total": 51024
+    },
+    "diabetes": {
+      "clone_fit_rows_sum": 960000,
+      "clone_held_rows_sum": 480000,
+      "clones_authenticated": 135,
+      "contexts": 45,
+      "encoders_authenticated": 180,
+      "final_parents_authenticated": 45,
+      "full": 15,
+      "half": 30,
+      "n_train_total": 480000
+    },
+    "smart_development": {
+      "clone_fit_rows_sum": 193248,
+      "clone_held_rows_sum": 96624,
+      "clones_authenticated": 135,
+      "contexts": 45,
+      "encoders_authenticated": 0,
+      "final_parents_authenticated": 45,
+      "full": 15,
+      "half": 30,
+      "n_train_total": 96624
+    },
+    "smart_transport": {
+      "clone_fit_rows_sum": 24156,
+      "clone_held_rows_sum": 12078,
+      "clones_authenticated": 9,
+      "contexts": 3,
+      "encoders_authenticated": 0,
+      "final_parents_authenticated": 3,
+      "full": 3,
+      "half": 0,
+      "n_train_total": 12078
+    }
+  },
+  "checks_all_true": {
+    "check_completion_in_sealed_index": {
+      "false": 0,
+      "not_applicable": 573,
+      "true": 699
+    },
+    "check_completion_manifest_hash": {
+      "false": 0,
+      "not_applicable": 1176,
+      "true": 96
+    },
+    "check_context_freeze_binds": {
+      "false": 0,
+      "not_applicable": 720,
+      "true": 552
+    },
+    "check_fit_rows_equal_T_minus_Vj": {
+      "false": 0,
+      "not_applicable": 723,
+      "true": 549
+    },
+    "check_freeze_digest_binds": {
+      "false": 0,
+      "not_applicable": 1137,
+      "true": 135
+    },
+    "check_held_rows_equal_Vj": {
+      "false": 0,
+      "not_applicable": 723,
+      "true": 549
+    },
+    "check_identity_fit_rows_equal_T": {
+      "false": 0,
+      "not_applicable": 1134,
+      "true": 138
+    },
+    "check_identity_fold": {
+      "false": 0,
+      "not_applicable": 1137,
+      "true": 135
+    },
+    "check_identity_parent_binds": {
+      "false": 0,
+      "not_applicable": 1176,
+      "true": 96
+    },
+    "check_identity_role": {
+      "false": 0,
+      "not_applicable": 720,
+      "true": 552
+    },
+    "check_identity_rows_equal_T": {
+      "false": 0,
+      "not_applicable": 1260,
+      "true": 12
+    },
+    "check_in_sealed_index": {
+      "false": 0,
+      "not_applicable": 732,
+      "true": 540
+    },
+    "check_membership_rows_equal_T": {
+      "false": 0,
+      "not_applicable": 1239,
+      "true": 33
+    },
+    "check_model_in_sealed_index": {
+      "false": 0,
+      "not_applicable": 573,
+      "true": 699
+    },
+    "check_registry_binds": {
+      "false": 0,
+      "not_applicable": 954,
+      "true": 318
+    },
+    "check_source_completion_binds_model": {
+      "false": 0,
+      "not_applicable": 1239,
+      "true": 33
+    },
+    "check_source_completion_hash": {
+      "false": 0,
+      "not_applicable": 1239,
+      "true": 33
+    }
+  },
+  "clone_ancestry_fit_rows_equal_T_minus_Vj": 549,
+  "clone_ancestry_held_rows_equal_Vj": 549,
+  "context_failures": [],
+  "contexts_expected": 183,
+  "contexts_resolved": 183,
+  "encoder_hash_matches": 540,
+  "encoders": 540,
+  "final_parents": 183,
+  "model_bytes_distinct": 1030914724,
+  "model_files_distinct": 732,
+  "model_files_expected": 732,
+  "model_hash_matches": 732,
+  "model_records": 732,
+  "operations": {
+    "hashing_only": true,
+    "labels_read": false,
+    "model_deserializations": 0,
+    "train_inputs_columns_read": [
+      "row",
+      "cal_fold"
+    ]
+  },
+  "original_clones": 549,
+  "registry": "artifacts/two_component_calibration/v9/intake/context_registry.jsonl",
+  "registry_sha256": "003793a61745d0e930564cc59d9a61e3b1bf77f34b7a519218c8ca937989df7e",
+  "training_matrix_reconstruction": {
+    "clones_checked": 549,
+    "failures": [],
+    "labels_read": false,
+    "matrix_digest_matches": 732,
+    "model_loads": 0,
+    "parents_checked": 183,
+    "seconds": 5.600919666001573
+  },
+  "unresolved_for_full_experiment": [
+    "Native term schemas of the 549 clones and 178 unprofiled parents are not extracted; per-model eval_terms compatibility is certified only for the five profiled parents.",
+    "Clone-internal ancestry (vocabulary, pair selection, bags, stopping) is bound by recorded fit_rows digests equal to T minus Vj; internal EBM validation splits are inside Dj by construction of the historical fitters but were not re-derived here.",
+    "SMART development reused v3/v5 parents are authenticated through the v6 manifest and source completions; 33 such parents are not listed in a v6/v5 ARTIFACT_INDEX."
+  ],
+  "utc": "2026-12-06T07:46:13Z",
+  "v6_manifest_sha256": "3cb97d388de3026c0f198c35e2fffbfee976aba53026b3d241ea05ddca93336f",
+  "v8_closures": {
+    "arrhythmia": {
+      "F2_sha256": "cd2b9a389c8f5d00540a6d0919065b633daec63e216483c1eec910ca430445d3",
+      "artifact_index_sha256": "dde74c0ad6378ebed3cc27c61b02d5ab558d603d2b3f8258ce1856cd4b6675aa",
+      "generation": "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/gen_2",
+      "status": "EXECUTION_READY_FOR_CODEX"
+    },
+    "ctg": {
+      "F2_sha256": "783c2f6455ecc0865f54774daaa90d5d4df1a7e968b334ab05777a1a60d8818a",
+      "artifact_index_sha256": "3641855e2655f6be6a60e91cafbdb974a82218cd966af526f13e46a7bfb2871b",
+      "generation": "artifacts/public_selection/v8/recovery_a1/closures/ctg/gen_2",
+      "status": "EXECUTION_READY_FOR_CODEX"
+    },
+    "diabetes": {
+      "F2_sha256": "a6a8f626a76ea6ecad4c5233520d84a09e485c5a0e11d6a6e76f3df5916de91a",
+      "artifact_index_sha256": "a7fdbc7f033d7e9c1ed16995b4961c5704aa9efffe7b45fecb67a4dc76df42e4",
+      "generation": "artifacts/public_selection/v8/recovery_a1/closures/diabetes/gen_2",
+      "status": "PARTIAL_VERIFIED_FOR_CODEX"
+    },
+    "smart_transport": {
+      "F2_sha256": "293835515a71d84e1798e15d4327d81bd70a9659e7688887b1adb39b5f8bc820",
+      "artifact_index_sha256": "20fc261481270f86c1e79e88c73750b7485b1ab2a063d28165d4dc2c170a90af",
+      "generation": "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/gen_1",
+      "status": "EXECUTION_READY_FOR_CODEX"
+    }
+  }
+}

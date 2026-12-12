@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "errors": [],
+  "n_errors": 0,
+  "cells_verified": 255,
+  "base_fit_records": 5880,
+  "screen_contexts": 268,
+  "expected_screen_contexts": 268,
+  "screen_fit_records": 3484,
+  "probes": 8,
+  "aliases_verified": 30,
+  "zero_pair_final_models": 0,
+  "zero_pair_fits": 0,
+  "zero_full_rankings": 0,
+  "zero_sub_rankings": 0,
+  "max_prediction_error": 0.0,
+  "max_metric_error": 0.0,
+  "max_reconstruction": 2.1316282072803006e-14,
+  "freeze": "4f06b08bc281cff2aecbb5e261747dbc4cf886025f91326dfd34efff2da928ed",
+  "external_access": false,
+  "scope": "development-only producer verification; no fits; no interpretation",
+  "bridge_complete": true,
+  "historical_complete": true,
+  "post_fit_timings": {
+    "bridge_seconds": 180.49698281288147,
+    "diagnostics_seconds": 0.8172831535339355,
+    "profiling_seconds": 10.27042293548584,
+    "aggregation_seconds": 0.9817819595336914,
+    "verification_seconds": 553.9273872375488
+  }
+}

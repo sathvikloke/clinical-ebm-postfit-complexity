@@ -1,0 +1,256 @@
+{
+  "verdict": "PASS",
+  "utc": "2026-11-30T00:14:49.471707+00:00",
+  "reviewer": "Codex independent numerical reviewer; no producer analysis module imported",
+  "analysis_commit": "a18f2cd05b2e30877c796e6081e13bfa6a8a94d5",
+  "scope": "Read-only independent output audit; sklearn point recomputation from authenticated saved arrays, every reported interval/contrast from saved bootstrap arrays, complete RNG weight reproduction, selected-draw oracle checks, hashes and coverage. No new training/model scoring/rethresholding.",
+  "checks": 22072,
+  "counts": {
+    "hash_and_boundary_checks": 1013,
+    "independent_sklearn_point_values": 1200,
+    "interval_rows_recomputed": 6440,
+    "contrast_rows_recomputed": 3080,
+    "policy_rows_recomputed": 1120,
+    "independent_weight_draws": 10000,
+    "independent_selected_draw_metric_values": 750,
+    "independent_selected_draw_policy_values": 750
+  },
+  "max_abs_errors": {
+    "point_and_interval": 6.886852199627924e-16,
+    "policy_counts": 0.0,
+    "reliability": 1.1102230246251565e-16,
+    "sample_bootstrap": 2.220446049250313e-16,
+    "sample_policy": 0.0,
+    "primary": 9.367506770274758e-17
+  },
+  "discrepancies": [],
+  "analysis_freeze_sha256": "e22b41d944218ae2e49a5a885e086cd14b4075d9a84f6a69f39ace37315b3fec",
+  "analysis_artifact_index_sha256": "0729d75d24ab0c1e4a740a7f5980b2288cc9e68c6cc987c02c087cadad32c5e9",
+  "source_F2_sha256": "b6cb00ff32d832d43fd4823040e79b9503b5ad79a0e1c64f30766e4a790ce445",
+  "completion_sha256": "f0b24c6a9f94351e67443cf077bd227165d4fc70496d79844a7fa5cddfd54d31",
+  "bootstrap_weight_sha256": "13deb5dc9712751cd09531a21f8908f73ba43e3098b3bed1431f80530baeba35",
+  "selected_bootstrap_draw_indices": [
+    37,
+    1001,
+    5000,
+    7777,
+    9876
+  ],
+  "support": [
+    {
+      "population": "all",
+      "n": 3287,
+      "events": 209,
+      "nonevents": 3078,
+      "metrics_eligible": true,
+      "alias": null,
+      "reason": null
+    },
+    {
+      "population": "no_derivation_overlap",
+      "n": 3287,
+      "events": 209,
+      "nonevents": 3078,
+      "metrics_eligible": true,
+      "alias": "all",
+      "reason": null
+    },
+    {
+      "population": "age_lt65",
+      "n": 2075,
+      "events": 140,
+      "nonevents": 1935,
+      "metrics_eligible": true,
+      "alias": null,
+      "reason": null
+    },
+    {
+      "population": "age_ge65",
+      "n": 1212,
+      "events": 69,
+      "nonevents": 1143,
+      "metrics_eligible": true,
+      "alias": null,
+      "reason": null
+    },
+    {
+      "population": "age_missing",
+      "n": 0,
+      "events": 0,
+      "nonevents": 0,
+      "metrics_eligible": false,
+      "alias": null,
+      "reason": "below prescribed original-population event/nonevent support"
+    },
+    {
+      "population": "full_complete",
+      "n": 2639,
+      "events": 186,
+      "nonevents": 2453,
+      "metrics_eligible": true,
+      "alias": null,
+      "reason": null
+    },
+    {
+      "population": "full_missing",
+      "n": 648,
+      "events": 23,
+      "nonevents": 625,
+      "metrics_eligible": true,
+      "alias": null,
+      "reason": null
+    },
+    {
+      "population": "compact_complete",
+      "n": 3287,
+      "events": 209,
+      "nonevents": 3078,
+      "metrics_eligible": true,
+      "alias": "all",
+      "reason": null
+    },
+    {
+      "population": "compact_missing",
+      "n": 0,
+      "events": 0,
+      "nonevents": 0,
+      "metrics_eligible": false,
+      "alias": null,
+      "reason": "below prescribed original-population event/nonevent support"
+    }
+  ],
+  "primary": {
+    "population": "all",
+    "candidate": "NAT_F_ADAPT",
+    "comparator": "HGB4_F",
+    "repeat": "mean_of_three_differences",
+    "view": "calibrated",
+    "metric": "pauc",
+    "primary": true,
+    "direction_favors_candidate": "positive",
+    "estimate": 0.0016144773236024628,
+    "ci_low": -0.010781285938824294,
+    "ci_high": 0.014154670854708055,
+    "valid_draws": 10000,
+    "invalid_draws": 0,
+    "interval_valid": true,
+    "interval_scope": "conditional_on_defined_draws; secondary intervals descriptive"
+  },
+  "decision": "superiority_inconclusive",
+  "primary_per_repeat": [
+    {
+      "repeat": 2027,
+      "candidate_pauc": 0.7659787847861912,
+      "comparator_pauc": 0.7578660362350891,
+      "difference": 0.008112748551102111
+    },
+    {
+      "repeat": 2028,
+      "candidate_pauc": 0.7567860818091658,
+      "comparator_pauc": 0.7590932571736382,
+      "difference": -0.002307175364472336
+    },
+    {
+      "repeat": 2029,
+      "candidate_pauc": 0.7606199200211934,
+      "comparator_pauc": 0.7615820612370159,
+      "difference": -0.0009621412158224985
+    }
+  ],
+  "all_population_calibrated_pauc_mean_contrasts": [
+    {
+      "candidate": "NAT_F_ADAPT",
+      "comparator": "HGB4_F",
+      "estimate": 0.0016144773236024,
+      "ci_low": -0.0107812859388242,
+      "ci_high": 0.014154670854708,
+      "valid_draws": 10000
+    },
+    {
+      "candidate": "NAT_F_ADAPT",
+      "comparator": "HGB24_F",
+      "estimate": -0.0025422563531454,
+      "ci_low": -0.0151829320075419,
+      "ci_high": 0.0098569022205444,
+      "valid_draws": 10000
+    },
+    {
+      "candidate": "NAT_F_ADAPT",
+      "comparator": "ADD_F",
+      "estimate": 0.0012059491089476,
+      "ci_low": -0.0088486584047971,
+      "ci_high": 0.0112151767195424,
+      "valid_draws": 10000
+    },
+    {
+      "candidate": "NAT_F_K10_B16",
+      "comparator": "HGB4_F",
+      "estimate": 0.0020120969076923,
+      "ci_low": -0.0105985118337097,
+      "ci_high": 0.0147764082537535,
+      "valid_draws": 10000
+    },
+    {
+      "candidate": "NAT_F_K10_B16",
+      "comparator": "ADD_F",
+      "estimate": 0.0016035686930375,
+      "ci_low": -0.0077928665955751,
+      "ci_high": 0.0110450702616712,
+      "valid_draws": 10000
+    },
+    {
+      "candidate": "NAT_F_ADAPT",
+      "comparator": "NAT_F_K10_B16",
+      "estimate": -0.0003976195840898,
+      "ci_low": -0.0066217023823412,
+      "ci_high": 0.0057723427707714,
+      "valid_draws": 10000
+    },
+    {
+      "candidate": "NAT_F_ADAPT",
+      "comparator": "NAT_C_ADAPT",
+      "estimate": 0.0134317968145381,
+      "ci_low": -0.0048153831544672,
+      "ci_high": 0.0315735175975574,
+      "valid_draws": 10000
+    },
+    {
+      "candidate": "NAT_C_ADAPT",
+      "comparator": "HGB4_C",
+      "estimate": -0.0056943051548678,
+      "ci_low": -0.0168523342860386,
+      "ci_high": 0.0060199823203824,
+      "valid_draws": 10000
+    },
+    {
+      "candidate": "NAT_C_ADAPT",
+      "comparator": "HGB24_C",
+      "estimate": -0.0092936078097504,
+      "ci_low": -0.0198470669992272,
+      "ci_high": 0.00133750719356,
+      "valid_draws": 10000
+    },
+    {
+      "candidate": "HGB24_F",
+      "comparator": "HGB4_F",
+      "estimate": 0.0041567336767479,
+      "ci_low": 0.0003245317593052,
+      "ci_high": 0.0080184434398686,
+      "valid_draws": 10000
+    },
+    {
+      "candidate": "HGB24_C",
+      "comparator": "HGB4_C",
+      "estimate": 0.0035993026548825,
+      "ci_low": 0.0003326450532878,
+      "ci_high": 0.0070802875755006,
+      "valid_draws": 10000
+    }
+  ],
+  "limitations": [
+    "Did not recompute every bootstrap metric from individual predictions; verified every saved bootstrap summary and independently checked 5 new selected draws for the six primary fitted models across all five unique supported populations.",
+    "Numerical validation does not establish clinical usefulness, a new algorithm, patient/site independence, or uncertainty over training and development selection.",
+    "Source patient values, IDs, scores and bootstrap arrays remain in ignored local artifacts; this review contains aggregates only."
+  ],
+  "elapsed_seconds": 2.815
+}

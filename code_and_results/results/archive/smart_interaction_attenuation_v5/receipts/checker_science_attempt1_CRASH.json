@@ -1,0 +1,8 @@
+{
+  "stage": "science",
+  "utc": "2026-11-30T02:01Z",
+  "outcome": "checker crashed before any check (exit 1)",
+  "error": "ValueError: Unable to parse string \"nan\" at position 172 (Data.__init__ CSV parse)",
+  "cause": "checker replaced '' by the string 'nan' and called pd.to_numeric(errors='raise'), which rejects that token in pandas 2.2.3",
+  "checker_sha256_at_failure": "F0-frozen checker hash"
+}

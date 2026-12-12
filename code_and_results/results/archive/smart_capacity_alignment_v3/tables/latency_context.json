@@ -1,0 +1,15 @@
+{
+  "loadavg_start": [
+    2.26171875,
+    3.96240234375,
+    5.09619140625
+  ],
+  "loadavg_end": [
+    2.62158203125,
+    3.98046875,
+    5.0888671875
+  ],
+  "seconds": 10.27022910118103,
+  "process": "coordinator after worker pool exit",
+  "exclusions": "CSV parsing, disk loading, feature extraction"
+}

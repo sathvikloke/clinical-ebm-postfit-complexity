@@ -1,0 +1,39 @@
+{
+ "corruption": {
+  "checker_sha256": "95747201a8eb9c29ef33a9a061dad99b6a38ff7ccd57b197b5ee9cb56144b99e",
+  "fixture": "bag0_swapped_to_invalid_first_fold",
+  "reason": "half/r2029/f0/h0 c2 w1: bag tensor differs from trace",
+  "rejected": true,
+  "stop_events_in_swapped_bag": 0,
+  "utc": "2026-12-03T01:40:13Z"
+ },
+ "independent_check": {
+  "amended_chosen": [
+   1,
+   0,
+   0,
+   0
+  ],
+  "bag_identities_checked": 405,
+  "checker_sha256": "95747201a8eb9c29ef33a9a061dad99b6a38ff7ccd57b197b5ee9cb56144b99e",
+  "first_fold_identities": 404,
+  "max_platt_gradient": 6.959606174989486e-10,
+  "models_refit": 0,
+  "outer_labels_read": false,
+  "pass": true,
+  "seconds": 138.5491018295288,
+  "selected": {
+   "NEST_CAL_MIN": 0.5,
+   "NEST_CAL_PAIRED": 0.75
+  },
+  "unaffected_rows_identical": {
+   "arm": 403,
+   "loss": 2020,
+   "profile": 225,
+   "selector": 268
+  }
+ },
+ "tests": [
+  "5 passed, 10 warnings in 1.35s"
+ ]
+}

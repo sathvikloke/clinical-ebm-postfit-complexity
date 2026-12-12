@@ -1,0 +1,1923 @@
+{
+  "stage": "complete",
+  "utc": "2026-11-30T02:00:50Z",
+  "seconds": 0.834273099899292,
+  "n_checks": 382,
+  "n_errors": 0,
+  "errors": [],
+  "worst_raw_oof_bridge": 0.0,
+  "worst_sigmoid_application": 2.220446049250313e-16,
+  "checks": [
+    {
+      "check": "ledger_ebm_identities_allowed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "ledger_ebm_max_two_attempts",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "check": "ledger_ebm_all_identities_complete",
+      "pass": true,
+      "detail": "135/135"
+    },
+    {
+      "check": "ledger_ebm_starts_within_cap",
+      "pass": true,
+      "detail": 135
+    },
+    {
+      "check": "ledger_ebm_terminal_event_per_attempt",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "ledger_sigmoid_identities_allowed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "ledger_sigmoid_max_two_attempts",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "check": "ledger_sigmoid_all_identities_complete",
+      "pass": true,
+      "detail": "1620/1620"
+    },
+    {
+      "check": "ledger_sigmoid_starts_within_cap",
+      "pass": true,
+      "detail": 1620
+    },
+    {
+      "check": "ledger_sigmoid_terminal_event_per_attempt",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "ledger_counter_matches_events",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "clones_accepted_bridged",
+      "pass": true,
+      "detail": "135/135; worst raw OOF bridge 0.0"
+    },
+    {
+      "check": "full/r2027/f0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f0:sigmoid_application",
+      "pass": true,
+      "detail": 2.220446049250313e-16
+    },
+    {
+      "check": "full/r2027/f0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "full/r2027/f1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f2:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f2:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f2:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f2:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "full/r2027/f2:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f2:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f2:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f2:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f3:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f3:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f3:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f3:sigmoid_application",
+      "pass": true,
+      "detail": 2.220446049250313e-16
+    },
+    {
+      "check": "full/r2027/f3:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f3:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f3:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f3:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f4:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f4:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f4:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f4:sigmoid_application",
+      "pass": true,
+      "detail": 2.220446049250313e-16
+    },
+    {
+      "check": "full/r2027/f4:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f4:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f4:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2027/f4:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f0:sigmoid_application",
+      "pass": true,
+      "detail": 2.220446049250313e-16
+    },
+    {
+      "check": "full/r2028/f0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "full/r2028/f1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f2:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f2:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f2:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f2:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "full/r2028/f2:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f2:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f2:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f2:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f3:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f3:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f3:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f3:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "full/r2028/f3:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f3:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f3:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f3:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f4:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f4:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f4:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f4:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "full/r2028/f4:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f4:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f4:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2028/f4:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f0:sigmoid_application",
+      "pass": true,
+      "detail": 1.6653345369377348e-16
+    },
+    {
+      "check": "full/r2029/f0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f1:sigmoid_application",
+      "pass": true,
+      "detail": 1.6653345369377348e-16
+    },
+    {
+      "check": "full/r2029/f1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f2:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f2:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f2:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f2:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "full/r2029/f2:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f2:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f2:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f2:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f3:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f3:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f3:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f3:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "full/r2029/f3:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f3:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f3:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f3:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f4:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f4:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f4:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f4:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "full/r2029/f4:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f4:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f4:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "full/r2029/f4:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2027/f0/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2027/f0/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f0/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h0:sigmoid_application",
+      "pass": true,
+      "detail": 2.220446049250313e-16
+    },
+    {
+      "check": "half/r2027/f1/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.6653345369377348e-16
+    },
+    {
+      "check": "half/r2027/f1/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f1/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2027/f2/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2027/f2/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f2/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2027/f3/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2027/f3/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f3/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2027/f4/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2027/f4/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2027/f4/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2028/f0/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h1:sigmoid_application",
+      "pass": true,
+      "detail": 2.220446049250313e-16
+    },
+    {
+      "check": "half/r2028/f0/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f0/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2028/f1/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2028/f1/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f1/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2028/f2/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2028/f2/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f2/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h0:sigmoid_application",
+      "pass": true,
+      "detail": 2.220446049250313e-16
+    },
+    {
+      "check": "half/r2028/f3/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2028/f3/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f3/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2028/f4/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.6653345369377348e-16
+    },
+    {
+      "check": "half/r2028/f4/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2028/f4/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2029/f0/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.6653345369377348e-16
+    },
+    {
+      "check": "half/r2029/f0/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f0/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2029/f1/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2029/f1/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f1/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2029/f2/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2029/f2/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f2/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2029/f3/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2029/f3/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f3/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h0:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h0:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h0:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h0:sigmoid_application",
+      "pass": true,
+      "detail": 1.6653345369377348e-16
+    },
+    {
+      "check": "half/r2029/f4/h0:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h0:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h0:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h0:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h1:freeze_before_scoring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h1:oof_alignment",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h1:selection_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h1:sigmoid_application",
+      "pass": true,
+      "detail": 1.1102230246251565e-16
+    },
+    {
+      "check": "half/r2029/f4/h1:cutoffs_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h1:outer_profiles_recomputed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h1:nine_profiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "half/r2029/f4/h1:historical_alpha_one_raw",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "profile_metric_rows",
+      "pass": true,
+      "detail": 4050
+    },
+    {
+      "check": "arm_metric_rows",
+      "pass": true,
+      "detail": 3300
+    },
+    {
+      "check": "logical_cells_330",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "no_undefined_primary_metrics",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "check": "policy_rows",
+      "pass": true,
+      "detail": 735
+    },
+    {
+      "check": "primary_contrast_complete",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "routing_present",
+      "pass": true,
+      "detail": "WEAK_OR_MIXED_DEV_SIGNAL"
+    },
+    {
+      "check": "half_agreement_rows",
+      "pass": true,
+      "detail": 105
+    },
+    {
+      "check": "profile_inventory_405",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "historical_touched_files_unchanged",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "verifier_fitting_calls": 0
+}

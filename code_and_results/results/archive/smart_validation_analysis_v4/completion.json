@@ -1,0 +1,109 @@
+{
+  "status": "ANALYSIS_COMPLETE_PENDING_INTERPRETIVE_REVIEW",
+  "utc": "2026-11-30T00:11:48.591193+00:00",
+  "rows": 3287,
+  "events": 209,
+  "arms": 8,
+  "repeats": 3,
+  "exports": 24,
+  "bootstrap_draws": 10000,
+  "draw_weights_sha256": "13deb5dc9712751cd09531a21f8908f73ba43e3098b3bed1431f80530baeba35",
+  "populations": [
+    {
+      "population": "all",
+      "n": 3287,
+      "events": 209,
+      "nonevents": 3078,
+      "metrics_eligible": true,
+      "alias": null,
+      "reason": null
+    },
+    {
+      "population": "no_derivation_overlap",
+      "n": 3287,
+      "events": 209,
+      "nonevents": 3078,
+      "metrics_eligible": true,
+      "alias": "all",
+      "reason": null
+    },
+    {
+      "population": "age_lt65",
+      "n": 2075,
+      "events": 140,
+      "nonevents": 1935,
+      "metrics_eligible": true,
+      "alias": null,
+      "reason": null
+    },
+    {
+      "population": "age_ge65",
+      "n": 1212,
+      "events": 69,
+      "nonevents": 1143,
+      "metrics_eligible": true,
+      "alias": null,
+      "reason": null
+    },
+    {
+      "population": "age_missing",
+      "n": 0,
+      "events": 0,
+      "nonevents": 0,
+      "metrics_eligible": false,
+      "alias": null,
+      "reason": "below prescribed original-population event/nonevent support"
+    },
+    {
+      "population": "full_complete",
+      "n": 2639,
+      "events": 186,
+      "nonevents": 2453,
+      "metrics_eligible": true,
+      "alias": null,
+      "reason": null
+    },
+    {
+      "population": "full_missing",
+      "n": 648,
+      "events": 23,
+      "nonevents": 625,
+      "metrics_eligible": true,
+      "alias": null,
+      "reason": null
+    },
+    {
+      "population": "compact_complete",
+      "n": 3287,
+      "events": 209,
+      "nonevents": 3078,
+      "metrics_eligible": true,
+      "alias": "all",
+      "reason": null
+    },
+    {
+      "population": "compact_missing",
+      "n": 0,
+      "events": 0,
+      "nonevents": 0,
+      "metrics_eligible": false,
+      "alias": null,
+      "reason": "below prescribed original-population event/nonevent support"
+    }
+  ],
+  "table_rows": {
+    "support": 9,
+    "metrics_per_repeat": 1680,
+    "metrics_mean": 560,
+    "contrasts": 3080,
+    "policies": 1120,
+    "reliability": 240
+  },
+  "primary_decision": "superiority_inconclusive",
+  "reference_checks": 816,
+  "analysis_freeze_sha256": "e22b41d944218ae2e49a5a885e086cd14b4075d9a84f6a69f39ace37315b3fec",
+  "artifact_index_sha256": "0729d75d24ab0c1e4a740a7f5980b2288cc9e68c6cc987c02c087cadad32c5e9",
+  "source_F2_sha256": "b6cb00ff32d832d43fd4823040e79b9503b5ad79a0e1c64f30766e4a790ce445",
+  "models_changed": false,
+  "training_performed": false
+}

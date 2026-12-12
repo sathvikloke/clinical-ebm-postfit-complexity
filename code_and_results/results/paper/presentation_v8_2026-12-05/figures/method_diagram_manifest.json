@@ -1,0 +1,301 @@
+{
+  "figure": "method_diagram",
+  "dimensions_inches": [
+    7.2,
+    4.0
+  ],
+  "png_dpi": 300,
+  "source_files": [
+    {
+      "path": "configs/public_selection_v8.json",
+      "sha256": "a175067b5ae9497e2ad3dbb7a8edc075785d2802fe73cea17c1b7c4e6b813edd"
+    },
+    {
+      "path": "src/ecg_smart_attenuation_v5/profiles.py",
+      "sha256": "0b65a869efe519d9acdaa338d6997a2dee1a534332e571a2e35df39323116564"
+    },
+    {
+      "path": "src/ecg_smart_attenuation_v5/components.py",
+      "sha256": "d017922453e2592939f2d02e139dd1e41c6a5497f8ab6648d803d7be1bb264d0"
+    }
+  ],
+  "script": {
+    "path": "scripts/plot_paper_method.py",
+    "sha256": "bd0db1dcd4b92d5ef61c9fabea013c678713bab065ac32b2b8d5b013466299d5"
+  },
+  "matplotlib_version": "3.10.0",
+  "outputs": [
+    {
+      "path": "results/paper/figures/method_diagram.svg",
+      "sha256": "3fecc1c4519adbb89826a4cd86692399aa04b855bf27e07f718a9cdda20d74aa",
+      "bytes": 17472
+    },
+    {
+      "path": "results/paper/figures/method_diagram.png",
+      "sha256": "80d5148acf7ad70287131e5a8ced5ba5e30de5257532abf4c2455784a7179d24",
+      "bytes": 295776
+    },
+    {
+      "path": "results/paper/figures/method_diagram.pdf",
+      "sha256": "718769d68c434d5e201b7298fc3377dba8108269a651db9e4a1d1e5a21377414",
+      "bytes": 36387
+    },
+    {
+      "path": "results/paper/figures/method_diagram_notes.md",
+      "sha256": "ed24dc5a058ef8e365887826b9cadbdad0a68dfbbc00d5f23f02cebe2e47b846",
+      "bytes": 2736
+    }
+  ],
+  "new_model_fits": 0,
+  "new_outcome_analysis": false,
+  "text_within_canvas": true,
+  "boxes": [
+    {
+      "title": "Training set T",
+      "x": 0.15,
+      "y": 2.52,
+      "width": 1.62,
+      "height": 1.15
+    },
+    {
+      "title": "Out-of-fold profiles",
+      "x": 1.91,
+      "y": 2.52,
+      "width": 1.62,
+      "height": 1.15
+    },
+    {
+      "title": "Nested loss estimates",
+      "x": 3.67,
+      "y": 2.52,
+      "width": 1.62,
+      "height": 1.15
+    },
+    {
+      "title": "Choose one \u03b1",
+      "x": 5.43,
+      "y": 2.52,
+      "width": 1.62,
+      "height": 1.15
+    },
+    {
+      "title": "Final parent and five sigmoids",
+      "x": 0.15,
+      "y": 0.53,
+      "width": 1.62,
+      "height": 1.15
+    },
+    {
+      "title": "Freeze five profiles",
+      "x": 1.91,
+      "y": 0.53,
+      "width": 1.62,
+      "height": 1.15
+    },
+    {
+      "title": "Reuse chosen profile",
+      "x": 3.67,
+      "y": 0.53,
+      "width": 1.62,
+      "height": 1.15
+    },
+    {
+      "title": "Evaluate",
+      "x": 5.43,
+      "y": 0.53,
+      "width": 1.62,
+      "height": 1.15
+    }
+  ],
+  "text_bounds": [
+    {
+      "text": "A   TRAINING AND SELECTION",
+      "bounds_px": [
+        15.0,
+        377.0,
+        225.75,
+        14.0
+      ]
+    },
+    {
+      "text": "Training set T",
+      "bounds_px": [
+        47.437500000000014,
+        338.0,
+        97.12499999999999,
+        12.0
+      ]
+    },
+    {
+      "text": "Group-aware folds\nFull or half training",
+      "bounds_px": [
+        39.000000000000014,
+        294.2,
+        113.99999999999999,
+        29.80000000000001
+      ]
+    },
+    {
+      "text": "Out-of-fold profiles",
+      "bounds_px": [
+        204.0625,
+        338.0,
+        135.875,
+        12.0
+      ]
+    },
+    {
+      "text": "$z_\\alpha=m+\\alpha i$\n$\\alpha\\in\\{0,.25,.5,.75,1\\}$\nFive edits; shared models",
+      "bounds_px": [
+        195.0625,
+        270.614375,
+        153.875,
+        53.385625000000005
+      ]
+    },
+    {
+      "text": "Nested loss estimates",
+      "bounds_px": [
+        369.87500000000006,
+        338.0,
+        156.24999999999994,
+        12.0
+      ]
+    },
+    {
+      "text": "Inner OOF inside T \\ Vj\nSigmoid per \u03b1; score Vj\nVj excluded upstream",
+      "bounds_px": [
+        378.12500000000006,
+        277.4,
+        139.74999999999994,
+        46.60000000000002
+      ]
+    },
+    {
+      "text": "Choose one \u03b1",
+      "bounds_px": [
+        576.4375,
+        338.0,
+        95.125,
+        12.0
+      ]
+    },
+    {
+      "text": "SMART: minimum loss\nOther tasks: paired\nallowance toward \u03b1 = 1",
+      "bounds_px": [
+        552.4375,
+        277.4,
+        143.125,
+        46.60000000000002
+      ]
+    },
+    {
+      "text": "B   FIXED FINAL PROFILES AND EVALUATION",
+      "bounds_px": [
+        15.0,
+        182.0,
+        335.625,
+        14.0
+      ]
+    },
+    {
+      "text": "Final parent\nand five sigmoids",
+      "bounds_px": [
+        33.562500000000014,
+        125.02,
+        124.87499999999999,
+        25.980000000000004
+      ]
+    },
+    {
+      "text": "Parent fitted once on T\nSigmoids use original\nT-wide OOF profiles",
+      "bounds_px": [
+        27.375000000000014,
+        62.39999999999999,
+        137.25,
+        46.599999999999994
+      ]
+    },
+    {
+      "text": "Freeze five profiles",
+      "bounds_px": [
+        203.8125,
+        139.0,
+        136.375,
+        12.0
+      ]
+    },
+    {
+      "text": "Same parent, calibrators\nand cutoffs across all\nselection rules",
+      "bounds_px": [
+        197.25,
+        78.4,
+        149.5,
+        46.599999999999994
+      ]
+    },
+    {
+      "text": "Reuse chosen profile",
+      "bounds_px": [
+        373.75000000000006,
+        139.0,
+        148.49999999999994,
+        12.0
+      ]
+    },
+    {
+      "text": "No refit for a selector\nAliases share predictions\nand fixed cutoffs",
+      "bounds_px": [
+        372.68750000000006,
+        78.4,
+        150.62499999999994,
+        46.599999999999994
+      ]
+    },
+    {
+      "text": "Evaluate",
+      "bounds_px": [
+        593.1875,
+        139.0,
+        61.625,
+        12.0
+      ]
+    },
+    {
+      "text": "Outer-fold records or\nSMART geographic data\nNo fitting or retuning",
+      "bounds_px": [
+        552.3125,
+        78.4,
+        143.375,
+        46.599999999999994
+      ]
+    },
+    {
+      "text": "selected \u03b1 only",
+      "bounds_px": [
+        504.875,
+        225.99999999999997,
+        88.25,
+        13.0
+      ]
+    },
+    {
+      "text": "m: stored intercept + main effects    i: stored pair-term sum    OOF: out-of-fold",
+      "bounds_px": [
+        15.0,
+        22.999999999999996,
+        447.125,
+        12.000000000000004
+      ]
+    },
+    {
+      "text": "Evaluation rows do not fit the model, calibrators, selector or cutoffs in the specified run.",
+      "bounds_px": [
+        15.0,
+        4.0,
+        504.375,
+        12.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{assets/}}
+\begin{document}
+\title{Evaluating Post-Fit Complexity in Clinical Explainable Boosting Machines}
+\author{\IEEEauthorblockN{Mishka Hota\IEEEauthorrefmark{1}, Sathvik Loke\IEEEauthorrefmark{2}\IEEEauthorrefmark{3}, Aarav Shah\IEEEauthorrefmark{1},
+Sagar Raut\IEEEauthorrefmark{1}\IEEEauthorrefmark{2}, and Adhrit Krishnamoorthy\IEEEauthorrefmark{1}}
+\IEEEauthorblockA{\IEEEauthorrefmark{1}Neuqua Valley High School\\\IEEEauthorrefmark{2}Somn Labs\\\IEEEauthorrefmark{3}Illinois Mathematics and Science Academy\\Corresponding author: Sathvik Loke}}
+\maketitle
+
+\begin{abstract}
+Editing an interpretable prediction model can improve its probabilities without relearning its component functions, but the appropriate amount of post-fit flexibility remains a model-development choice. We compared scalar interaction attenuation, free and ridge-regularized two-component heads, and nonnegative penalized termwise reweighting in explainable boosting machines across four clinical prediction tasks. The exploratory retrospective evaluation combined geographic occlusion myocardial infarction data with repeated grouped evaluations of cardiotocography, arrhythmia and diabetes readmission. Scalar selection reduced full-training binary cross-entropy relative to its calibrated parent by @@SMART_SCALAR_GAIN@@\% on SMART and @@ARR_SCALAR_GAIN@@\% on Arrhythmia. Ridge added a @@SMART_RIDGE_GAIN@@\% reduction relative to selected scalar on geographic SMART records, but remained @@ARR_HALF_RIDGE_LOSS@@\% worse under half-training Arrhythmia. Termwise reweighting increased loss relative to selected scalar in all nine task/training settings. Additive and boosted-tree controls remained competitive, and greater selector nesting supplied no resolved full-training primary advantage. These findings distinguish parent-model improvement, competitiveness with other predictors and the incremental value of post-fit flexibility. They provide empirical guidance for evaluating model edits while retaining task-specific controls.
+\end{abstract}
+\begin{IEEEkeywords}
+explainable boosting machines, interaction reweighting, probability calibration, clinical prediction
+\end{IEEEkeywords}
+
+\section{Introduction}
+Interpretable clinical prediction models must balance the information captured by interactions against the stability of the resulting risk estimates. Explainable boosting machines (EBMs) expose fitted main effects and pairwise contributions, making it possible to edit their relative weights without relearning the functions \cite{lou2013,nori2019}. Such an edit is useful only if it improves the probabilities produced by the model and remains competitive with other predictors. Ranking performance alone does not establish probability quality \cite{vancalster2019}.
+
+Post-fit editing is established. Greenwell \emph{et al.} studied nonnegative penalized reweighting of individual EBM terms \cite{greenwell2023}, and GAM Changer supports human-directed editing of fitted functions \cite{wang2022}. Shrinkage and model selection can themselves be uncertain, especially with limited data \cite{vancalster2020,riley2021,cawley2010}. These findings motivate comparing several levels of editing flexibility within the same clinical prediction problems.
+
+We evaluate scalar interaction attenuation, free and regularized aggregate heads, and individual term weights on occlusion myocardial infarction (OMI) prediction from released ECG measurements and three additional clinical tasks. The contribution is a controlled empirical comparison that separates improvement over a fitted parent, competitiveness with separately trained predictors, and the value of additional selection or head flexibility. Shared final profiles isolate selector changes from final fitting, while full and complementary-half training reveal how the comparisons change with available data. The resulting evidence informs model development rather than prescribing one universally preferred edit.
+
+\section{Methods}
+\subsection{Data and evaluation}
+SMART provides age and 73 released ECG measurements with an adjudicated OMI endpoint \cite{smart2023}. We analyzed its development and geographic releases separately. The other tasks are non-normal fetal state in cardiotocography (CTG), defined arrhythmia and readmission within 30 days \cite{ctg,arrhythmia,diabetes,strack2014}. CTG excludes both label columns. Arrhythmia compares classes 2--15 with class 1 and excludes 22 unclassified records. Diabetes uses 47 discharge-record features. After excluding expired or hospice discharges, we selected the smallest numeric encounter identifier per patient, then sampled 20,000 patient IDs by a label-blind hash. Encounter ordering was not verified as chronological.
+
+\begin{table}[b]
+\caption{Included Records and Evaluation Groups}
+\label{tab:data}
+\centering\footnotesize
+\begin{tabular}{lrrrr}
+\toprule
+Dataset & Records & Events & Groups & Inputs\\
+\midrule
+SMART development & 4,026 & 210 & 4,023 & 74\\
+SMART geographic & 3,287 & 209 & 3,287 & 74\\
+CTG & 2,126 & 471 & 2,112 & 21\\
+Arrhythmia & 430 & 185 & 430 & 279\\
+Diabetes & 20,000 & 1,832 & 20,000 & 47\\
+\bottomrule
+\end{tabular}
+\par\smallskip\raggedright\footnotesize
+Events follow each task's endpoint. Diabetes groups use patient IDs. Other groups link identical original predictor vectors, including missingness.
+\end{table}
+
+Development and public-task evaluations used three repeats of five stratified group folds. Each outer training set was also divided into complementary group-stratified halves, both evaluated on the unchanged outer fold. SMART geographic evaluation used three full-development fits. Repeated evaluations do not increase cohort size. All task outcomes had been examined in earlier project stages, so these are exploratory follow-up comparisons.
+
+\subsection{Aggregate and termwise reweighting}
+Figure~\ref{fig:operation} summarizes the procedures and fitting inputs. Let $z=M+I$ be the native EBM logit, with $I$ summing stored pair terms and $M=z-I$ including the intercept. Scalar attenuation changes the score to $M+\alpha I$ for $\alpha\in\{0,0.25,0.50,0.75,1\}$, followed by sigmoid calibration. GLOBAL is the calibrated $\alpha=1$ parent. Removing pairs differs from separately fitting an additive EBM, and stored pairs can include lower-order components \cite{lengerich2020}.
+
+The exact scalar and free two-component heads are
+\begin{align}
+q_\alpha(x)&=\operatorname{expit}\{c_\alpha+t_\alpha[M(x)+\alpha I(x)]\},\\
+q_{\mathrm{free}}(x)&=\operatorname{expit}\{b+\beta_M M(x)+\beta_I I(x)\}.
+\end{align}
+Both fit training-derived out-of-fold (OOF) components with Platt-smoothed targets $(n_1+1)/(n_1+2)$ for positives and $1/(n_0+2)$ for negatives, where $n_1,n_0$ are fitting class counts. Their slopes are unconstrained. The free head adds one fitted coefficient and contains the exact scalar profiles. Ridge uses the same form and minimizes mean smoothed logistic loss plus $\lambda(w_M^2+w_I^2)/2$ on standardized slopes, leaving the intercept unpenalized. Standardization and smoothing use fitting-subset statistics. The penalty grid is $\{0,10^{-5},10^{-4},10^{-3},10^{-2},0.1,1,10\}$. Three nested selection folds minimize mean held-fold BCE, with ties within $10^{-12}$ favoring the largest penalty. The chosen penalty is fitted on ordinary final OOF components. Zero-penalty selections reuse the free head exactly.
+
+For native main and pair columns $Z$, the termwise comparator fits
+\begin{equation}
+\min_{b,\,\beta\geq0}\ \frac{1}{n}\sum_i\ell\{y_i,b+Z_i\beta\}+\lambda\sum_j\beta_j,
+\end{equation}
+where $\ell$ is logistic loss. It uses hard labels, raw unstandardized terms and a fresh unpenalized intercept. Constant fitting columns receive zero weight. Each clone fits its own training contributions and a path $\lambda_k=10^{-k/8}\lambda_{\max}$ for $k=0,\ldots,32$, where $\lambda_{\max}=\max(0,\max_j Z_j^\top(y-\bar y)/n)$ over nonconstant columns is the zero-slope optimality bound. The pooled held-fold loss selects the ratio, with $10^{-12}$ ties favoring the smallest $k$. The final parent refits that ratio on its own training contributions. Only the ratio index transfers across models. This declared adaptation of termwise editing \cite{greenwell2023} differs from the aggregate heads in fitting ancestry, targets and constraints as well as granularity. No head receives a second calibration stage.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{operation_print.pdf}
+\caption{Post-fit procedures and their fitting inputs. Scalar attenuation restricts relative main/pair weighting, free and ridge heads estimate two weights, and termwise editing weights native functions individually. Fitting ancestry and targets differ across procedures. Here $\sigma$ is the logistic link and $f_j$ a native term contribution. All final comparisons share evaluation records within a context.}
+\label{fig:operation}
+\end{figure*}
+
+\subsection{Selection and separately fitted controls}
+Scalar selectors reused one final parent and five calibrated profiles. The earlier selector's OOF learners could include a selection fold. Nested calibration excluded that fold from upstream learners, reducing their training size from approximately $2|T|/3$ to $4|T|/9$. Minimum-loss selection chose the smallest factor within $10^{-12}$ of minimum mean BCE. Paired allowance chose the largest factor whose excess loss was within its paired three-fold standard error plus $10^{-12}$. The specified primary used nested minimum on SMART and nested paired allowance on the other tasks.
+
+Interaction EBMs used 50 pairs, 128 main bins, 16 pair bins, L2 coefficient 1, learning rate 0.015 and at most 5,000 rounds with patience 100. Additive EBMs were fitted separately. Public-task histogram gradient boosting (HGB) selected among four recipes crossing 7 or 15 leaves with L2 coefficients 1 or 10, using 200 iterations, learning rate 0.05 and minimum leaf size 20. Ranking-based and BCE-based selection optimized raw predictions before calibration. SMART reused its four-recipe ranking search, except development-half HGB used the existing fixed 15-leaf, L2=1 recipe. The post-fit extensions reused all parent fits and partitions.
+
+\subsection{Metrics and numerical verification}
+The principal metric was natural-log BCE, clipping probabilities to $[10^{-15},1-10^{-15}]$. Relative differences were $100(\bar L_a-\bar L_b)/\bar L_b$, so negative values favor the first method. Metrics were averaged over complementary halves within fold, then folds and repeats equally. Geographic metrics were averaged across three fits. Predictions were not ensembled. Secondary metrics were AP, AUROC, standardized partial AUROC at false-positive rate at most 0.10, and Brier score.
+
+Each extension fixed its analysis before new outcome joins. Free-head primary contrasts used selected exact scalar and the exact unattenuated profile. Ridge used free and selected scalar references, and termwise used ridge and selected scalar references. We retained all earlier comparisons. Each block used 10,000 unstratified group resamples with common multiplicities across methods and evaluations. Pointwise 2.5th--97.5th percentile ranges condition on saved models, partitions and choices, excluding retraining uncertainty. Independent arithmetic checks reproduced joins, metrics and summary tables. Native-logit BCE supplied a separate numerical sensitivity. Original failures and subsequent verification amendments remain in the execution record.
+
+\section{Results}
+\subsection{Parent improvement and competing predictors}
+Scalar selection reduced full-training SMART geographic BCE from @@SMART_GLOBAL@@ to @@SMART_SELECTED@@, a relative change of @@SMART_SCALAR_RANGE@@. Arrhythmia decreased from @@ARR_GLOBAL@@ to @@ARR_SELECTED@@, corresponding to @@ARR_SCALAR_RANGE@@. Both changes favored attenuation in all three repeats. CTG and Diabetes retained $\alpha=1$ in every full-training context. Table~\ref{tab:results} places these gains beside the other predictors.
+
+\begin{table*}[t]
+\caption{Full-Training BCE Across Post-Fit Procedures and Separately Trained Models}
+\label{tab:results}
+\centering\footnotesize
+\begin{tabular}{lrrrrrrr}
+\toprule
+Evaluation & GLOBAL & Scalar & Free & Ridge & Termwise & Additive & HGB\\
+\midrule
+@@RESULT_ROWS@@
+\bottomrule
+\end{tabular}
+\par\smallskip\raggedright\footnotesize
+Lower BCE is favorable. Scalar denotes selected exact-score calibration. HGB denotes the ranking-selected control. SMART rows concern one clinical task. Original Diabetes outputs retain their numerical-gate qualification, with separate same-objective sensitivity results. Conditional paired comparisons appear in Fig.~\ref{fig:effects} and complete aggregate tables.
+\end{table*}
+
+Arrhythmia's additive model had lower mean loss than selected scalar, CTG favored HGB, and Diabetes favored its unattenuated interaction model over the tested additive and HGB controls. Editing gains therefore did not determine the choice among separately fitted predictors. Additional selector nesting supplied no resolved advantage in the full-training primary comparisons. SMART development-half was an exception to a uniform no-gain interpretation: nested minimum improved over the earlier selector by @@SMART_HALF_NEST_GAIN@@\%, while remaining @@SMART_HALF_GLOBAL_LOSS@@\% worse than GLOBAL.
+
+\subsection{Additional flexibility and regularization}
+The free head reduced geographic SMART BCE by @@SMART_FREE_GAIN@@\% relative to selected exact scalar. Ridge extended that reduction to @@SMART_RIDGE_RANGE@@, with mean loss @@SMART_RIDGE_BCE@@ versus @@SMART_SELECTED@@. Ridge also improved Brier score by @@SMART_RIDGE_BRIER@@, while AP and AUROC ranges included zero. The geographic benefit was a small probability-quality improvement.
+
+On Arrhythmia half training, free-head BCE was @@ARR_HALF_FREE_BCE@@, compared with @@ARR_HALF_SCALAR_BCE@@ for selected scalar. Ridge lowered the free-head loss to @@ARR_HALF_RIDGE_BCE@@, a @@ARR_HALF_RIDGE_VS_FREE_GAIN@@\% reduction, but remained @@ARR_HALF_RIDGE_RANGE@@ relative to selected scalar. Its full-training scalar comparison was @@ARR_FULL_RIDGE_RANGE@@. Fig.~\ref{fig:effects} shows the complete training-amount pattern, while Fig.~\ref{fig:arrhythmia} separates improvement over the higher-loss free head from competitiveness with the scalar and additive controls.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{comparison_print.pdf}
+\caption{Distinct model-choice comparisons under full and complementary-half training. Panel (a) uses historical selected scalar versus GLOBAL. Panels (b)--(d) compare free, ridge and termwise heads with selected exact scalar. Negative relative BCE favors the first procedure. Bars are pointwise 95\% group-reweighting ranges conditional on saved fits and choices. F and H denote full and half training. Panel scales differ. SMART geographic has only full training. Diabetes retains the original numerical-gate qualification, with its sensitivity controls reported separately.}
+\label{fig:effects}
+\end{figure*}
+
+Historical diagnostics localized much of the free head's Arrhythmia half-training excess loss to one context. Its interaction-score standard deviation was 20.19 times larger on final-parent evaluation inputs than on OOF fitting inputs. Ridge reduced that context's BCE from 2.419482 to 1.800990, while selected scalar remained at 0.511355. The score-scale change coincided with concentrated confident errors, but its causal role was not isolated.
+
+\subsection{Termwise editing and numerical controls}
+Termwise BCE exceeded selected scalar in all nine settings, with relative differences from @@TERMWISE_MIN_LOSS@@\% to @@TERMWISE_MAX_LOSS@@\%. All nine corresponding pointwise ranges favored scalar. Its full-training changes were @@SMART_TERMWISE_RANGE@@ on SMART geographic and @@ARR_TERMWISE_RANGE@@ on Arrhythmia. All AP, AUROC, partial-AUROC and Brier point estimates also favored scalar and ridge. Termwise BCE also exceeded ridge in all nine settings, with eight ranges favoring ridge and the Arrhythmia half-training range including zero. In contextual comparisons, termwise improved full CTG loss over additive by @@CTG_TERMWISE_ADD_GAIN@@\% and full Diabetes loss over ranking-selected HGB by @@DIAB_TERMWISE_HGB_GAIN@@\%. Those gains did not displace the stronger EBM references.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{arrhythmia_print.pdf}
+\caption{Absolute Arrhythmia BCE across training amounts. Ridge improves on the free head under half training, while scalar and additive remain better. Termwise is also worse than scalar. Bars show marginal conditional ranges. Comparisons use paired differences rather than interval overlap.}
+\label{fig:arrhythmia}
+\end{figure}
+
+The completed termwise comparison covered all 183 contexts. Its original reference-solver failures were resolved by an independent solver check with unchanged primary heads and exports. Selected path indices ranged from 1 to 20, away from either grid endpoint. Native-logit and probability BCE differed by at most $5.81\times10^{-12}$ across the included method/setting means. Earlier exact-versus-clipped and solver controls were likewise negligible. Thus, the observed performance differences were not explained by clipping or a demonstrated optimization defect.
+
+\section{Discussion}
+The study demonstrates useful scalar parent-model gains while showing why they must be distinguished from broader model choice. Adding ridge regularization produced a small geographic OMI improvement and reduced a severe free-head loss, yet left the simpler Arrhythmia scalar model preferable. Individual term editing did not improve the primary references under this protocol. Together, these comparisons show what progressively different post-fit procedures added to the same evaluation, including where their favorable comparisons stopped.
+
+This evidence complements established termwise editing and shrinkage work \cite{greenwell2023,vancalster2020,riley2021}. The computational contribution is the controlled comparison of parent edits, alternative predictors and selection procedures using shared final profiles, numerical controls and matched training amounts. For researchers developing interpretable risk predictors, it provides a concrete basis for evaluating the benefit of an edit after calibration and against separately fitted models. These comparisons do not isolate parameter count or penalization as causes.
+
+\subsection{Limitations and future work}
+Prior outcome exposure makes the extensions exploratory. The four tasks are not four independent OMI validations, and resampling excludes rebuilding the training process. Outside Diabetes, groups are not verified patient identities. HGB searches were bounded and optimized raw metrics. Earlier SMART work found higher partial AUROC with a larger search. Original Diabetes convergence failures, SMART ancestry gaps and verification deviations remain disclosed in the execution record. A same-objective Diabetes sensitivity changed mean BCE by at most $8.594\times10^{-12}$ without changing rankings or decisions. New independent data would test transferability, while a matched-ancestry head comparison could distinguish mechanisms. Probability-loss gains do not establish treatment benefit or deployment readiness.
+
+\section{Conclusion}
+Scalar attenuation improved calibrated parent loss on SMART and Arrhythmia, while ridge supplied a small further SMART gain. More flexible editing did not consistently improve the selected scalar procedure, and separate model classes remained competitive. The findings make parent improvement, alternative-model choice and incremental post-fit flexibility distinct parts of an empirical evaluation.
+
+\clearpage
+\section*{Acknowledgments}
+We acknowledge the investigators who released the source datasets. OpenAI Codex assisted with literature synthesis, statistical analysis and interpretation, figure-generation code, and text in the abstract and Sections I--V of this working draft. Anthropic Claude assisted with scientific implementation and experiment execution. Human authors will rewrite, verify and approve the final manuscript. AI tools are not authors.
+\IEEEtriggeratref{6}
+@@BIBLIOGRAPHY@@
+\end{document}

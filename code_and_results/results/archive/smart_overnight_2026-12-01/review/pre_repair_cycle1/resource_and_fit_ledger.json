@@ -1,0 +1,58 @@
+{
+ "status": "PROPOSED_NOT_EXECUTED",
+ "design": "L-a (one prespecified lambda), dictionary choice open",
+ "per_context": {
+  "new_base_ebm_fits": 9,
+  "reused_base_models": 4,
+  "term_extraction_inference_calls": 16,
+  "head_path_fits": 4,
+  "final_sigmoid_fits": 1,
+  "new_partition_assignments": 3
+ },
+ "total_45_contexts": {
+  "new_base_ebm_fits": 405,
+  "reused_base_models": 180,
+  "term_extraction_inference_calls": 720,
+  "head_path_fits": 180,
+  "final_sigmoid_fits": 45,
+  "new_partition_assignments": 135
+ },
+ "derivation": {
+  "new_base_ebm_fits": "3 calibration systems x 3 internal folds of T\\Cc",
+  "reused_base_models": "final parent B_T + 3 existing clones (= B_{T\\Cc} and the final-head internal cross-fit)",
+  "term_extraction_inference_calls": "3 clones on Cc (final head features) + per c: 3 internal bases on I'_k + clone c on Cc (=4) x3 = 12 + parent on E = 16",
+  "head_path_fits": "H_T + 3 x H_{T\\Cc}",
+  "final_sigmoid_fits": "one per context on whole-system OOF logits"
+ },
+ "L-b_additional": "lambda selection by a nested layer around each of the 4 heads requires another internal cross-fit per head: +3 base fits per internal fold x3 folds per head = +36 EBM fits per context (+1,620 total) unless Codex fixes lambda (L-a)",
+ "reuse_allowed": [
+  "v6 full fixed parents (12 new + 3 v3) and v4 half parents as B_T",
+  "v5/v6 calibration clones as B_{T\\Cc}",
+  "original outer/calibration partitions and groups",
+  "GLOBAL/RAW/ADD_F/HGB4_F saved predictions as controls"
+ ],
+ "reuse_rejected": [
+  "v6 component arrays (z_base,I_raw only; no per-term columns)",
+  "v6 meta-fold BCE as head-selection data (not nested)",
+  "v6 sigmoids/cutoffs for TERM_HEAD (different system)",
+  "native column positions as term identities"
+ ],
+ "new_arrays_required": [
+  "canonical per-pair OOF contribution matrices per layer",
+  "whole-system OOF logits per calibration fold",
+  "E-row term contributions of B_T"
+ ],
+ "measured_reference_throughput_not_a_forecast": {
+  "v6_ebm_fit_wall_sum_s_for_51": 141.4,
+  "v6_sigmoid_fits_260_s": 0.18,
+  "note": "head path fits unprofiled; synthetic timings are toy-hardware only"
+ },
+ "executed_in_this_assignment": {
+  "clinical_fits": 0,
+  "clinical_inference_calls": 0,
+  "clinical_outcome_reads": 0,
+  "synthetic_optimizer_fits": 16,
+  "synthetic_reference_fits": 16,
+  "synthetic_test_fits": "inside pytest (28 tests)"
+ }
+}

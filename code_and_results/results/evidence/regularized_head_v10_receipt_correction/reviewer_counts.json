@@ -1,0 +1,101 @@
+{
+ "contract": {
+  "config": "configs/regularized_head_v10.json",
+  "exceeded": true,
+  "limits.real_verification_refits": 0,
+  "origin": "coordinator-written reviewer brief instructed real refits (at least 12 contexts, all 24 inner heads each, plus final heads); the reviewer ran its script on all 183 contexts"
+ },
+ "directly_evidenced": {
+  "evidence": [
+   "verbatim reviewer transcript (tool inputs and outputs, timestamped)",
+   "reviewer script check.py and cut.py recovered from the reviewer TMPDIR, byte-identical to the transcript heredocs",
+   "reviewer stdout file all.txt (183 context lines, WORST and DEFECTS trailers) and err.txt (library warnings only)"
+  ],
+  "interrupted_or_failed_runs": 0,
+  "invocations_of_fitting_script": [
+   {
+    "completed": true,
+    "full_panel_fits": 1,
+    "inner_fits": 24,
+    "note": "probe run before the full run",
+    "scope": "1 context (arrhythmia/full/r2027/f0, selected lambda 0)",
+    "utc_tool_call": "2026-12-06T08:02:14Z"
+   },
+   {
+    "alias_contexts": 114,
+    "completed": true,
+    "context_lines": 183,
+    "full_panel_fits_lambda_positive": 69,
+    "full_panel_fits_lambda_zero": 114,
+    "inner_fits": 4392,
+    "new_contexts": 69,
+    "scope": "183 contexts",
+    "utc_tool_call": "2026-12-06T08:02:19Z"
+   }
+  ],
+  "non_fitting_reviewer_computation": {
+   "cut.py": "recomputed design_threshold for 69 new heads from recorded coefficients; no optimization",
+   "evaluation_reads": "z_base, I_raw, row_key/row_index only; no evaluation labels; no metrics"
+  },
+  "optimizer_starts": {
+   "newton_polish_rule": "exactly 3 fixed Newton steps after each minimize call",
+   "newton_polish_solves": 13800,
+   "scipy_minimize_trust_exact": 4600
+  },
+  "reviewer_fit_identities": {
+   "distinct_scientific_identities_touched": "4392 inner + 183 final; the 24 inner and 1 final identities of arrhythmia/full/r2027/f0 were fitted twice",
+   "full_panel": 184,
+   "inner": 4416,
+   "total": 4600
+  },
+  "reviewer_repo_writes": 0,
+  "reviewer_scripts_contain_file_writes": false
+ },
+ "kind": "v10_reviewer_computation_counts",
+ "not_directly_evidenced": [
+  "per-fit optimizer iteration counts, convergence flags or timings (the script did not record them; no per-fit log exists)",
+  "any reviewer computation outside the recovered transcript (none is indicated; it cannot be excluded by artifacts alone)"
+ ],
+ "out_of_scope_files_in_reviewer_TMPDIR": {
+  "exp1.py..exp5.py": "dated 2026-12-06T04:02-04:04Z, before v10 acknowledgment; synthetic random-data scripts from an earlier session reviewer; not v10 computation"
+ },
+ "pre_F0_reviewer": {
+  "note": "pre-F0 reviewer ran synthetic tests and one synthetic recovery probe; it read one v8 membership table structure, no labels, no fitting",
+  "real_data_fits": 0,
+  "synthetic_pipeline_runs": 1
+ },
+ "recovered_file_sha256": {
+  "artifacts/regularized_head/v10_receipt_correction/recovered/agent-a8c64df54ab041093.jsonl": "a074e3200f2d89d03a48f4c98358118a9856793d0eb4cd8e86779a89f95c005a",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/agent-a8c64df54ab041093.meta.json": "101bc385a6bf783695cbefe377b9216ff11e70c08188ea57e4dca154f47c1548",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/agent-a8c64df54ab041093.prefix.json": "876d06a2770330b82d713973e23dd9169a12e1e42d07b4b737ecc504f0b0c7de",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/agent-ad70ddee395a809a3.jsonl": "a71f57e682c1ec547fb494d28b75f43b3c923e0cb003cf78996e9c1eafdbfc6f",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/agent-ad70ddee395a809a3.meta.json": "7bd414ecbc699f47ea0ed91f9b3b7d6b712a1487cb01f85835dac4b24ff785d0",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/agent-ad70ddee395a809a3.prefix.json": "5d9535aff6859332d79c5ef7b912d71dee9ecd22fcee091cf6d6b55ca9b622fe",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/reviewer_tmp_rv/all.txt": "20fa4b6c14cf6912e6abefddd3a036fc0a4c2517c922498a16aaa782a0b8872f",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/reviewer_tmp_rv/check.py": "5fe9619339ff531eb6d8802cc3c7e9e70a9b6f9fa22693909f09130fab26527b",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/reviewer_tmp_rv/cut.py": "238bac6365676fb6f3de49017fbc721c530926e6b3511b45b0dffb1d1cfc362a",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/reviewer_tmp_rv/err.txt": "e011ea12e2cf604419225709cff460f16e658b73364a3e769c44dcc9b7c57fd3",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/reviewer_tmp_rv/exp1.py": "bc9263a8cc959af201b9724f267917d4ab07f5cb6712355955b145d29a232cd3",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/reviewer_tmp_rv/exp2.py": "50eaa9264f82a2af775b6d179158adfdf74bc93225e938eb9baf6376d0284c44",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/reviewer_tmp_rv/exp3.py": "3b4848a0cb4070998b6df7e116af9ae6e9c4b4d7c2fdead212c67aa107b867c4",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/reviewer_tmp_rv/exp4.py": "e8a42e8e4bd474b1b621e2f1f82406af29c413bffd35d01c8b43387824f90858",
+  "artifacts/regularized_head/v10_receipt_correction/recovered/reviewer_tmp_rv/exp5.py": "db73265a3f7a31ea98ee195fa8fba1ff01f68b8b34d7413ae5262fdd8c27f0b8"
+ },
+ "reported_by_post_export_review_json": {
+  "final_refit": 69,
+  "inner_refit": 4392,
+  "omits": [
+   "114 lambda-zero full-training-panel fits compared against v9 FREE_MI",
+   "25 probe fits in the first single-context invocation"
+  ],
+  "optimizer": "scipy trust-exact + Newton polish"
+ },
+ "scientific_attempt_ledger": {
+  "changed_by_this_correction": false,
+  "final_new_fit_attempts": 69,
+  "inner_attempts": 4392,
+  "reviewer_computation_included": false,
+  "second_attempts": 0,
+  "total_attempt_starts": 4461
+ }
+}

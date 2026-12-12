@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "selectors": 45,
+  "training_loss_values": 675,
+  "native_aliases": 180,
+  "historical_aliases": 90,
+  "frozen_profile_cutoffs": 225,
+  "method": "Independently recomputed from saved training losses; exact stored selection, alias and cutoff checks"
+}

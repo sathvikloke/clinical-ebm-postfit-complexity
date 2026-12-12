@@ -1,0 +1,584 @@
+{
+  "block_label": "primary",
+  "clock": "time.perf_counter_ns",
+  "contention_note": "literature readers (network-bound subagents) may run concurrently; no other local model-inference diagnostic runs during this benchmark",
+  "cpu_count": 14,
+  "excluded_from_timing": [
+    "model loading",
+    "CSV/parquet reading",
+    "column selection",
+    "array construction",
+    "batch allocation",
+    "ECG acquisition",
+    "waveform-to-feature extraction"
+  ],
+  "loadavg_end": [
+    5.67333984375,
+    4.85791015625,
+    4.341796875
+  ],
+  "loadavg_start": [
+    5.67333984375,
+    4.85791015625,
+    4.341796875
+  ],
+  "machine": "arm64",
+  "measure": "loaded_model_end_to_end_prediction (predict_proba of saved calibrated pipeline)",
+  "per_block_load": [
+    {
+      "arm": "C_GAM",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2027
+    },
+    {
+      "arm": "C_GAM",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2027
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2027
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2027
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2027
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2027
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2027
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2027
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2028
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2028
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2028
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2028
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2028
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2028
+    },
+    {
+      "arm": "C_GAM",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2028
+    },
+    {
+      "arm": "C_GAM",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2028
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2029
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2029
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2029
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2029
+    },
+    {
+      "arm": "C_GAM",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2029
+    },
+    {
+      "arm": "C_GAM",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2029
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 1,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2029
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 128,
+      "loadavg_after": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "loadavg_before": [
+        5.67333984375,
+        4.85791015625,
+        4.341796875
+      ],
+      "repeat": 2029
+    }
+  ],
+  "percentile_method": "numpy.percentile default (linear interpolation); 30 samples, descriptive only",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "processor": "arm",
+  "runtime": {
+    "implementation": "CPython",
+    "joblib": "1.4.2",
+    "machine": "arm64",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "pyarrow": "24.0.0",
+    "python": "3.13.9",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.15.3",
+    "threadpoolctl": "3.5.0"
+  },
+  "stability": [
+    {
+      "arm": "C_GAM",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2027,
+      "stable": true
+    },
+    {
+      "arm": "C_GAM",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2027,
+      "stable": true
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2027,
+      "stable": true
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2027,
+      "stable": true
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2027,
+      "stable": true
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2027,
+      "stable": true
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2027,
+      "stable": true
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2027,
+      "stable": true
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2028,
+      "stable": true
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2028,
+      "stable": true
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2028,
+      "stable": true
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2028,
+      "stable": true
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2028,
+      "stable": true
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2028,
+      "stable": true
+    },
+    {
+      "arm": "C_GAM",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2028,
+      "stable": true
+    },
+    {
+      "arm": "C_GAM",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2028,
+      "stable": true
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2029,
+      "stable": true
+    },
+    {
+      "arm": "C_HGB",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2029,
+      "stable": true
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2029,
+      "stable": true
+    },
+    {
+      "arm": "F_HGB",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2029,
+      "stable": true
+    },
+    {
+      "arm": "C_GAM",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2029,
+      "stable": true
+    },
+    {
+      "arm": "C_GAM",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2029,
+      "stable": true
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 1,
+      "finite": true,
+      "repeat": 2029,
+      "stable": true
+    },
+    {
+      "arm": "R_GAM",
+      "batch": 128,
+      "finite": true,
+      "repeat": 2029,
+      "stable": true
+    }
+  ],
+  "thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1"
+  },
+  "utc_end": "2026-11-27T01:39:27.326427Z",
+  "utc_start": "2026-11-27T01:39:25.939332Z"
+}

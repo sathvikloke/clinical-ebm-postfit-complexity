@@ -1,0 +1,56 @@
+{
+  "by_experiment_all_pairs_zero": [
+    {
+      "experiment": "E1",
+      "size": 90,
+      "sum": 0
+    },
+    {
+      "experiment": "E2",
+      "size": 60,
+      "sum": 0
+    },
+    {
+      "experiment": "E3",
+      "size": 90,
+      "sum": 90
+    },
+    {
+      "experiment": "E4",
+      "size": 6,
+      "sum": 2
+    },
+    {
+      "experiment": "E7",
+      "size": 18,
+      "sum": 0
+    }
+  ],
+  "by_role": [
+    {
+      "full_all_zero": 0,
+      "n": 21,
+      "role": "final",
+      "sub_all_zero": 0
+    },
+    {
+      "full_all_zero": 76,
+      "n": 120,
+      "role": "half",
+      "sub_all_zero": 1168
+    },
+    {
+      "full_all_zero": 0,
+      "n": 105,
+      "role": "outer",
+      "sub_all_zero": 0
+    }
+  ],
+  "contexts": 246,
+  "full_ranking_all_zero": 76,
+  "interpretation_boundary": "descriptive recipe diagnostic; no refit, no recipe change",
+  "models_all_pairs_zero": 92,
+  "models_with_pairs": 264,
+  "subsample_rankings_all_zero": 1168,
+  "subsample_rankings_total": 2952
+}

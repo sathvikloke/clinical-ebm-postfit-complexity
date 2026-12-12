@@ -1,0 +1,12 @@
+{
+  "review": "docs/results/SMART_ATTENUATION_V5_NUMERICAL_REVIEW_2026-11-29.md",
+  "decision_report_sha256": "1069b11c20c4ec7fce8308c7dac8864e9ef6bfe9678f9936f0b6e0cb9d5837cf",
+  "review_findings_resolved": [
+    "Added favorable half-lane PURE-versus-RAW BCE and unfavorable pAUC tradeoff; qualified general claims of no purification benefit.",
+    "Separated prediction-rank stability from unsupported explanation/decision stability in claim C5.",
+    "Corrected PURE_ZERO AP rounding to -0.023854.",
+    "Removed unqualified cheap-intervention wording."
+  ],
+  "numerical_analysis_changed": false,
+  "source_models_or_predictions_changed": false
+}

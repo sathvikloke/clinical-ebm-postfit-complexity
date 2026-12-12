@@ -1,0 +1,59 @@
+{
+  "arm": "HGB4_F",
+  "repeat": 2028,
+  "historical_arm": "F_HGB_NATIVE",
+  "checks": {
+    "result_identity": true,
+    "calibration_metadata": true,
+    "calibrator_file": true,
+    "calibrator_values": true,
+    "scientific_code_unchanged": true,
+    "derivation_hash": true,
+    "feature_order": true,
+    "fit_coverage": true,
+    "fit_rows": true,
+    "fit_seeds_v1_scheme": true,
+    "recipe_four_candidates": true,
+    "selection_recomputed": true,
+    "oof_coverage": true,
+    "calibrator_refit_abs": 0.0,
+    "calibrator_refit": true,
+    "threshold_recomputed": true,
+    "model_payload_hash": true,
+    "deserialize_and_score_derivation": true
+  },
+  "source_dir": "artifacts/smart_interactions/v1/cells/E7/r2028/full/F_HGB_NATIVE/fe7233fe2fe67156/attempt_001",
+  "model_sha256": "fc798638a21909aff1d2a6b0c36231347803a3d56441448c2dac32f7521eba84",
+  "calibrator_sha256": "017a72eb972a3d7c757cfd93bcdf379384814ca3a45d0684fd25404324e199ed",
+  "calibration": {
+    "a_": -0.9811673476624381,
+    "b_": -0.40344114928836516,
+    "degenerate_flag": false,
+    "effective_slope": 0.9811673476624381,
+    "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))",
+    "formula_vs_sklearn_max_abs": 0.0,
+    "oof_clipped": 0,
+    "orientation_flag": false
+  },
+  "cutoff": 0.07166214283742499,
+  "cutoff_repr": "0.07166214283742499",
+  "historical_identity": "fe7233fe2fe67156bb52052e1f7f1b03cf1d6c921db2a5f1e6a57876139958c7",
+  "selected_candidate": {
+    "l2_regularization": 1.0,
+    "max_leaf_nodes": 7
+  },
+  "selected_position": 0,
+  "v1_freeze_receipt_sha256": "2111b10b479b2f0beaf663693476298bcdeed0bf2fe63af449de780283ee7901",
+  "v1_state_sha256": "14568346001575ded9d09c5e3ce0cdf090bf9491050a4921524d23a2d7501d50",
+  "seed_scheme": "v1 derive_seed(repeat, rows, 'final_learner') with campaign salt smart_interactions_v1",
+  "input": "F",
+  "n_features": 74,
+  "model_bytes": 119913,
+  "terms": {
+    "n_iter": 200,
+    "n_trees": 200,
+    "total_nodes": 2600,
+    "total_leaves": 1400,
+    "n_features": 74
+  }
+}

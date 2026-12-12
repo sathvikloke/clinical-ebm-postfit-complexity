@@ -1,0 +1,26 @@
+{
+  "adequacy_rows": 90,
+  "costs": {
+    "base_fits_executed": 3756,
+    "screening_cache_hits_in_cells": 2064,
+    "screening_contexts": 225,
+    "screening_fits_executed": 2925
+  },
+  "development": {
+    "cells": 354,
+    "max_calibration_reconstruction": 0.0,
+    "max_metric_discrepancy": 2.220446049250313e-16
+  },
+  "half": {
+    "agreement_records": 150,
+    "half_cells": 150,
+    "jaccard_records": 45
+  },
+  "profiling": {
+    "all_equal": true,
+    "models": 27,
+    "timed": 2700,
+    "warmups": 540
+  },
+  "robustness_cells": 240
+}

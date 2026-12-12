@@ -1,0 +1,36 @@
+{
+  "correction_id": "global_site_referrals_2026_11_13",
+  "date": "2026-11-13",
+  "original_raw_sha256": "5f59a2c75bfd34d1b35e1eb9ba54b55af9b971b1ce57b02f513a85d53e36dff9",
+  "previous_export_sha256": "5f59a2c75bfd34d1b35e1eb9ba54b55af9b971b1ce57b02f513a85d53e36dff9",
+  "previous_export_archive": "experiments/results/history/logistic_diagnostic_v1.before_20261113.json",
+  "source_predictions_sha256": "d7830bf12ec6d1ada7263acb7b429320ec388381cc0f5fb21b975dc556e477c1",
+  "corrected_export_sha256": "c871402cffafb3765433d15552decdc8d0776813147bff0dcbb07fdd849954b4",
+  "exporter_sha256": "5fadfc577a2f4488684c1cc286a12465a0bdd28893c141ef70b6d907b7a44706",
+  "changed_fields": {
+    "China": {
+      "selected_count": {
+        "before": 14,
+        "after": 11
+      }
+    },
+    "US": {
+      "selected_count": {
+        "before": 6,
+        "after": 9
+      },
+      "selected_positive": {
+        "before": 6,
+        "after": 9
+      },
+      "primary_sensitivity": {
+        "before": 0.2,
+        "after": 0.3
+      }
+    }
+  },
+  "raw_artifacts_modified": false,
+  "retraining_performed": false,
+  "pooled_results_changed": false,
+  "description": "Replaced site-local referral allocations with capture under the original pooled top-K policy."
+}

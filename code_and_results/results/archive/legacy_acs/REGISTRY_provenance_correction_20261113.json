@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-13",
+  "correction": "Unrecorded logistic execution Git revision is unknown; retained the original script SHA and the unverified legacy exporter revision in row notes.",
+  "previous_registry_sha256": "9abb2188f815a30d441e9c8e2930b068f46779471d17d77dcffdbbaa7a15d388",
+  "previous_registry_archive": "experiments/results/history/REGISTRY.9abb2188f815a30d441e9c8e2930b068f46779471d17d77dcffdbbaa7a15d388.csv",
+  "corrected_registry_sha256": "e9c97efbf0629c2b8c9271e001d3151bc39ec05e05ed8574275a2f884c96f671",
+  "rows_before": 508,
+  "rows_after": 508,
+  "changed_rows": 20,
+  "run_ids_preserved": true,
+  "raw_artifacts_modified": false
+}

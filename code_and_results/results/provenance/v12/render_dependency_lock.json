@@ -1,0 +1,36 @@
+{
+ "resolved_on": "2026-12-07",
+ "python": "3.11.15 (Homebrew, macOS arm64)",
+ "command": "python3.11 -m venv venv && venv/bin/python -m pip install numpy==2.1.3 matplotlib==3.10.0",
+ "index": "https://pypi.org/simple (official PyPI)",
+ "tls": "certificate verification enabled; the first attempt inside the local command sandbox failed with SSLCertVerificationError from an intercepting proxy and was retried outside that sandbox without disabling verification",
+ "resolved": [
+  "contourpy==1.3.3",
+  "cycler==0.12.1",
+  "fonttools==4.69.1",
+  "kiwisolver==1.5.1",
+  "matplotlib==3.10.0",
+  "numpy==2.1.3",
+  "packaging==26.4",
+  "pillow==13.0.0",
+  "pip==26.0.1",
+  "pyparsing==3.3.3",
+  "python-dateutil==4.0.0",
+  "setuptools==82.0.0",
+  "tzdata==2026.6"
+ ],
+ "wheel_sha256_macos_arm64_cp311": {
+  "contourpy-1.3.3-cp311-cp311-macosx_11_0_arm64.whl": "23416f38bfd74d5d28ab8429cc4d63fa67d5068bd711a85edb1c3fb0c3e2f381",
+  "cycler-0.12.1-py3-none-any.whl": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+  "fonttools-4.69.1-cp311-cp311-macosx_10_9_universal2.whl": "1b7a214d39cd38e9904c4302ef3f3987c72c1a36577d91c04efa718cb61252b2",
+  "kiwisolver-1.5.1-cp311-cp311-macosx_11_0_arm64.whl": "dc1a26b8e53395a01c2c611e58602fa47461f136fba7cd5542e6db6d64be1839",
+  "matplotlib-3.10.0-cp311-cp311-macosx_11_0_arm64.whl": "c58a9622d5dbeb668f407f35f4e6bfac34bb9ecdcc81680c04d0258169747997",
+  "numpy-2.1.3-cp311-cp311-macosx_14_0_arm64.whl": "576a1c1d25e9e02ed7fa5477f30a127fe56debd53b8d2c89d5578f9857d03ca9",
+  "packaging-26.4-py3-none-any.whl": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+  "pillow-13.0.0-cp311-cp311-macosx_11_0_arm64.whl": "37290fbef0c73e2d51d594eb78fded7dc7170d1c3ad0a890269e6fd8c8c4e061",
+  "pyparsing-3.3.3-py3-none-any.whl": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+  "python_dateutil-4.0.0-py3-none-any.whl": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+  "tzdata-2026.6-py2.py3-none-any.whl": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec"
+ },
+ "note": "requirements-render-lock.txt pins exact versions. Wheel hashes are platform specific and are recorded here rather than enforced with --require-hashes so the lock also installs on other platforms."
+}

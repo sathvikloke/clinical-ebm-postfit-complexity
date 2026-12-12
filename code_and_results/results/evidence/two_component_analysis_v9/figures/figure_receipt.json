@@ -1,0 +1,242 @@
+{
+  "kind": "aggregate_only_v9_figure_receipt",
+  "utc": "2026-12-06T06:30:45.538624+00:00",
+  "script": {
+    "path": "scripts/plot_two_component_analysis_v9.py",
+    "sha256": "e149eacd538add09c577a43a82aca90ffc7b00b269af47891c8936aa4f06b905"
+  },
+  "inputs": [
+    {
+      "path": "artifacts/two_component_analysis/v9/FIRST_PASS_COMPLETE.json",
+      "sha256": "b5569b9f78a3a9c2f7964e976a81c02cf2660b3e8b640442238d98c2eb526d36"
+    },
+    {
+      "path": "artifacts/two_component_analysis/v9/ANALYSIS_FREEZE.json",
+      "sha256": "b4fb2775c7ba2048db115b66fb2df2e31cfb08c40feaef7bb117cbe6652330ef"
+    },
+    {
+      "path": "artifacts/two_component_analysis/v9/tables/relative_bce.csv",
+      "sha256": "3cebe3617442e892ba208c3a8414e82f522fc6eb4c84fc26053985dc1b40a4ca",
+      "rows": 459
+    },
+    {
+      "path": "artifacts/two_component_analysis/v9/tables/half_minus_full.csv",
+      "sha256": "7c43f40bf9316cd72a06b8ebd96f454811b95d0342c852c9f3ae9224dc329fbb",
+      "rows": 1242
+    },
+    {
+      "path": "configs/two_component_analysis_v9.json",
+      "sha256": "cbcf2af9c3b33445d06f3d4fc416295cc9c23e33714b3a6b6f4a207245d46bff"
+    },
+    {
+      "path": "configs/two_component_calibration_v9.json",
+      "sha256": "d00acd1d02f0454f6b9707ffc54ed9c9052e24c9b10411419bee4e3b651f5bd3"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-12-05-codex-two-component-analysis-v9.md",
+      "sha256": "7bede789472bb4d09ff5626b93b6363cc6d9a51373734272d3625b21d26c407f"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/01_calibration_operation.png",
+      "sha256": "7b5a618173bd6146b71e1b551759539492abffa3598493c1feb03f8f808f5c93",
+      "dimensions_inches": [
+        13.6,
+        7.1
+      ],
+      "minimum_nominal_text_size_pt": 9.2
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/01_calibration_operation.pdf",
+      "sha256": "e91ce0acd9e6a0ea78fa98c3ceaeaee8b70ea7fe1df80171461ba01beeabbf3c",
+      "dimensions_inches": [
+        13.6,
+        7.1
+      ],
+      "minimum_nominal_text_size_pt": 9.2
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/01_calibration_operation.svg",
+      "sha256": "302722ef99c661b010421ec8b1890e7261e7e0407188528fe8d79e7d13f14b7c",
+      "dimensions_inches": [
+        13.6,
+        7.1
+      ],
+      "minimum_nominal_text_size_pt": 9.2
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/02_full_training_comparisons.png",
+      "sha256": "41f9906108f91bdf0a7b4db6c2ca15512225ce4ff8e70f96359df373a1cae790",
+      "dimensions_inches": [
+        13.6,
+        12.4
+      ],
+      "minimum_nominal_text_size_pt": 8.4
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/02_full_training_comparisons.pdf",
+      "sha256": "bf2021dc7b4037a01e011abe6027105e98ce3dddc2b8d1ab3e28f6b776727276",
+      "dimensions_inches": [
+        13.6,
+        12.4
+      ],
+      "minimum_nominal_text_size_pt": 8.4
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/02_full_training_comparisons.svg",
+      "sha256": "a753d47533afda2b023b8fa2a09d1e958ffa0517cc87fad8b4417c19c8fb63a5",
+      "dimensions_inches": [
+        13.6,
+        12.4
+      ],
+      "minimum_nominal_text_size_pt": 8.4
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/03_full_half_comparisons.png",
+      "sha256": "3452e697b7705e7957adc84473584b72dcbaf02d09c44f4a546c276bf0249ad1",
+      "dimensions_inches": [
+        13.6,
+        11.8
+      ],
+      "minimum_nominal_text_size_pt": 8.4
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/03_full_half_comparisons.pdf",
+      "sha256": "2086e3d8f7a92a928ae1f5933bb6319b7a3d4968fba9db42f3e5fe8ddf961973",
+      "dimensions_inches": [
+        13.6,
+        11.8
+      ],
+      "minimum_nominal_text_size_pt": 8.4
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/03_full_half_comparisons.svg",
+      "sha256": "44107ebce96579510d31a09ef58f7166a1b22604e898246f94f6209691ac56f8",
+      "dimensions_inches": [
+        13.6,
+        11.8
+      ],
+      "minimum_nominal_text_size_pt": 8.4
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/04_print_operation.png",
+      "sha256": "8b37f8840232fe8dbd65410a043352880b0a95a0093e75ad25e3d4210f596012",
+      "dimensions_inches": [
+        7.15,
+        2.5
+      ],
+      "minimum_nominal_text_size_pt": 8.0
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/04_print_operation.pdf",
+      "sha256": "62195413ee39b3af01c5af8fd2a25b253c07cfb1bd68cc6ceb5709d76ca28885",
+      "dimensions_inches": [
+        7.15,
+        2.5
+      ],
+      "minimum_nominal_text_size_pt": 8.0
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/04_print_operation.svg",
+      "sha256": "1b61d48d2413a594992a2886eaf710a4b76d43022e0178fc0a81c64c080ec876",
+      "dimensions_inches": [
+        7.15,
+        2.5
+      ],
+      "minimum_nominal_text_size_pt": 8.0
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/05_print_comparison.png",
+      "sha256": "623a9beee5c0c2d287c7ebd41cf37010c1cb131c908cfdeceaed460cf2aa5a69",
+      "dimensions_inches": [
+        7.15,
+        3.0
+      ],
+      "minimum_nominal_text_size_pt": 8.0
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/05_print_comparison.pdf",
+      "sha256": "e757b3b6e74a04e55aab751c640fe02c1a7272f236148657b666701e3dc83bd4",
+      "dimensions_inches": [
+        7.15,
+        3.0
+      ],
+      "minimum_nominal_text_size_pt": 8.0
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/05_print_comparison.svg",
+      "sha256": "9ab4c50588177c74355b59fd315efef51809573827fcc88382bbcf789391b798",
+      "dimensions_inches": [
+        7.15,
+        3.0
+      ],
+      "minimum_nominal_text_size_pt": 8.0
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/02_full_training_comparisons_plotted_rows.csv",
+      "sha256": "2d141deb0e203af3c0bfab829572bf262583c04ae30708956c0fe294f9ea5c81",
+      "rows": 23
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/03_full_half_comparisons_plotted_rows.csv",
+      "sha256": "14d3cae6079e969b8ef4add06bb033908cc225556a1a73f029d3a591b47c4fa9",
+      "rows": 24
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/05_print_comparison_plotted_rows.csv",
+      "sha256": "007589fe9deb37339cfd76f29f323125efffde5fd41af71999e153636c8c1814",
+      "rows": 18
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/01_calibration_operation_plotted_rows.csv",
+      "sha256": "cefcde91175a10d092a8e8191505a843076d5b7e3aa38c1cc82c18342992d707",
+      "rows": 34
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/04_print_operation_plotted_rows.csv",
+      "sha256": "719d6d1663e828dcbbc1d4b3376a3e73899362aefdcb862b286b4f5f7ea095b1",
+      "rows": 17
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/CAPTIONS.md",
+      "sha256": "681c3aca7e54b1f3493a10aed62288c73fb3166220e697713bd56b129ee83274"
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/plot_audit.json",
+      "sha256": "fa08212c85a37dec96a0dedb7db8824dadb7b28a7faacba7d59e10bfe380e657"
+    },
+    {
+      "path": "docs/results/two_component_analysis_v9/figures/FIGURE_STYLE_AMENDMENT_2026-12-06.md",
+      "sha256": "a04799b02eb9834d90fc3c4673e9f0df0164d6cfee03d750b34bcf4a85b2c334"
+    }
+  ],
+  "selection": {
+    "full_training": "FREE_MI vs exact inherited primary, EXACT_A100, historical additive EBM, HGB4 and HGB4_BCE wherever registered; all five blocks",
+    "full_half": "FREE_MI vs exact inherited primary and EXACT_A100; full, half and saved paired half-minus-full; all four eligible blocks",
+    "compact_comparison": "Historical primary vs HIST_GLOBAL and FREE_MI vs exact primary; full/half where available; all five blocks",
+    "operation": "Fixed method definitions and algebraic coefficient geometry; no fitted coefficients or invented outcomes"
+  },
+  "selected_statistical_rows": {
+    "full_training": 23,
+    "full_half": 24,
+    "compact_comparison": 18
+  },
+  "new_model_fits": 0,
+  "new_model_inference": 0,
+  "new_outcome_joins": 0,
+  "new_statistical_draws": 0,
+  "conditional_ranges": "Descriptive pointwise 95% group-reweighting range conditional on saved models, splits and choices; not full-training or confirmatory population uncertainty",
+  "exposure": "All evaluation outcomes previously seen. v9 outputs not evaluated before this analysis freeze. Exploratory post-analysis comparison.",
+  "cross_block_pooling": false,
+  "prior_visual_inspection": {
+    "path": "docs/results/two_component_analysis_v9/figures/VISUAL_INSPECTION.md",
+    "sha256": "5572c21a0288c570fba8339d7cfd310e11d2e238a61e6cefb4bbffe5f95b878d",
+    "scope": "Preserved review of the pre-style image hashes; not the current render"
+  },
+  "visual_inspection": {
+    "path": "docs/results/two_component_analysis_v9/figures/FIGURE_STYLE_AMENDMENT_2026-12-06.md",
+    "sha256": "a04799b02eb9834d90fc3c4673e9f0df0164d6cfee03d750b34bcf4a85b2c334",
+    "scope": "All five replacement PNGs inspected by figure author; compact figures also reviewed by coordinating agent"
+  }
+}

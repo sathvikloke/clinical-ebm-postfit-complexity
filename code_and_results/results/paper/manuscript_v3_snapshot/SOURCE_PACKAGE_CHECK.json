@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-07T01:07:47.922376+00:00",
+  "archive": "manuscript_source.zip",
+  "archive_sha256": "4ed44440766c30e8c59f84cc1992104f40e6219a2cd8e000c556b2a54665a25b",
+  "archive_bytes": 191377,
+  "members": [
+    "manuscript.tex",
+    "IEEEtran.cls",
+    "assets/operation_print.pdf",
+    "assets/comparison_print.pdf",
+    "assets/arrhythmia_print.pdf"
+  ],
+  "source_sha256_before": {
+    "manuscript.tex": "b33578a835f9c95ca499133a6a1834ff6395ad6b14d8dc29b62bc0374f6fed64",
+    "IEEEtran.cls": "c972aca108fda004c3514d63658e02816da2e54d9a1451e870b9bd970e003f55",
+    "assets/operation_print.pdf": "d8bb7d7456607d3d5746135fbdd09d4c9c9e918df970d16d864f39ccdfad1a9f",
+    "assets/comparison_print.pdf": "298358b62e8198e871243c4c6261299f5c7f1188ead3ced205bc5f7d3476e7df",
+    "assets/arrhythmia_print.pdf": "075c68050fabbf8d988589aad11c67039f54e099529b7645a287da407e73cc61"
+  },
+  "source_sha256_after": {
+    "manuscript.tex": "b33578a835f9c95ca499133a6a1834ff6395ad6b14d8dc29b62bc0374f6fed64",
+    "IEEEtran.cls": "c972aca108fda004c3514d63658e02816da2e54d9a1451e870b9bd970e003f55",
+    "assets/operation_print.pdf": "d8bb7d7456607d3d5746135fbdd09d4c9c9e918df970d16d864f39ccdfad1a9f",
+    "assets/comparison_print.pdf": "298358b62e8198e871243c4c6261299f5c7f1188ead3ced205bc5f7d3476e7df",
+    "assets/arrhythmia_print.pdf": "075c68050fabbf8d988589aad11c67039f54e099529b7645a287da407e73cc61"
+  },
+  "sources_unchanged": true,
+  "extracted_members_equal_sources": true,
+  "zip_crc_check_passed": true,
+  "compile": {
+    "command": [
+      "/opt/homebrew/bin/tectonic",
+      "--keep-logs",
+      "manuscript.tex"
+    ],
+    "working_directory": "fresh temporary directory extracted from manuscript_source.zip",
+    "exit_code": 0,
+    "pdf_pages": 5,
+    "pdf_sha256": "ed946928ab80b8e8ceff36eb7516de3cb168a59109c8d7b1a0561cf8fb1f585f",
+    "figure_captions_found": {
+      "1": true,
+      "2": true,
+      "3": true
+    },
+    "missing_image_or_unresolved_reference_patterns": [],
+    "stdout": "note: Running TeX ...\nnote: Rerunning TeX because \"manuscript.aux\" changed ...\nnote: Running xdvipdfmx ...\nnote: Writing `manuscript.log` (13.958984375 KiB)\nnote: Writing `manuscript.pdf` (177.2958984375 KiB)\nnote: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)\n",
+    "stderr": "warning: manuscript.tex:22: Underfull \\hbox (badness 2556) in paragraph at lines 20--22\nwarning: manuscript.tex:65: Underfull \\hbox (badness 1953) in paragraph at lines 63--65\nwarning: manuscript.tex:92: Underfull \\hbox (badness 1430) in paragraph at lines 91--92\nwarning: manuscript.tex:127: Underfull \\hbox (badness 1406) in paragraph at lines 126--127\nwarning: manuscript.tex:150: Underfull \\hbox (badness 1789) in paragraph at lines 149--150\nwarning: manuscript.tex:22: Underfull \\hbox (badness 2556) in paragraph at lines 20--22\nwarning: manuscript.tex:65: Underfull \\hbox (badness 1953) in paragraph at lines 63--65\nwarning: manuscript.tex:92: Underfull \\hbox (badness 1430) in paragraph at lines 91--92\nwarning: manuscript.tex:127: Underfull \\hbox (badness 1406) in paragraph at lines 126--127\nwarning: manuscript.tex:150: Underfull \\hbox (badness 1789) in paragraph at lines 149--150\nwarning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.\n",
+    "log_sha256": "b93ad81d2c03e05bcf6dfc50874b082b22bc7dd9e0c4a3f7c45b7f8ecf307618",
+    "pdfinfo": "Creator:         LaTeX with hyperref\nProducer:        xdvipdfmx (0.1)\nCreationDate:    Sun Dec  6 19:07:47 2026 CST\nCustom Metadata: no\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           5\nEncrypted:       no\nPage size:       612 x 792 pts (letter)\nPage rot:        0\nFile size:       181551 bytes\nOptimized:       no\nPDF version:     1.5\n",
+    "embedded_fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nIHAIZV+NimbusRomNo9L-Regu            Type 1C           Custom           yes yes yes      4  0\nBZIVMZ+CMSY8                         Type 1C           Builtin          yes yes yes      5  0\nIXFAWU+NimbusRomNo9L-MediItal        Type 1C           Custom           yes yes yes      6  0\nTQTHRL+NimbusRomNo9L-Medi            Type 1C           Custom           yes yes yes      7  0\nYEUUOC+NimbusRomNo9L-ReguItal        Type 1C           Custom           yes yes yes     12  0\nAKHCZK+CMMI10                        Type 1C           Builtin          yes yes yes     24  0\nVDVGTR+CMR10                         Type 1C           Builtin          yes yes yes     25  0\nCAFSZL+CMSY10                        Type 1C           Builtin          yes yes yes     26  0\nDDIEWW+CMMI7                         Type 1C           Builtin          yes yes yes     28  0\nFKPJSN+CMR7                          Type 1C           Builtin          yes yes yes     29  0\nPVTTLK+CMSY7                         Type 1C           Builtin          yes yes yes     30  0\nJAGKKY+CMEX10                        Type 1C           Builtin          yes yes yes     31  0\nNOMARO+CMMI8                         Type 1C           Builtin          yes yes yes     78  0\nKPXLOM+CMMI6                         Type 1C           Builtin          yes yes yes     79  0\nGOFYPY+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     38  0\nGOFYPY+ArialMT                       CID TrueType      Identity-H       yes yes yes     45  0\nGCWXDV+DejaVuSans-Oblique            CID TrueType      Identity-H       yes yes yes     52  0\nBMQQDV+DejaVuSans                    CID TrueType      Identity-H       yes yes yes     59  0\nEGWXSV+DejaVuSansDisplay             CID TrueType      Identity-H       yes yes yes     66  0\nGOFYPY+Arial-BoldMT                  CID TrueType      Identity-H       yes yes yes     87  0\nGOFYPY+ArialMT                       CID TrueType      Identity-H       yes yes yes     94  0\nGOFYPY+ArialMT                       CID TrueType      Identity-H       yes yes yes    107  0\n",
+    "font_shape_warnings": [
+      "LaTeX Font Warning: Font shape `TU/ptm/m/n' undefined",
+      "LaTeX Font Warning: Font shape `TU/ptm/bx/n' undefined",
+      "LaTeX Font Warning: Font shape `TU/ptm/m/it' undefined",
+      "LaTeX Font Warning: Font shape `TU/ptm/bx/it' undefined",
+      "LaTeX Font Warning: Some font shapes were not available, defaults substituted."
+    ],
+    "font_note": "Tectonic reports initial TU/ptm font-shape substitutions; the output embeds Nimbus Roman text faces, math faces and figure fonts."
+  },
+  "verification_note": "An initial packaging check falsely matched File ... not found across multiple unrelated log lines. The compiler had exited zero. A direct log inspection identified pdfdraftmode informational text; final detection uses line-bounded missing-file patterns and preserves font warnings.",
+  "new_model_fits": 0,
+  "new_model_inference": 0
+}

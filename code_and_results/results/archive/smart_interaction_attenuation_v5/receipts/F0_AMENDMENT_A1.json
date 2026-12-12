@@ -1,0 +1,23 @@
+{
+  "amendment": "A1",
+  "utc": "2026-11-30T02:04Z",
+  "f0_sha256": "2489afde8f440ec332e3ee63c01f84149aa1a7eb02ee54865ceb86a865994f6a",
+  "changed_sources": {
+    "scripts/check_smart_interaction_attenuation_v5.py": {
+      "from": "d0544244c747568c8a781cf7c818aa48ef7fd5903fb8bad153ee88f42c792930",
+      "to": "52fab9a3a2364c1b5c4272ab584205e3b238f63c8bb038a69da0aadabf90bb0f"
+    }
+  },
+  "reason": "Two demonstrated implementation faults in the independent checker, exposed on first contact with real artifacts: (1) Data.__init__ converted '' to the string 'nan' and called pd.to_numeric(errors='raise'), which crashed before any check; now coerces exactly the frozen loader rule (only '' missing, any other unparsable token is an error); (2) check_contrasts_routing used attribute access .diff on a column named 'diff', which resolves to DataFrame.diff; now item access ['diff'].",
+  "affected_identities": "none: checker-only; no producer source, fitted model, sigmoid, profile, prediction, table or tolerance changed",
+  "failed_receipts_preserved": [
+    "independent_check/science_attempt1_CRASH.json",
+    "second crash (AttributeError in check_contrasts_routing) occurred before receipt write; traceback recorded here"
+  ],
+  "synthetic_evidence": {
+    "assertions_file": "verification/amendment_A1_assertions.jsonl",
+    "n_assertions": 94,
+    "all_pass": true
+  },
+  "scientific_grid_tolerances_or_caps_changed": false
+}

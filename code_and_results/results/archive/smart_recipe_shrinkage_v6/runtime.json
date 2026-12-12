@@ -1,0 +1,67 @@
+{
+  "fit_counts": {
+    "ebm": {
+      "started": 51,
+      "completed": 51,
+      "failed": 0,
+      "wall_seconds_sum": 141.36332141421735,
+      "cpu_seconds_sum": 141.244743,
+      "internal_bag_instances": 204,
+      "parent_fits": 12
+    },
+    "sigmoid": {
+      "started": 260,
+      "completed": 260,
+      "failed": 0,
+      "wall_seconds_sum": 0.181339506409131,
+      "cpu_seconds_sum": 0.0
+    }
+  },
+  "active_wall_seconds": 52.72997713088989,
+  "sessions": [
+    {
+      "session": "0d2ab77f-4a8e-4daf-8eb2-01d31ed33fee",
+      "pid": 26875,
+      "host": "Sathviks-MacBook-Pro-2.local",
+      "cwd": "<research_checkout>",
+      "start_utc": "2026-11-30T04:34:21Z",
+      "active_seconds": 5.190279245376587,
+      "heartbeat_utc": "2026-11-30T04:34:26Z",
+      "end_utc": "2026-11-30T04:34:26Z",
+      "end_reason": "complete"
+    },
+    {
+      "session": "05195d50-ee61-4c0e-9f68-ec6e90a6c118",
+      "pid": 26927,
+      "host": "Sathviks-MacBook-Pro-2.local",
+      "cwd": "<research_checkout>",
+      "start_utc": "2026-11-30T04:34:35Z",
+      "active_seconds": 47.539697885513306,
+      "heartbeat_utc": "2026-11-30T04:35:22Z",
+      "end_utc": "2026-11-30T04:35:22Z",
+      "end_reason": "complete"
+    }
+  ],
+  "peak_worker_maxrss_bytes": 358055936,
+  "latency": {
+    "fixture": "128 x 74 standard-normal synthetic rows, seed 20261129 (not patient data)",
+    "native_predict_proba_plus_sigmoid_ms": 0.43937499867752194,
+    "raw_profile_wrapper_ms": 1.3158750371076167,
+    "load_average": [
+      3.033203125,
+      3.001953125,
+      2.82421875
+    ],
+    "note": "shared machine; descriptive only"
+  },
+  "storage_bytes_private_root": 81376305,
+  "reused": {
+    "parents": 33,
+    "half_clones": 90,
+    "full_clones": 6,
+    "profiles": 160,
+    "sigmoid_identities": 640,
+    "controls": 90
+  },
+  "threads_per_fit": 1
+}

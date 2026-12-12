@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "follow_up_id": "public_omi_aux_pair_dev_v1",
+  "specification": "docs/superpowers/plans/2026-11-25-claude-aux-plus-pair-execution.md",
+  "specification_sha256": "e2739d4ca5d75dfa76d0e1bdf0c27331f3ca3d61737bceb9c81e398859c8cb75",
+  "scope": "exploratory_development_validation_only",
+  "scope_statement": "Exploratory development experiment specified after the original locked OMI results were inspected. Validation representatives previously selected configurations and checkpoints. Values are mechanical development controls, not held-out evaluation, confirmation, significance, novelty or clinical evidence. Codex owns interpretation.",
+  "input_root": "artifacts/public_omi",
+  "output_root": "artifacts/public_omi_aux_pair_dev/v1",
+  "objective": "OMI_BCE + 0.5 * STEMI_BCE + 0.05 * pair_loss",
+  "seeds": [2027, 2028, 2029],
+  "spec_template": {
+    "family": "DEV_AUX_PAIR",
+    "method": "AUX_PLUS_PAIR",
+    "mode": "core",
+    "input_contract": "primary",
+    "method_cfg": {
+      "loss": "bce",
+      "sampler": "uniform",
+      "aux": true,
+      "pair": {"positive": "across_stemi_same_omi", "negative": "same_stemi_opposite_omi"}
+    },
+    "hyperparameters": {"learning_rate": 0.0003, "aux_weight": 0.5, "pair_weight": 0.05}
+  },
+  "comparator": {
+    "method": "C_AUX_STEMI",
+    "selection_record": "selection/trial_C_AUX_STEMI.json",
+    "expected_selected_trial": "t1",
+    "expected_hyperparameters": {"learning_rate": 0.0003, "aux_weight": 0.5},
+    "cells": {
+      "2027": "E1__C_AUX_STEMI__t1__s2027",
+      "2028": "E1__C_AUX_STEMI__sel__s2028",
+      "2029": "E1__C_AUX_STEMI__sel__s2029"
+    }
+  },
+  "expected_populations": {
+    "training_records": 12573,
+    "training_patients": 11910,
+    "validation_representatives": 1702,
+    "validation_patients": 1702
+  },
+  "runtime_policy": {
+    "device": "mps",
+    "PYTORCH_MPS_LOW_WATERMARK_RATIO": "0.4",
+    "concurrent_pair_fits": 1,
+    "max_attempts_per_cell": 2,
+    "validation_regeneration_chunk": 256,
+    "logit_regeneration_abs_tolerance": 0.0001
+  },
+  "metrics": {
+    "names": ["ap", "pauc", "auroc", "bce", "brier"],
+    "directions": {"ap": "higher_favors_new", "pauc": "higher_favors_new", "auroc": "higher_favors_new",
+                   "bce": "lower_favors_new", "brier": "lower_favors_new"},
+    "pauc_max_fpr": 0.1,
+    "difference": "AUX_PLUS_PAIR minus C_AUX_STEMI within seed; mean of the three within-seed differences",
+    "categories": {
+      "COMPLETE_DEV_GAINS_BOTH": "mean AP difference > 0 and mean pAUC difference > 0",
+      "COMPLETE_MIXED": "exactly one of mean AP and mean pAUC difference > 0",
+      "COMPLETE_NO_DEV_GAIN": "neither mean AP nor mean pAUC difference > 0",
+      "INCOMPLETE": "any seed or value missing or invalid"
+    }
+  },
+  "forbidden_inputs": [
+    "data/locked_labels.parquet",
+    "data/clinical_labels.parquet",
+    "data/analysis_masks.parquet",
+    "export/labels/locked_labels.parquet",
+    "export/predictions",
+    "artifacts/public_omi_analysis/v1"
+  ]
+}

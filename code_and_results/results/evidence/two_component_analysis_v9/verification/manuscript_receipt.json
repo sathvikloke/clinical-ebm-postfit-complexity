@@ -1,0 +1,31 @@
+{
+  "relative_workspace_path": "../manuscript/draft_v2",
+  "layout": {
+    "utc": "2026-12-06T06:16:20.328699+00:00",
+    "pdf_sha256": "f9fceae7d783f1e7719a5bd76007ab44daab52cfaf3597f639bda2fdd5753464",
+    "tex_sha256": "855e4b9a7cd6277016c03c3987fe15c6113fa1c845da36ddf76fa1a9ed298ef8",
+    "pages": 5,
+    "technical_pages": 4,
+    "reference_acknowledgment_pages": 1,
+    "references": 14,
+    "figures_in_main": 2,
+    "all_final_rendered_pages_visually_inspected": true,
+    "overfull_warnings": 0,
+    "underfull_hbox_warnings_retained": 3,
+    "unresolved_reference_warnings": 0,
+    "final_affiliations_checked": true,
+    "human_approval": false,
+    "layout_text_check_correction": "Initial case-sensitive heading check failed on PDF uppercase small-cap headings; whitespace/case normalization matches the rendered headings. No manuscript content changed."
+  },
+  "files": {
+    "manuscript.pdf": "f9fceae7d783f1e7719a5bd76007ab44daab52cfaf3597f639bda2fdd5753464",
+    "manuscript.tex": "855e4b9a7cd6277016c03c3987fe15c6113fa1c845da36ddf76fa1a9ed298ef8",
+    "manuscript_editable.md": "aa7978180cb712af063726e7136ce2407a218237424f2530596e4725218f0fd7",
+    "SOURCE_MAP.json": "fba6745fd972d1b7f4c38aeff0ad132bb86f784501eed285e5cc3c58decb14e1",
+    "SECOND_PASS_REVIEW.md": "513ffad32ec88d2665f35ec5e7a0549fff30ad0841a455fd4ebd86d9f13eb42c",
+    "build.py": "0082c40d2cd06ce6b61816de4f5bc68aa729ed53ed94261b18927de447986150",
+    "export_editable.py": "931fda2bd088048b845fac21a98cb4f627c5c42036810c3875858aec6c65fc5f",
+    "editable_export_receipt.json": "aa55d625dbd7f145bb04133529b2ec58babd07e6171c9454dd122efcb0ce3559",
+    "LAYOUT_REVIEW.json": "5d98dd8b741e16807079faa5deb3797d90dedf49429ca8d25cd33a7cf9d5a51e"
+  }
+}

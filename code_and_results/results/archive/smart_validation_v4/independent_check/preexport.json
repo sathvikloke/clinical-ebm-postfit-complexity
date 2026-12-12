@@ -1,0 +1,2641 @@
+{
+  "stage": "preexport",
+  "utc": "2026-11-29T07:40:06.106304+00:00",
+  "status": "PASS",
+  "n_checks": 215,
+  "n_fail": 0,
+  "records": [
+    {
+      "check": "V09.F0.SOURCES",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "amendments_applied": [
+          "A1"
+        ]
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.F0.INPUTS",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.PRESERVATION",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.FEATURES",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.INVENTORY.SLOTS",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_ADAPT.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 1,
+        "sigmoid": {
+          "grad_inf": 5.696886808419258e-07,
+          "loss_saved_minus_own": -5.684341886080802e-14,
+          "coef_abs_diff": 1.3877787807814457e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_C_ADAPT.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 5,
+        "sigmoid": {
+          "grad_inf": 1.8611706169324002e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_K10_B16.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 1,
+        "sigmoid": {
+          "grad_inf": 5.696886808419258e-07,
+          "loss_saved_minus_own": -5.684341886080802e-14,
+          "coef_abs_diff": 1.3877787807814457e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.ADD_F.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 3,
+        "sigmoid": {
+          "grad_inf": 8.045055539028443e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_F.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 18,
+        "sigmoid": {
+          "grad_inf": 7.4118901866241894e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_C.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 5,
+        "sigmoid": {
+          "grad_inf": 4.5686584651576327e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_F.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": null,
+        "sigmoid": {
+          "grad_inf": 2.4318616526828117e-06,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 6.186664958107713e-09
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_C.r2027",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": null,
+        "sigmoid": {
+          "grad_inf": 4.5686584651576327e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_ADAPT.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 18,
+        "sigmoid": {
+          "grad_inf": 6.303384722242245e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_C_ADAPT.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 23,
+        "sigmoid": {
+          "grad_inf": 2.581426836812707e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_K10_B16.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 2,
+        "sigmoid": {
+          "grad_inf": 1.6601788938419696e-06,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 6.938893903907228e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.ADD_F.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 3,
+        "sigmoid": {
+          "grad_inf": 6.375209196107789e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_F.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 2,
+        "sigmoid": {
+          "grad_inf": 1.3072676229835244e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_C.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 3,
+        "sigmoid": {
+          "grad_inf": 1.3228226438082977e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_F.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": null,
+        "sigmoid": {
+          "grad_inf": 9.253944124808378e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_C.r2028",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": null,
+        "sigmoid": {
+          "grad_inf": 1.3228226438082977e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_ADAPT.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 23,
+        "sigmoid": {
+          "grad_inf": 1.7591664660604767e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 8.326672684688674e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_C_ADAPT.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 20,
+        "sigmoid": {
+          "grad_inf": 1.1261063476938149e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.NAT_F_K10_B16.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 3,
+        "sigmoid": {
+          "grad_inf": 2.602317891158783e-06,
+          "loss_saved_minus_own": -1.1368683772161603e-13,
+          "coef_abs_diff": 9.71445146547012e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.ADD_F.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 1,
+        "sigmoid": {
+          "grad_inf": 7.890526029136821e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 8.326672684688674e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_F.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 11,
+        "sigmoid": {
+          "grad_inf": 3.0571132970313366e-06,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 9.208576123853618e-10
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB24_C.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": 2,
+        "sigmoid": {
+          "grad_inf": 1.7046287802947004e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 3.469446951953614e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_F.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": null,
+        "sigmoid": {
+          "grad_inf": 3.0571132970313366e-06,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 9.208576123853618e-10
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.HGB4_C.r2029",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "selected_position": null,
+        "sigmoid": {
+          "grad_inf": 1.1176892660309903e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.5066075498282316e-08
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.FINAL.ACCEPTED_UNIQUE",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.2472674897020902e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 8.326672684688674e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.383652220540794e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 3.469446951953614e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2027.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.173185929522896e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 8.326672684688674e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.767199341479625e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2027.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.219420421162467e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 9.565336227370626e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.3877787807814457e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2027.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.3363114213990776e-08,
+          "loss_saved_minus_own": 2.842170943040401e-14,
+          "coef_abs_diff": 7.632783294297951e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.383169166992733e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2027.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.9529732358067456e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2027.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 6.521719231001612e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.8041124150158794e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2027.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.5002224351690074e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 8.326672684688674e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 9.952924648587256e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 6.938893903907228e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2028.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.2742664601124348e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.7269847102268434e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.3877787807814457e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2028.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.59281999417195e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.766714754292887e-07,
+          "loss_saved_minus_own": -2.842170943040401e-14,
+          "coef_abs_diff": 6.938893903907228e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2028.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.0872678313234019e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.0202598810705358e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2028.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.0767735010971573e-06,
+          "loss_saved_minus_own": 2.842170943040401e-14,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2028.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.0052048082798137e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 8.326672684688674e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2028.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 9.788127399357768e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 3.469446951953614e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.0825146697833735e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2029.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.056741518470743e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 8.84968297871124e-09,
+          "loss_saved_minus_own": 2.842170943040401e-14,
+          "coef_abs_diff": 1.3877787807814457e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2029.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.071402941696395e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.3877787807814457e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.828931247754931e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 4.5102810375396984e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2029.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.427182321349556e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.3877787807814457e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.275248180685921e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2029.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.2309293410889037e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE10_F.r2029.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.188895036044541e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE10_F.r2029.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.023197353751541e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 6.028212988106725e-08,
+          "loss_saved_minus_own": -2.842170943040401e-14,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2027.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.163546426257949e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.249000902703301e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.2099960186108524e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2027.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.444114550792008e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.339371707305208e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2027.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.2066627783447518e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.42861286636753e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.08809933034052e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2027.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 9.956497582619482e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.0408340855860843e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2027.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.393402132019979e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 4.163336342344337e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2027.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 8.67654887953833e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.754996847743364e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2028.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 8.582546909606715e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.550461272869898e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2028.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.175555632172345e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.43922997987985e-08,
+          "loss_saved_minus_own": -2.842170943040401e-14,
+          "coef_abs_diff": 1.942890293094024e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2028.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.7275085457605766e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.974314627114304e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2028.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.818087871035625e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2028.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.95604610893687e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2028.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 9.967392238021044e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.0405275501362966e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.8388068845354155e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2029.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.933182151732248e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.457229342942141e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2029.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.1033820274939745e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 9.552653486107447e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2029.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 8.309609633693263e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 8.075949141381397e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2029.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.490600481718984e-07,
+          "loss_saved_minus_own": 2.842170943040401e-14,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_NATIVE50_F.r2029.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.475536332648744e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_NATIVE50_F.r2029.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.659840520006221e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.1710333092126417e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2027.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.4158093076969006e-07,
+          "loss_saved_minus_own": 2.842170943040401e-14,
+          "coef_abs_diff": 2.220446049250313e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.979665388667254e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.0408340855860843e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2027.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.803365545269784e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 9.3978319178395e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.204170427930421e-18
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2027.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.4120662367754562e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.679224210843979e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.498001805406602e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2027.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.512122113986891e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2027.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.636221804357226e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.7755575615628914e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2027.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.089616017528442e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.2726342363272894e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2028.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.460395665228535e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.6653345369377348e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.2588381803624316e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2028.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.4350474149258387e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.942890293094024e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.895266781386577e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 3.191891195797325e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2028.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.7982164780059735e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.3188166570894766e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.220446049250313e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2028.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.5267128668353646e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 3.469446951953614e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2028.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.968604227466699e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2028.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.09996701431237e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.5976024671180576e-07,
+          "loss_saved_minus_own": 2.842170943040401e-14,
+          "coef_abs_diff": 1.8041124150158794e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2029.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.412168408407524e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 9.058983372353922e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2029.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.02572003737796e-06,
+          "loss_saved_minus_own": -2.842170943040401e-14,
+          "coef_abs_diff": 8.654639560568e-09
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.367148954268179e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2029.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.0683085894886232e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.107281625920223e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.3877787807814457e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2029.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.489949185292649e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 8.326672684688674e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_ADD_F.r2029.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 6.019862139014314e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.220446049250313e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_ADD_F.r2029.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.0520418007452403e-07,
+          "loss_saved_minus_own": -2.842170943040401e-14,
+          "coef_abs_diff": 2.220446049250313e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.9873204949177266e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2027.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.1791187662322285e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 4.324015164049551e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2027.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 7.400808516819027e-11,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.104795251698434e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2027.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.5644906066282187e-06,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 8.241497173182886e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2027.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 6.485838217496047e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2027.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 6.578644243396666e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2027.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.1178055692748785e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 9.116672069464904e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2028.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.905159459963967e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.0744373709879243e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2028.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.1023075701384257e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.220446049250313e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.0361607161091687e-06,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2028.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 5.100327181387624e-10,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.3754733363373064e-06,
+          "loss_saved_minus_own": -5.684341886080802e-14,
+          "coef_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2028.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.6082429417058914e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 1.3877787807814457e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2028.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.9543444236522144e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2028.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f0.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 8.758295371166697e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f0.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 8.808892393297185e-09,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2029.f0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f1.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 2.4986914432852166e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f1.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 8.557004436370964e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2029.f1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f2.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.276406502953488e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 5.551115123125783e-17
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f2.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.522051734488554e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.220446049250313e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2029.f2",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f3.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 1.0946400348445355e-07,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f3.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 9.368327866783729e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 0.0
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2029.f3",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f4.h0",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 3.059278137187711e-08,
+          "loss_saved_minus_own": 0.0,
+          "coef_abs_diff": 2.220446049250313e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.STAB_HGB4_F.r2029.f4.h1",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "sigmoid": {
+          "grad_inf": 6.080388034180733e-08,
+          "loss_saved_minus_own": -2.842170943040401e-14,
+          "coef_abs_diff": 2.220446049250313e-16
+        }
+      },
+      "evidence": null
+    },
+    {
+      "check": "V09.STABPAIR.STAB_HGB4_F.r2029.f4",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V09.STAB.COVERAGE",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V04.LEDGER.RECOUNT",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": {
+        "start_events": 1448,
+        "completed": 1448,
+        "failed": 0,
+        "interrupted": 0
+      },
+      "evidence": null
+    },
+    {
+      "check": "V04.LEDGER.ACCEPTED",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V04.CAPS",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    },
+    {
+      "check": "V06.LATENCY.PROTOCOL",
+      "stage": "preexport",
+      "severity": "error",
+      "status": "PASS",
+      "observed": true,
+      "evidence": null
+    }
+  ],
+  "shared_dependencies": [
+    "ecg_smart_interactions.data",
+    "ecg_smart_interactions.plan.Manifests",
+    "ecg_smart_reciprocal.data._parse_numeric/row_vector_hashes",
+    "sklearn _SigmoidCalibration/roc_auc_score/average_precision_score",
+    "joblib"
+  ],
+  "not_performed": [
+    "refitting",
+    "bag regeneration (needs frozen v2 seed helper)",
+    "latency re-measurement",
+    "external outcome access or any external metric"
+  ],
+  "accepted_fits": 1448,
+  "stability_cells": 120
+}

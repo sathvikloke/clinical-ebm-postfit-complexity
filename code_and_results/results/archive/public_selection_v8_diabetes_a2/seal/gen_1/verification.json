@@ -1,0 +1,56 @@
+{
+ "check_input_manifest_fresh": true,
+ "check_receipt": {
+  "counts": {
+   "arm_references": 450,
+   "contexts": 45,
+   "cutoffs": 335,
+   "grid_cells": 2025,
+   "identities_checked": 1685,
+   "original_gate_failures_reproduced": 154,
+   "original_index_files_rechecked": 10925,
+   "pass_original_gate_1e-5_a2": 1685,
+   "pass_target_1e-8": 1685,
+   "prediction_profiles": 335,
+   "selector_records": 270
+  },
+  "exit_code": 0,
+  "integrity_pass": true,
+  "path": "artifacts/public_selection/v8_diabetes_numerical_sensitivity_a2/verification/check.json",
+  "sha256": "e743d5ae109122e6b0511bfb70d0818d04c524160d9b551ed644690a49bc4f4f"
+ },
+ "checker_sha256": "0236f04002be702d4f58db0df9af5a68641888f71c92c2bf48488fb461008f9c",
+ "corruption_receipt": {
+  "cases": {
+   "changed_calibration_coefficient": true,
+   "changed_original_raw_export": true,
+   "clean_control": true,
+   "duplicate_training_row": true,
+   "missing_training_row": true,
+   "modified_training_input": true,
+   "modified_training_input_with_rehashed_completion": true,
+   "stale_receipt": true,
+   "wrong_selected_alias": true
+  },
+  "exit_code": 0,
+  "path": "artifacts/public_selection/v8_diabetes_numerical_sensitivity_a2/verification/corruption.json",
+  "sha256": "12559fd9ab23bd9df6a522c19a020d3d6645ca61f94683efad6a3d64bceb552c"
+ },
+ "index_sha256": "e7949be1267b41c0c982f87fbefdb51c9a023e4be221423292a76de9f2490671",
+ "kind": "v8_diabetes_a2_verification",
+ "package_sha256": "d6e22cf858b894d32a9746b59582e5d88fee12d2a61a1f004d855304d3569161",
+ "producer_sources": {
+  "scripts/public_selection_v8_diabetes_a2.py": "8092ad39927ce434616ce31cdd969ec3c7f0f891b949a338ea46e160f0b90065",
+  "src/ecg_public_selection_v8/common.py": "6f175f4ed99ea1afa9a16f0fab68eb07001b5ff11bfe108e6f22bef73ad03f74",
+  "src/ecg_public_selection_v8_diabetes_a2/__init__.py": "979a6020c5efa396550fd7d50928851b41f2bf5b85c451c68883ce77aea5cf0b",
+  "src/ecg_public_selection_v8_diabetes_a2/inputs.py": "4af79fe32e7ab60809e82189d2d092ca805a33cc56e718f3b8d671665e386266",
+  "src/ecg_public_selection_v8_diabetes_a2/runner.py": "e331fe2426705a7fcd73378e8ae4af1acddfb0fee121a36f3622741c0dba3813",
+  "src/ecg_public_selection_v8_diabetes_a2/solver.py": "83e90cba07c84d972370f1e206a7a9fd865cb4ca25b4d380a941de4a43bdb396",
+  "src/ecg_smart_interactions/estimators.py": "c201e753215251bc4f3f313c005819d1fc49b67b751355f7da40a1f6edf450e4",
+  "src/ecg_smart_nested_v7/common.py": "9b0a29820f47e05e9ec8ee2f908c3441b7743ea55cd7a15339db9112ccc180dd",
+  "src/ecg_smart_nested_v7/selectors.py": "8eef0b15914e0ee233415228e8fa80ef376dfdb1513023e90890d0e615aaa9d3",
+  "src/ecg_smart_reciprocal/metrics.py": "5fdc95e01ae0f99d69fa9cdbed60acefbe5b49eed264722ee793ffe7617976d2",
+  "tests/test_public_selection_v8_diabetes_a2.py": "f9ff5aa2fb75ad84e89f4cc4bceebb532c6c6d031684f5c897efc1f1535ad68e"
+ },
+ "utc": "2026-12-04T04:29:06Z"
+}

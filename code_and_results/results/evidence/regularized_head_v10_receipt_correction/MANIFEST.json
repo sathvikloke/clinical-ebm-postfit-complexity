@@ -1,0 +1,29 @@
+{
+ "head_at_acknowledgment": "3299c6c",
+ "head_at_manifest": "df2ee45",
+ "kind": "v10_receipt_correction_manifest",
+ "local_recovered_dir": "artifacts/regularized_head/v10_receipt_correction/recovered (hashes in reviewer_counts.json)",
+ "local_untracked": {
+  "artifacts/regularized_head/v10_receipt_correction/ACK.json": "7b67bc85207c6973c8f19ec3418b443e886a784778057ca3f7b9dfa10b73fc14",
+  "artifacts/regularized_head/v10_receipt_correction/FREEZE_1.json": "2f1e243dfe17e66f8e6d3531546f5bb8bb5ce40079e1df2d14ced5fc120173c5",
+  "artifacts/regularized_head/v10_receipt_correction/supplemental_check_1.json": "b33d6b683302673094f563b8f2733f78785903dd6ddd76e51b4aa3a626ed15d5"
+ },
+ "original_v10_unchanged": {
+  "F0": "296f615e53ab704f4975e07bccb93921f1703534ba91355e719e24c94a44a390",
+  "F1": "dada1164d525c98c8cf73d83c44befe83c950af0cdd2bf6005c7306b3c763081",
+  "post_export_review": "7b757df7020182f804954f53b1ae8d1a5b29f97788dc9f2afa6c1074d12d1f9f",
+  "r1_codex_return": "24e57111dc4c554288a73faa545afc56fe958b8fc6685dd6791f43d950b950e3",
+  "seal_active": "c6be5c15115165fa7307818c313d468a1a9a151e7a3a5788912fa0d9d87e4f7e",
+  "sprint_codex_return": "75dcf8c9a4aec74271c2791a96da177d287bf640ffffcbc6af68f099c5f4429b"
+ },
+ "tracked": {
+  "docs/results/regularized_head_v10_receipt_correction/CODEX_RETURN.md": "a167d92c16079ba3d67afecd4e4c943542dd0de75879f84e7cf71c39f6fe5575",
+  "docs/results/regularized_head_v10_receipt_correction/DEVIATION_AND_COUNTS.md": "cfd35625a82f27771a45530c7f112290901b87f32dec7061ecdcf1a132c5b178",
+  "docs/results/regularized_head_v10_receipt_correction/reviewer_counts.json": "ffb94d871f9cda45f4f2b7f96d4b3dc78352d4b16b8f475cca842a65ec2e08b1",
+  "docs/results/regularized_head_v10_receipt_correction/supplemental_verification.json": "0ae25dd25db6076295ed62c6a67427c155073f7e3985d09332780a290c58a340",
+  "src/ecg_v10_receipt_correction/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/ecg_v10_receipt_correction/check.py": "efacda6e7cf29b84ed9408ec9796f6a743d8290d88a4bea74c7f79d0683f5b3a",
+  "src/ecg_v10_receipt_correction/run.py": "22b9d2942a34dc6d9c9e0c2abedfc482afea98b5b14ebca41b8f904062caad33",
+  "tests/test_v10_receipt_correction.py": "a42f0a1dbde0b88518631be069946fb800029e2ac19b66280d73ac328646f31b"
+ }
+}

@@ -1,0 +1,9 @@
+* text=auto
+*.md text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.csv text eol=lf
+*.py text eol=lf
+
+# Preserve hash-bound CRLF bytes of the v9 execution return exactly (V12)
+results/evidence/two_component_calibration_v9/*.csv -text

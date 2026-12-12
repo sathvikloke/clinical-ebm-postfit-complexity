@@ -1,0 +1,49 @@
+{
+ "a1_closure_module_sha256": "aa95f1086cec4d3cf7adc8671784267856702d06b114461d05a6614c16e25888",
+ "arm_cells": 27,
+ "arm_cells_complete": 27,
+ "attempts": {
+  "administrative_reconciliations": 0,
+  "completes": 144,
+  "failed_events": 0,
+  "second_attempts": 0,
+  "starts": 144,
+  "unique_accepted_identities": 144
+ },
+ "contexts": 3,
+ "contexts_complete": 3,
+ "cost": {
+  "ebm": {
+   "accepted": 39,
+   "failed_events": 0,
+   "fit_wall_seconds": 101.82178037508857,
+   "required_known": 39,
+   "starts": 39
+  },
+  "hgb": {
+   "accepted": 0,
+   "failed_events": 0,
+   "fit_wall_seconds": 0.0,
+   "required_known": 0,
+   "starts": 0
+  },
+  "sigmoid": {
+   "accepted": 105,
+   "failed_events": 0,
+   "fit_wall_seconds": 0.08689341438002884,
+   "required_known": 105,
+   "starts": 105
+  }
+ },
+ "coverage_states": {
+  "accepted": 144
+ },
+ "export_module_sha256": "8a04be38ee114c7e9a2d785554fe6a674f159b4ae9dfeabe4f63e8f02281badf",
+ "hgb_selector_records": 0,
+ "lane": "smart_transport",
+ "location": "artifacts/public_selection/v8/recovery_a1/lanes/smart_transport/exports",
+ "loss_values": 135,
+ "profiles": 21,
+ "selector_records": 18,
+ "utc": "2026-12-04T00:01:56Z"
+}

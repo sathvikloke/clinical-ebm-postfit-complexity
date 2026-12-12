@@ -1,0 +1,260 @@
+{
+  "created_utc": "2026-12-03T01:45:59.491188+00:00",
+  "config": {
+    "study_id": "smart_nested_analysis_v7",
+    "status_at_preparation": "COMPLETE_A2_SOURCE_BOUND_AWAITING_ANALYSIS_FREEZE",
+    "output_root": "artifacts/smart_nested_analysis/v7",
+    "tracked_output_root": "docs/results/smart_nested_analysis_v7",
+    "source_v7_root": "artifacts/smart_nested_selection/v7",
+    "source_v7_F2_sha256": "3a485a1e176817dbf7373d114dc159de95bcb7bffd2a70270664d6764c57b3e8",
+    "source_v7_package_receipt_path": "docs/results/smart_nested_selection_v7/package_receipt.json",
+    "source_v7_package_receipt_sha256": "fa95052d5377f412cd2dc5c57cf8ff9fdc5c1dd21e6a23217901eebde264669b",
+    "arm_references_path": "artifacts/smart_nested_selection/v7_bag_support_a2/arm_references.csv",
+    "arm_references_sha256": "18f9182e5b2e1eb2309b54d3d5a91e89caac525bed11194ef7b95bef136c51e4",
+    "recovery_root": "artifacts/smart_nested_selection/v7_bag_support_a2",
+    "recovery_frozen_files": {
+      "artifacts/smart_nested_selection/v7_bag_support_a2/freezes/F0.json": "35af0e069247c828575770fa12e824fb2cb9f01b4696f094db22ce6018900d03",
+      "artifacts/smart_nested_selection/v7_bag_support_a2/freezes/F2.json": "b5b6d1b017ff9ba839459a4f2cb4257fc06ce3f8542115b905e3d3841810b776",
+      "artifacts/smart_nested_selection/v7_bag_support_a2/ARTIFACT_INDEX.json": "db66e7ad13ea8ae46492734b879f9042fada414800522a72262c47e5c8889071",
+      "artifacts/smart_nested_selection/v7_bag_support_a2/completion.json": "68f1f1ee2ab58499d322cee78144004da591d9bffe70a44100bd3542b3077ee8",
+      "artifacts/smart_nested_selection/v7_bag_support_a2/arm_references.csv": "18f9182e5b2e1eb2309b54d3d5a91e89caac525bed11194ef7b95bef136c51e4",
+      "artifacts/smart_nested_selection/v7_bag_support_a2/profile_references.csv": "f346e3d22669a966ba0a6124f2a4a60528cb1ae23fec33b4ec08ba77b1c45af4",
+      "artifacts/smart_nested_selection/v7_bag_support_a2/selectors.csv": "1094d8c0e6e81a0b36789ab1c51892b5c0c93c0394a6b2a026e02676a3ff998b",
+      "artifacts/smart_nested_selection/v7_bag_support_a2/training_control_losses.csv": "a0501584f454066077dfdf1da2a5c3a6f0229e10fd14fda39859f968263b9f7b",
+      "artifacts/smart_nested_selection/v7_bag_support_a2/private/contexts/half/r2029/f0/h0/selector_freeze.json": "2a1588a85e9691b1e72e163287e497002c3f12b3178a286499b174f680c0c362"
+    },
+    "selector_freeze_overrides": {
+      "half/r2029/f0/h0::NEST_CAL_MIN": "artifacts/smart_nested_selection/v7_bag_support_a2/private/contexts/half/r2029/f0/h0/selector_freeze.json",
+      "half/r2029/f0/h0::NEST_CAL_PAIRED": "artifacts/smart_nested_selection/v7_bag_support_a2/private/contexts/half/r2029/f0/h0/selector_freeze.json"
+    },
+    "analysis_plan_path": "docs/superpowers/plans/2026-12-02-codex-smart-nested-analysis-v7.md",
+    "source_integrity_path": "docs/results/smart_nested_analysis_v7/source_integrity.json",
+    "synthetic_tests_path": "artifacts/smart_nested_analysis/v7/verification/synthetic_tests.json",
+    "repeats": [
+      2027,
+      2028,
+      2029
+    ],
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "full_arms": [
+      "RAW_BCE_MIN",
+      "LEGACY_CAL_MIN",
+      "LEGACY_CAL_ABS1SE",
+      "LEGACY_CAL_PAIRED",
+      "NEST_CAL_MIN",
+      "NEST_CAL_PAIRED",
+      "GLOBAL",
+      "ADD_F",
+      "HGB4_F"
+    ],
+    "half_arms": [
+      "RAW_BCE_MIN",
+      "LEGACY_CAL_MIN",
+      "LEGACY_CAL_ABS1SE",
+      "LEGACY_CAL_PAIRED",
+      "NEST_CAL_MIN",
+      "NEST_CAL_PAIRED",
+      "GLOBAL",
+      "ADD_F",
+      "HGB4_F"
+    ],
+    "views": [
+      "raw",
+      "calibrated"
+    ],
+    "metrics": [
+      "pauc",
+      "ap",
+      "auroc",
+      "bce",
+      "brier"
+    ],
+    "contrasts": [
+      [
+        "NEST_CAL_MIN",
+        "LEGACY_CAL_MIN"
+      ],
+      [
+        "NEST_CAL_MIN",
+        "GLOBAL"
+      ],
+      [
+        "NEST_CAL_PAIRED",
+        "GLOBAL"
+      ],
+      [
+        "NEST_CAL_PAIRED",
+        "LEGACY_CAL_PAIRED"
+      ],
+      [
+        "NEST_CAL_PAIRED",
+        "NEST_CAL_MIN"
+      ],
+      [
+        "LEGACY_CAL_PAIRED",
+        "LEGACY_CAL_MIN"
+      ],
+      [
+        "RAW_BCE_MIN",
+        "LEGACY_CAL_MIN"
+      ],
+      [
+        "NEST_CAL_MIN",
+        "HGB4_F"
+      ],
+      [
+        "NEST_CAL_MIN",
+        "ADD_F"
+      ],
+      [
+        "NEST_CAL_PAIRED",
+        "HGB4_F"
+      ],
+      [
+        "NEST_CAL_PAIRED",
+        "ADD_F"
+      ],
+      [
+        "LEGACY_CAL_ABS1SE",
+        "GLOBAL"
+      ],
+      [
+        "LEGACY_CAL_MIN",
+        "GLOBAL"
+      ],
+      [
+        "LEGACY_CAL_PAIRED",
+        "GLOBAL"
+      ],
+      [
+        "RAW_BCE_MIN",
+        "GLOBAL"
+      ]
+    ],
+    "primary": {
+      "candidate": "NEST_CAL_MIN",
+      "comparator": "LEGACY_CAL_MIN",
+      "family": "full",
+      "view": "calibrated",
+      "metric": "bce"
+    },
+    "bootstrap": {
+      "draws": 10000,
+      "seed": 2026113006,
+      "chunk_size": 128,
+      "distribution": "Unstratified multinomial: sample G exact-vector group IDs with replacement G times per draw using numpy default_rng. Sorted unique group order. Every row in a sampled group gets its multiplicity. Same draw everywhere.",
+      "quantiles": [
+        0.025,
+        0.975
+      ],
+      "quantile_method": "linear",
+      "minimum_valid_draws": 9900,
+      "redraw_invalid": false
+    },
+    "training_amount_candidates": [
+      "NEST_CAL_MIN",
+      "NEST_CAL_PAIRED",
+      "LEGACY_CAL_PAIRED",
+      "RAW_BCE_MIN"
+    ],
+    "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval",
+    "exposure": "Specified after v4 external outcomes and v5/v6 development results. New execution rules frozen before v7, but exploratory rather than independently confirmatory. Original strict v7 remains partial. A2 was specified before new arm outcome evaluation and changes one half-context internal stopping bag; full-lane primary remains unchanged.",
+    "limits": "Fixed scores only; does not propagate fitting, hyperparameter/alpha selection, overlapping training-set dependence, historical adaptive selection or unknown patient/site clustering. No nominal population coverage or multiplicity control claimed. Nested calibration input producers use4/9T instead of2/3T; change cannot be attributed solely to ancestor exclusion. A2half procedure is explicitly amended.",
+    "verification": {
+      "point_vs_sklearn_abs": 1e-10,
+      "point_vs_producer_abs": 1e-10,
+      "weighted_reference_abs": 1e-10,
+      "weighted_reference_draws": 3
+    },
+    "original_strict_v7_incomplete": true,
+    "procedure_scope": {
+      "full": "strict_v7_full",
+      "half": "v7_A2_half"
+    },
+    "forbidden": [
+      "model_loading",
+      "model_fitting",
+      "new_inference",
+      "external_data",
+      "retuning",
+      "p_values",
+      "probability_of_winning",
+      "manuscript"
+    ],
+    "groups_path": "artifacts/smart_reciprocal/v1/intake/private/groups.parquet",
+    "groups_sha256": "415e51ec9362dbcae7227ad4c6415428c1eaa5927db18bd4bd094e700ce1fd74",
+    "record_count": 4026,
+    "event_count": 210,
+    "vector_groups": 4023,
+    "recovery_package_receipt_path": "docs/results/smart_nested_selection_v7_a2/package_receipt.json",
+    "recovery_package_receipt_sha256": "b9dee08c8da2e356bfdba06b3bec7ed24c93a9f5eec4becd50af1a9cdc8b702d"
+  },
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "24.0.0"
+  },
+  "exposure": "Specified after v4 external outcomes and v5/v6 development results. New execution rules frozen before v7, but exploratory rather than independently confirmatory. Original strict v7 remains partial. A2 was specified before new arm outcome evaluation and changes one half-context internal stopping bag; full-lane primary remains unchanged.",
+  "sources": {
+    "configs/smart_nested_analysis_v7.json": "6ed944420f5270e680f2c5b82429ffa5f63e1ed6ca841f0cf9a0aad02c4955cc",
+    "configs/smart_recipe_analysis_v6.json": "40c037046b7fe7161ba62a862cff5b75d26dc5bdd5cfe9a0b46c3f0b7c5f24d5",
+    "docs/superpowers/plans/2026-11-30-codex-smart-recipe-analysis-v6.md": "ec764b3cd5c7f8c8fa2d825a070fb328542fb6bd5713cae44b0966dced7c0803",
+    "docs/superpowers/plans/2026-12-02-codex-smart-nested-analysis-v7.md": "113ec5e3df5bdc46e9766d568aa8e29773f47fcd6b9f95aae843d1cc699831b4",
+    "scripts/smart_nested_analysis_v7.py": "72057a943d31e044fe9d7106430e5a34297bd45aa1316c737846f4041fd96793",
+    "scripts/smart_recipe_analysis_v6.py": "de0b853e146bd6e224fde6631209ed4afcb107bce6ddc4f41b9b9d950b5a0bb1",
+    "src/ecg_smart_analysis_v4/metrics.py": "de55349a4ad9791919666fc8cc89206e36ed9dc30e638e164aefef125cf5f01b",
+    "src/ecg_smart_attenuation_analysis_v5/pipeline.py": "bde365a6a6f3162a35220ce5b21ad3b2f88d571aeea79d7e3ab435eaa6d38d42",
+    "src/ecg_smart_attenuation_analysis_v5/statistics.py": "6c5fe80114267214401a15279b2e986eb6d7d00b4831866a34352c1d54c27c05",
+    "src/ecg_smart_nested_analysis_v7/__init__.py": "a8dbb8dcf385aa7158da0e1b8b06c795c2fff3c5a8b0701b67f92bec8b2e61d9",
+    "src/ecg_smart_nested_analysis_v7/pipeline.py": "9b9687eb209723efc51e37528805f988001bf6fd54426237ea7b99d961fd7b33",
+    "src/ecg_smart_recipe_analysis_v6/__init__.py": "e5967fb6e5d6d9d83cc7e811eb9af22e8ecd7cbe3308cc77677f0c95e9fcc518",
+    "src/ecg_smart_recipe_analysis_v6/pipeline.py": "1ac631400b2c4a04af7fe09582e7668e43786c122be41c6ec46f3c051a4332e3",
+    "tests/test_smart_attenuation_analysis_v5_pipeline.py": "5d94e311efec1b9473668c25714bfcaada067819f58b70b7d90cb5400588c3fc",
+    "tests/test_smart_attenuation_analysis_v5_statistics.py": "69aef71323c1d831f22cf18d35c99d14856cb17492117c0641248a08415b5526",
+    "tests/test_smart_nested_analysis_v7.py": "8fba155886ec5775288e5a62462e5e73b15bc8f9ab557ff39eb7d7afe51aec8d",
+    "tests/test_smart_recipe_analysis_v6.py": "9d174781b4e98bd7a72f886ce7983fa686257969b51215db7f5f0bdca640e2b1"
+  },
+  "inputs": {
+    "artifacts/smart_nested_selection/v7/ARTIFACT_INDEX.json": "458d5f151dce6667b6aade8c040d5328da7784354d74dc16e0efbb28941d3fbc",
+    "artifacts/smart_nested_selection/v7/freezes/F0.json": "10119cb1ca19df3f84ffbd3b5de7616bbaa6d668e501b97d3778e6d5f12322c3",
+    "artifacts/smart_nested_selection/v7/freezes/F0_AMENDMENT_A1.json": "32180b633676bda0040dca74385c1f38c7dfc459df52e45eea9826beb9ca8663",
+    "artifacts/smart_nested_selection/v7/freezes/F2.json": "3a485a1e176817dbf7373d114dc159de95bcb7bffd2a70270664d6764c57b3e8",
+    "artifacts/smart_nested_selection/v7/completion.json": "8a384d1c55f3acbf1dd277083c19fdc3e3678fa7eb198873b9eaa7d8ccf8d6f7",
+    "docs/results/smart_nested_selection_v7/package_receipt.json": "fa95052d5377f412cd2dc5c57cf8ff9fdc5c1dd21e6a23217901eebde264669b",
+    "docs/results/smart_nested_selection_v7_a2/package_receipt.json": "b9dee08c8da2e356bfdba06b3bec7ed24c93a9f5eec4becd50af1a9cdc8b702d",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/arm_references.csv": "18f9182e5b2e1eb2309b54d3d5a91e89caac525bed11194ef7b95bef136c51e4",
+    "docs/results/smart_nested_analysis_v7/source_integrity.json": "50e2c5449697bb474c21f6936417c5b6805ca29da215ccbdf0af36c1a9190f15",
+    "artifacts/smart_nested_analysis/v7/verification/synthetic_tests.json": "f36b0fc237bf752f5248f90f76317c1a18ec205e9ecc2b41fec10eafa1962e9d",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/freezes/F0.json": "35af0e069247c828575770fa12e824fb2cb9f01b4696f094db22ce6018900d03",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/freezes/F2.json": "b5b6d1b017ff9ba839459a4f2cb4257fc06ce3f8542115b905e3d3841810b776",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/ARTIFACT_INDEX.json": "db66e7ad13ea8ae46492734b879f9042fada414800522a72262c47e5c8889071",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/completion.json": "68f1f1ee2ab58499d322cee78144004da591d9bffe70a44100bd3542b3077ee8",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/profile_references.csv": "f346e3d22669a966ba0a6124f2a4a60528cb1ae23fec33b4ec08ba77b1c45af4",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/selectors.csv": "1094d8c0e6e81a0b36789ab1c51892b5c0c93c0394a6b2a026e02676a3ff998b",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/training_control_losses.csv": "a0501584f454066077dfdf1da2a5c3a6f0229e10fd14fda39859f968263b9f7b",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/private/contexts/half/r2029/f0/h0/selector_freeze.json": "2a1588a85e9691b1e72e163287e497002c3f12b3178a286499b174f680c0c362"
+  },
+  "verification": {
+    "original_partial_package": true,
+    "indexed_v7_payloads": 3160,
+    "indexed_A2_payloads": 29,
+    "portable_A2_payloads": 8,
+    "A2_status": "A2_EXECUTION_READY_FOR_CODEX",
+    "original_blocked_keys": [
+      "half/r2029/f0/h0::NEST_CAL_MIN",
+      "half/r2029/f0/h0::NEST_CAL_PAIRED"
+    ],
+    "recovered_reference_count": 2,
+    "selectors_verified": 270,
+    "passed": true
+  }
+}

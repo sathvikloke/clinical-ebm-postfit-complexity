@@ -1,0 +1,9 @@
+verb,seconds,start_utc,count
+intake,8.347088813781738,,
+test,2.7710750102996826,,
+freeze,3.595258951187134,,
+fit,14.57024097442627,,
+freeze-heads,0.3849751949310303,,
+export,0.992236852645874,,
+verify,6.9959001541137695,,
+scientific_attempt_starts,,,4461.0

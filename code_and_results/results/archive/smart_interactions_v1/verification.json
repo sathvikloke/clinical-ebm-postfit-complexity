@@ -1,0 +1,146 @@
+{
+  "checks": [
+    {
+      "check": "development_cells_complete",
+      "evidence": null,
+      "expected": {
+        "E1": 135,
+        "E2": 60,
+        "E3": 150,
+        "E4": 9
+      },
+      "observed": {
+        "E1": 135,
+        "E2": 60,
+        "E3": 150,
+        "E4": 9
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "dependency_trace_permitted_rows",
+      "evidence": null,
+      "expected": [],
+      "observed": {
+        "bad": [],
+        "fits_traced": 4188
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "model_hashes_pairs_rows",
+      "evidence": null,
+      "expected": [],
+      "observed": [],
+      "status": "PASS"
+    },
+    {
+      "check": "calibration_formula_reproduces_exports",
+      "evidence": null,
+      "expected": "<1e-12",
+      "observed": 0.0,
+      "status": "PASS"
+    },
+    {
+      "check": "policy_flags_match_frozen_cutoff",
+      "evidence": null,
+      "expected": [],
+      "observed": [],
+      "status": "PASS"
+    },
+    {
+      "check": "metrics_recomputed_from_predictions",
+      "evidence": null,
+      "expected": "<1e-10",
+      "observed": 2.220446049250313e-16,
+      "status": "PASS"
+    },
+    {
+      "check": "screening_contexts_within_cap",
+      "evidence": null,
+      "expected": 246,
+      "observed": 246,
+      "status": "PASS"
+    },
+    {
+      "check": "result_tables_present",
+      "evidence": null,
+      "expected": [],
+      "observed": [],
+      "status": "PASS"
+    },
+    {
+      "check": "half_records",
+      "evidence": null,
+      "expected": {
+        "agreement": 150,
+        "jaccard": 45
+      },
+      "observed": {
+        "agreement": 150,
+        "jaccard": 45
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "robustness_scoring_cells",
+      "evidence": null,
+      "expected": 240,
+      "observed": 240,
+      "status": "PASS"
+    },
+    {
+      "check": "latency_timed_calls",
+      "evidence": null,
+      "expected": 2700,
+      "observed": 2700,
+      "status": "PASS"
+    },
+    {
+      "check": "base_fit_requests_within_cap",
+      "evidence": null,
+      "expected": {
+        "dev_cap": 3756,
+        "final_cap": 432
+      },
+      "observed": {
+        "dev": 3756,
+        "final": 432
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "final_models_complete",
+      "evidence": null,
+      "expected": 27,
+      "observed": 27,
+      "status": "PASS"
+    },
+    {
+      "check": "external_exports_verified_no_outcome",
+      "evidence": null,
+      "expected": 27,
+      "observed": 27,
+      "status": "PASS"
+    },
+    {
+      "check": "protected_roots_unchanged",
+      "evidence": "metadata + sha256 for files <= 2 MiB",
+      "expected": [],
+      "observed": [],
+      "status": "PASS"
+    },
+    {
+      "check": "source_derivation_sha256",
+      "evidence": null,
+      "expected": null,
+      "observed": null,
+      "status": "PASS"
+    }
+  ],
+  "failed": [],
+  "missing_cells": [],
+  "n_checks": 16,
+  "n_failed": 0,
+  "utc": "2026-11-27T04:44:18.511639Z"
+}

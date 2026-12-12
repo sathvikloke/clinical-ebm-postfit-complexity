@@ -1,0 +1,6 @@
+{
+  "scope": "Read-only report/aggregate numerical wording check by a separate Codex agent, not human review",
+  "finding": "Opening half-lane BCE percentage rounded as0.544%; exact0.5434927% requires0.543% at three decimals",
+  "disposition": "Corrected to0.543%; other inspected figures, comparison roles and qualifications agreed",
+  "report_sha256": "460f430e4a3cdee00b9b9160be4fa41b8bca4aa19bed452f666b114ecbcec1f1"
+}

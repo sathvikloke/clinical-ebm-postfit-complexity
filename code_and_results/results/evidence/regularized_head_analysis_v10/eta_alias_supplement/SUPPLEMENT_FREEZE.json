@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-06T21:50:28.706207+00:00",
+  "script_sha256": "7eb13c88845da05e7634c6ba65072e3c6e3107a7f39e241836040fff3b712747",
+  "original_freeze_sha256": "2dc93bd2e42aa63f63366b1acb32883a212a9d8731fa4f141d6d50028b423aa9",
+  "source_inventory_sha256": "f3b19822b8f7ce613eb41b4c0e44b69bad0e171005bc7c1432b42b778636dc22",
+  "scope": "Exactly 183 selected exact scalar contexts omitted by original v9_alias filtering. Stable-logit BCE and historical probability BCE only. No resampling, fitting, inference or changed primary results.",
+  "outcome_exposure": "Original v10 outcome analysis complete; this repairs a prespecified secondary coverage omission, not a new selected hypothesis."
+}

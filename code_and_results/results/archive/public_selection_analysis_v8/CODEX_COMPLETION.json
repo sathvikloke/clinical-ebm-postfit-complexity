@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-04T04:15:07.662819+00:00",
+  "status": "COMPLETE_INTERPRETED_WITH_DIABETES_NUMERICAL_QUALIFICATION",
+  "source_return_commit": "0501995",
+  "analysis_protocol_code_commit": "e926db5",
+  "analysis_freeze_sha256": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a",
+  "aggregate_index_sha256": "7dc1c4fb3d580e9259b875c4f6deaa599ff61ae71b28c7f1ec96a5e0d8607464",
+  "report_sha256": "e56c559ebc27f702c64852c4afd826cbb2e33a7fc8fd73fb55a4598f514a16a7",
+  "independent_review_sha256": "5f791eee7fe6328ae8270da4784b1b1ca8655213a4c6dfb17469a2b50d789c87",
+  "cells": 1377,
+  "contexts": 138,
+  "all_four_matrices_complete": true,
+  "all_results_retained": true,
+  "new_fits": 0,
+  "new_model_inference": 0,
+  "diabetes_verified": false,
+  "supported_positive_global_comparisons": [
+    "smart_transport",
+    "arrhythmia"
+  ],
+  "nested_incremental_superiority_established": false,
+  "manuscript_started": false,
+  "next_assignment": "docs/superpowers/plans/2026-12-03-claude-diabetes-calibration-sensitivity-a2.md",
+  "note": "analysis_receipt.json records numerical-stage completion before interpretation; this terminal receipt adds interpretation status without altering that receipt."
+}

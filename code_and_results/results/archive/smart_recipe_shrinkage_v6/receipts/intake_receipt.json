@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-30T04:33:52Z",
+  "parents": 45,
+  "blocked": [],
+  "controls": 90,
+  "controls_blocked": [],
+  "counts": {
+    "parents": 45,
+    "ebm": 51,
+    "ebm_parents": 12,
+    "ebm_clones": 39,
+    "sigmoid": 260,
+    "profiles": 225,
+    "new_profiles": 65,
+    "cells": 270,
+    "selectors": 45
+  },
+  "launch_head": "2ef3d13722107cf28c2b50185d0a887172ba8377",
+  "dirty": [
+    "?? docs/results/smart_recipe_shrinkage_v6/",
+    "?? scripts/check_smart_recipe_shrinkage_v6.py",
+    "?? scripts/smart_recipe_shrinkage_v6.py",
+    "?? src/ecg_smart_recipe_v6/",
+    "?? tests/test_smart_recipe_v6.py"
+  ]
+}

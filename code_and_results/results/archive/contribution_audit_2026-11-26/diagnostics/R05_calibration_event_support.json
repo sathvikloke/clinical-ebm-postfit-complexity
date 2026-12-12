@@ -1,0 +1,24 @@
+{
+ "outer_training_events": {
+  "min": 162,
+  "max": 177
+ },
+ "research_calibration_fold_events": {
+  "min": 42,
+  "max": 74,
+  "rows_min": 1071,
+  "rows_max": 1077,
+  "n_folds_per_cell": 3
+ },
+ "inner_tuning_fold_events": {
+  "min": 40,
+  "max": 70
+ },
+ "outer_eval_events": {
+  "min": 33,
+  "max": 48,
+  "rows_min": 803,
+  "rows_max": 808
+ },
+ "population": "SMART derivation 4,026 rows/210 events; SMART v1 frozen split manifest; aggregate label counts only"
+}

@@ -1,0 +1,1601 @@
+{
+  "builder": {
+    "path": "scripts/build_paper_tables.py",
+    "sha256": "ebd96c7455ae24b06c00b0b59394ed29b7e4d25e7057e3833096e0888bdca217"
+  },
+  "coverage": {
+    "dataset_rows": 5,
+    "evaluated_comparisons": 19,
+    "not_evaluated_slots": 1,
+    "principal_slots": 20,
+    "secondary_arms": 23,
+    "secondary_metric_rows": 92
+  },
+  "diabetes_qualification": "Diabetes values retain the original as-executed numerical-gate-failed analysis. The separate A2 sensitivity converged and left selected profiles, ranking metrics and decisions unchanged; maximum overall BCE change was 8.594e-12. The original gate failure and A2's 38 real prefreeze solves remain disclosed; A2 does not retroactively make the original run compliant.",
+  "format": {
+    "principal_BCE_decimals": 6,
+    "relative_percent_decimals": 2,
+    "secondary_point_decimals": 4
+  },
+  "outputs": [
+    {
+      "bytes": 4521,
+      "path": "results/paper/tables/captions.md",
+      "sha256": "24c618ecf4d789d02eaa1e6f15ca6a8bc9c5f528d9ab23c17992254d64ac9380"
+    },
+    {
+      "bytes": 1722,
+      "path": "results/paper/tables/dataset_table.csv",
+      "sha256": "f4a554c5b1f3d7a3cb295867279ad891c0b8fdb02896db6a362f4ea5d618f23b"
+    },
+    {
+      "bytes": 2920,
+      "path": "results/paper/tables/dataset_table.md",
+      "sha256": "c37d523845b99072b59414588c06a2344ab8e03580eb2790162309604ea71ec7"
+    },
+    {
+      "bytes": 1748,
+      "path": "results/paper/tables/dataset_table.tex",
+      "sha256": "d30d589c546b65e1a37904133472df0261f53b6c52efbb77b12b00ad795d91c2"
+    },
+    {
+      "bytes": 1620,
+      "path": "results/paper/tables/principal_results.md",
+      "sha256": "e36a8a6b1b49febdc196b80a64008cc2631292a915ad4dd32b3c73c1945186c5"
+    },
+    {
+      "bytes": 2046,
+      "path": "results/paper/tables/principal_results.tex",
+      "sha256": "5853e4c6c64f270efb1c1f4e9db348a74cc7baad48701f6a5388a9e2ac8220f3"
+    },
+    {
+      "bytes": 4384,
+      "path": "results/paper/tables/principal_results_long.csv",
+      "sha256": "1eb26daadf57e050ba2dcbf8ede75ed32c1cd3a14506e29d015e8bf355514a19"
+    },
+    {
+      "bytes": 756,
+      "path": "results/paper/tables/principal_results_wide.csv",
+      "sha256": "388e791cbba6414ab1479782ebd50bf6da236a07be911d3d8f0aa58f183e87bd"
+    },
+    {
+      "bytes": 2521,
+      "path": "results/paper/tables/secondary_metrics.md",
+      "sha256": "3bb0fecadca394393456469c98fc8cc5507a6aaf9cbaf6e13da4ddc45e9ba503"
+    },
+    {
+      "bytes": 2732,
+      "path": "results/paper/tables/secondary_metrics.tex",
+      "sha256": "df525919fcc95cbc48a65e1f59cbdabadcf4c33d561b436197b268c6894b8e80"
+    },
+    {
+      "bytes": 14682,
+      "path": "results/paper/tables/secondary_metrics_long.csv",
+      "sha256": "1fa3db86435908f98f2727041c4f3ebea8bbc313d2760386e879e465a51ecd0c"
+    }
+  ],
+  "scope": "Formatting of saved aggregate results; no model work, outcome joins, resampling or new inferential analysis",
+  "selected_rows": [
+    {
+      "csv_line": 70,
+      "key": [
+        "smart_transport",
+        "full",
+        "NEST_CAL_MIN",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 18,
+      "key": [
+        "smart_transport",
+        "full",
+        "NEST_CAL_MIN",
+        "GLOBAL",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 80,
+      "key": [
+        "smart_transport",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 17,
+      "key": [
+        "smart_transport",
+        "full",
+        "NEST_CAL_MIN",
+        "LEGACY_CAL_MIN",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 55,
+      "key": [
+        "smart_transport",
+        "full",
+        "LEGACY_CAL_MIN",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 25,
+      "key": [
+        "smart_transport",
+        "full",
+        "NEST_CAL_MIN",
+        "ADD_F",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 85,
+      "key": [
+        "smart_transport",
+        "full",
+        "ADD_F",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 24,
+      "key": [
+        "smart_transport",
+        "full",
+        "NEST_CAL_MIN",
+        "HGB4_F",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 90,
+      "key": [
+        "smart_transport",
+        "full",
+        "HGB4_F",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 68,
+      "key": [
+        "smart_transport",
+        "full",
+        "NEST_CAL_MIN",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 69,
+      "key": [
+        "smart_transport",
+        "full",
+        "NEST_CAL_MIN",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 67,
+      "key": [
+        "smart_transport",
+        "full",
+        "NEST_CAL_MIN",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 71,
+      "key": [
+        "smart_transport",
+        "full",
+        "NEST_CAL_MIN",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 78,
+      "key": [
+        "smart_transport",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 79,
+      "key": [
+        "smart_transport",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 77,
+      "key": [
+        "smart_transport",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 81,
+      "key": [
+        "smart_transport",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 53,
+      "key": [
+        "smart_transport",
+        "full",
+        "LEGACY_CAL_MIN",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 54,
+      "key": [
+        "smart_transport",
+        "full",
+        "LEGACY_CAL_MIN",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 52,
+      "key": [
+        "smart_transport",
+        "full",
+        "LEGACY_CAL_MIN",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 56,
+      "key": [
+        "smart_transport",
+        "full",
+        "LEGACY_CAL_MIN",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 83,
+      "key": [
+        "smart_transport",
+        "full",
+        "ADD_F",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 84,
+      "key": [
+        "smart_transport",
+        "full",
+        "ADD_F",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 82,
+      "key": [
+        "smart_transport",
+        "full",
+        "ADD_F",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 86,
+      "key": [
+        "smart_transport",
+        "full",
+        "ADD_F",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 88,
+      "key": [
+        "smart_transport",
+        "full",
+        "HGB4_F",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 89,
+      "key": [
+        "smart_transport",
+        "full",
+        "HGB4_F",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 87,
+      "key": [
+        "smart_transport",
+        "full",
+        "HGB4_F",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 91,
+      "key": [
+        "smart_transport",
+        "full",
+        "HGB4_F",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 170,
+      "key": [
+        "ctg",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 52,
+      "key": [
+        "ctg",
+        "full",
+        "NEST_CAL_PAIRED",
+        "GLOBAL",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 175,
+      "key": [
+        "ctg",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 53,
+      "key": [
+        "ctg",
+        "full",
+        "NEST_CAL_PAIRED",
+        "LEGACY_CAL_PAIRED",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 160,
+      "key": [
+        "ctg",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 60,
+      "key": [
+        "ctg",
+        "full",
+        "NEST_CAL_PAIRED",
+        "ADD_FIXED",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 180,
+      "key": [
+        "ctg",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 59,
+      "key": [
+        "ctg",
+        "full",
+        "NEST_CAL_PAIRED",
+        "HGB4",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 185,
+      "key": [
+        "ctg",
+        "full",
+        "HGB4",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 66,
+      "key": [
+        "ctg",
+        "full",
+        "NEST_CAL_PAIRED",
+        "HGB4_BCE",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 190,
+      "key": [
+        "ctg",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 168,
+      "key": [
+        "ctg",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 169,
+      "key": [
+        "ctg",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 167,
+      "key": [
+        "ctg",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 171,
+      "key": [
+        "ctg",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 173,
+      "key": [
+        "ctg",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 174,
+      "key": [
+        "ctg",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 172,
+      "key": [
+        "ctg",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 176,
+      "key": [
+        "ctg",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 158,
+      "key": [
+        "ctg",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 159,
+      "key": [
+        "ctg",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 157,
+      "key": [
+        "ctg",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 161,
+      "key": [
+        "ctg",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 178,
+      "key": [
+        "ctg",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 179,
+      "key": [
+        "ctg",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 177,
+      "key": [
+        "ctg",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 181,
+      "key": [
+        "ctg",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 183,
+      "key": [
+        "ctg",
+        "full",
+        "HGB4",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 184,
+      "key": [
+        "ctg",
+        "full",
+        "HGB4",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 182,
+      "key": [
+        "ctg",
+        "full",
+        "HGB4",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 186,
+      "key": [
+        "ctg",
+        "full",
+        "HGB4",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 188,
+      "key": [
+        "ctg",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 189,
+      "key": [
+        "ctg",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 187,
+      "key": [
+        "ctg",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 191,
+      "key": [
+        "ctg",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 370,
+      "key": [
+        "arrhythmia",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 124,
+      "key": [
+        "arrhythmia",
+        "full",
+        "NEST_CAL_PAIRED",
+        "GLOBAL",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 375,
+      "key": [
+        "arrhythmia",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 125,
+      "key": [
+        "arrhythmia",
+        "full",
+        "NEST_CAL_PAIRED",
+        "LEGACY_CAL_PAIRED",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 360,
+      "key": [
+        "arrhythmia",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 132,
+      "key": [
+        "arrhythmia",
+        "full",
+        "NEST_CAL_PAIRED",
+        "ADD_FIXED",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 380,
+      "key": [
+        "arrhythmia",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 131,
+      "key": [
+        "arrhythmia",
+        "full",
+        "NEST_CAL_PAIRED",
+        "HGB4",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 385,
+      "key": [
+        "arrhythmia",
+        "full",
+        "HGB4",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 138,
+      "key": [
+        "arrhythmia",
+        "full",
+        "NEST_CAL_PAIRED",
+        "HGB4_BCE",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 390,
+      "key": [
+        "arrhythmia",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 368,
+      "key": [
+        "arrhythmia",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 369,
+      "key": [
+        "arrhythmia",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 367,
+      "key": [
+        "arrhythmia",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 371,
+      "key": [
+        "arrhythmia",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 373,
+      "key": [
+        "arrhythmia",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 374,
+      "key": [
+        "arrhythmia",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 372,
+      "key": [
+        "arrhythmia",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 376,
+      "key": [
+        "arrhythmia",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 358,
+      "key": [
+        "arrhythmia",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 359,
+      "key": [
+        "arrhythmia",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 357,
+      "key": [
+        "arrhythmia",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 361,
+      "key": [
+        "arrhythmia",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 378,
+      "key": [
+        "arrhythmia",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 379,
+      "key": [
+        "arrhythmia",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 377,
+      "key": [
+        "arrhythmia",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 381,
+      "key": [
+        "arrhythmia",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 383,
+      "key": [
+        "arrhythmia",
+        "full",
+        "HGB4",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 384,
+      "key": [
+        "arrhythmia",
+        "full",
+        "HGB4",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 382,
+      "key": [
+        "arrhythmia",
+        "full",
+        "HGB4",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 386,
+      "key": [
+        "arrhythmia",
+        "full",
+        "HGB4",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 388,
+      "key": [
+        "arrhythmia",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 389,
+      "key": [
+        "arrhythmia",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 387,
+      "key": [
+        "arrhythmia",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 391,
+      "key": [
+        "arrhythmia",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 570,
+      "key": [
+        "diabetes",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 196,
+      "key": [
+        "diabetes",
+        "full",
+        "NEST_CAL_PAIRED",
+        "GLOBAL",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 575,
+      "key": [
+        "diabetes",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 197,
+      "key": [
+        "diabetes",
+        "full",
+        "NEST_CAL_PAIRED",
+        "LEGACY_CAL_PAIRED",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 560,
+      "key": [
+        "diabetes",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 204,
+      "key": [
+        "diabetes",
+        "full",
+        "NEST_CAL_PAIRED",
+        "ADD_FIXED",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 580,
+      "key": [
+        "diabetes",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 203,
+      "key": [
+        "diabetes",
+        "full",
+        "NEST_CAL_PAIRED",
+        "HGB4",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 585,
+      "key": [
+        "diabetes",
+        "full",
+        "HGB4",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 210,
+      "key": [
+        "diabetes",
+        "full",
+        "NEST_CAL_PAIRED",
+        "HGB4_BCE",
+        "calibrated"
+      ],
+      "source": "relative_bce"
+    },
+    {
+      "csv_line": 590,
+      "key": [
+        "diabetes",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "bce"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 568,
+      "key": [
+        "diabetes",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 569,
+      "key": [
+        "diabetes",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 567,
+      "key": [
+        "diabetes",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 571,
+      "key": [
+        "diabetes",
+        "full",
+        "NEST_CAL_PAIRED",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 573,
+      "key": [
+        "diabetes",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 574,
+      "key": [
+        "diabetes",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 572,
+      "key": [
+        "diabetes",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 576,
+      "key": [
+        "diabetes",
+        "full",
+        "GLOBAL",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 558,
+      "key": [
+        "diabetes",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 559,
+      "key": [
+        "diabetes",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 557,
+      "key": [
+        "diabetes",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 561,
+      "key": [
+        "diabetes",
+        "full",
+        "LEGACY_CAL_PAIRED",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 578,
+      "key": [
+        "diabetes",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 579,
+      "key": [
+        "diabetes",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 577,
+      "key": [
+        "diabetes",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 581,
+      "key": [
+        "diabetes",
+        "full",
+        "ADD_FIXED",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 583,
+      "key": [
+        "diabetes",
+        "full",
+        "HGB4",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 584,
+      "key": [
+        "diabetes",
+        "full",
+        "HGB4",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 582,
+      "key": [
+        "diabetes",
+        "full",
+        "HGB4",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 586,
+      "key": [
+        "diabetes",
+        "full",
+        "HGB4",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 588,
+      "key": [
+        "diabetes",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "ap"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 589,
+      "key": [
+        "diabetes",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "auroc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 587,
+      "key": [
+        "diabetes",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "pauc"
+      ],
+      "source": "arm_metrics"
+    },
+    {
+      "csv_line": 591,
+      "key": [
+        "diabetes",
+        "full",
+        "HGB4_BCE",
+        "calibrated",
+        "brier"
+      ],
+      "source": "arm_metrics"
+    }
+  ],
+  "source_keys": {
+    "arm_metrics": [
+      "dataset",
+      "family",
+      "arm",
+      "view",
+      "metric"
+    ],
+    "relative_bce": [
+      "dataset",
+      "family",
+      "candidate",
+      "comparator",
+      "view"
+    ]
+  },
+  "sources": {
+    "a2_summary": {
+      "path": "results/archive/public_selection_v8_diabetes_a2_analysis/summary.json",
+      "sha256": "153bb93eabe7ea5b9a1c064b5e06eeae7ce17d73cee9ffe433cbbb1d516f632b"
+    },
+    "arm_metrics": {
+      "path": "results/archive/public_selection_analysis_v8/tables/arm_metrics.csv",
+      "sha256": "d77a5174b83b8e6ca160f3271f3e0aa6358d8bfe62751dc1dcd42d4b1e4cb676"
+    },
+    "current_report": {
+      "path": "results/archive/public_selection_analysis_v8/CODEX_ANALYSIS.md",
+      "sha256": "e56c559ebc27f702c64852c4afd826cbb2e33a7fc8fd73fb55a4598f514a16a7"
+    },
+    "development_coverage": {
+      "path": "results/archive/smart_nested_analysis_v7/summary_coverage.json",
+      "sha256": "ff7f8e5b5385ca858982ce9deffe3d69ea1cc9f910a10885db2285ece04a687d"
+    },
+    "development_report": {
+      "path": "results/archive/smart_nested_analysis_v7/CODEX_ANALYSIS.md",
+      "sha256": "460f430e4a3cdee00b9b9160be4fa41b8bca4aa19bed452f666b114ecbcec1f1"
+    },
+    "inventory": {
+      "path": "results/archive/public_selection_analysis_v8/dataset_inventory.json",
+      "sha256": "2ab91a364b79af6a21d42e022ebc4c98e8808bc7bb8f8a89f219dc649a1977cf"
+    },
+    "relative_bce": {
+      "path": "results/archive/public_selection_analysis_v8/tables/relative_bce.csv",
+      "sha256": "e0890e7bb34e89f30fddafde3561f50ccf620e065cab7c011d8f2b044c101f28"
+    }
+  },
+  "uncertainty": "Brackets are existing 95% descriptive fixed-prediction group-reweighting ranges from 10,000 shared draws per dataset. They condition on fitted models, partitions, selection and development history; they are not population confidence intervals, training-uncertainty intervals, equivalence tests or multiplicity-controlled discoveries. No new inference was performed."
+}

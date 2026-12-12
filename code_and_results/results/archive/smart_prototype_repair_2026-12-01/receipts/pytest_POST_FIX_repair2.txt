@@ -1,0 +1,19 @@
+2026-12-02T06:09:20Z
+........................................................................ [ 59%]
+..................................................                       [100%]
+=============================== warnings summary ===============================
+tests/test_smart_term_reweighting_repair.py::test_step_underflow_status_reachable
+  <research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:84: RuntimeWarning: overflow encountered in matmul
+    eta = b + o + X @ w
+
+tests/test_smart_term_reweighting_repair.py::test_step_underflow_status_reachable
+  <research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:85: RuntimeWarning: invalid value encountered in multiply
+    loss = float(np.mean(np.logaddexp(0.0, eta) - y * eta))
+
+tests/test_smart_term_reweighting_repair.py::test_step_underflow_status_reachable
+  <research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:85: RuntimeWarning: invalid value encountered in subtract
+    loss = float(np.mean(np.logaddexp(0.0, eta) - y * eta))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+122 passed, 3 warnings in 1.08s
+EXIT 0

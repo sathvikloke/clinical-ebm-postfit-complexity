@@ -1,0 +1,40 @@
+{
+  "date_local": "2026-12-06",
+  "timezone": "America/Chicago",
+  "status": "PASS_BOUNDED_DRAFT_REVIEW",
+  "pdf_sha256": "ec0f9ef1119beff2a6c8c7d6a9e41ef94c7f8b39afbaa1f1c7ca4da4653ec3eb",
+  "tex_sha256": "b33578a835f9c95ca499133a6a1834ff6395ad6b14d8dc29b62bc0374f6fed64",
+  "pages": 5,
+  "technical_pages": 4,
+  "references_and_acknowledgments_page": 5,
+  "figures": 3,
+  "tables": 2,
+  "references": 14,
+  "all_figures_within_technical_pages": true,
+  "rendered_pages_visually_reviewed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "visual_review": "No clipped text, overlapping objects, missing glyphs or unreadable labels found at final rendered size. All three figures use embedded vector graphics.",
+  "font_records": 22,
+  "all_fonts_embedded": true,
+  "overfull_boxes": 0,
+  "unresolved_citations_or_references": 0,
+  "missing_character_warnings": 0,
+  "retained_warnings": "Four TU/ptm initialization font-shape warnings and five underfull hbox notices. Actual PDF embeds Nimbus Roman body faces and all math/figure fonts. Visually checked.",
+  "source_rows_checked_by_separate_ai_reviewer": 58,
+  "plotted_estimates_and_ranges_checked": 48,
+  "source_map_and_editable_export_hashes_match": true,
+  "scope": "Manuscript content, aggregate-source traceability, figure values and final layout. Not human scientific approval, a fresh model audit, or IEEE submission-system certification.",
+  "official_format_source": "https://embc.embs.org/2027/author-guidelines/",
+  "check_repairs": "Initial PDF text assertions were corrected for small-cap letter spacing, and font-column parsing corrected from encoding to embedding. These were check-script defects, not manuscript changes.",
+  "remaining_author_actions": [
+    "Human rewriting, claim verification and final approval",
+    "Corresponding-author email and submission metadata",
+    "Confirm final AI-disclosure wording and applicable submission declarations",
+    "Final public-release reproduction and data-redistribution permission checks"
+  ]
+}

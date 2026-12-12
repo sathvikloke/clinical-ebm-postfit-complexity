@@ -1,0 +1,288 @@
+{
+  "checks": [
+    {
+      "check": "D1_74_predictors",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D1_compact_25",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D1_missing_plus_nonmissing",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D1_full_74_bins_sum_4026",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D1_full_74_bins_pos_plus_neg",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D1_compact_25_bins_sum_4026",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D1_compact_25_bins_pos_plus_neg",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D1_reconciliation",
+      "detail": {
+        "expected": {
+          "events": 210,
+          "groups": 4023,
+          "rows": 4026
+        },
+        "match": true,
+        "observed": {
+          "events": 210,
+          "groups": 4023,
+          "rows": 4026
+        }
+      },
+      "ok": true
+    },
+    {
+      "check": "D1_group_isolation",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_LR_2027",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_LR_2028",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_LR_2029",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_RF_2027",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_RF_2028",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_RF_2029",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_HGB_2027",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_HGB_2028",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_HGB_2029",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_PUBLISHED_RF_2027",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_PUBLISHED_RF_2028",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_F_PUBLISHED_RF_2029",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_C_LR_2027",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_C_LR_2028",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_C_LR_2029",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_C_GAM_2027",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_C_GAM_2028",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_C_GAM_2029",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_C_HGB_2027",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_C_HGB_2028",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_C_HGB_2029",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_R_GAM_2027",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_R_GAM_2028",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_R_GAM_2029",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_S_A_GAM_2027",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_S_A_GAM_2028",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_S_A_GAM_2029",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_S_B_GAM_2027",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_S_B_GAM_2028",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_bins_S_B_GAM_2029",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D2_probability_quality_recomputed",
+      "detail": 1.1102230246251565e-16,
+      "ok": true
+    },
+    {
+      "check": "D2_strata_pooled_recomputed",
+      "detail": {
+        "max_err": 5.551115123125783e-17,
+        "rows": 150
+      },
+      "ok": true
+    },
+    {
+      "check": "D2_overlap_reconciles",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "D3_reference_is_matching_frozen_fold_metric",
+      "detail": 2.220446049250313e-16,
+      "ok": true
+    },
+    {
+      "check": "D3_perturbed_metrics_recomputed",
+      "detail": 2.5153490401663703e-16,
+      "ok": true
+    },
+    {
+      "check": "D3_applicable_calls_495",
+      "detail": 495,
+      "ok": true
+    },
+    {
+      "check": "D3_two_stage_aggregation_recomputed",
+      "detail": 9.367506770274758e-17,
+      "ok": true
+    },
+    {
+      "check": "D3_models_unmutated",
+      "detail": {
+        "baseline": 45,
+        "perturbed": 495
+      },
+      "ok": true
+    },
+    {
+      "check": "D4_720_timed_samples",
+      "detail": 720,
+      "ok": true
+    },
+    {
+      "check": "D4_summary_recomputed",
+      "detail": 2.3283064365386963e-10,
+      "ok": true
+    },
+    {
+      "check": "protected_roots_unchanged",
+      "detail": [],
+      "ok": true
+    },
+    {
+      "check": "source_hash_derivation",
+      "detail": null,
+      "ok": true
+    },
+    {
+      "check": "source_hash_external_bytes_only",
+      "detail": null,
+      "ok": true
+    }
+  ],
+  "failed": [],
+  "independence": "metrics recomputed with sklearn/numpy directly; bins by explicit comparisons; not using ecg_smart_reciprocal.metrics or the diagnostics module's helpers",
+  "n_checks": 52,
+  "n_failed": 0,
+  "protection_scope": "protected roots: per-file size+mtime for all files and sha256 for files <= 2 MiB; source CSVs fully byte-hashed; external CSV byte-hashed only, never parsed",
+  "utc": "2026-11-27T01:49:17.785122Z"
+}

@@ -1,0 +1,78 @@
+{
+ "artifact_index_sha256": "db66e7ad13ea8ae46492734b879f9042fada414800522a72262c47e5c8889071",
+ "combined_exports": {
+  "arm_references.csv": {
+   "bytes": 213176,
+   "path": "artifacts/smart_nested_selection/v7_bag_support_a2/arm_references.csv",
+   "sha256": "18f9182e5b2e1eb2309b54d3d5a91e89caac525bed11194ef7b95bef136c51e4"
+  },
+  "profile_references.csv": {
+   "bytes": 138815,
+   "path": "artifacts/smart_nested_selection/v7_bag_support_a2/profile_references.csv",
+   "sha256": "f346e3d22669a966ba0a6124f2a4a60528cb1ae23fec33b4ec08ba77b1c45af4"
+  },
+  "selectors.csv": {
+   "bytes": 116881,
+   "path": "artifacts/smart_nested_selection/v7_bag_support_a2/selectors.csv",
+   "sha256": "1094d8c0e6e81a0b36789ab1c51892b5c0c93c0394a6b2a026e02676a3ff998b"
+  },
+  "training_control_losses.csv": {
+   "bytes": 313657,
+   "path": "artifacts/smart_nested_selection/v7_bag_support_a2/training_control_losses.csv",
+   "sha256": "a0501584f454066077dfdf1da2a5c3a6f0229e10fd14fda39859f968263b9f7b"
+  }
+ },
+ "f0_sha256": "35af0e069247c828575770fa12e824fb2cb9f01b4696f094db22ce6018900d03",
+ "f2_sha256": "b5b6d1b017ff9ba839459a4f2cb4257fc06ce3f8542115b905e3d3841810b776",
+ "files": [
+  {
+   "bytes": 7507,
+   "path": "CODEX_RETURN.md",
+   "sha256": "e137f9f22350884fdd036a3412d531217c4c53caef889c9d523c58abea512145"
+  },
+  {
+   "bytes": 6856,
+   "path": "amended_bag_support.json",
+   "sha256": "91536dd937736b3a0079122b9b88647735f225c93c361b32e184729cf83068ed"
+  },
+  {
+   "bytes": 213176,
+   "path": "arm_references.csv",
+   "sha256": "18f9182e5b2e1eb2309b54d3d5a91e89caac525bed11194ef7b95bef136c51e4"
+  },
+  {
+   "bytes": 723,
+   "path": "bag_compatibility_summary.json",
+   "sha256": "74755100253b258411a4f1dc7f4f7dbdb0ab5ccca7d91443a20915244bcc724d"
+  },
+  {
+   "bytes": 2939,
+   "path": "repair_results.json",
+   "sha256": "e15d17bdba456ba28b5db83252e539fee720c300fe3bb550b92d4772a9055e1a"
+  },
+  {
+   "bytes": 116881,
+   "path": "selectors.csv",
+   "sha256": "1094d8c0e6e81a0b36789ab1c51892b5c0c93c0394a6b2a026e02676a3ff998b"
+  },
+  {
+   "bytes": 313657,
+   "path": "training_control_losses.csv",
+   "sha256": "a0501584f454066077dfdf1da2a5c3a6f0229e10fd14fda39859f968263b9f7b"
+  },
+  {
+   "bytes": 926,
+   "path": "verification.json",
+   "sha256": "88ba7035b08ffb5abd1b81e3e692b849852b1ce68a54dcc245e63872d7783bc4"
+  }
+ ],
+ "head_at_seal": "00f55f7346a50ff7da5c51be06cf0f9dbf3eae5d",
+ "kind": "v7_A2_portable_package",
+ "original_strict_v7_incomplete": true,
+ "repaired_selector_freeze": {
+  "path": "artifacts/smart_nested_selection/v7_bag_support_a2/private/contexts/half/r2029/f0/h0/selector_freeze.json",
+  "sha256": "2a1588a85e9691b1e72e163287e497002c3f12b3178a286499b174f680c0c362"
+ },
+ "sealed_utc": "2026-12-03T01:41:25Z",
+ "status": "A2_EXECUTION_READY_FOR_CODEX"
+}

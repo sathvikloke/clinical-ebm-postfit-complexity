@@ -1,0 +1,12 @@
+{
+  "source_and_text_check_exit_code": 0,
+  "full_check_exit_code": 2,
+  "generated_svg_files": [
+    "docs/results/two_component_analysis_v9/figures/01_calibration_operation.svg",
+    "docs/results/two_component_analysis_v9/figures/02_full_training_comparisons.svg",
+    "docs/results/two_component_analysis_v9/figures/03_full_half_comparisons.svg",
+    "docs/results/two_component_analysis_v9/figures/04_print_operation.svg",
+    "docs/results/two_component_analysis_v9/figures/05_print_comparison.svg"
+  ],
+  "disposition": "Retain native Matplotlib path-attribute whitespace to preserve audited export bytes. No source/text whitespace errors."
+}

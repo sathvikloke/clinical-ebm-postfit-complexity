@@ -1,0 +1,80 @@
+arm,selected_position,selected_params,cells
+ADD_F,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",3
+ADD_F,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",5
+ADD_F,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",1
+ADD_F,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",6
+ALN_FAST_C,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",2
+ALN_FAST_C,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",4
+ALN_FAST_C,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",2
+ALN_FAST_C,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",7
+ALN_FREQ_C,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",1
+ALN_FREQ_C,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",5
+ALN_FREQ_C,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",4
+ALN_FREQ_C,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",5
+HGB24_C,1,"{""max_leaf_nodes"": 7, ""l2_regularization"": 0.0, ""min_samples_leaf"": 20}",1
+HGB24_C,2,"{""max_leaf_nodes"": 7, ""l2_regularization"": 1.0, ""min_samples_leaf"": 10}",1
+HGB24_C,3,"{""max_leaf_nodes"": 7, ""l2_regularization"": 1.0, ""min_samples_leaf"": 20}",2
+HGB24_C,4,"{""max_leaf_nodes"": 7, ""l2_regularization"": 10.0, ""min_samples_leaf"": 10}",2
+HGB24_C,5,"{""max_leaf_nodes"": 7, ""l2_regularization"": 10.0, ""min_samples_leaf"": 20}",2
+HGB24_C,8,"{""max_leaf_nodes"": 15, ""l2_regularization"": 0.0, ""min_samples_leaf"": 10}",1
+HGB24_C,9,"{""max_leaf_nodes"": 15, ""l2_regularization"": 0.0, ""min_samples_leaf"": 20}",1
+HGB24_C,12,"{""max_leaf_nodes"": 15, ""l2_regularization"": 10.0, ""min_samples_leaf"": 10}",2
+HGB24_C,13,"{""max_leaf_nodes"": 15, ""l2_regularization"": 10.0, ""min_samples_leaf"": 20}",1
+HGB24_C,16,"{""max_leaf_nodes"": 31, ""l2_regularization"": 0.0, ""min_samples_leaf"": 10}",1
+HGB24_C,19,"{""max_leaf_nodes"": 31, ""l2_regularization"": 1.0, ""min_samples_leaf"": 20}",1
+HGB24_F,0,"{""max_leaf_nodes"": 7, ""l2_regularization"": 0.0, ""min_samples_leaf"": 10}",2
+HGB24_F,1,"{""max_leaf_nodes"": 7, ""l2_regularization"": 0.0, ""min_samples_leaf"": 20}",1
+HGB24_F,2,"{""max_leaf_nodes"": 7, ""l2_regularization"": 1.0, ""min_samples_leaf"": 10}",1
+HGB24_F,8,"{""max_leaf_nodes"": 15, ""l2_regularization"": 0.0, ""min_samples_leaf"": 10}",4
+HGB24_F,9,"{""max_leaf_nodes"": 15, ""l2_regularization"": 0.0, ""min_samples_leaf"": 20}",2
+HGB24_F,10,"{""max_leaf_nodes"": 15, ""l2_regularization"": 1.0, ""min_samples_leaf"": 10}",2
+HGB24_F,13,"{""max_leaf_nodes"": 15, ""l2_regularization"": 10.0, ""min_samples_leaf"": 20}",1
+HGB24_F,16,"{""max_leaf_nodes"": 31, ""l2_regularization"": 0.0, ""min_samples_leaf"": 10}",1
+HGB24_F,17,"{""max_leaf_nodes"": 31, ""l2_regularization"": 0.0, ""min_samples_leaf"": 20}",1
+NAT_C_K10_B16,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",2
+NAT_C_K10_B16,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",3
+NAT_C_K10_B16,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",3
+NAT_C_K10_B16,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",7
+NAT_C_K10_B32,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",6
+NAT_C_K10_B32,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",2
+NAT_C_K10_B32,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",7
+NAT_C_K25_B16,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",2
+NAT_C_K25_B16,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",2
+NAT_C_K25_B16,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",6
+NAT_C_K25_B16,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",5
+NAT_C_K25_B32,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",1
+NAT_C_K25_B32,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",5
+NAT_C_K25_B32,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",5
+NAT_C_K25_B32,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",4
+NAT_C_K50_B16,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",2
+NAT_C_K50_B16,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",3
+NAT_C_K50_B16,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",6
+NAT_C_K50_B16,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",4
+NAT_C_K50_B32,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",1
+NAT_C_K50_B32,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",5
+NAT_C_K50_B32,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",3
+NAT_C_K50_B32,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",6
+NAT_F_K10_B16,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",2
+NAT_F_K10_B16,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",2
+NAT_F_K10_B16,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",3
+NAT_F_K10_B16,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",8
+NAT_F_K10_B32,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",4
+NAT_F_K10_B32,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",5
+NAT_F_K10_B32,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",4
+NAT_F_K10_B32,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",2
+NAT_F_K25_B16,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",2
+NAT_F_K25_B16,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",6
+NAT_F_K25_B16,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",4
+NAT_F_K25_B16,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",3
+NAT_F_K25_B32,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",3
+NAT_F_K25_B32,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",3
+NAT_F_K25_B32,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",4
+NAT_F_K25_B32,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",5
+NAT_F_K50_B16,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",1
+NAT_F_K50_B16,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",5
+NAT_F_K50_B16,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",6
+NAT_F_K50_B16,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",3
+NAT_F_K50_B32,0,"{""max_bins"": 64, ""reg_lambda"": 0.0}",4
+NAT_F_K50_B32,1,"{""max_bins"": 64, ""reg_lambda"": 1.0}",4
+NAT_F_K50_B32,2,"{""max_bins"": 128, ""reg_lambda"": 0.0}",4
+NAT_F_K50_B32,3,"{""max_bins"": 128, ""reg_lambda"": 1.0}",3

@@ -1,0 +1,3 @@
+family,contexts,full_all_zero,full_nonzero_pairs_min,full_nonzero_pairs_median,sub_rankings,sub_all_zero,screening_fits,fit_seconds,contexts_needing_second_attempt
+REG,105,0,300,300.0,1260,0,1365,815.1566234037746,3
+SHORT,105,0,300,300.0,1260,0,1365,88.60936302575283,0

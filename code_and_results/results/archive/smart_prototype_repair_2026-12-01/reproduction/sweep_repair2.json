@@ -1,0 +1,298 @@
+{
+ "label": "SYNTHETIC toy sweep; old = 1e08642, repair1 = pre-review repair, repair2 = final",
+ "lp_verdicts": [
+  {
+   "data": "overlapping",
+   "scale": 1.0,
+   "count": "datasets",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1.0,
+   "count": "old_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1.0,
+   "count": "repair1_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1.0,
+   "count": "repair1_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "overlapping",
+   "scale": 1.0,
+   "count": "repair2_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1.0,
+   "count": "repair2_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "overlapping",
+   "scale": 1000000.0,
+   "count": "datasets",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1000000.0,
+   "count": "old_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1000000.0,
+   "count": "repair1_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1000000.0,
+   "count": "repair1_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "overlapping",
+   "scale": 1000000.0,
+   "count": "repair2_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1000000.0,
+   "count": "repair2_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-06,
+   "count": "datasets",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-06,
+   "count": "old_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-06,
+   "count": "repair1_correct",
+   "value": 58
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-06,
+   "count": "repair1_indeterminate",
+   "value": 2
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-06,
+   "count": "repair2_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-06,
+   "count": "repair2_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-10,
+   "count": "datasets",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-10,
+   "count": "old_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-10,
+   "count": "repair1_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-10,
+   "count": "repair1_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-10,
+   "count": "repair2_correct",
+   "value": 60
+  },
+  {
+   "data": "overlapping",
+   "scale": 1e-10,
+   "count": "repair2_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "separable",
+   "scale": 1.0,
+   "count": "datasets",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1.0,
+   "count": "old_correct",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1.0,
+   "count": "repair1_correct",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1.0,
+   "count": "repair1_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "separable",
+   "scale": 1.0,
+   "count": "repair2_correct",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1.0,
+   "count": "repair2_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "separable",
+   "scale": 1000000.0,
+   "count": "datasets",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1000000.0,
+   "count": "old_correct",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1000000.0,
+   "count": "repair1_correct",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1000000.0,
+   "count": "repair1_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "separable",
+   "scale": 1000000.0,
+   "count": "repair2_correct",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1000000.0,
+   "count": "repair2_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "separable",
+   "scale": 1e-06,
+   "count": "datasets",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1e-06,
+   "count": "old_correct",
+   "value": 39
+  },
+  {
+   "data": "separable",
+   "scale": 1e-06,
+   "count": "repair1_correct",
+   "value": 39
+  },
+  {
+   "data": "separable",
+   "scale": 1e-06,
+   "count": "repair1_indeterminate",
+   "value": 21
+  },
+  {
+   "data": "separable",
+   "scale": 1e-06,
+   "count": "repair2_correct",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1e-06,
+   "count": "repair2_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "separable",
+   "scale": 1e-10,
+   "count": "datasets",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1e-10,
+   "count": "old_correct",
+   "value": 0
+  },
+  {
+   "data": "separable",
+   "scale": 1e-10,
+   "count": "repair1_correct",
+   "value": 0
+  },
+  {
+   "data": "separable",
+   "scale": 1e-10,
+   "count": "repair1_indeterminate",
+   "value": 0
+  },
+  {
+   "data": "separable",
+   "scale": 1e-10,
+   "count": "repair2_correct",
+   "value": 60
+  },
+  {
+   "data": "separable",
+   "scale": 1e-10,
+   "count": "repair2_indeterminate",
+   "value": 0
+  }
+ ],
+ "fits_old_vs_repair2": {
+  "configurations": 840,
+  "lambda_positive_differences": [],
+  "lambda_zero_differences": []
+ }
+}

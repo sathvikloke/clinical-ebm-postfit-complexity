@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecg-as-study"
+version = "0.3.0"
+description = "Empirical study of interaction attenuation and calibration in clinical prediction"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "scikit-learn>=1.4,<2", "torch>=2.2,<3", "pandas>=2,<3", "openpyxl>=3.1,<4", "requests>=2.31,<3", "interpret-core==0.7.8", "matplotlib>=3.10,<4", "pyarrow>=24,<25", "wfdb>=4.3,<5"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+ecg-as = "ecg_as.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

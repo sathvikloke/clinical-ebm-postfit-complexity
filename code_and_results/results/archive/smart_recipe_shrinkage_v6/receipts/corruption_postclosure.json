@@ -1,0 +1,88 @@
+{
+  "results": [
+    {
+      "corruption": "UNMODIFIED",
+      "n_failed": 0,
+      "pass": true,
+      "failed": []
+    },
+    {
+      "corruption": "changed_source_identity",
+      "expected": "f0_current",
+      "failed": [
+        "f0_current"
+      ],
+      "crashed": false,
+      "pass": true
+    },
+    {
+      "corruption": "wrong_parent_recipe",
+      "expected": "fixed_recipe_model",
+      "failed": [
+        "fixed_recipe_model"
+      ],
+      "crashed": false,
+      "pass": true
+    },
+    {
+      "corruption": "wrong_alpha_alias",
+      "expected": "arm_alias",
+      "failed": [
+        "arm_alias"
+      ],
+      "crashed": false,
+      "pass": true
+    },
+    {
+      "corruption": "dropped_prediction_rows",
+      "expected": "prediction_rows",
+      "failed": [
+        "context_rowwise_checks_skipped",
+        "prediction_rows"
+      ],
+      "crashed": false,
+      "pass": true
+    },
+    {
+      "corruption": "duplicated_evaluation_keys",
+      "expected": "eval_membership",
+      "failed": [
+        "eval_membership"
+      ],
+      "crashed": false,
+      "pass": true
+    },
+    {
+      "corruption": "corrupted_coefficient",
+      "expected": "sigmoid_stationarity",
+      "failed": [
+        "cutoff_recomputed",
+        "prediction_recomputed",
+        "sigmoid_stationarity"
+      ],
+      "crashed": false,
+      "pass": true
+    },
+    {
+      "corruption": "corrupted_cutoff",
+      "expected": "cutoff_recomputed",
+      "failed": [
+        "cutoff_recomputed",
+        "policy_recomputed"
+      ],
+      "crashed": false,
+      "pass": true
+    },
+    {
+      "corruption": "missing_payload_file",
+      "expected": "missing_payload",
+      "failed": [
+        "missing_payload"
+      ],
+      "crashed": false,
+      "pass": true
+    }
+  ],
+  "all_pass": true,
+  "checker_sha256": "8fa79c3f19fbd9932896e5a91e5336ddd8dbd9ae73d2b30e5ce2dad4d8de0a1b"
+}

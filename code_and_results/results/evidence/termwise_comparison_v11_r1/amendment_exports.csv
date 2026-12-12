@@ -1,0 +1,10 @@
+context_id,admitted,exported,rows,native_reconstruction_max_abs,v9_crosscheck_max_abs,saturated_0,saturated_1,reference_final_E_prob_max_abs_diff,implementation_dependence,reload_designated,reload_status
+arrhythmia/full/r2027/f0,True,True,86,6.217248937900877e-15,0.0,0,0,1.8669311541152922e-08,False,True,IDENTICAL
+arrhythmia/half/r2027/f0/h0,True,True,86,3.552713678800501e-15,0.0,0,0,1.3210659122186996e-08,False,False,
+ctg/full/r2027/f0,True,True,424,1.4210854715202004e-14,0.0,0,0,7.435917004361414e-08,False,True,IDENTICAL
+ctg/half/r2027/f0/h0,True,True,424,1.0658141036401503e-14,0.0,0,0,1.0480602252727067e-07,False,False,
+diabetes/full/r2027/f0,True,True,4000,4.440892098500626e-15,0.0,0,0,3.1076413664621327e-09,False,True,IDENTICAL
+diabetes/half/r2027/f0/h0,True,True,4000,3.552713678800501e-15,0.0,0,0,7.794826895057838e-09,False,False,
+smart_development/full/r2027/f0,True,True,803,8.881784197001252e-15,0.0,0,0,4.761031535682747e-08,False,True,IDENTICAL
+smart_development/half/r2027/f0/h0,True,True,803,9.769962616701378e-15,0.0,0,0,7.138805263595671e-08,False,False,
+smart_transport/full/r2027,True,True,3287,1.4210854715202004e-14,0.0,0,0,2.0880711282256215e-07,False,True,IDENTICAL

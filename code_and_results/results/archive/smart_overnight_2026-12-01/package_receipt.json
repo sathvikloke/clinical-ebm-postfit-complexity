@@ -1,0 +1,141 @@
+{
+ "packet": "smart_overnight_2026-12-01",
+ "created_utc": "2026-12-02T04:32:21Z",
+ "n_files": 25,
+ "files": [
+  {
+   "path": "README.md",
+   "bytes": 1765,
+   "sha256": "cd4d6e40d2b4e91afc55aab51f18dd0c5591a182de3a66e4f74416dee67c10f1"
+  },
+  {
+   "path": "alignment_contract.md",
+   "bytes": 5772,
+   "sha256": "45203b2a5e32b2bc0907d4cbd4d4d7a455de04f84f9f79167f9cca924282ead7"
+  },
+  {
+   "path": "gap_resolution.csv",
+   "bytes": 9560,
+   "sha256": "78498f8f7b701d876d189bb0ebd614ddc765619ef7c9d9b44bf54143b55e1a1b"
+  },
+  {
+   "path": "intake.json",
+   "bytes": 2353,
+   "sha256": "38dcb709b616c98d81c7bf719ab62ff13c4c08f9431d690ceb9a208758c206bf"
+  },
+  {
+   "path": "literature/O1_RETURN.md",
+   "bytes": 5818,
+   "sha256": "d79e4c963c36905e597a4659fa41fd1ba22edb5aec406016153e1632c115eeec"
+  },
+  {
+   "path": "literature/claim_checks.json",
+   "bytes": 6657,
+   "sha256": "dac69bd62ea9023c92a27503e9dbf60e74515509d144d555b4d06c75dccbd251"
+  },
+  {
+   "path": "literature/extractions.jsonl",
+   "bytes": 23390,
+   "sha256": "44cbe5b335f1c966107bac79f2566826e41192025de9f0e6e5f6a0b2af391bc7"
+  },
+  {
+   "path": "literature/qualifications.md",
+   "bytes": 7131,
+   "sha256": "2fbd192a2b4c82f2a2e7543631d50ac397aace68493e516346614b6a62885ac6"
+  },
+  {
+   "path": "literature/source_ledger.csv",
+   "bytes": 13107,
+   "sha256": "2778fff7299eed62db839693d909a3eecfb65a36e0dd2ad77f395264aa472592"
+  },
+  {
+   "path": "literature/version_differences.md",
+   "bytes": 6181,
+   "sha256": "4be50197d7c9f9675b46b74563867bdaa39b5bd10d9590962d9d90b506799357"
+  },
+  {
+   "path": "progress.json",
+   "bytes": 1431,
+   "sha256": "219aa6196ac2430f8767faa063dafb01e45ff602ce2ca1048480bc678a03ce4b"
+  },
+  {
+   "path": "prospective_comparator_contract.md",
+   "bytes": 6139,
+   "sha256": "43e6e31e1319b493749880eeaedaab41a04ff4ed3448563b161f6aef0f029c64"
+  },
+  {
+   "path": "resource_and_fit_ledger.json",
+   "bytes": 2823,
+   "sha256": "ec2b7833357a3057af3f2347517a4b91f06679672b65f5306e95f926a20db679"
+  },
+  {
+   "path": "return.md",
+   "bytes": 7030,
+   "sha256": "ad59f6dc2935c77e845912368dde9c5c592e8b397069a426ce005c8588511423"
+  },
+  {
+   "path": "review/O4_review.md",
+   "bytes": 17471,
+   "sha256": "906243963f3de7f48469c33b1669c8c27d10baaac6e65b9a078f971219f486b1"
+  },
+  {
+   "path": "review/coordinator_claim_checks.json",
+   "bytes": 4009,
+   "sha256": "cc1713d951ea3f35d818c146e8ef7ba3c2fe4ab3cdd21b7148437e182a6ee4a6"
+  },
+  {
+   "path": "review/pre_repair_cycle1/resource_and_fit_ledger.json",
+   "bytes": 2389,
+   "sha256": "dc006d0b33f00a6b7fe3473b3857c2bf2b9574c45c2f63ed31ed6955ea32369d"
+  },
+  {
+   "path": "review/pre_repair_cycle1/synthetic_results.json",
+   "bytes": 8989,
+   "sha256": "eba66c09efc0b8fed77ce161a0884103b8a38b34d0435e08ff61b125a509e202"
+  },
+  {
+   "path": "review/repair_log.md",
+   "bytes": 3305,
+   "sha256": "106c93b9cf7fbebcf9e2f1292991ec54fbaf9380416923f3a30dbe3eb8aa28ec"
+  },
+  {
+   "path": "selection_calibration_dependency.md",
+   "bytes": 3648,
+   "sha256": "235edaaabf9836cac6ccc4407088e91f446a65c48f2b30986fcd9758e8424758"
+  },
+  {
+   "path": "term_overlap_by_context.csv",
+   "bytes": 5903,
+   "sha256": "e46ea1379e24e61ca22d984dcdfb109648e1e9e942af6de461d624103bb4b4de"
+  },
+  {
+   "path": "term_pairs_by_fit.jsonl",
+   "bytes": 431419,
+   "sha256": "689aff7dbcc44af563c397d958264c27467c8fdf7991d82028a07023cb365b1c"
+  },
+  {
+   "path": "term_reweighting/synthetic_results.json",
+   "bytes": 10960,
+   "sha256": "5ffbda20fbef4bf1f0bdc14a884321f3e0f0501e530e017b035d3569ca97e713"
+  },
+  {
+   "path": "term_schema_inventory.csv",
+   "bytes": 40947,
+   "sha256": "71d2a326f35dd1ad8b260c6bce43b967b3950381b92801f407f782e65238f692"
+  },
+  {
+   "path": "verification.json",
+   "bytes": 2621,
+   "sha256": "73131ee3601f4b147340a34edf0af4527726edf7b3613d793f7a5aaefd874941"
+  }
+ ],
+ "code": {
+  "src/ecg_smart_term_reweighting_prototype/__init__.py": "dc088479544b613126e8dfcfa39a29092f0ef5177e443e17af40387ce583f1bf",
+  "src/ecg_smart_term_reweighting_prototype/metadata.py": "c9f92fad695ccd1db1031357b11043e8758a40eba0377cbf69fb230fdc6be044",
+  "src/ecg_smart_term_reweighting_prototype/adapter.py": "77cf5defdb07c06e8333dd35594c481421783659764aeac0c756314c9850fbd2",
+  "src/ecg_smart_term_reweighting_prototype/optimizer.py": "ec327bb1375d9495e8903d9f6bb794a5779c00a62050ad134f4cc80d56b8a8ff",
+  "scripts/smart_term_reweighting_synthetic.py": "39c319a29d66c379a06640fcd1f9dc3a7b2d2706d1dcb9d4dd50184661f76c1f",
+  "tests/test_smart_term_reweighting_synthetic.py": "b571c6cfb967534aabfdc43577505361cc32d1842bea46653cd4b9eef14f5b5f"
+ },
+ "note": "gap_resolution.csv normalized CRLF->LF and trailing whitespace stripped before receipt; content unchanged"
+}

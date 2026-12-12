@@ -1,0 +1,18 @@
+{
+  "specified_utc": "2026-12-02T04:51:19.000181+00:00",
+  "exposure": "v6 outcomes already inspected; diagnostic specified post-result",
+  "inputs": [
+    {
+      "path": "docs/results/smart_selection_diagnostic_2026-12-01/analysis_spec.md",
+      "sha256": "e941c7b5b603ffa825459aef3792d2d89ff3e1a05dcdcf2463510eeb60abe26a"
+    },
+    {
+      "path": "scripts/smart_selection_diagnostic_20261201.py",
+      "sha256": "f170a79076cf61beee5e2e4de00cc196aa7e8845cc88b1e0b68912711dee5e0b"
+    },
+    {
+      "path": "docs/results/smart_recipe_shrinkage_v6/selected_alpha.csv",
+      "sha256": "c5a563513cf84d3f38b378adaae02647f2faa884ab6cdb090c3b0713ba0bd933"
+    }
+  ]
+}

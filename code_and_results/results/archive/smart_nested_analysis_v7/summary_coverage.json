@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "counts": {
+    "arm_bands": 180,
+    "contrast_bands": 300,
+    "policy_bands": 90,
+    "policy_contrast_bands": 150,
+    "repeat_points": 540,
+    "relative_bce_bands": 60,
+    "training_amount_interaction_bands": 40
+  },
+  "half_aggregation": "mean two half metrics, equal folds, equal repeats; no probability ensemble",
+  "original_blocked_half_context": "half/r2029/f0/h0",
+  "half_results_include_declared_A2_recovery": true,
+  "full_lane_unaltered_by_A2": true
+}

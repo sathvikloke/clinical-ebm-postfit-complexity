@@ -1,0 +1,155 @@
+{
+  "study_id": "smart_repair_dev_v2",
+  "date": "2026-11-27",
+  "owner": "Codex",
+  "status": "FROZEN_BEFORE_NEW_OUTER_METRICS",
+  "purpose": "Bounded exploratory development comparison of shorter and regularized EBM training after verified v1 overfitting; test selector value with matched additive,FAST,frequency,mean-rank controls",
+  "output_root": "artifacts/smart_interactions_diagnosis/2026-11-27/repair_dev_v2",
+  "source_config": "configs/smart_interactions_v1.json",
+  "source_commit": "e167d3d",
+  "external_access": false,
+  "repeats": [
+    2027,
+    2028,
+    2029
+  ],
+  "outer_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selectors": [
+    "none",
+    "fast",
+    "freq",
+    "mean"
+  ],
+  "k": 10,
+  "families": {
+    "SHORT": {
+      "common": "v1 except final max_leaves2 and the round grid; reference stays3leaves but uses100rounds",
+      "grid": [
+        {
+          "max_rounds": 25
+        },
+        {
+          "max_rounds": 100
+        },
+        {
+          "max_rounds": 250
+        },
+        {
+          "max_rounds": 500
+        }
+      ],
+      "reference": {
+        "max_rounds": 100,
+        "max_leaves": 3
+      },
+      "explicit_bags": false
+    },
+    "REG": {
+      "common_overrides": {
+        "max_rounds": 5000,
+        "max_leaves": 2,
+        "learning_rate": 0.015,
+        "outer_bags": 4,
+        "inner_bags": 0,
+        "validation_size": 0.15,
+        "early_stopping_rounds": 100,
+        "early_stopping_tolerance": 1e-05,
+        "smoothing_rounds": 75,
+        "interaction_smoothing_rounds": 75,
+        "greedy_ratio": 10.0,
+        "cyclic_progress": false,
+        "min_samples_leaf": 20,
+        "missing": "separate",
+        "min_hessian": 0.0001,
+        "n_jobs": 1
+      },
+      "grid": [
+        {
+          "max_bins": 64,
+          "reg_lambda": 0.0
+        },
+        {
+          "max_bins": 64,
+          "reg_lambda": 1.0
+        },
+        {
+          "max_bins": 128,
+          "reg_lambda": 0.0
+        },
+        {
+          "max_bins": 128,
+          "reg_lambda": 1.0
+        }
+      ],
+      "reference": {
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "explicit_bags": true,
+      "bags": "four deterministic StratifiedGroupKFold(n_splits=6,shuffle=True) draws; first fold is validation, remaining training; distinct seeded draw per bag; +1train,-1validation; shape(nrows,4), all originalfull74 groups together; fit subsets only"
+    }
+  },
+  "screening": {
+    "subsamples": 12,
+    "fraction": 0.8,
+    "rules": "v1group_subsample andFAST/frequency/mean selectors, top10 counts; each subsample refitted with its own within-subset group bags forREG",
+    "min_samples_leaf": 20,
+    "min_hessian": 0.0001,
+    "max_interaction_bins": 16,
+    "cache": "family+repeat+exactrows+source/runtime/config hash; ranks shared across final candidates/selectors only inside identical permitted subsets"
+  },
+  "selection": "same3innerfolds and pAUC/AP/BCE/fixedorder asv1; raw predictions; noouter basedhyperparameterchoice",
+  "calibration": "same3originalcalibrationfolds and explicit sigmoid-on-logit asv1; selector refitted within everyclone; fullparentrefit aftercalibrator",
+  "seed": "SHA256 canonical JSON(campaign,repeat,sorted rows,purpose,subsample_index) first8hex; arm/candidateexcluded forpaired controls; bag seeds distinct perbag; allseedpurposes frozen in code beforefit",
+  "comparators": "reuse15folds frozen C_HGB_NATIVE,F_HGB_NATIVE,C_EBM0,C_FAST10,C_FREQ10,C_MEAN10 v1 predictions withidentitychecks; samereleasedrows/splits/calibrationformula, disclosechangedEBMtuningbudget/recipe",
+  "matrix": {
+    "families": 2,
+    "arms_per_family": 4,
+    "outer_partitions": 15,
+    "outer_cells": 120,
+    "base_fits_per_cell": 16,
+    "base_fits": 1920,
+    "screening_contexts": 210,
+    "screening_fits_per_context": 13,
+    "screening_fits": 2730,
+    "total_fits_cap_before_retries": 4650,
+    "maximum_internal_bag_instances": 11625,
+    "count_note": "4650 estimator.fit calls; REG has4 internal bags per fit; counts are not equal compute. Screening and final models may each have main/pair stages."
+  },
+  "evaluation": {
+    "primary": "calibrated standardizedpAUCmaxfpr.1 meanfold thenmeanrepeat",
+    "other_metrics": [
+      "ap",
+      "auroc",
+      "bce",
+      "brier"
+    ],
+    "views": [
+      "raw",
+      "calibrated"
+    ],
+    "save_predictions": true,
+    "zero_rank_and_zero_pair_checks": true,
+    "train_outer_gap": true,
+    "selected_rounds_and_stopping_counts": true,
+    "interpretation": "allnewresults exploratory because developmentalreadyinspected; noindependentvalidation orcontributionclaimfrompointgain alone; noindependentfoldsignificancetests",
+    "bag_validation_limit": "Pair selection uses the whole permitted fitting partition, including eventual bag-validation rows; internal bag validation is an optimization heuristic, not unbiased validation of the entire selector. Outer and inner evaluation rows remain excluded."
+  },
+  "operations": {
+    "max_workers": 4,
+    "threads_per_fit": 1,
+    "wall_cap_hours": 8,
+    "max_attempts": 2,
+    "one_coordinator": true,
+    "stop_rule": "completefixed120cells evenunfavorable; nooutcome-drivennewvariants; ifcapblock retainpartial",
+    "privacy": "models/rows/predictionslocalignored",
+    "preserve_v1": true
+  },
+  "success_assessment": "Report allcontrols. Improvementoverv1 isrecipe improvement; frequency-specific evidence requires advantageovermatchedFAST andMEAN plusadditive; beatingcompactHGBdoesnotmeanbeatingfullHGB; noautomatic scientificsuccessgate."
+}

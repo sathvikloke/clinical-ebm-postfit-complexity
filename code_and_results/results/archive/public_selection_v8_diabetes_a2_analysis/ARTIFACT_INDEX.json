@@ -1,0 +1,50 @@
+{
+  "scope": "aggregate saved-prediction numerical impact; no patient-level data",
+  "files": [
+    {
+      "path": "docs/results/public_selection_v8_diabetes_a2_analysis/CODEX_ANALYSIS.md",
+      "sha256": "762abc6e303d311277cd6347a8d645e3c41c2334cc89d66e0b3789322849e2ea",
+      "bytes": 9590
+    },
+    {
+      "path": "docs/results/public_selection_v8_diabetes_a2_analysis/INDEPENDENT_REVIEW.md",
+      "sha256": "843cce8676b975af7c1dca24abcce1c90d65ce020881084a4760919ea66ead2d",
+      "bytes": 2463
+    },
+    {
+      "path": "docs/results/public_selection_v8_diabetes_a2_analysis/arm_metrics.csv",
+      "sha256": "2df9e0200f77a7fe1f7f320bf53e662dc2ea9f183c1cfa320c35ea43c089c17d",
+      "bytes": 15234
+    },
+    {
+      "path": "docs/results/public_selection_v8_diabetes_a2_analysis/cell_metrics.csv",
+      "sha256": "27671b94860348c5d8fabb2c0ddc8146dd046831041c61cda6c030d42a9e86cd",
+      "bytes": 498493
+    },
+    {
+      "path": "docs/results/public_selection_v8_diabetes_a2_analysis/contrasts.csv",
+      "sha256": "33aad7dc6fdc5802efd4db883c1c4af2aa885fd3f035559bde8aa090d8f12117",
+      "bytes": 31018
+    },
+    {
+      "path": "docs/results/public_selection_v8_diabetes_a2_analysis/loss_change_bounds.csv",
+      "sha256": "5ead2b09a790d681aa8e230c4363d5afdfb8341ae098f8a53979cb8685021fc6",
+      "bytes": 63009
+    },
+    {
+      "path": "docs/results/public_selection_v8_diabetes_a2_analysis/profile_changes.csv",
+      "sha256": "550e6ef61e24de96446318a4fd910dcadc167e0d5cc7b603819971c9f529ea6d",
+      "bytes": 19778
+    },
+    {
+      "path": "docs/results/public_selection_v8_diabetes_a2_analysis/relative_bce.csv",
+      "sha256": "73a8e445199548cd94def84ef1ffd98c6ecc145d9f1af8dc97a31de67730179e",
+      "bytes": 6056
+    },
+    {
+      "path": "docs/results/public_selection_v8_diabetes_a2_analysis/summary.json",
+      "sha256": "153bb93eabe7ea5b9a1c064b5e06eeae7ce17d73cee9ffe433cbbb1d516f632b",
+      "bytes": 1697
+    }
+  ]
+}

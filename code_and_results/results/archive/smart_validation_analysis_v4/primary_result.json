@@ -1,0 +1,31 @@
+{
+  "primary": {
+    "population": "all",
+    "candidate": "NAT_F_ADAPT",
+    "comparator": "HGB4_F",
+    "repeat": "mean_of_three_differences",
+    "view": "calibrated",
+    "metric": "pauc",
+    "primary": true,
+    "direction_favors_candidate": "positive",
+    "estimate": 0.0016144773236024628,
+    "ci_low": -0.010781285938824294,
+    "ci_high": 0.014154670854708055,
+    "valid_draws": 10000,
+    "invalid_draws": 0,
+    "interval_valid": true,
+    "interval_scope": "conditional_on_defined_draws; secondary intervals descriptive"
+  },
+  "decision": "superiority_inconclusive",
+  "population": {
+    "population": "all",
+    "n": 3287,
+    "events": 209,
+    "nonevents": 3078,
+    "metrics_eligible": true,
+    "alias": null,
+    "reason": null
+  },
+  "limits": "conditionalcohort/fittedmodel uncertainty only; does not include developmentselection or trainingprocess uncertainty; exactvectorclusters cannot prove truepatient/siteindependence",
+  "no_equivalence_claim": true
+}

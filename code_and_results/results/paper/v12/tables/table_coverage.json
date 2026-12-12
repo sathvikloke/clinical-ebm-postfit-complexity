@@ -1,0 +1,337 @@
+{
+  "checks": {
+    "a2_abs_reconstruction": "PASS",
+    "a2_rel_reconstruction": "PASS",
+    "a3_effects_match_setting_contrasts": "PASS",
+    "a3_half_minus_full_identity_absolute": "PASS",
+    "a3_half_minus_full_identity_relative": "PASS",
+    "a4_counts_match_alias_registry": "PASS",
+    "a4_counts_sum_to_denominator": "PASS",
+    "a4_denominator_matches_catalog": "PASS",
+    "a4_diabetes_a2_choices_equal_original": "PASS",
+    "a5_orientation_public_bce_selected_full": "PASS",
+    "b1_alpha": "PASS",
+    "b1_context_count": "PASS",
+    "b1_family_means": "PASS",
+    "b1_median": "PASS",
+    "b1_net_vs_expected": "PASS",
+    "b1_net_vs_loss_family": "PASS",
+    "b1_share": "PASS",
+    "b1_sign_counts": "PASS",
+    "b1_worst_context_identity": "PASS",
+    "b1_worst_contribution": "PASS",
+    "b2_component_transfer_values": "PASS",
+    "b3_codex_sparsity_quote": "PASS",
+    "b3_final_rows": "PASS",
+    "b3_fit_summary_matches_context_coverage": "PASS",
+    "b3_paired_loss_contrasts": "PASS",
+    "b3_reported_full_medians": "PASS",
+    "comparator_matrix_equals_v9": "PASS",
+    "cross_version:v10_arm_summary": "PASS",
+    "cross_version:v10_policy_summary": "PASS",
+    "cross_version:v11_arm_summary": "PASS",
+    "diagnostic_copy_equals_v9:existing_bce_full_half": "PASS",
+    "diagnostic_copy_equals_v9:existing_contrasts": "PASS",
+    "diagnostic_copy_equals_v9:existing_half_minus_full": "PASS",
+    "diagnostic_copy_equals_v9:existing_policy_contrasts": "PASS",
+    "diagnostic_copy_equals_v9:existing_policy_metrics": "PASS",
+    "diagnostic_copy_equals_v9:existing_primary": "PASS",
+    "diagnostic_copy_equals_v9:existing_relative_bce": "PASS",
+    "diagnostic_copy_equals_v9:existing_secondary_metrics": "PASS",
+    "display_rounding": "PASS",
+    "key_unique:a1_principal_loss.csv": "PASS",
+    "key_unique:a2_paired_contextual.csv": "PASS",
+    "key_unique:a2_paired_primary.csv": "PASS",
+    "key_unique:a3_half_minus_full.csv": "PASS",
+    "key_unique:a4_alpha_frequency.csv": "PASS",
+    "key_unique:a5_hgb_controls.csv": "PASS",
+    "key_unique:a5_hgb_recipe_facts.csv": "PASS",
+    "key_unique:a6_policy_contrasts.csv": "PASS",
+    "key_unique:a6_policy_metrics.csv": "PASS",
+    "key_unique:a6_policy_provenance.csv": "PASS",
+    "key_unique:a6_secondary_contrasts.csv": "PASS",
+    "key_unique:a6_secondary_metrics.csv": "PASS",
+    "key_unique:a7_datasets.csv": "PASS",
+    "key_unique:a8_coverage.csv": "PASS",
+    "key_unique:availability_issues.csv": "PASS",
+    "key_unique:b1_arrhythmia_half_contexts.csv": "PASS",
+    "key_unique:b1_loss_concentration.csv": "PASS",
+    "key_unique:b1_summary.csv": "PASS",
+    "key_unique:b2_coefficient_summary.csv": "PASS",
+    "key_unique:b2_component_transfer.csv": "PASS",
+    "key_unique:b2_confident_errors.csv": "PASS",
+    "key_unique:b2_definitions.csv": "PASS",
+    "key_unique:b3_sparsity_contexts.csv": "PASS",
+    "key_unique:b3_sparsity_settings.csv": "PASS",
+    "key_unique:checks.csv": "PASS",
+    "key_unique:evidence_long.csv": "PASS",
+    "key_unique:table_source_map.csv": "PASS",
+    "primary_rows_equal_contrast_rows": "PASS"
+  },
+  "generator": "scripts/release_v12/tables.py",
+  "inputs_declared": 56,
+  "inputs_read": 56,
+  "source_map_entries": 6607,
+  "tables": {
+    "TABLES_NOTES.md": {
+      "columns": 0,
+      "format": "markdown",
+      "rows": 0
+    },
+    "a1_principal_loss.csv": {
+      "columns": 19,
+      "format": "csv",
+      "rows": 110
+    },
+    "a1_principal_loss.md": {
+      "columns": 11,
+      "format": "markdown",
+      "rows": 12
+    },
+    "a1_principal_loss.tex": {
+      "columns": 11,
+      "format": "latex_booktabs",
+      "rows": 10
+    },
+    "a2_paired_contextual.csv": {
+      "columns": 35,
+      "format": "csv",
+      "rows": 183
+    },
+    "a2_paired_contextual.md": {
+      "columns": 7,
+      "format": "markdown",
+      "rows": 183
+    },
+    "a2_paired_primary.csv": {
+      "columns": 35,
+      "format": "csv",
+      "rows": 70
+    },
+    "a2_paired_primary.md": {
+      "columns": 6,
+      "format": "markdown",
+      "rows": 63
+    },
+    "a2_paired_primary.tex": {
+      "columns": 6,
+      "format": "latex_booktabs",
+      "rows": 63
+    },
+    "a3_half_minus_full.csv": {
+      "columns": 29,
+      "format": "csv",
+      "rows": 70
+    },
+    "a3_half_minus_full.md": {
+      "columns": 9,
+      "format": "markdown",
+      "rows": 28
+    },
+    "a3_half_minus_full.tex": {
+      "columns": 9,
+      "format": "latex_booktabs",
+      "rows": 28
+    },
+    "a4_alpha_frequency.csv": {
+      "columns": 15,
+      "format": "csv",
+      "rows": 270
+    },
+    "a4_alpha_frequency.md": {
+      "columns": 9,
+      "format": "markdown",
+      "rows": 54
+    },
+    "a4_alpha_frequency.tex": {
+      "columns": 9,
+      "format": "latex_booktabs",
+      "rows": 9
+    },
+    "a5_hgb_controls.csv": {
+      "columns": 17,
+      "format": "csv",
+      "rows": 156
+    },
+    "a5_hgb_controls.md": {
+      "columns": 10,
+      "format": "markdown",
+      "rows": 10
+    },
+    "a5_hgb_recipe_facts.csv": {
+      "columns": 6,
+      "format": "csv",
+      "rows": 22
+    },
+    "a6_policy_contrasts.csv": {
+      "columns": 23,
+      "format": "csv",
+      "rows": 1230
+    },
+    "a6_policy_metrics.csv": {
+      "columns": 16,
+      "format": "csv",
+      "rows": 550
+    },
+    "a6_policy_metrics.md": {
+      "columns": 8,
+      "format": "markdown",
+      "rows": 100
+    },
+    "a6_policy_provenance.csv": {
+      "columns": 9,
+      "format": "csv",
+      "rows": 6
+    },
+    "a6_policy_provenance.md": {
+      "columns": 5,
+      "format": "markdown",
+      "rows": 6
+    },
+    "a6_secondary_contrasts.csv": {
+      "columns": 22,
+      "format": "csv",
+      "rows": 984
+    },
+    "a6_secondary_contrasts.md": {
+      "columns": 6,
+      "format": "markdown",
+      "rows": 63
+    },
+    "a6_secondary_metrics.csv": {
+      "columns": 15,
+      "format": "csv",
+      "rows": 440
+    },
+    "a6_secondary_metrics.md": {
+      "columns": 6,
+      "format": "markdown",
+      "rows": 100
+    },
+    "a7_datasets.csv": {
+      "columns": 19,
+      "format": "csv",
+      "rows": 5
+    },
+    "a7_datasets.md": {
+      "columns": 10,
+      "format": "markdown",
+      "rows": 5
+    },
+    "a8_coverage.csv": {
+      "columns": 14,
+      "format": "csv",
+      "rows": 5790
+    },
+    "a8_coverage.md": {
+      "columns": 7,
+      "format": "markdown",
+      "rows": 10
+    },
+    "availability_issues.csv": {
+      "columns": 6,
+      "format": "csv",
+      "rows": 4
+    },
+    "b1_arrhythmia_half_contexts.csv": {
+      "columns": 26,
+      "format": "csv",
+      "rows": 30
+    },
+    "b1_arrhythmia_half_contexts.md": {
+      "columns": 11,
+      "format": "markdown",
+      "rows": 30
+    },
+    "b1_loss_concentration.csv": {
+      "columns": 19,
+      "format": "csv",
+      "rows": 16
+    },
+    "b1_summary.csv": {
+      "columns": 5,
+      "format": "csv",
+      "rows": 21
+    },
+    "b2_coefficient_summary.csv": {
+      "columns": 17,
+      "format": "csv",
+      "rows": 54
+    },
+    "b2_coefficient_summary.md": {
+      "columns": 9,
+      "format": "markdown",
+      "rows": 54
+    },
+    "b2_component_transfer.csv": {
+      "columns": 22,
+      "format": "csv",
+      "rows": 6
+    },
+    "b2_component_transfer.md": {
+      "columns": 8,
+      "format": "markdown",
+      "rows": 6
+    },
+    "b2_confident_errors.csv": {
+      "columns": 21,
+      "format": "csv",
+      "rows": 732
+    },
+    "b2_confident_errors.md": {
+      "columns": 7,
+      "format": "markdown",
+      "rows": 8
+    },
+    "b2_definitions.csv": {
+      "columns": 4,
+      "format": "csv",
+      "rows": 8
+    },
+    "b2_definitions.md": {
+      "columns": 2,
+      "format": "markdown",
+      "rows": 8
+    },
+    "b3_sparsity_contexts.csv": {
+      "columns": 20,
+      "format": "csv",
+      "rows": 183
+    },
+    "b3_sparsity_contexts.md": {
+      "columns": 8,
+      "format": "markdown",
+      "rows": 183
+    },
+    "b3_sparsity_settings.csv": {
+      "columns": 30,
+      "format": "csv",
+      "rows": 10
+    },
+    "b3_sparsity_settings.md": {
+      "columns": 10,
+      "format": "markdown",
+      "rows": 9
+    },
+    "b3_sparsity_settings.tex": {
+      "columns": 10,
+      "format": "latex_booktabs",
+      "rows": 9
+    },
+    "checks.csv": {
+      "columns": 7,
+      "format": "csv",
+      "rows": 67
+    },
+    "evidence_long.csv": {
+      "columns": 42,
+      "format": "csv",
+      "rows": 8297
+    },
+    "table_source_map.csv": {
+      "columns": 8,
+      "format": "csv",
+      "rows": 6607
+    }
+  }
+}

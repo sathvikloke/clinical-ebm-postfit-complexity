@@ -1,0 +1,391 @@
+{
+ "interface": "clean_environment_reproduction_v12",
+ "executed_utc": "2026-12-07T06:16Z to 2026-12-07T06:19Z",
+ "release_commit": "6fe94cb",
+ "release_manifest_sha256": "e26851068748ac9706502616f5071d43e6eb6c089afa0f3c045993bf944adf75",
+ "export": {
+  "exported_files": 1473,
+  "manifest_files": 1471,
+  "manifest_sha256": "e26851068748ac9706502616f5071d43e6eb6c089afa0f3c045993bf944adf75",
+  "export_listing_sha256": "4e8d0889895d172601acc663f2150ad1001a7f93f1b1904539efabf1a8b8b38c",
+  "symlinks": [],
+  "git_present": false
+ },
+ "procedure": "Only the files listed in release_manifest_v12.json, plus the manifest and its SHA-256 file, were copied into a new empty directory outside the repository (no .git, no symlinks, no caches). A new virtual environment was created with Python 3.11.15 and the pinned render lock was installed. Every Python step ran with PYTHONPATH and PYTHONHOME unset, PYTHONNOUSERSITE=1 and python -I.",
+ "interpreter_probe": {
+  "executable": "<cleanroom>/release/.venv/bin/python",
+  "prefix": "<cleanroom>/release/.venv",
+  "base_prefix": "/opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11",
+  "path": [
+   "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python311.zip",
+   "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11",
+   "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11/lib-dynload",
+   "<cleanroom>/release/.venv/lib/python3.11/site-packages"
+  ],
+  "flags": [
+   1,
+   1,
+   1
+  ]
+ },
+ "steps": [
+  {
+   "step": "01_venv",
+   "argv": [
+    "/opt/homebrew/bin/python3.11",
+    "-m",
+    "venv",
+    ".venv"
+   ],
+   "cwd": "<cleanroom>/release",
+   "exit_code": 0,
+   "seconds": 1.56,
+   "stdout_tail": "",
+   "stderr_tail": "",
+   "expected_zero_exit": true
+  },
+  {
+   "step": "02_pip_install",
+   "argv": [
+    "<cleanroom>/release/.venv/bin/python",
+    "-m",
+    "pip",
+    "install",
+    "--disable-pip-version-check",
+    "-r",
+    "requirements-render-lock.txt"
+   ],
+   "cwd": "<cleanroom>/release",
+   "exit_code": 0,
+   "seconds": 3.39,
+   "stdout_tail": "ollecting tzdata==2026.6 (from -r requirements-render-lock.txt (line 11))\n  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)\nUsing cached numpy-2.1.3-cp311-cp311-macosx_14_0_arm64.whl (5.4 MB)\nUsing cached matplotlib-3.10.0-cp311-cp311-macosx_11_0_arm64.whl (8.0 MB)\nUsing cached contourpy-1.3.3-cp311-cp311-macosx_11_0_arm64.whl (270 kB)\nUsing cached cycler-0.12.1-py3-none-any.whl (8.3 kB)\nUsing cached fonttools-4.69.1-cp311-cp311-macosx_10_9_universal2.whl (3.7 MB)\nUsing cached kiwisolver-1.5.1-cp311-cp311-macosx_11_0_arm64.whl (64 kB)\nUsing cached packaging-26.4-py3-none-any.whl (140 kB)\nUsing cached pillow-13.0.0-cp311-cp311-macosx_11_0_arm64.whl (4.9 MB)\nUsing cached pyparsing-3.3.3-py3-none-any.whl (126 kB)\nUsing cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)\nUsing cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)\nInstalling collected packages: tzdata, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, cycler, python-dateutil, contourpy, matplotlib\n\nSuccessfully installed contourpy-1.3.3 cycler-0.12.1 fonttools-4.69.1 kiwisolver-1.5.1 matplotlib-3.10.0 numpy-2.1.3 packaging-26.4 pillow-13.0.0 pyparsing-3.3.3 python-dateutil-4.0.0 tzdata-2026.6\n",
+   "stderr_tail": "",
+   "expected_zero_exit": true
+  },
+  {
+   "step": "02b_pip_freeze",
+   "argv": [
+    "<cleanroom>/release/.venv/bin/python",
+    "-m",
+    "pip",
+    "freeze",
+    "--all"
+   ],
+   "cwd": "<cleanroom>/release",
+   "exit_code": 0,
+   "seconds": 0.13,
+   "stdout_tail": "contourpy==1.3.3\ncycler==0.12.1\nfonttools==4.69.1\nkiwisolver==1.5.1\nmatplotlib==3.10.0\nnumpy==2.1.3\npackaging==26.4\npillow==13.0.0\npip==26.0.1\npyparsing==3.3.3\npython-dateutil==4.0.0\nsetuptools==82.0.0\ntzdata==2026.6\n",
+   "stderr_tail": "",
+   "expected_zero_exit": true
+  },
+  {
+   "step": "03_verify",
+   "argv": [
+    "env",
+    "-u",
+    "PYTHONPATH",
+    "-u",
+    "PYTHONHOME",
+    "PYTHONNOUSERSITE=1",
+    ".venv/bin/python",
+    "-I",
+    "scripts/verify_release_v12.py",
+    "--root",
+    ".",
+    "--manifest",
+    "release_manifest_v12.json",
+    "--output",
+    "verification_v12"
+   ],
+   "cwd": "<cleanroom>/release",
+   "exit_code": 0,
+   "seconds": 8.15,
+   "stdout_tail": "{\"status\": \"PASS\", \"failed_gates\": [], \"gates\": 12}\n",
+   "stderr_tail": "",
+   "expected_zero_exit": true
+  },
+  {
+   "step": "04_render",
+   "argv": [
+    "env",
+    "-u",
+    "PYTHONPATH",
+    "-u",
+    "PYTHONHOME",
+    "PYTHONNOUSERSITE=1",
+    ".venv/bin/python",
+    "-I",
+    "scripts/render_release_v12.py",
+    "--root",
+    ".",
+    "--manifest",
+    "release_manifest_v12.json",
+    "--output",
+    "reproduced_v12"
+   ],
+   "cwd": "<cleanroom>/release",
+   "exit_code": 0,
+   "seconds": 12.85,
+   "stdout_tail": "{\"status\": \"PASS\", \"files\": 82, \"violations\": []}\n",
+   "stderr_tail": "Matplotlib is building the font cache; this may take a moment.\n",
+   "expected_zero_exit": true
+  },
+  {
+   "step": "05_verify_reproduced",
+   "argv": [
+    "env",
+    "-u",
+    "PYTHONPATH",
+    "-u",
+    "PYTHONHOME",
+    "PYTHONNOUSERSITE=1",
+    ".venv/bin/python",
+    "-I",
+    "scripts/verify_release_v12.py",
+    "--root",
+    ".",
+    "--manifest",
+    "release_manifest_v12.json",
+    "--output",
+    "verification_v12",
+    "--reproduced",
+    "reproduced_v12"
+   ],
+   "cwd": "<cleanroom>/release",
+   "exit_code": 0,
+   "seconds": 8.8,
+   "stdout_tail": "{\"status\": \"PASS\", \"failed_gates\": [], \"gates\": 13}\n",
+   "stderr_tail": "",
+   "expected_zero_exit": true
+  },
+  {
+   "step": "06_render_second",
+   "argv": [
+    "env",
+    "-u",
+    "PYTHONPATH",
+    "-u",
+    "PYTHONHOME",
+    "PYTHONNOUSERSITE=1",
+    ".venv/bin/python",
+    "-I",
+    "scripts/render_release_v12.py",
+    "--root",
+    ".",
+    "--manifest",
+    "release_manifest_v12.json",
+    "--output",
+    "reproduced_v12_b"
+   ],
+   "cwd": "<cleanroom>/release",
+   "exit_code": 0,
+   "seconds": 11.08,
+   "stdout_tail": "{\"status\": \"PASS\", \"files\": 82, \"violations\": []}\n",
+   "stderr_tail": "Matplotlib is building the font cache; this may take a moment.\n",
+   "expected_zero_exit": true
+  },
+  {
+   "step": "07_verify_second",
+   "argv": [
+    "env",
+    "-u",
+    "PYTHONPATH",
+    "-u",
+    "PYTHONHOME",
+    "PYTHONNOUSERSITE=1",
+    ".venv/bin/python",
+    "-I",
+    "scripts/verify_release_v12.py",
+    "--root",
+    ".",
+    "--manifest",
+    "release_manifest_v12.json",
+    "--output",
+    "verification_v12_b",
+    "--reproduced",
+    "reproduced_v12_b"
+   ],
+   "cwd": "<cleanroom>/release",
+   "exit_code": 0,
+   "seconds": 9.74,
+   "stdout_tail": "{\"status\": \"PASS\", \"failed_gates\": [], \"gates\": 13}\n",
+   "stderr_tail": "",
+   "expected_zero_exit": true
+  },
+  {
+   "step": "08_compare_two_renders",
+   "identical": 82,
+   "different": [],
+   "exit_code": 0
+  },
+  {
+   "step": "09_interpreter_probe",
+   "argv": [
+    "env",
+    "-u",
+    "PYTHONPATH",
+    "-u",
+    "PYTHONHOME",
+    "PYTHONNOUSERSITE=1",
+    ".venv/bin/python",
+    "-I",
+    "-c",
+    "import sys,json;print(json.dumps({'executable':sys.executable,'prefix':sys.prefix,'base_prefix':sys.base_prefix,'path':sys.path,'flags':[sys.flags.isolated,sys.flags.no_user_site,sys.flags.ignore_environment]}))"
+   ],
+   "cwd": "<cleanroom>/release",
+   "exit_code": 0,
+   "seconds": 0.03,
+   "stdout_tail": "{\"executable\": \"<cleanroom>/release/.venv/bin/python\", \"prefix\": \"<cleanroom>/release/.venv\", \"base_prefix\": \"/opt/homebrew/opt/python@3.11/Frameworks/Python.framework/Versions/3.11\", \"path\": [\"/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python311.zip\", \"/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11\", \"/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11/lib-dynload\", \"<cleanroom>/release/.venv/lib/python3.11/site-packages\"], \"flags\": [1, 1, 1]}\n",
+   "stderr_tail": "",
+   "expected_zero_exit": true
+  },
+  {
+   "step": "10_negative_missing_input_verify",
+   "argv": [
+    "env",
+    "-u",
+    "PYTHONPATH",
+    "-u",
+    "PYTHONHOME",
+    "PYTHONNOUSERSITE=1",
+    ".venv/bin/python",
+    "-I",
+    "scripts/verify_release_v12.py",
+    "--root",
+    ".",
+    "--manifest",
+    "release_manifest_v12.json",
+    "--output",
+    "verification_neg"
+   ],
+   "cwd": "<cleanroom>/negative_missing",
+   "exit_code": 1,
+   "seconds": 7.98,
+   "stdout_tail": "{\"status\": \"FAIL\", \"failed_gates\": [\"payload_present\", \"relative_links\"], \"gates\": 12}\n",
+   "stderr_tail": "",
+   "expected_zero_exit": false,
+   "removed": "configs/public_selection_v8.json",
+   "named_missing": true
+  },
+  {
+   "step": "10b_negative_missing_input_render",
+   "argv": [
+    "env",
+    "-u",
+    "PYTHONPATH",
+    "-u",
+    "PYTHONHOME",
+    "PYTHONNOUSERSITE=1",
+    ".venv/bin/python",
+    "-I",
+    "scripts/render_release_v12.py",
+    "--root",
+    ".",
+    "--manifest",
+    "release_manifest_v12.json",
+    "--output",
+    "render_neg"
+   ],
+   "cwd": "<cleanroom>/negative_missing",
+   "exit_code": 1,
+   "seconds": 0.1,
+   "stdout_tail": "",
+   "stderr_tail": "tables: missing input configs/public_selection_v8.json\n",
+   "expected_zero_exit": false,
+   "named_missing": true
+  },
+  {
+   "step": "11_negative_external_reference_render",
+   "argv": [
+    "env",
+    "-u",
+    "PYTHONPATH",
+    "-u",
+    "PYTHONHOME",
+    "PYTHONNOUSERSITE=1",
+    ".venv/bin/python",
+    "-I",
+    "scripts/render_release_v12.py",
+    "--root",
+    ".",
+    "--manifest",
+    "release_manifest_v12.json",
+    "--output",
+    "render_neg"
+   ],
+   "cwd": "<cleanroom>/negative_external",
+   "exit_code": 1,
+   "seconds": 0.04,
+   "stdout_tail": "",
+   "stderr_tail": "refused manifest path outside root or unresolved: '../outside_release/aggregate.csv'\n",
+   "expected_zero_exit": false,
+   "rejected_before_read": true
+  },
+  {
+   "step": "11b_negative_external_reference_verify",
+   "argv": [
+    "env",
+    "-u",
+    "PYTHONPATH",
+    "-u",
+    "PYTHONHOME",
+    "PYTHONNOUSERSITE=1",
+    ".venv/bin/python",
+    "-I",
+    "scripts/verify_release_v12.py",
+    "--root",
+    ".",
+    "--manifest",
+    "release_manifest_v12.json",
+    "--output",
+    "verification_neg"
+   ],
+   "cwd": "<cleanroom>/negative_external",
+   "exit_code": 1,
+   "seconds": 0.31,
+   "stdout_tail": "{\"status\": \"FAIL\", \"failed_gates\": [\"manifest_paths_safe_unique\"], \"gates\": 1}\n",
+   "stderr_tail": "",
+   "expected_zero_exit": false,
+   "rejected_gate": [
+    "manifest_paths_safe_unique"
+   ]
+  }
+ ],
+ "results": {
+  "verify": "PASS, 12 gates",
+  "verify_with_reproduction_first_render": "PASS, 13 gates; 67 deterministic files byte-identical; 15 graphics recorded, all 15 byte-identical on this machine",
+  "verify_with_reproduction_second_render": "PASS, 13 gates",
+  "two_renders_identical": "all files except render_receipt.json byte-identical",
+  "negative_missing_input": "verifier and renderer both exited 1 and named the removed input",
+  "negative_external_reference": "renderer exited 1 with a refusal before any read or output directory was created; verifier exited 1 with manifest_paths_safe_unique failed"
+ },
+ "repair_history": [
+  {
+   "attempt": 1,
+   "release_commit": "b4f41ef",
+   "finding": "Negative check 11: the renderer exited 1 before any read, but only because the module input was no longer declared. It did not itself reject the external manifest path.",
+   "first_failure_output": "tables: input not declared in manifest: configs/public_selection_v8.json",
+   "repair": "render_release_v12.py validates every manifest file, input, module, guard and output path before loading modules (commit f0c2fe3). All clean-room steps were rerun in a new directory and passed (commit f0c2fe3)."
+  },
+  {
+   "attempt": 2,
+   "release_commit": "85c928f",
+   "finding": "The separate packaging review found stale release hashes for four cleaned files in migration_source.json, private directory names left after home placeholders in two files, and one link broken by the presentation move. The verifier's provenance and privacy gates had not detected the first two.",
+   "repair": "Records and files corrected, provenance gate made strict and privacy gate extended (commit 6fe94cb). All clean-room steps were rerun in a new directory and passed."
+  }
+ ],
+ "qualifications": [
+  "pip used its local HTTP cache for the pinned wheels; installation did not use --require-hashes. Wheel hashes observed at lock time are in render_dependency_lock.json.",
+  "The package install step ran outside the local command sandbox, because the sandbox's TLS proxy blocks certificate verification for pip. All other steps ran inside it.",
+  "Tested on one machine (macOS, Apple silicon). Graphics bytes can differ elsewhere; their plotted values are compared through the CSV point extracts.",
+  "This run tested the manifest named above. The commit that adds this receipt changes only this file, the manifest and its SHA-256 file."
+ ],
+ "operation_counts": {
+  "model_fits": 0,
+  "optimizer_calls": 0,
+  "inference_calls": 0,
+  "model_deserializations": 0,
+  "evaluation_row_reads": 0,
+  "resampling": 0
+ }
+}

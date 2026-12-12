@@ -1,0 +1,45 @@
+{
+ "accepted_step_rules": {
+  "armijo": 1289,
+  "roundoff_resolution": 297
+ },
+ "arm_cells": 450,
+ "arm_selection_changes": 0,
+ "cutoff_training_positions_changed": 0,
+ "cutoff_training_sensitivity_changed": 0,
+ "cutoff_training_specificity_changed": 0,
+ "cutoff_values_changed": 322,
+ "eval_max_abs_calibrated_change": 4.2764219942981185e-08,
+ "eval_median_of_profile_median_abs_change": 4.997863234379451e-11,
+ "eval_policy_decisions_changed_total": 0,
+ "eval_profiles_calibrated_identical": 13,
+ "eval_profiles_with_policy_changes": 0,
+ "grid_cells": 2025,
+ "identities": 1685,
+ "identities_with_objective_increase": 284,
+ "iterations_distribution": {
+  "0": 99,
+  "1": 1586
+ },
+ "max_a2_gradient_inf": 9.946046354428625e-09,
+ "max_abs_cutoff_change": 1.3644779389698769e-08,
+ "max_abs_delta_a": 8.444537424878719e-08,
+ "max_abs_delta_b": 2.0585976678866305e-07,
+ "max_abs_grid_change": 2.3917846037058155e-09,
+ "objective_decrease_range": [
+  -1.3642420526593924e-12,
+  1.1823431123048067e-11
+ ],
+ "original_gate_failures": 154,
+ "pass_original_gate_a2": 1685,
+ "profiles": 335,
+ "raw_bce_grid_cells_changed": 0,
+ "reached_target": 1685,
+ "selector_changes": 0,
+ "selector_records": 270,
+ "terminations": {
+  "TARGET_REACHED": 1685
+ },
+ "total_line_search_trials": 1586,
+ "total_newton_iterations": 1586
+}

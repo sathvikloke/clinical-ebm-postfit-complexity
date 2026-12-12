@@ -1,0 +1,25 @@
+{
+ "complete": true,
+ "blocked_items": [],
+ "consumed_input_count": 19,
+ "figure_count": 3,
+ "figure_point_count": 38,
+ "table_row_count": 12,
+ "table_cell_count": 60,
+ "source_preservation_passed": true,
+ "new_fits": 0,
+ "new_inference_calls": 0,
+ "new_outcome_reads": 0,
+ "new_statistical_analyses": 0,
+ "renderer_guard_tests": {
+  "file": "tests/test_smart_methods_evidence_render.py",
+  "passed": 8,
+  "failed": 0,
+  "fixtures": "synthetic"
+ },
+ "observed_timestamps": {
+  "acknowledged_utc": "2026-12-01T06:05:21Z",
+  "lane_c_complete_utc": "2026-12-01T06:10:30Z"
+ },
+ "note": "HEAD advanced 7cb666b -> 557aeb3 (delivery-record documentation commit; consumed inputs unchanged)"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "ANALYSIS_REVIEWED_AND_INTERPRETED",
+  "owner": "Codex",
+  "utc": "2026-11-30T00:16:59.132435+00:00",
+  "numerical_completion_receipt": "completion.json",
+  "completion_receipt_preserved": true,
+  "analysis_freeze_sha256": "e22b41d944218ae2e49a5a885e086cd14b4075d9a84f6a69f39ace37315b3fec",
+  "primary_decision": "superiority_inconclusive",
+  "positive_point_estimate": true,
+  "reliable_predictive_improvement_established": false,
+  "equivalence_or_noninferiority_established": false,
+  "new_algorithm_established": false,
+  "clinical_benefit_established": false,
+  "evaluation_contribution": "Numerically close external discrimination with uncertain incremental interaction benefit, unstable selected pairs and measured threshold/cost trade-offs.",
+  "independent_numerical_review": {
+    "checks": 22072,
+    "discrepancies": 0,
+    "verdict": "PASS",
+    "artifact": "docs/results/smart_validation_analysis_v4/independent_review.json"
+  },
+  "interpretation_report": "docs/results/SMART_VALIDATION_V4_ANALYSIS_2026-11-29.md",
+  "venue_note": "docs/research/ECG_VENUE_OPTIONS_2026-11-29.md",
+  "results_before_venue": true,
+  "manuscript": "deferred",
+  "further_v4_model_computation_assigned": false,
+  "active_processes": [],
+  "patient_level_artifacts": "local_only"
+}

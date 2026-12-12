@@ -1,0 +1,45 @@
+{
+  "status": "EXECUTION_READY_FOR_CODEX",
+  "utc": "2026-11-29T07:40:09Z",
+  "active_hours": 0.3231325297223197,
+  "f0_sha256": "c6bd6c60df9fe19c55d9feeceacf19f73f06cbb06a0a78dcf2a284790d35f616",
+  "f1_sha256": "cf90cdfa423d379fe79fb42f74db96ca413ce9eb89a9c8ed0b2d626608fac5c8",
+  "f2_sha256": "b6cb00ff32d832d43fd4823040e79b9503b5ad79a0e1c64f30766e4a790ce445",
+  "ledger": {
+    "start_events": 1448,
+    "completed": 1448,
+    "failed": 0,
+    "interrupted": 0,
+    "accepted": 1448,
+    "by_kind": {
+      "final": {
+        "started": 968,
+        "completed": 968,
+        "failed": 0,
+        "interrupted": 0,
+        "accepted": 968,
+        "completed_not_accepted": 0,
+        "bag_or_estimator_completed": 2504,
+        "fit_seconds": 1309.7912211853545
+      },
+      "stability": {
+        "started": 480,
+        "completed": 480,
+        "failed": 0,
+        "interrupted": 0,
+        "accepted": 480,
+        "completed_not_accepted": 0,
+        "bag_or_estimator_completed": 1560,
+        "fit_seconds": 586.8978379983455
+      }
+    },
+    "attempt_dirs": {
+      "final_attempt_dirs": 17,
+      "stability_attempt_dirs": 120,
+      "failure_receipts": 0
+    },
+    "bag_or_estimator_completed": 4064
+  },
+  "external_outcomes_semantically_accessed": false,
+  "coordinator_exited": true
+}

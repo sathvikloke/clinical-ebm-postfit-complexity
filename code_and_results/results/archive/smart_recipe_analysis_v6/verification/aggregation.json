@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "comparisons": 580,
+  "max_abs_error": 2.918672248330978e-16,
+  "counts": {
+    "arm_bands": 120,
+    "contrast_bands": 200,
+    "policy_contrast_bands": 100,
+    "repeat_points": 360,
+    "relative_bce_bands": 8,
+    "training_amount_interaction_bands": 20
+  },
+  "half_aggregation": "mean metrics within fold; no probability ensemble"
+}

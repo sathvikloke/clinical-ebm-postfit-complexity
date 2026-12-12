@@ -1,0 +1,1362 @@
+2026-12-02T05:56:17Z
+FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF.FFFFFFFFFFF                    [100%]
+=================================== FAILURES ===================================
+______ test_nonfinite_step0_terminates_with_argument_error[float('nan')] _______
+
+bad = "float('nan')"
+
+    @pytest.mark.parametrize("bad", ["float('nan')", "float('inf')"])
+    def test_nonfinite_step0_terminates_with_argument_error(bad):
+        code = textwrap.dedent(f"""
+            import sys; sys.path.insert(0, {SRC!r})
+            import numpy as np
+            from ecg_smart_term_reweighting_prototype import optimizer as O
+            rng = np.random.default_rng(3)
+            X = rng.normal(size=(80, 3)); y = (rng.random(80) < 0.4).astype(int)
+            try:
+                O.fit(X, y, None, 0.01, step0={bad})
+            except O.InvalidProblem as e:
+                print("INVALID", e); sys.exit(0)
+            print("RETURNED"); sys.exit(3)
+        """)
+>       cp = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, timeout=20)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_smart_term_reweighting_repair.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/anaconda3/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/subprocess.py:1222: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/subprocess.py:2129: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<research_checkout>...>
+endtime = 971826.019126375, orig_timeout = 20, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<research_checkout>/.venv/bin/python', '-c', '\nimport sys; sys.path.insert(0, \'<research_checkout>/src\')\nimport numpy as np\nfrom ecg_smart_term_reweighting_prototype import optimizer as O\nrng = np.random.default_rng(3)\nX = rng.normal(size=(80, 3)); y = (rng.random(80) < 0.4).astype(int)\ntry:\n    O.fit(X, y, None, 0.01, step0=float(\'nan\'))\nexcept O.InvalidProblem as e:\n    print("INVALID", e); sys.exit(0)\nprint("RETURNED"); sys.exit(3)\n']' timed out after 20 seconds
+
+/opt/anaconda3/lib/python3.13/subprocess.py:1269: TimeoutExpired
+______ test_nonfinite_step0_terminates_with_argument_error[float('inf')] _______
+
+bad = "float('inf')"
+
+    @pytest.mark.parametrize("bad", ["float('nan')", "float('inf')"])
+    def test_nonfinite_step0_terminates_with_argument_error(bad):
+        code = textwrap.dedent(f"""
+            import sys; sys.path.insert(0, {SRC!r})
+            import numpy as np
+            from ecg_smart_term_reweighting_prototype import optimizer as O
+            rng = np.random.default_rng(3)
+            X = rng.normal(size=(80, 3)); y = (rng.random(80) < 0.4).astype(int)
+            try:
+                O.fit(X, y, None, 0.01, step0={bad})
+            except O.InvalidProblem as e:
+                print("INVALID", e); sys.exit(0)
+            print("RETURNED"); sys.exit(3)
+        """)
+>       cp = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, timeout=20)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_smart_term_reweighting_repair.py:44: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/anaconda3/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/subprocess.py:1222: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/subprocess.py:2129: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<research_checkout>...>
+endtime = 971846.110437291, orig_timeout = 20, stdout_seq = []
+stderr_seq = [b'<research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:6...value encountered in scalar divide\n  if f_n <= f_z + gb * db + gw @ dw + (db * db + dw @ dw) / (2 * step) + 1e-15:\n']
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<research_checkout>/.venv/bin/python', '-c', '\nimport sys; sys.path.insert(0, \'<research_checkout>/src\')\nimport numpy as np\nfrom ecg_smart_term_reweighting_prototype import optimizer as O\nrng = np.random.default_rng(3)\nX = rng.normal(size=(80, 3)); y = (rng.random(80) < 0.4).astype(int)\ntry:\n    O.fit(X, y, None, 0.01, step0=float(\'inf\'))\nexcept O.InvalidProblem as e:\n    print("INVALID", e); sys.exit(0)\nprint("RETURNED"); sys.exit(3)\n']' timed out after 20 seconds
+
+/opt/anaconda3/lib/python3.13/subprocess.py:1269: TimeoutExpired
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw0] __________
+
+kw = {'step0': 0.0}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw1] __________
+
+kw = {'step0': -1.0}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw2] __________
+
+kw = {'step0': True}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw3] __________
+
+kw = {'step0': '1'}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw4] __________
+
+kw = {'step0': None}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, **kw)
+
+tests/test_smart_term_reweighting_repair.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+lam = 0.01, tol = 1e-07, max_iter = 5000, w0 = None, b0 = 0.0, step0 = None
+
+    def fit(X, y, o=None, lam=0.0, tol=1e-7, max_iter=5000, w0=None, b0=0.0, step0=1.0) -> Fit:
+        """With lam == 0 an exact separability pre-check runs; a separable problem returns nonconverged
+        'separable_no_finite_optimum' without iterating. Real-data designs should use lam > 0."""
+        X, y, o, lam = validate(X, y, o, lam)
+        if lam == 0.0 and separable(X, y):
+            return Fit(float(b0), np.zeros(X.shape[1]), float("nan"), float("nan"), 0, False,
+                       "separable_no_finite_optimum")
+        p = X.shape[1]
+        w = np.zeros(p) if w0 is None else np.maximum(0.0, np.asarray(w0, dtype=np.float64))
+        b = float(b0)
+        zb, zw = b, w.copy()
+        t_acc = 1.0
+>       step = float(step0)
+               ^^^^^^^^^^^^
+E       TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:115: TypeError
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw5] __________
+
+kw = {'step0': [1.0]}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, **kw)
+
+tests/test_smart_term_reweighting_repair.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+lam = 0.01, tol = 1e-07, max_iter = 5000, w0 = None, b0 = 0.0, step0 = [1.0]
+
+    def fit(X, y, o=None, lam=0.0, tol=1e-7, max_iter=5000, w0=None, b0=0.0, step0=1.0) -> Fit:
+        """With lam == 0 an exact separability pre-check runs; a separable problem returns nonconverged
+        'separable_no_finite_optimum' without iterating. Real-data designs should use lam > 0."""
+        X, y, o, lam = validate(X, y, o, lam)
+        if lam == 0.0 and separable(X, y):
+            return Fit(float(b0), np.zeros(X.shape[1]), float("nan"), float("nan"), 0, False,
+                       "separable_no_finite_optimum")
+        p = X.shape[1]
+        w = np.zeros(p) if w0 is None else np.maximum(0.0, np.asarray(w0, dtype=np.float64))
+        b = float(b0)
+        zb, zw = b, w.copy()
+        t_acc = 1.0
+>       step = float(step0)
+               ^^^^^^^^^^^^
+E       TypeError: float() argument must be a string or a real number, not 'list'
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:115: TypeError
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw6] __________
+
+kw = {'b0': nan}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw7] __________
+
+kw = {'b0': inf}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw8] __________
+
+kw = {'b0': True}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw9] __________
+
+kw = {'b0': '0'}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw10] _________
+
+kw = {'b0': None}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, **kw)
+
+tests/test_smart_term_reweighting_repair.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+lam = 0.01, tol = 1e-07, max_iter = 5000, w0 = None, b0 = None, step0 = 1.0
+
+    def fit(X, y, o=None, lam=0.0, tol=1e-7, max_iter=5000, w0=None, b0=0.0, step0=1.0) -> Fit:
+        """With lam == 0 an exact separability pre-check runs; a separable problem returns nonconverged
+        'separable_no_finite_optimum' without iterating. Real-data designs should use lam > 0."""
+        X, y, o, lam = validate(X, y, o, lam)
+        if lam == 0.0 and separable(X, y):
+            return Fit(float(b0), np.zeros(X.shape[1]), float("nan"), float("nan"), 0, False,
+                       "separable_no_finite_optimum")
+        p = X.shape[1]
+        w = np.zeros(p) if w0 is None else np.maximum(0.0, np.asarray(w0, dtype=np.float64))
+>       b = float(b0)
+            ^^^^^^^^^
+E       TypeError: float() argument must be a string or a real number, not 'NoneType'
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:112: TypeError
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw11] _________
+
+kw = {'tol': nan}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw12] _________
+
+kw = {'tol': 0.0}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw13] _________
+
+kw = {'tol': -1e-07}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw14] _________
+
+kw = {'tol': inf}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw15] _________
+
+kw = {'tol': False}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw16] _________
+
+kw = {'max_iter': True}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw17] _________
+
+kw = {'max_iter': 2.5}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, **kw)
+
+tests/test_smart_term_reweighting_repair.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+lam = 0.01, tol = 1e-07, max_iter = 2.5, w0 = None, b0 = 0.0, step0 = 1.0
+
+    def fit(X, y, o=None, lam=0.0, tol=1e-7, max_iter=5000, w0=None, b0=0.0, step0=1.0) -> Fit:
+        """With lam == 0 an exact separability pre-check runs; a separable problem returns nonconverged
+        'separable_no_finite_optimum' without iterating. Real-data designs should use lam > 0."""
+        X, y, o, lam = validate(X, y, o, lam)
+        if lam == 0.0 and separable(X, y):
+            return Fit(float(b0), np.zeros(X.shape[1]), float("nan"), float("nan"), 0, False,
+                       "separable_no_finite_optimum")
+        p = X.shape[1]
+        w = np.zeros(p) if w0 is None else np.maximum(0.0, np.asarray(w0, dtype=np.float64))
+        b = float(b0)
+        zb, zw = b, w.copy()
+        t_acc = 1.0
+        step = float(step0)
+        steps, trace = [], []
+>       for it in range(1, max_iter + 1):
+                  ^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: 'float' object cannot be interpreted as an integer
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:117: TypeError
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw18] _________
+
+kw = {'max_iter': 0}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw19] _________
+
+kw = {'max_iter': -3}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:59: Failed
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw20] _________
+
+kw = {'max_iter': '10'}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, **kw)
+
+tests/test_smart_term_reweighting_repair.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+lam = 0.01, tol = 1e-07, max_iter = '10', w0 = None, b0 = 0.0, step0 = 1.0
+
+    def fit(X, y, o=None, lam=0.0, tol=1e-7, max_iter=5000, w0=None, b0=0.0, step0=1.0) -> Fit:
+        """With lam == 0 an exact separability pre-check runs; a separable problem returns nonconverged
+        'separable_no_finite_optimum' without iterating. Real-data designs should use lam > 0."""
+        X, y, o, lam = validate(X, y, o, lam)
+        if lam == 0.0 and separable(X, y):
+            return Fit(float(b0), np.zeros(X.shape[1]), float("nan"), float("nan"), 0, False,
+                       "separable_no_finite_optimum")
+        p = X.shape[1]
+        w = np.zeros(p) if w0 is None else np.maximum(0.0, np.asarray(w0, dtype=np.float64))
+        b = float(b0)
+        zb, zw = b, w.copy()
+        t_acc = 1.0
+        step = float(step0)
+        steps, trace = [], []
+>       for it in range(1, max_iter + 1):
+                           ^^^^^^^^^^^^
+E       TypeError: can only concatenate str (not "int") to str
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:117: TypeError
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw21] _________
+
+kw = {'max_iter': np.float64(10.0)}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, **kw)
+
+tests/test_smart_term_reweighting_repair.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+lam = 0.01, tol = 1e-07, max_iter = np.float64(10.0), w0 = None, b0 = 0.0
+step0 = 1.0
+
+    def fit(X, y, o=None, lam=0.0, tol=1e-7, max_iter=5000, w0=None, b0=0.0, step0=1.0) -> Fit:
+        """With lam == 0 an exact separability pre-check runs; a separable problem returns nonconverged
+        'separable_no_finite_optimum' without iterating. Real-data designs should use lam > 0."""
+        X, y, o, lam = validate(X, y, o, lam)
+        if lam == 0.0 and separable(X, y):
+            return Fit(float(b0), np.zeros(X.shape[1]), float("nan"), float("nan"), 0, False,
+                       "separable_no_finite_optimum")
+        p = X.shape[1]
+        w = np.zeros(p) if w0 is None else np.maximum(0.0, np.asarray(w0, dtype=np.float64))
+        b = float(b0)
+        zb, zw = b, w.copy()
+        t_acc = 1.0
+        step = float(step0)
+        steps, trace = [], []
+>       for it in range(1, max_iter + 1):
+                  ^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: 'numpy.float64' object cannot be interpreted as an integer
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:117: TypeError
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw22] _________
+
+kw = {'max_backtracks': 0}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, **kw)
+E           TypeError: fit() got an unexpected keyword argument 'max_backtracks'
+
+tests/test_smart_term_reweighting_repair.py:60: TypeError
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw23] _________
+
+kw = {'max_backtracks': True}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, **kw)
+E           TypeError: fit() got an unexpected keyword argument 'max_backtracks'
+
+tests/test_smart_term_reweighting_repair.py:60: TypeError
+_________ test_invalid_scalar_controls_rejected_before_iteration[kw24] _________
+
+kw = {'max_backtracks': 1.0}
+
+    @pytest.mark.parametrize("kw", [
+        dict(step0=0.0), dict(step0=-1.0), dict(step0=True), dict(step0="1"), dict(step0=None), dict(step0=[1.0]),
+        dict(b0=float("nan")), dict(b0=float("inf")), dict(b0=True), dict(b0="0"), dict(b0=None),
+        dict(tol=float("nan")), dict(tol=0.0), dict(tol=-1e-7), dict(tol=float("inf")), dict(tol=False),
+        dict(max_iter=True), dict(max_iter=2.5), dict(max_iter=0), dict(max_iter=-3), dict(max_iter="10"),
+        dict(max_iter=np.float64(10)),
+        dict(max_backtracks=0), dict(max_backtracks=True), dict(max_backtracks=1.0),
+    ])
+    def test_invalid_scalar_controls_rejected_before_iteration(kw):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, **kw)
+E           TypeError: fit() got an unexpected keyword argument 'max_backtracks'
+
+tests/test_smart_term_reweighting_repair.py:60: TypeError
+________________________ test_invalid_w0_rejected[w00] _________________________
+
+w0 = [0.5]
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, w0=w0)
+
+tests/test_smart_term_reweighting_repair.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/ecg_smart_term_reweighting_prototype/optimizer.py:118: in fit
+    f_z, gb, gw = smooth(zb, zw, X, y, o)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+b = 0.0, w = array([0.5])
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+
+    def smooth(b, w, X, y, o):
+        """Mean logistic loss and its gradient (stable logaddexp / expit)."""
+>       eta = b + o + X @ w
+                      ^^^^^
+E       ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 1 is different from 3)
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:66: ValueError
+________________________ test_invalid_w0_rejected[w01] _________________________
+
+w0 = [0.5, 0.5, 0.5, 0.5]
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, w0=w0)
+
+tests/test_smart_term_reweighting_repair.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/ecg_smart_term_reweighting_prototype/optimizer.py:118: in fit
+    f_z, gb, gw = smooth(zb, zw, X, y, o)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+b = 0.0, w = array([0.5, 0.5, 0.5, 0.5])
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+
+    def smooth(b, w, X, y, o):
+        """Mean logistic loss and its gradient (stable logaddexp / expit)."""
+>       eta = b + o + X @ w
+                      ^^^^^
+E       ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 4 is different from 3)
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:66: ValueError
+________________________ test_invalid_w0_rejected[w02] _________________________
+
+w0 = [[0.5, 0.5, 0.5]]
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, w0=w0)
+
+tests/test_smart_term_reweighting_repair.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/ecg_smart_term_reweighting_prototype/optimizer.py:118: in fit
+    f_z, gb, gw = smooth(zb, zw, X, y, o)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+b = 0.0, w = array([[0.5, 0.5, 0.5]])
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+
+    def smooth(b, w, X, y, o):
+        """Mean logistic loss and its gradient (stable logaddexp / expit)."""
+>       eta = b + o + X @ w
+                      ^^^^^
+E       ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 1 is different from 3)
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:66: ValueError
+________________________ test_invalid_w0_rejected[w03] _________________________
+
+w0 = [0.5, nan, 0.5]
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:69: Failed
+________________________ test_invalid_w0_rejected[w04] _________________________
+
+w0 = [0.5, inf, 0.5]
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:69: Failed
+________________________ test_invalid_w0_rejected[w05] _________________________
+
+w0 = [True, False, True]
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:69: Failed
+________________________ test_invalid_w0_rejected[w06] _________________________
+
+w0 = ['1', '0', '1']
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:69: Failed
+________________________ test_invalid_w0_rejected[w07] _________________________
+
+w0 = [0.5, None, 0.5]
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:69: Failed
+________________________ test_invalid_w0_rejected[w08] _________________________
+
+w0 = array([1.+0.j, 0.+0.j, 0.+0.j])
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+>       with pytest.raises(O.InvalidProblem):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ecg_smart_term_reweighting_prototype.optimizer.InvalidProblem'>
+
+tests/test_smart_term_reweighting_repair.py:69: Failed
+________________________ test_invalid_w0_rejected[0.5] _________________________
+
+w0 = 0.5
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, w0=w0)
+
+tests/test_smart_term_reweighting_repair.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/ecg_smart_term_reweighting_prototype/optimizer.py:118: in fit
+    f_z, gb, gw = smooth(zb, zw, X, y, o)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+b = 0.0, w = np.float64(0.5)
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+
+    def smooth(b, w, X, y, o):
+        """Mean logistic loss and its gradient (stable logaddexp / expit)."""
+>       eta = b + o + X @ w
+                      ^^^^^
+E       ValueError: matmul: Input operand 1 does not have enough dimensions (has 0, gufunc core with signature (n?,k),(k,m?)->(n?,m?) requires 1)
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:66: ValueError
+________________________ test_invalid_w0_rejected[w010] ________________________
+
+w0 = []
+
+    @pytest.mark.parametrize("w0", [
+        [0.5], [0.5, 0.5, 0.5, 0.5], [[0.5, 0.5, 0.5]], [0.5, float("nan"), 0.5], [0.5, float("inf"), 0.5],
+        [True, False, True], ["1", "0", "1"], [0.5, None, 0.5], np.array([1 + 0j, 0, 0]), 0.5, [],
+    ])
+    def test_invalid_w0_rejected(w0):
+        X, y, o = toy()
+        with pytest.raises(O.InvalidProblem):
+>           O.fit(X, y, o, 0.01, w0=w0)
+
+tests/test_smart_term_reweighting_repair.py:70: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+src/ecg_smart_term_reweighting_prototype/optimizer.py:118: in fit
+    f_z, gb, gw = smooth(zb, zw, X, y, o)
+                  ^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+b = 0.0, w = array([], dtype=float64)
+X = array([[ 2.04091912, -2.55566503,  0.41809885],
+       [-0.56776961, -0.45264929, -0.21559716],
+       [-2.01998613, -...6667665, -0.14825312],
+       [ 0.10643102, -1.231233  ,  0.61568093],
+       [ 0.73545709, -1.14582728, -0.65885557]])
+y = array([1., 0., 0., 1., 0., 0., 1., 1., 1., 0., 1., 1., 1., 0., 0., 1., 1.,
+       1., 0., 0., 0., 1., 0., 0., 1., 0., ...0., 0., 0., 1., 1., 0., 1., 1., 0., 1., 1., 1., 0., 0., 1., 0.,
+       0., 0., 1., 0., 0., 0., 1., 0., 0., 0., 0., 1.])
+o = array([ 0.05472572, -0.04433418,  0.03004228, -0.04713088, -0.03256099,
+       -0.12922465, -0.1572213 , -0.04819567, ...629393, -0.19093399,  0.02985706,  0.0789076 ,
+        0.01628923,  0.05564317, -0.04716201, -0.03804776, -0.0942389 ])
+
+    def smooth(b, w, X, y, o):
+        """Mean logistic loss and its gradient (stable logaddexp / expit)."""
+>       eta = b + o + X @ w
+                      ^^^^^
+E       ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 0 is different from 3)
+
+src/ecg_smart_term_reweighting_prototype/optimizer.py:66: ValueError
+________________ test_validation_precedes_lambda_zero_precheck _________________
+
+    def test_validation_precedes_lambda_zero_precheck():
+        # subprocess-guarded: before the repair this call never returned (attempt-1 receipt)
+        code = textwrap.dedent(f"""
+            import sys; sys.path.insert(0, {SRC!r})
+            import numpy as np
+            from ecg_smart_term_reweighting_prototype import optimizer as O
+            rng = np.random.default_rng(3)
+            X = rng.normal(size=(80, 3)); y = (rng.random(80) < 0.4).astype(int)
+            try:
+                O.fit(X, y, None, 0.0, step0=float('nan'))
+            except O.InvalidProblem as e:
+                print("INVALID", e); sys.exit(0)
+            print("RETURNED"); sys.exit(3)
+        """)
+>       cp = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, timeout=20)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_smart_term_reweighting_repair.py:87: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/opt/anaconda3/lib/python3.13/subprocess.py:556: in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/subprocess.py:1222: in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/anaconda3/lib/python3.13/subprocess.py:2129: in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <Popen: returncode: -9 args: ['<research_checkout>...>
+endtime = 971866.994175375, orig_timeout = 20, stdout_seq = [], stderr_seq = []
+skip_check_and_raise = False
+
+    def _check_timeout(self, endtime, orig_timeout, stdout_seq, stderr_seq,
+                       skip_check_and_raise=False):
+        """Convenience for checking if a timeout has expired."""
+        if endtime is None:
+            return
+        if skip_check_and_raise or _time() > endtime:
+>           raise TimeoutExpired(
+                    self.args, orig_timeout,
+                    output=b''.join(stdout_seq) if stdout_seq else None,
+                    stderr=b''.join(stderr_seq) if stderr_seq else None)
+E           subprocess.TimeoutExpired: Command '['<research_checkout>/.venv/bin/python', '-c', '\nimport sys; sys.path.insert(0, \'<research_checkout>/src\')\nimport numpy as np\nfrom ecg_smart_term_reweighting_prototype import optimizer as O\nrng = np.random.default_rng(3)\nX = rng.normal(size=(80, 3)); y = (rng.random(80) < 0.4).astype(int)\ntry:\n    O.fit(X, y, None, 0.0, step0=float(\'nan\'))\nexcept O.InvalidProblem as e:\n    print("INVALID", e); sys.exit(0)\nprint("RETURNED"); sys.exit(3)\n']' timed out after 20 seconds
+
+/opt/anaconda3/lib/python3.13/subprocess.py:1269: TimeoutExpired
+_____________________ test_valid_numeric_controls_accepted _____________________
+
+    def test_valid_numeric_controls_accepted():
+        X, y, o = toy()
+        ref = O.fit(X, y, o, 0.01)
+>       assert ref.converged and not ref.warm_start_projected
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'Fit' object has no attribute 'warm_start_projected'
+
+tests/test_smart_term_reweighting_repair.py:94: AttributeError
+____________ test_negative_finite_warm_start_projected_and_recorded ____________
+
+    def test_negative_finite_warm_start_projected_and_recorded():
+        X, y, o = toy()
+        f = O.fit(X, y, o, 0.01, w0=[-1.0, 0.5, 0.5])
+>       assert f.warm_start_projected and f.converged and (f.w >= 0).all()
+               ^^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: 'Fit' object has no attribute 'warm_start_projected'
+
+tests/test_smart_term_reweighting_repair.py:105: AttributeError
+______________ test_backtracking_cap_returns_nonconverged_status _______________
+
+    def test_backtracking_cap_returns_nonconverged_status():
+        X, y, o = toy()
+>       f = O.fit(X, y, o, 0.01, step0=1e6, max_backtracks=1)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: fit() got an unexpected keyword argument 'max_backtracks'
+
+tests/test_smart_term_reweighting_repair.py:120: TypeError
+_ test_default_backtracking_cap_never_preempts_underflow_for_huge_finite_step0 _
+
+    def test_default_backtracking_cap_never_preempts_underflow_for_huge_finite_step0():
+        X, y, o = toy()
+        f = O.fit(X, y, o, 0.01, step0=1e300)
+>       assert f.converged, f.termination     # long halving sequence, but bounded and successful
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: max_iter_nonconverged
+E       assert False
+E        +  where False = Fit(b=np.float64(-7.533837378881828e+298), w=array([2.01324473e+299, 6.32180593e+297, 1.37606441e+299]), objective=4.0....096058958752158e+298, 4.096058958752158e+298, 4.096058958752158e+298, 4.096058958752158e+298, 4.096058958752158e+298]).converged
+
+tests/test_smart_term_reweighting_repair.py:128: AssertionError
+_____________________ test_nonfinite_smooth_state_reported _____________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x118611e00>
+
+    def test_nonfinite_smooth_state_reported(monkeypatch):
+        X, y, o = toy()
+        real = O.smooth
+        calls = {"n": 0}
+    
+        def poisoned(b, w, X_, y_, o_):
+            calls["n"] += 1
+            loss, gb, gw = real(b, w, X_, y_, o_)
+            return (loss, float("nan"), gw) if calls["n"] >= 5 else (loss, gb, gw)
+        monkeypatch.setattr(O, "smooth", poisoned)
+        f = O.fit(X, y, o, 0.01)
+>       assert not f.converged and f.termination == "nonfinite_numerical_state"
+E       AssertionError: assert (not False and 'step_underflow' == 'nonfinite_numerical_state'
+E        +  where False = Fit(b=np.float64(-0.15786989527951917), w=array([0.41388677, 0.02854862, 0.29421703]), objective=0.5964936182442456, k...ed=False, termination='step_underflow', step_sizes=[1.0, 1.5], objective_trace=[0.638165383409285, 0.5964936182442456]).converged
+E         
+E         - nonfinite_numerical_state
+E         + step_underflow)
+
+tests/test_smart_term_reweighting_repair.py:142: AssertionError
+__________ test_unsuccessful_lp_is_indeterminate_not_nonseparable[1] ___________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x118612060>
+status = 1
+
+    @pytest.mark.parametrize("status", [1, 2, 3, 4])
+    def test_unsuccessful_lp_is_indeterminate_not_nonseparable(monkeypatch, status):
+        X, y, o = toy()
+        _stub(monkeypatch, _Res(status, float("nan")))
+>       chk = O.separability_check(X, y)
+              ^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'ecg_smart_term_reweighting_prototype.optimizer' has no attribute 'separability_check'
+
+tests/test_smart_term_reweighting_repair.py:161: AttributeError
+__________ test_unsuccessful_lp_is_indeterminate_not_nonseparable[2] ___________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1184b4a70>
+status = 2
+
+    @pytest.mark.parametrize("status", [1, 2, 3, 4])
+    def test_unsuccessful_lp_is_indeterminate_not_nonseparable(monkeypatch, status):
+        X, y, o = toy()
+        _stub(monkeypatch, _Res(status, float("nan")))
+>       chk = O.separability_check(X, y)
+              ^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'ecg_smart_term_reweighting_prototype.optimizer' has no attribute 'separability_check'
+
+tests/test_smart_term_reweighting_repair.py:161: AttributeError
+__________ test_unsuccessful_lp_is_indeterminate_not_nonseparable[3] ___________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1185ea030>
+status = 3
+
+    @pytest.mark.parametrize("status", [1, 2, 3, 4])
+    def test_unsuccessful_lp_is_indeterminate_not_nonseparable(monkeypatch, status):
+        X, y, o = toy()
+        _stub(monkeypatch, _Res(status, float("nan")))
+>       chk = O.separability_check(X, y)
+              ^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'ecg_smart_term_reweighting_prototype.optimizer' has no attribute 'separability_check'
+
+tests/test_smart_term_reweighting_repair.py:161: AttributeError
+__________ test_unsuccessful_lp_is_indeterminate_not_nonseparable[4] ___________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1185ea360>
+status = 4
+
+    @pytest.mark.parametrize("status", [1, 2, 3, 4])
+    def test_unsuccessful_lp_is_indeterminate_not_nonseparable(monkeypatch, status):
+        X, y, o = toy()
+        _stub(monkeypatch, _Res(status, float("nan")))
+>       chk = O.separability_check(X, y)
+              ^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'ecg_smart_term_reweighting_prototype.optimizer' has no attribute 'separability_check'
+
+tests/test_smart_term_reweighting_repair.py:161: AttributeError
+____________ test_lp_success_zero_optimum_is_certified_nonseparable ____________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1184d5350>
+
+    def test_lp_success_zero_optimum_is_certified_nonseparable(monkeypatch):
+        X, y, o = toy()
+        _stub(monkeypatch, _Res(0, -0.0))
+>       chk = O.separability_check(X, y)
+              ^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'ecg_smart_term_reweighting_prototype.optimizer' has no attribute 'separability_check'
+
+tests/test_smart_term_reweighting_repair.py:173: AttributeError
+______________ test_lp_success_nonfinite_optimum_is_indeterminate ______________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1184d4d50>
+
+    def test_lp_success_nonfinite_optimum_is_indeterminate(monkeypatch):
+        X, y, o = toy()
+        _stub(monkeypatch, _Res(0, float("nan")))
+>       assert O.separability_check(X, y).verdict == "indeterminate"
+               ^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'ecg_smart_term_reweighting_prototype.optimizer' has no attribute 'separability_check'
+
+tests/test_smart_term_reweighting_repair.py:181: AttributeError
+_________ test_lp_success_positive_optimum_requires_verified_direction _________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x11863b890>
+
+    def test_lp_success_positive_optimum_requires_verified_direction(monkeypatch):
+        X, y, o = toy()
+        n, p = X.shape
+        _stub(monkeypatch, _Res(0, -5.0, x=None))                  # claims separation, no certificate
+>       assert O.separability_check(X, y).verdict == "indeterminate"
+               ^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'ecg_smart_term_reweighting_prototype.optimizer' has no attribute 'separability_check'
+
+tests/test_smart_term_reweighting_repair.py:188: AttributeError
+_______________________ test_real_lp_fixtures_unchanged ________________________
+
+    def test_real_lp_fixtures_unchanged():
+        rng = np.random.default_rng(21)
+        x = rng.normal(size=200)
+        ysep = (x > 0).astype(int)
+>       chk = O.separability_check(x[:, None], ysep)
+              ^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'ecg_smart_term_reweighting_prototype.optimizer' has no attribute 'separability_check'
+
+tests/test_smart_term_reweighting_repair.py:198: AttributeError
+=============================== warnings summary ===============================
+tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw0]
+  <research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:124: RuntimeWarning: invalid value encountered in scalar divide
+    if f_n <= f_z + gb * db + gw @ dw + (db * db + dw @ dw) / (2 * step) + 1e-15:
+
+tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw7]
+tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w04]
+  <research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:67: RuntimeWarning: invalid value encountered in multiply
+    loss = float(np.mean(np.logaddexp(0.0, eta) - y * eta))
+
+tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw7]
+tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w04]
+  <research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:67: RuntimeWarning: invalid value encountered in subtract
+    loss = float(np.mean(np.logaddexp(0.0, eta) - y * eta))
+
+tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w04]
+  <research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:122: RuntimeWarning: invalid value encountered in subtract
+    db, dw = nb - zb, nw - zw
+
+tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w08]
+  <research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:111: ComplexWarning: Casting complex values to real discards the imaginary part
+    w = np.zeros(p) if w0 is None else np.maximum(0.0, np.asarray(w0, dtype=np.float64))
+
+tests/test_smart_term_reweighting_repair.py::test_default_backtracking_cap_never_preempts_underflow_for_huge_finite_step0
+  <research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:124: RuntimeWarning: overflow encountered in matmul
+    if f_n <= f_z + gb * db + gw @ dw + (db * db + dw @ dw) / (2 * step) + 1e-15:
+
+tests/test_smart_term_reweighting_repair.py::test_default_backtracking_cap_never_preempts_underflow_for_huge_finite_step0
+  <research_checkout>/src/ecg_smart_term_reweighting_prototype/optimizer.py:132: RuntimeWarning: overflow encountered in matmul
+    restart = ((-db) * (nb - b) + (-dw) @ (nw - w)) > 0   # (z - x_new).(x_new - x_old) > 0
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_smart_term_reweighting_repair.py::test_nonfinite_step0_terminates_with_argument_error[float('nan')]
+FAILED tests/test_smart_term_reweighting_repair.py::test_nonfinite_step0_terminates_with_argument_error[float('inf')]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw0]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw1]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw2]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw3]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw4]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw5]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw6]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw7]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw8]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw9]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw10]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw11]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw12]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw13]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw14]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw15]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw16]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw17]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw18]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw19]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw20]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw21]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw22]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw23]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_scalar_controls_rejected_before_iteration[kw24]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w00]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w01]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w02]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w03]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w04]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w05]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w06]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w07]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w08]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[0.5]
+FAILED tests/test_smart_term_reweighting_repair.py::test_invalid_w0_rejected[w010]
+FAILED tests/test_smart_term_reweighting_repair.py::test_validation_precedes_lambda_zero_precheck
+FAILED tests/test_smart_term_reweighting_repair.py::test_valid_numeric_controls_accepted
+FAILED tests/test_smart_term_reweighting_repair.py::test_negative_finite_warm_start_projected_and_recorded
+FAILED tests/test_smart_term_reweighting_repair.py::test_backtracking_cap_returns_nonconverged_status
+FAILED tests/test_smart_term_reweighting_repair.py::test_default_backtracking_cap_never_preempts_underflow_for_huge_finite_step0
+FAILED tests/test_smart_term_reweighting_repair.py::test_nonfinite_smooth_state_reported
+FAILED tests/test_smart_term_reweighting_repair.py::test_unsuccessful_lp_is_indeterminate_not_nonseparable[1]
+FAILED tests/test_smart_term_reweighting_repair.py::test_unsuccessful_lp_is_indeterminate_not_nonseparable[2]
+FAILED tests/test_smart_term_reweighting_repair.py::test_unsuccessful_lp_is_indeterminate_not_nonseparable[3]
+FAILED tests/test_smart_term_reweighting_repair.py::test_unsuccessful_lp_is_indeterminate_not_nonseparable[4]
+FAILED tests/test_smart_term_reweighting_repair.py::test_lp_success_zero_optimum_is_certified_nonseparable
+FAILED tests/test_smart_term_reweighting_repair.py::test_lp_success_nonfinite_optimum_is_indeterminate
+FAILED tests/test_smart_term_reweighting_repair.py::test_lp_success_positive_optimum_requires_verified_direction
+FAILED tests/test_smart_term_reweighting_repair.py::test_real_lp_fixtures_unchanged
+52 failed, 1 passed, 9 warnings in 61.70s (0:01:01)
+EXIT 1

@@ -1,0 +1,13 @@
+# Derived by pip freeze from a clean venv (no system site packages) built with CPython 3.13.9 on macOS arm64,
+# after installing numpy==2.1.3 pandas==2.2.3 pyarrow==24.0.0 pytest==9.0.2 from PyPI. Scope: v10 diagnostics tests and aggregate-only replay.
+iniconfig==2.3.1
+numpy==2.1.3
+packaging==26.4
+pandas==2.2.3
+pluggy==1.7.0
+pyarrow==24.0.0
+Pygments==2.21.0
+pytest==9.0.2
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6

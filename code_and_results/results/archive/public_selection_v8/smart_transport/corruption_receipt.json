@@ -1,0 +1,109 @@
+{
+ "lane": "smart_transport",
+ "ctx": "smart_transport/full/r2028",
+ "clean_control_pass": true,
+ "clean_control": {
+  "pass": true
+ },
+ "results": [
+  {
+   "name": "held_row_in_ancestor",
+   "rejected": true,
+   "code": "membership",
+   "expected_code": "membership",
+   "as_intended": true,
+   "reason": "[membership] SMART nested W for c0 differs from the recomputed helper split"
+  },
+  {
+   "name": "invalid_stopping_bag",
+   "rejected": true,
+   "code": "bags",
+   "expected_code": "bags",
+   "as_intended": true,
+   "reason": "[bags] smart_transport/full/r2028/ebm/main/clone/c0: stopping bags differ from the A2 first-supported-fold rule"
+  },
+  {
+   "name": "alpha1_profile_altered",
+   "rejected": true,
+   "code": "prediction",
+   "expected_code": "prediction",
+   "as_intended": true,
+   "reason": "[prediction] alpha_1p0.parquet: calibrated values differ from frozen calibrator (1.0061445140097103e-06)"
+  },
+  {
+   "name": "changed_row_order",
+   "rejected": true,
+   "code": "row_order",
+   "expected_code": "row_order",
+   "as_intended": true,
+   "reason": "[row_order] alpha_0p5.parquet: prediction row order differs from the evaluation membership"
+  },
+  {
+   "name": "modified_cutoff",
+   "rejected": true,
+   "code": "threshold",
+   "expected_code": "threshold",
+   "as_intended": true,
+   "reason": "[threshold] smart_transport/full/r2028: alpha_0p75 cutoff differs from the training design"
+  },
+  {
+   "name": "missing_loss_cell",
+   "rejected": true,
+   "code": "grid",
+   "expected_code": "grid",
+   "as_intended": true,
+   "reason": "[grid] smart_transport/full/r2028: NEST_CAL/alpha_0p5 incomplete in the freeze"
+  },
+  {
+   "name": "selector_wrong_grid",
+   "rejected": true,
+   "code": "selector",
+   "expected_code": "selector",
+   "as_intended": true,
+   "reason": "[selector] smart_transport/full/r2028: NEST_CAL_MIN recorded on grid LEGACY_CAL"
+  },
+  {
+   "name": "foreign_baseline_reference",
+   "rejected": true,
+   "code": "arm_ref",
+   "expected_code": "arm_ref",
+   "as_intended": true,
+   "reason": "[arm_ref] smart_transport/full/r2028: arm ADD_F does not reference its frozen profile v4:ADD_F:r2028"
+  },
+  {
+   "name": "duplicated_registry_key",
+   "rejected": true,
+   "code": "registry",
+   "expected_code": "registry",
+   "as_intended": true,
+   "reason": "[registry] duplicate ebm identity in registry"
+  },
+  {
+   "name": "artifact_changed_after_freeze",
+   "rejected": true,
+   "code": "artifact_hash",
+   "expected_code": "artifact_hash",
+   "as_intended": true,
+   "reason": "[artifact_hash] ebm__main__parent/model.joblib changed after acceptance"
+  },
+  {
+   "name": "freeze_changed_after_F1",
+   "rejected": true,
+   "code": "artifact_hash",
+   "expected_code": "artifact_hash",
+   "as_intended": true,
+   "reason": "[artifact_hash] smart_transport/full/r2028: freeze changed after F1"
+  },
+  {
+   "name": "missing_context",
+   "rejected": true,
+   "code": "missing_context",
+   "expected_code": "missing_context",
+   "as_intended": true,
+   "reason": "[missing_context] smart_transport/full/r2028: no context freeze"
+  }
+ ],
+ "all_rejected_as_intended": true,
+ "checker_sha256": "4cd37f860ee5dae2e7b3796e7b3a5caab8ef413a5a435e319875c9b3fbfc51ee",
+ "utc": "2026-12-03T03:34:32Z"
+}

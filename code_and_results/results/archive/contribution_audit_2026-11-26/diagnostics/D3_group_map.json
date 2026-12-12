@@ -1,0 +1,151 @@
+{
+  "blocks": {
+    "compact": {
+      "basic_context": [
+        "Age",
+        "HR",
+        "QRSd"
+      ],
+      "lead_ST80": [
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6"
+      ],
+      "lead_T_amplitude": [
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "other_lead_morphology": [],
+      "remaining_released_features": []
+    },
+    "full": {
+      "basic_context": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd"
+      ],
+      "lead_ST80": [
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6"
+      ],
+      "lead_T_amplitude": [
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "other_lead_morphology": [
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4"
+      ],
+      "remaining_released_features": [
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp"
+      ]
+    }
+  },
+  "manifest_digest": "75cba630ca57e19ba4fd3fa52386812343b77400362d969f283c5f2b30e61d51",
+  "order": [
+    "basic_context",
+    "lead_ST80",
+    "lead_T_amplitude",
+    "other_lead_morphology",
+    "remaining_released_features"
+  ],
+  "semantic_note": "remaining_released_features is a heterogeneous remainder, not one physiological mechanism; member semantics are in D1_feature_support.csv (source_meaning)",
+  "sizes": {
+    "compact": [
+      3,
+      10,
+      12,
+      0,
+      0
+    ],
+    "full": [
+      4,
+      10,
+      12,
+      8,
+      40
+    ]
+  },
+  "sizes_match_master": true
+}

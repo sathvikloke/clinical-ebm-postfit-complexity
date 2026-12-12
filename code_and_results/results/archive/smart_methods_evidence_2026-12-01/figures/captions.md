@@ -1,0 +1,9 @@
+# Figure captions (descriptive; source rows in `source_map.json` / `plot_inputs.csv`)
+
+All values are copied from Codex-approved aggregates in `docs/results/smart_recipe_analysis_v6/tables/` (calibrated view; equal 5-fold mean within repeat, equal 3-repeat mean; half family averages the two half-model metric values within fold). Pointwise 2.5th–97.5th percentile fixed-prediction group-reweighting bands; not population confidence intervals. Bands do not propagate training, selection, overlapping-fold, adaptive-development or patient/site-clustering variation.
+
+**Figure 1 (`fig1_bce_vs_global.svg/.png`).** Panel A: calibrated BCE difference, candidate minus GLOBAL, for RAW_ADAPT and RAW_1SE_BASELINE in full and half training (lower is favorable). Panel B: relative BCE reduction, 100·(GLOBAL − candidate)/GLOBAL, from stored fractions multiplied by 100 (positive is favorable). RAW_1SE_BASELINE·full is exactly 0 because it is an alias of GLOBAL in all 15 full contexts; it is plotted, not jittered. Source: `contrast_bands.csv`, `relative_bce_bands.csv`.
+
+**Figure 2 (`fig2_contrasts_vs_hgb4.svg/.png`).** Five calibrated metric contrasts (BCE, Brier, AP, AUROC, McClish-standardized pAUC at FPR ≤ 0.10), candidate minus HGB4_F, for both candidates and both training families; separate facets because metric scales differ; favorable direction marked per facet. HGB4_F is a historical tuned control, not a matched-recipe comparator. Source: `contrast_bands.csv` (20 rows).
+
+**Figure 3 (`fig3_training_setting_contrast.svg/.png`).** Paired contrast between tested training settings: (half candidate − half GLOBAL) − (full candidate − full GLOBAL) for each candidate and metric. Full and half fits differ in training subsets, effective seeds and realized bags; this is not a causal effect of training-set size or a general crossover threshold. Source: `training_amount_interaction_bands.csv` (10 rows).

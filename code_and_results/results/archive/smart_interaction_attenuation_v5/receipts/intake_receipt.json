@@ -1,0 +1,17 @@
+{
+  "parents": 45,
+  "blocked_parents": 0,
+  "controls": 105,
+  "blocked_controls": 0,
+  "touched_files": 1015,
+  "utc": "2026-11-30T01:56:11Z",
+  "files": {
+    "control_inventory.jsonl": "7ec20fd60cd3c2db022c7b095364ff424ce1183cc131f95c92c5c7c21eac9b26",
+    "expected_graph.json": "d19eda678e0153106c73dbfcbbf1571744cb9cbc616c4fcb4cbc0fd905d1418d",
+    "input_manifest.json": "8a27cc5439a6e51ce9b4e9ccf4b5ed77e8cca7013897902dc8bf403cad559763",
+    "preservation_baseline.json": "0da76a8d63e3c344a27579d89739f435d47c4ce8be0ec6f074f72c5c5469d23c",
+    "reuse_bridge.json": "d6e6c44a883f52311cd01cc2f66290d0bb3515cb10192adb2d4ca8298e508d92",
+    "schemas.json": "729a5c6e248c1427211748d5ffd3d3ca0491fe1e8bd28446a501923ac64960bc",
+    "source_parent_inventory.jsonl": "f4a6213ad8cb1c74ebaf4ef7f9d2ea2ec29981508c9820783d39eff14e93fed5"
+  }
+}

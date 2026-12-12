@@ -1,0 +1,46 @@
+{
+  "smart_transport": {
+    "dataset": "smart_transport",
+    "rows": 3287,
+    "events": 209,
+    "groups": 3287,
+    "arm_cells": 27,
+    "contexts": 3,
+    "unique_prediction_files": 13,
+    "unit": "released records; exact-original-vector clusters, not verified patients",
+    "evidence_status": "verified"
+  },
+  "ctg": {
+    "dataset": "ctg",
+    "rows": 2126,
+    "events": 471,
+    "groups": 2112,
+    "arm_cells": 450,
+    "contexts": 45,
+    "unique_prediction_files": 169,
+    "unit": "released records; exact-original-vector clusters, not verified patients",
+    "evidence_status": "verified"
+  },
+  "arrhythmia": {
+    "dataset": "arrhythmia",
+    "rows": 430,
+    "events": 185,
+    "groups": 430,
+    "arm_cells": 450,
+    "contexts": 45,
+    "unique_prediction_files": 257,
+    "unit": "released records; exact-original-vector clusters, not verified patients",
+    "evidence_status": "verified"
+  },
+  "diabetes": {
+    "dataset": "diabetes",
+    "rows": 20000,
+    "events": 1832,
+    "groups": 20000,
+    "arm_cells": 450,
+    "contexts": 45,
+    "unique_prediction_files": 185,
+    "unit": "one eligibility-selected encounter per patient (numeric-ID rule, not chronological)",
+    "evidence_status": "as_executed_numerical_gate_failed"
+  }
+}

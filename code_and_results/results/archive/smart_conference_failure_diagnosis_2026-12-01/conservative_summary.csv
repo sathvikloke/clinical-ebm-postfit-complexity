@@ -1,0 +1,3 @@
+lane,contexts,baseline_eligible,positive_gap_contexts,median_training_gap,median_allowance,median_allowance_to_positive_gap
+full,15,15,10,0.0005137844608190112,0.0085505275398804,8.044642070117266
+half,30,29,17,0.0003407780429927898,0.00973637500707345,9.023236103906015

@@ -1,0 +1,44 @@
+{
+  "kind": "aggregate_only_figure_receipt",
+  "script": "<research_checkout>/scripts/plot_public_selection_analysis_v8.py",
+  "script_sha256": "183d7179bc2737b57f169236962049b625b63e858b212bd547367e06eb4cb676",
+  "inputs": [
+    {
+      "path": "<research_checkout>/artifacts/public_selection_analysis/v8/smart_transport/tables/relative_bce.csv",
+      "sha256": "f8a4edc4d9bacc27b27919a1b286ea9dcb13f1a851f2db95d477a7922bda6ab3",
+      "rows": 30
+    },
+    {
+      "path": "<research_checkout>/artifacts/public_selection_analysis/v8/ctg/tables/relative_bce.csv",
+      "sha256": "c9d152337ce36d736ca8bf6580ba25fcb9ffca28d3c955492b9f585558f0142d",
+      "rows": 72
+    },
+    {
+      "path": "<research_checkout>/artifacts/public_selection_analysis/v8/arrhythmia/tables/relative_bce.csv",
+      "sha256": "cf85846ca6a6fb4c86672415093edd9e4452e307db4faf0e7c178f00bc289526",
+      "rows": 72
+    },
+    {
+      "path": "<research_checkout>/artifacts/public_selection_analysis/v8/diabetes/tables/relative_bce.csv",
+      "sha256": "8adb8cfbce875914129849f223a146a14a5cf53414a56b4eaa049b842bfc54f5",
+      "rows": 72
+    }
+  ],
+  "outputs": [
+    {
+      "path": "<research_checkout>/docs/results/public_selection_analysis_v8/figures/full_calibrated_relative_bce.png",
+      "sha256": "7aa390e27b217208f451bff10787cb00dd067bd842f25fe856f8e98a00608cd8"
+    },
+    {
+      "path": "<research_checkout>/docs/results/public_selection_analysis_v8/figures/full_calibrated_relative_bce.pdf",
+      "sha256": "bc58de15ea932b9b7d7a71bbdbd03ceca61976a7cdb69a13fc750bd7275aee23"
+    }
+  ],
+  "selected_rows": 19,
+  "selection": "predefined candidate by dataset, calibrated/full; GLOBAL, matched legacy, additive and HGB controls",
+  "new_fits": 0,
+  "new_inference": 0,
+  "new_resampling": 0,
+  "numerical_data": "<research_checkout>/docs/results/public_selection_analysis_v8/figures/full_calibrated_relative_bce_inputs.csv",
+  "numerical_data_sha256": "8bde1f45f4628c5cebf38c40ba3f98d483a691418e6c75abdec2964b790756bc"
+}

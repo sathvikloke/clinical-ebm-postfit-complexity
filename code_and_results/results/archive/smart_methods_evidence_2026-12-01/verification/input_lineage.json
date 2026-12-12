@@ -1,0 +1,108 @@
+{
+ "observed_head": "557aeb3a515b6d80d7211663b84393afdf7db8cb",
+ "analysis_commits": {
+  "analysis_code": "4bf4fb4",
+  "results_and_decision": "95ec240"
+ },
+ "execution_commit": "36bb27d",
+ "analysis_freeze_sha256": "8da540f8bd99fee54e143d16cbd6d9259eea8a0b820635e1e2af33dd11225ba1",
+ "consumed": {
+  "docs/results/SMART_RECIPE_SHRINKAGE_V6_CODEX_ANALYSIS_2026-11-30.md": {
+   "sha256": "dabe9f041dd32979f52e68e3d4cecefe378bad1fd605fab243f50ae9411e9ab2",
+   "bytes": 13634,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "docs/results/SMART_V6_ANALYSIS_NUMERICAL_REVIEW_2026-11-30.md": {
+   "sha256": "0ebf2ab4508d315573c4ef47886d4a9fb082140ce3746f05cdfcf8efe33b20ce",
+   "bytes": 9172,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "docs/research/SMART_V6_VALIDATION_ELIGIBILITY_2026-11-29.md": {
+   "sha256": "88b78db4a6ef367bb37901a6b5e9549433bbebe12d3265c21a7bc426ebad69ca",
+   "bytes": 9374,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "docs/results/SMART_RECIPE_SHRINKAGE_V6_RETURN_2026-11-29.md": {
+   "sha256": "e0aef7eb3d972ef86752aa488658c119493b87680307c60809ba654ff99b6c48",
+   "bytes": 9123,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "docs/results/smart_recipe_analysis_v6/package_receipt.json": {
+   "sha256": "0299d260fbea93dd447f88e03e8fcda2c7ea2526463525c899d849d3a00025f5",
+   "bytes": 4703,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "docs/results/smart_recipe_analysis_v6/interpretation.json": {
+   "sha256": "1d4a543c01a822029dea09b0d30c668b19cc62b79d7802771e27a5e84cd29a7f",
+   "bytes": 1283,
+   "package_receipt_match": true
+  },
+  "docs/results/smart_recipe_analysis_v6/ANALYSIS_FREEZE.json": {
+   "sha256": "8da540f8bd99fee54e143d16cbd6d9259eea8a0b820635e1e2af33dd11225ba1",
+   "bytes": 8158,
+   "package_receipt_match": true
+  },
+  "docs/results/smart_recipe_analysis_v6/tables/arm_bands.csv": {
+   "sha256": "08602c8c918f0ca32b1476290767014f9789c010a6f120f966b5be6fcd9d3286",
+   "bytes": 24067,
+   "package_receipt_match": true
+  },
+  "docs/results/smart_recipe_analysis_v6/tables/contrast_bands.csv": {
+   "sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3",
+   "bytes": 43378,
+   "package_receipt_match": true
+  },
+  "docs/results/smart_recipe_analysis_v6/tables/relative_bce_bands.csv": {
+   "sha256": "2c0d6abef36561f174d87bcce084e358146a2b6908009e1e7f618f4540631978",
+   "bytes": 2208,
+   "package_receipt_match": true
+  },
+  "docs/results/smart_recipe_analysis_v6/tables/training_amount_interaction_bands.csv": {
+   "sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c",
+   "bytes": 5595,
+   "package_receipt_match": true
+  },
+  "docs/results/smart_recipe_analysis_v6/tables/selected_alpha.csv": {
+   "sha256": "72db7bc6ce13080f4ecfdb6c039f266014dde7ce79320aac9dd7bdcb5b4180c9",
+   "bytes": 13454,
+   "package_receipt_match": true
+  },
+  "docs/results/smart_recipe_shrinkage_v6/methods_evidence.md": {
+   "sha256": "4d30c818b17c0e3de3db403d2409adf7dd7f56589b8a5798ebcd79de1a0fb220",
+   "bytes": 4926,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "docs/results/smart_recipe_shrinkage_v6/fit_counts.json": {
+   "sha256": "bff618c7f4a31de6ada72bf00a0d1ff894cbd66afd0d9d5f350d6406b45728f7",
+   "bytes": 528,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "docs/results/smart_recipe_shrinkage_v6/runtime.json": {
+   "sha256": "b0e92310598c01b81a7753b09cac3b68f272884b93f8a37b8d356239baf18f9f",
+   "bytes": 1933,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "docs/results/smart_recipe_shrinkage_v6/coverage.json": {
+   "sha256": "998c74cc3555f750f84fbb445ed633b8ff22506d99c58c04f4a0f0cbff332076",
+   "bytes": 870,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "docs/results/smart_recipe_shrinkage_v6/data_eligibility.csv": {
+   "sha256": "0da68d52a31f5aeee621a66555093b8d23e87c4a0ca0e936e7f3bc8bb706d8d4",
+   "bytes": 7876,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "src/ecg_smart_recipe_v6/selectors.py": {
+   "sha256": "cc5a42ae6e0d602bed3269c1cbf2ac99e3bb17067de8f50dfbe0ebdb3b919cc7",
+   "bytes": 3891,
+   "package_receipt_match": "not_in_package_receipt"
+  },
+  "src/ecg_smart_recipe_v6/pipeline.py": {
+   "sha256": "009231b494904603570db3a46808bfa960dbea10259f9616ed2d58fcd8c60aba",
+   "bytes": 27404,
+   "package_receipt_match": "not_in_package_receipt"
+  }
+ },
+ "output_root": "docs/results/smart_methods_evidence_2026-12-01",
+ "captured_utc": "2026-12-01T06:09:48Z"
+}

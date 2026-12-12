@@ -1,0 +1,40 @@
+{
+ "deadline_utc": "2026-12-02T13:11:06+00:00",
+ "updated_utc": "2026-12-02T04:32:21Z",
+ "completed": [
+  "intake",
+  "O1 gaps G1-G7",
+  "metadata_inventory",
+  "synthetic_prototype (39 tests)",
+  "synthetic_runs (16)",
+  "contracts",
+  "fit_ledger",
+  "O4 review",
+  "repair cycle 1",
+  "coordinator claim checks (10)",
+  "verification",
+  "return"
+ ],
+ "running": [],
+ "unresolved": [
+  "G1 origin",
+  "G4 L03/L20 blocked",
+  "G6 units/imputation/repeat patients",
+  "G7 no independent cohort"
+ ],
+ "remaining": [
+  "package receipt",
+  "local commit"
+ ],
+ "output_hashes": {
+  "term_schema_inventory.csv": "71d2a326f35dd1ad8b260c6bce43b967b3950381b92801f407f782e65238f692",
+  "term_overlap_by_context.csv": "e46ea1379e24e61ca22d984dcdfb109648e1e9e942af6de461d624103bb4b4de",
+  "term_pairs_by_fit.jsonl": "8d326527daf3fed33db077b7e016c1d280c18d781927404710bdfb53cba8ca15",
+  "alignment_contract.md": "d8f3294ed39deb614d70f4f5afe158d413347c2d908ee3ef260061d63c693866",
+  "selection_calibration_dependency.md": "714aedaf4e63bb44e7e0c511bc402967dc4ebf393aa14706419932411e04456d",
+  "prospective_comparator_contract.md": "af709e66c60fc13ec97a64a181d14ca93d28c89681966b88010fdf7e3b2ef939",
+  "resource_and_fit_ledger.json": "dc006d0b33f00a6b7fe3473b3857c2bf2b9574c45c2f63ed31ed6955ea32369d",
+  "term_reweighting/synthetic_results.json": "eba66c09efc0b8fed77ce161a0884103b8a38b34d0435e08ff61b125a509e202"
+ },
+ "finished_early": true
+}

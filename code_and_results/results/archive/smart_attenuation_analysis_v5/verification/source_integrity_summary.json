@@ -1,0 +1,230 @@
+{
+  "schema": "independent_source_integrity.v1",
+  "generated_by": "Codex delegated evidence collector /root/v5_reuse_inventory",
+  "started_utc": "2026-11-30T03:01:25.305582+00:00",
+  "finished_utc": "2026-11-30T03:01:26.759269+00:00",
+  "source_root": "<research_checkout>/artifacts/smart_interaction_attenuation/v5",
+  "scope": {
+    "model_files_hashed_not_loaded": true,
+    "scientific_recompute": false,
+    "training": false,
+    "old_checker_invoked": false,
+    "patient_tables_loaded": false,
+    "external_data_read": false,
+    "hash_cache_used": true
+  },
+  "verdict": "PASS_WITH_CHRONOLOGY_CAVEATS",
+  "check_counts": {
+    "total": 15938,
+    "passed": 15938,
+    "failed": 0,
+    "by_category": {
+      "F0_configs": 5,
+      "F0_data_inputs": 8,
+      "F0_identity": 1,
+      "F0_sources_with_amendments": 30,
+      "F2_amendment_bindings": 4,
+      "F2_bindings": 2,
+      "F2_independent_check_bindings": 9,
+      "F2_verification_bindings": 5,
+      "amendment_chain": 13,
+      "amendment_scope": 4,
+      "closure_acyclic": 4,
+      "completion_bindings": 2,
+      "completion_counts": 1,
+      "completion_postclosure_bindings": 3,
+      "control_inventory": 107,
+      "control_prediction_hashes": 105,
+      "end_snapshot_stability": 4178,
+      "index_structure": 3,
+      "indexed_payload_hash": 3121,
+      "indexed_payload_size": 3121,
+      "intake_bindings": 7,
+      "outer_packaging_bindings": 2,
+      "outer_packaging_recorded_flags": 6,
+      "postclosure_checker_source": 2,
+      "preservation_inventory": 2,
+      "preserved_historical_hashes": 1015,
+      "read_stability": 4178
+    }
+  },
+  "hash_accounting": {
+    "unique_files_hashed": 4178,
+    "total_bytes_hashed": 439726731,
+    "cache_reuses": 147,
+    "indexed_files": 3121,
+    "indexed_declared_bytes": 306859404,
+    "preservation_files": 1015,
+    "control_prediction_references": 105,
+    "model_files_hashed": 285,
+    "model_bytes_hashed": 297461282
+  },
+  "failures": [],
+  "warnings": [
+    {
+      "kind": "declared_timestamp_chronology",
+      "amendment": "A2",
+      "declared_utc": "2026-11-30T02:06Z",
+      "F2_declared_utc": "2026-11-30T02:05:33Z",
+      "issue": "F2 binds this receipt but its manually entered utc is later than F2; return discloses approximate amendment timestamps."
+    },
+    {
+      "kind": "declared_timestamp_chronology",
+      "amendment": "A3",
+      "declared_utc": "2026-11-30T02:08Z",
+      "F2_declared_utc": "2026-11-30T02:05:33Z",
+      "issue": "F2 binds this receipt but its manually entered utc is later than F2; return discloses approximate amendment timestamps."
+    },
+    {
+      "kind": "declared_timestamp_chronology",
+      "amendment": "A4",
+      "declared_utc": "2026-11-30T02:12Z",
+      "completion_declared_utc": "2026-11-30T02:08:59Z",
+      "issue": "A4 declared utc is later than completion even though postclosure checker receipts use its source; return discloses approximate amendment timestamps."
+    }
+  ],
+  "chronology": [
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/freezes/F0.json",
+      "stat_mtime_ns": 1796003890605795995,
+      "stat_mtime_utc": "2026-11-30T01:58:10.605796+00:00",
+      "stat_ctime_ns": 1796003890605954662,
+      "json_timestamps": {
+        "created_utc": "2026-11-30T01:58:10Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/freezes/F0_AMENDMENT_A1.json",
+      "stat_mtime_ns": 1796004132337541528,
+      "stat_mtime_utc": "2026-11-30T02:02:12.337542+00:00",
+      "stat_ctime_ns": 1796004132337541528,
+      "json_timestamps": {
+        "utc": "2026-11-30T02:04Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/freezes/F0_AMENDMENT_A2.json",
+      "stat_mtime_ns": 1796004205679013332,
+      "stat_mtime_utc": "2026-11-30T02:03:25.679013+00:00",
+      "stat_ctime_ns": 1796004205679013332,
+      "json_timestamps": {
+        "utc": "2026-11-30T02:06Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/freezes/F0_AMENDMENT_A3.json",
+      "stat_mtime_ns": 1796004257792927393,
+      "stat_mtime_utc": "2026-11-30T02:04:17.792928+00:00",
+      "stat_ctime_ns": 1796004257792927393,
+      "json_timestamps": {
+        "utc": "2026-11-30T02:08Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/ARTIFACT_INDEX.json",
+      "stat_mtime_ns": 1796004332918870867,
+      "stat_mtime_utc": "2026-11-30T02:05:32.918871+00:00",
+      "stat_ctime_ns": 1796004332919012325,
+      "json_timestamps": {
+        "created_utc": "2026-11-30T02:05:32Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/freezes/F2.json",
+      "stat_mtime_ns": 1796004333754045203,
+      "stat_mtime_utc": "2026-11-30T02:05:33.754045+00:00",
+      "stat_ctime_ns": 1796004333754252412,
+      "json_timestamps": {
+        "created_utc": "2026-11-30T02:05:33Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/freezes/F0_AMENDMENT_A4.json",
+      "stat_mtime_ns": 1796004404946376998,
+      "stat_mtime_utc": "2026-11-30T02:06:44.946377+00:00",
+      "stat_ctime_ns": 1796004404946376998,
+      "json_timestamps": {
+        "utc": "2026-11-30T02:12Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/independent_check/science.json",
+      "stat_mtime_ns": 1796004266494972255,
+      "stat_mtime_utc": "2026-11-30T02:04:26.494972+00:00",
+      "stat_ctime_ns": 1796004266494972255,
+      "json_timestamps": {
+        "started_utc": "2026-11-30T02:04:18Z",
+        "ended_utc": "2026-11-30T02:04:26Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/independent_check/package.json",
+      "stat_mtime_ns": 1796004413743207551,
+      "stat_mtime_utc": "2026-11-30T02:06:53.743207+00:00",
+      "stat_ctime_ns": 1796004413743207551,
+      "json_timestamps": {
+        "started_utc": "2026-11-30T02:06:45Z",
+        "ended_utc": "2026-11-30T02:06:53Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/independent_check/corruption_postclosure.json",
+      "stat_mtime_ns": 1796004430380174611,
+      "stat_mtime_utc": "2026-11-30T02:07:10.380175+00:00",
+      "stat_ctime_ns": 1796004430380174611,
+      "json_timestamps": {
+        "utc": "2026-11-30T02:07:10Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/CODEX_RETURN.md",
+      "stat_mtime_ns": 1796004538585201777,
+      "stat_mtime_utc": "2026-11-30T02:08:58.585202+00:00",
+      "stat_ctime_ns": 1796004538585459486,
+      "json_timestamps": {}
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/completion.json",
+      "stat_mtime_ns": 1796004539689229803,
+      "stat_mtime_utc": "2026-11-30T02:08:59.689230+00:00",
+      "stat_ctime_ns": 1796004539689378594,
+      "json_timestamps": {
+        "utc": "2026-11-30T02:08:59Z"
+      }
+    },
+    {
+      "path": "artifacts/smart_interaction_attenuation/v5/verification/final_packaging_check.json",
+      "stat_mtime_ns": 1796004541193795026,
+      "stat_mtime_utc": "2026-11-30T02:09:01.193795+00:00",
+      "stat_ctime_ns": 1796004541193907818,
+      "json_timestamps": {
+        "utc": "2026-11-30T02:09:01Z"
+      }
+    }
+  ],
+  "chronology_limitations": [
+    "Current filesystem mtime/ctime are observations, not trustworthy proof of historical execution or amendment approval order; copying, touching, or restoration can alter them.",
+    "Hash-chain verification establishes current byte bindings and amendment-chain consistency; it does not independently prove that recorded checker-only changes left past execution unaffected.",
+    "No historical intermediate source version was reconstructed or executed; from/to amendment hashes were chained as recorded and the current terminal source was hashed."
+  ],
+  "command_results": [
+    {
+      "command": "Initial metadata-only inspection of index, freezes, completion, amendments and preservation receipt",
+      "exit_code": 0
+    },
+    {
+      "command": "Second metadata-only inspection of F0 paths, index byte total and preservation external-path exclusions",
+      "exit_code": 0
+    },
+    {
+      "command": "Independent standard-library SHA256 and closure-link verification worker (python3 -c)",
+      "exit_code": 0,
+      "stderr": ""
+    },
+    {
+      "command": "Evidence persistence wrapper and independent worker invocation",
+      "exit_code": 0,
+      "tool_session_id": 24351
+    }
+  ]
+}

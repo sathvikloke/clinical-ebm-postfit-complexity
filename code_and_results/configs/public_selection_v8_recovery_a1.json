@@ -1,0 +1,177 @@
+{
+  "amendment": "public_selection_v8_recovery_a1",
+  "date_local": "2026-12-03",
+  "prepared_utc": "2026-12-03T23:24:29.604829+00:00",
+  "status": "PREPARED_NOT_DELIVERED",
+  "original_study": "public_selection_v8",
+  "master": "docs/superpowers/plans/2026-12-03-claude-v8-recovery-and-completion.md",
+  "scientific_source_commit": "e38dca7",
+  "last_delivery_commit": "89ba144",
+  "execution_owner": "Claude",
+  "final_analysis_interpretation_owner": "Codex",
+  "authorization_basis": "User explicitly requests diagnose/fix failures, next master via remote control, and continued collection of remaining results. One bounded continuation, not new scientific method search.",
+  "original_bindings": {
+    "configs/public_selection_v8.json": "a175067b5ae9497e2ad3dbb7a8edc075785d2802fe73cea17c1b7c4e6b813edd",
+    "docs/superpowers/plans/2026-12-02-claude-public-selection-transport-replication-v8.md": "1eebf2d20849ddb930745297cc21ddb6a89a8790028eb32e13af9e8dcacba711",
+    "artifacts/public_selection/v8/invocation_receipt.json": "fe633714dc6d0e13af96239aeae44614d5d7641f642dba3c2e4a53b2a3301991",
+    "artifacts/public_selection/v8/freezes/F0_common.json": "669d52b56e5a8e1b07790883d560cd62d37924785be663b75df1d56bcf83b293",
+    "artifacts/public_selection/v8/freezes/F0_smart_transport.json": "7d41b41f696dc1948004db909e12e3c77b042dff61fd32339ce4b1e6f6cef8b6",
+    "artifacts/public_selection/v8/freezes/F0_ctg.json": "02f34e4fbded0b611a58f03c7659243ab383c55c0c69d793eebaaccf80e502a3",
+    "artifacts/public_selection/v8/freezes/F0_diabetes.json": "77335ef222b2992af599936fc5d4faac3c3277e7ec8c5767b84dc40b5f84498d",
+    "artifacts/public_selection/v8/freezes/F0_arrhythmia.json": "03a640aaac6b2ff9d0be88558531634e9f83386cc777f3f7ed6c9a38abfb7fd5",
+    "artifacts/public_selection/v8/freezes/F2_smart_transport.json": "cb7e5f2b12e3ed2c4dce81ef037682328ef02ed2e976fa101662a715131fdb00",
+    "artifacts/public_selection/v8/freezes/F2_ctg.json": "fe6f8040225e85229faa375addae6f4cc14093c43d99e5c526a2740a99b159ac"
+  },
+  "original_deadline_utc": "2026-12-03T11:41:50Z",
+  "latest_durable_fit_event_utc": "2026-12-03T03:47:13Z",
+  "halt_cause": "unknown",
+  "live_coordinator_observed": false,
+  "context_inventory": {
+    "smart_transport": {
+      "complete": 3,
+      "required": 3
+    },
+    "ctg": {
+      "complete": 45,
+      "required": 45
+    },
+    "diabetes": {
+      "complete": 33,
+      "required": 45,
+      "interrupted": 4,
+      "never_started": 8
+    },
+    "arrhythmia": {
+      "complete": 0,
+      "required": 45,
+      "never_started": 45
+    }
+  },
+  "cumulative_counts_at_inspection": {
+    "accepted": {
+      "ebm": 1409,
+      "hgb": 1370,
+      "sigmoid": 3089
+    },
+    "started": {
+      "ebm": 1412,
+      "hgb": 1371,
+      "sigmoid": 3089
+    }
+  },
+  "orphan_attempts": [
+    {
+      "identity": "diabetes/full/r2029/f2/ebm/main/clone/c2",
+      "attempt_ordinal": 1,
+      "max_new_attempts_if_still_unpublished": 1
+    },
+    {
+      "identity": "diabetes/half/r2029/f1/h1/ebm/main/nest/c2/w0",
+      "attempt_ordinal": 1,
+      "max_new_attempts_if_still_unpublished": 1
+    },
+    {
+      "identity": "diabetes/full/r2029/f1/hgb/cand1/clone/c2",
+      "attempt_ordinal": 1,
+      "max_new_attempts_if_still_unpublished": 1
+    },
+    {
+      "identity": "diabetes/half/r2029/f1/h0/ebm/add/parent",
+      "attempt_ordinal": 1,
+      "max_new_attempts_if_still_unpublished": 1
+    }
+  ],
+  "time_authorization": {
+    "wall_hours_max": 9,
+    "starts_at": "verified acknowledgment and sole-owner acquisition; persist one immutable authorization, never renew on restart",
+    "cleanup_reserve_minutes": 30,
+    "do_not_rewrite_original_clock": true,
+    "allowed_in_memory_overrides": [
+      "ecg_public_selection_v8.common.DEADLINE_EPOCH",
+      "ecg_public_selection_v8.common.FIT_CUTOFF_EPOCH"
+    ],
+    "worker_initializer_authentication_required": true,
+    "runtime_must_match_original_F0": true
+  },
+  "resource_limits": {
+    "workers": 4,
+    "numerical_threads_per_worker": 1,
+    "aggregate_worker_rss_gib": 16,
+    "paid_compute": false
+  },
+  "original_cumulative_caps_unchanged": {
+    "attempts_per_identity": 2,
+    "model_starts": {
+      "ebm": 4668,
+      "hgb": 5400,
+      "sigmoid": 10470
+    },
+    "accepted_ebm": 2334,
+    "accepted_hgb_max": 2700,
+    "accepted_sigmoid_max": 5235,
+    "total_contexts": 138,
+    "total_arm_cells": 1377
+  },
+  "remaining_priority": [
+    "authenticate_and_reconcile",
+    "runtime_wrapper_and_orphan_recovery",
+    "remaining_diabetes",
+    "arrhythmia",
+    "amended_verification_all_four_lanes",
+    "noncircular_versioned_closure",
+    "Codex_return"
+  ],
+  "parallel_lane": "Verifier/package repair may proceed while resumed unchanged scientific work runs, with distinct file ownership. No mutation of frozen scientific sources.",
+  "proposed_interfaces_not_yet_implemented": {
+    "wrapper": "scripts/public_selection_v8_recovery.py",
+    "checker": "scripts/check_public_selection_v8_recovery.py",
+    "package": "src/ecg_public_selection_v8_recovery",
+    "tests": "tests/test_public_selection_v8_recovery.py"
+  },
+  "recovery_root": "artifacts/public_selection/v8/recovery_a1",
+  "tracked_return_root": "docs/results/public_selection_v8_recovery_a1",
+  "protected_original_sources": "All source bytes named in F0 sources/reused_sources remain unchanged. Preserve original exports/checker source before repairing through separate modules.",
+  "failure_and_verification_cards": [
+    {
+      "id": "R1",
+      "kind": "interrupted_execution",
+      "action": "Reconcile four unpublished starts and resume only incomplete contexts with cumulative attempts."
+    },
+    {
+      "id": "R2",
+      "kind": "confirmed_packaging_defect",
+      "action": "Preserve SMART self-indexing failed seal; exclude seal/history subtree; generate append-only noncircular closure and verify every hash."
+    },
+    {
+      "id": "R3",
+      "kind": "checker_gap",
+      "action": "Authenticate original F0/source/runtime and independently recompute fit seed/recipe/encoder/matrix identity, including expected nominal key set."
+    },
+    {
+      "id": "R4",
+      "kind": "checker_gap",
+      "action": "Reject nonfinite raw/calibrated probabilities and residuals; retain all original numerical bounds."
+    },
+    {
+      "id": "R5",
+      "kind": "checker_gap",
+      "action": "Bind clean/corruption receipts to exact inputs and checker source; require whole matrix completeness for readiness."
+    },
+    {
+      "id": "R6",
+      "kind": "verification_evidence_gap",
+      "action": "Predictor-only fresh model/transformer reload against immutable baseline exports, exact; missing historical pre-serialization probes remain disclosed."
+    },
+    {
+      "id": "R7",
+      "kind": "reporting_gap",
+      "action": "State public labels used for split/training verification, no final held-out outcomes evaluated; SMART external outcomes not read."
+    }
+  ],
+  "no_fit_checks_are_not_scientific_results": true,
+  "new_fit_rule": "Only originally incomplete identities or independently demonstrated affected identity with remaining original attempt capacity; no automatic refits for checker/packaging fixes.",
+  "all_outcomes_retained": true,
+  "final_outcome_analysis_by_claude": false,
+  "manuscript": false,
+  "push": false
+}

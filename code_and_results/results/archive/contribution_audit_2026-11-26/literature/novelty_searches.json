@@ -1,0 +1,457 @@
+{
+ "utc": "2026-11-27T02:35:14Z",
+ "purpose": "novelty falsification: search for evidence each candidate idea already exists; metadata-level only, not counted reading",
+ "results": {
+  "C1": [
+   {
+    "service": "epmc",
+    "query": "(\"occlusion myocardial infarction\" OR \"acute coronary syndrome\") AND electrocardiogram AND (calibration OR recalibration OR isotonic OR Platt) AND (\"machine learning\" OR \"random forest\" OR boosting)",
+    "hit_count": 414,
+    "top10": [
+     {
+      "title": "Application Progress of Machine Learning in Prognostic Prediction of Percutaneous Coronary Intervention: A Systematic Review.",
+      "year": "2026",
+      "doi": "10.14740/jocmr6638",
+      "pmcid": "PMC13568772"
+     },
+     {
+      "title": "Accurate Differentiation of Acute Aortic Syndrome from Acute Coronary Syndrome: A Machine Learning Diagnostic Model Based on Routine Admission Variables.",
+      "year": "2026",
+      "doi": "10.3390/jcm15218708",
+      "pmcid": "PMC13763781"
+     },
+     {
+      "title": "Natural Language Processing for Risk Stratification of Emergency Department Patients with Chest Pain.",
+      "year": "2026",
+      "doi": "10.1016/j.cjco.2026.06.002",
+      "pmcid": "PMC13654384"
+     },
+     {
+      "title": "From Electrocardiography to the Catheterization Laboratory: A Multimodal Artificial Intelligence Framework for Acute Coronary Syndrome Detection and Risk Stratification.",
+      "year": "2026",
+      "doi": "10.3390/diagnostics16132046",
+      "pmcid": "PMC13359760"
+     },
+     {
+      "title": "Artificial Intelligence in Acute Coronary Syndromes: From Early Diagnosis to Culprit Lesion Characterization, Coronary Physiology, and Risk Stratification.",
+      "year": "2026",
+      "doi": "10.3390/diagnostics16203429",
+      "pmcid": "PMC13703293"
+     },
+     {
+      "title": "Prediction of Risk of Cardiovascular Events in Patients With Stable Angina Using Artificial Intelligence: A Systematic Review.",
+      "year": "2026",
+      "doi": "10.14740/cr2211",
+      "pmcid": "PMC13568752"
+     },
+     {
+      "title": "AI Characterisation of Discordance Profiles Between Stress Electrocardiogram and Myocardial Tomoscintigraphy Using Random Forest XGBoost and SHAP.",
+      "year": "2026",
+      "doi": "10.2147/mder.s595176",
+      "pmcid": "PMC13156977"
+     },
+     {
+      "title": "AI-enabled OPM-magnetocardiography for pre-angiography infarct-related artery probability estimation in NSTEMI: a two-campus prospective cohort study.",
+      "year": "2026",
+      "doi": "10.1093/ehjdh/ztag161",
+      "pmcid": "PMC13718593"
+     },
+     {
+      "title": "A leap into the future: excluding the ischaemic origin of chest pain through artificial intelligence.",
+      "year": "2026",
+      "doi": "10.1093/eurheartjsupp/suag020",
+      "pmcid": "PMC13147254"
+     },
+     {
+      "title": "Machine Learning Models for Predicting in-Hospital Cardiac Arrest: A Comparative Analysis with Logistic Regression.",
+      "year": "2025",
+      "doi": "10.2147/ijgm.s569559",
+      "pmcid": "PMC12553372"
+     }
+    ]
+   },
+   {
+    "service": "arxiv",
+    "query": "abs:calibration AND abs:electrocardiogram AND abs:infarction",
+    "returned": 0,
+    "top10": []
+   }
+  ],
+  "C2": [
+   {
+    "service": "epmc",
+    "query": "electrocardiogram AND (\"missing data\" OR \"missing values\" OR imputation OR \"missing measurements\") AND (\"myocardial infarction\" OR \"acute coronary\") AND (\"machine learning\" OR boosting)",
+    "hit_count": 1079,
+    "top10": [
+     {
+      "title": "Missing-data-aware machine learning prediction of in-hospital major adverse cardiovascular events after primary percutaneous coronary intervention for ST-segment elevation myocardial infarction.",
+      "year": "2026",
+      "doi": "10.1038/s41598-026-54520-1",
+      "pmcid": "PMC13462115"
+     },
+     {
+      "title": "Application Progress of Machine Learning in Prognostic Prediction of Percutaneous Coronary Intervention: A Systematic Review.",
+      "year": "2026",
+      "doi": "10.14740/jocmr6638",
+      "pmcid": "PMC13568772"
+     },
+     {
+      "title": "Accurate Differentiation of Acute Aortic Syndrome from Acute Coronary Syndrome: A Machine Learning Diagnostic Model Based on Routine Admission Variables.",
+      "year": "2026",
+      "doi": "10.3390/jcm15218708",
+      "pmcid": "PMC13763781"
+     },
+     {
+      "title": "Prediction of Risk of Cardiovascular Events in Patients With Stable Angina Using Artificial Intelligence: A Systematic Review.",
+      "year": "2026",
+      "doi": "10.14740/cr2211",
+      "pmcid": "PMC13568752"
+     },
+     {
+      "title": "Research on the prediction of slow blood flow in pPCI of STEMI patients based on CatBoost.",
+      "year": "2025",
+      "doi": "10.1186/s40001-025-03406-5",
+      "pmcid": "PMC12639792"
+     },
+     {
+      "title": "A Fast-And-Frugal Tree for Case Finding of Diagnosed Angina Among Adults Not Receiving Cardiovascular Treatment: A UK Biobank Analysis.",
+      "year": "2026",
+      "doi": "10.3390/jcdd13110587",
+      "pmcid": "PMC13802953"
+     },
+     {
+      "title": "An easy-to-use model for screening type 2 myocardial infarction in geriatric patients with acute coronary syndrome: a retrospective cohort study.",
+      "year": "2026",
+      "doi": "10.3389/fmed.2026.1907612",
+      "pmcid": "PMC13557950"
+     },
+     {
+      "title": "Auditing Machine Learning for Acute Myocardial Infarction: Leakage, Calibration, Label Circularity, and Explainable ECG Evidence",
+      "year": "2026",
+      "doi": "10.21203/rs.3.rs-10743818/v1",
+      "pmcid": null
+     },
+     {
+      "title": "Establishment and validation of a machine learning-based predictive model for in-hospital mortality risk in acute myocardial infarction patients complicated with diabetes mellitus.",
+      "year": "2026",
+      "doi": "10.3389/fcvm.2026.1833723",
+      "pmcid": "PMC13265503"
+     },
+     {
+      "title": "In-Hospital Cardiac Arrest Detection Performance Analysis and Comparison on Effective Feature Selection.",
+      "year": "2026",
+      "doi": "10.1002/clc.70395",
+      "pmcid": "PMC13316806"
+     }
+    ]
+   },
+   {
+    "service": "arxiv",
+    "query": "abs:missing AND abs:electrocardiogram AND abs:leads AND abs:robust",
+    "returned": 3,
+    "top10": [
+     {
+      "title": "TolerantECG: A Foundation Model for Imperfect Electrocardiogram",
+      "arxiv": "2507.09887v4"
+     },
+     {
+      "title": "NERULA: A Dual-Pathway Self-Supervised Learning Framework for Electrocardiogram Signal Analysis",
+      "arxiv": "2405.19348v1"
+     },
+     {
+      "title": "Masked Training for Robust Arrhythmia Detection from Digitalized Multiple Layout ECG Images",
+      "arxiv": "2508.09165v3"
+     }
+    ]
+   }
+  ],
+  "C3": [
+   {
+    "service": "epmc",
+    "query": "electrocardiogram AND (\"feature subset\" OR \"feature selection\" OR \"reduced feature\") AND (\"occlusion\" OR \"acute coronary syndrome\") AND \"machine learning\"",
+    "hit_count": 353,
+    "top10": [
+     {
+      "title": "Accurate Differentiation of Acute Aortic Syndrome from Acute Coronary Syndrome: A Machine Learning Diagnostic Model Based on Routine Admission Variables.",
+      "year": "2026",
+      "doi": "10.3390/jcm15218708",
+      "pmcid": "PMC13763781"
+     },
+     {
+      "title": "Development and validation of a machine learning prediction model for postoperative arrhythmia after left atrial appendage occlusion.",
+      "year": "2026",
+      "doi": "10.1097/md.0000000000050556",
+      "pmcid": "PMC13574387"
+     },
+     {
+      "title": "AI-enhanced electrocardiography as a digital biomarker platform in cardiovascular medicine: clinical applications, validation gaps and future implementation pathways.",
+      "year": "2026",
+      "doi": "10.1136/openhrt-2026-004211",
+      "pmcid": "PMC13358301"
+     },
+     {
+      "title": "Patient Stratification for Improving Acute Chest Pain Management and Mitigating Emergency Department Crowding: Machine Learning Model Development and Validation.",
+      "year": "2026",
+      "doi": "10.2196/83099",
+      "pmcid": "PMC13496927"
+     },
+     {
+      "title": "Takotsubo syndrome diagnosis: the biomarker-based BioTAK score.",
+      "year": "2026",
+      "doi": "10.1093/eurheartj/ehag597",
+      "pmcid": "PMC13739320"
+     },
+     {
+      "title": "In-Hospital Cardiac Arrest Detection Performance Analysis and Comparison on Effective Feature Selection.",
+      "year": "2026",
+      "doi": "10.1002/clc.70395",
+      "pmcid": "PMC13316806"
+     },
+     {
+      "title": "Application Progress of Machine Learning in Prognostic Prediction of Percutaneous Coronary Intervention: A Systematic Review.",
+      "year": "2026",
+      "doi": "10.14740/jocmr6638",
+      "pmcid": "PMC13568772"
+     },
+     {
+      "title": "Missing-data-aware machine learning prediction of in-hospital major adverse cardiovascular events after primary percutaneous coronary intervention for ST-segment elevation myocardial infarction.",
+      "year": "2026",
+      "doi": "10.1038/s41598-026-54520-1",
+      "pmcid": "PMC13462115"
+     },
+     {
+      "title": "Adversarial Debiasing for Equitable and Fair Detection of Acute Coronary Syndrome Using 12-Lead ECG.",
+      "year": "2026",
+      "doi": "10.1109/tbme.2025.3597527",
+      "pmcid": "PMC13102489"
+     },
+     {
+      "title": "A Wearable Infrared Sensor for Detecting Non-ST Segment Elevation Acute Coronary Syndromes.",
+      "year": "2026",
+      "doi": "10.3390/life16071155",
+      "pmcid": "PMC13413182"
+     }
+    ]
+   }
+  ],
+  "C4": [
+   {
+    "service": "epmc",
+    "query": "(\"explainable boosting machine\" OR \"generalized additive model\" OR GA2M) AND (electrocardiogram OR \"myocardial infarction\" OR \"acute coronary\")",
+    "hit_count": 1007,
+    "top10": [
+     {
+      "title": "Spatiotemporal Associations Between Deforestation and Acute Myocardial Infarction Mortality in the Brazilian Amazon.",
+      "year": "2026",
+      "doi": "10.3390/ijerph23070857",
+      "pmcid": "PMC13410310"
+     },
+     {
+      "title": "Interpretable predictive value of including HDL-2b and HDL-3 in an explainable boosting machine model for multiclass classification of coronary artery stenosis severity in acute myocardial infarction patients.",
+      "year": "2025",
+      "doi": "10.1093/ehjdh/ztae100",
+      "pmcid": "PMC11914717"
+     },
+     {
+      "title": "The role of artificial intelligence in early detection and risk prediction of ischemic heart disease.",
+      "year": "2026",
+      "doi": "10.1097/ms9.0000000000004812",
+      "pmcid": "PMC13048651"
+     },
+     {
+      "title": "Nonlinear association between body roundness index and all-cause mortality in myocardial infarction survivors: A cohort study based on NHANES 1999-2018.",
+      "year": "2026",
+      "doi": "10.1097/md.0000000000050531",
+      "pmcid": "PMC13574441"
+     },
+     {
+      "title": "Circulating Markers of Neutrophil Extracellular Traps for Long-Term Prognosis in Patients With Acute Chest Pain.",
+      "year": "2026",
+      "doi": "10.1161/jaha.125.043680",
+      "pmcid": "PMC13055700"
+     },
+     {
+      "title": "Joint Impacts of Ambient Air Pollution and Temperature on Cardiovascular Disease in West Florida.",
+      "year": "2026",
+      "doi": "10.1161/jaha.126.049988",
+      "pmcid": "PMC13769617"
+     },
+     {
+      "title": "Associations between non-optimum temperatures and cardiovascular hospital admissions and effect modification by ambient particulate air pollution: a two-stage time-series study in China.",
+      "year": "2026",
+      "doi": "10.1016/j.lanwpc.2026.101829",
+      "pmcid": "PMC13015755"
+     },
+     {
+      "title": "Prevalence and trends of risk factors and comorbidities among patients treated for acute myocardial infarction: Insights from the Hungarian Myocardial Infarction Registry, 2014-2024.",
+      "year": "2026",
+      "doi": "10.1016/j.ajpc.2026.101789",
+      "pmcid": "PMC13632014"
+     },
+     {
+      "title": "Immune-Mediated Endothelial Injury in Cardiometabolic\u2013Cardiovascular Disease",
+      "year": "2026",
+      "doi": null,
+      "pmcid": "PMC13799531"
+     },
+     {
+      "title": "Association between single-point insulin sensitivity estimator and three-vessel coronary disease: a cross-sectional study.",
+      "year": "2026",
+      "doi": "10.3389/fendo.2026.1838548",
+      "pmcid": "PMC13201101"
+     }
+    ]
+   },
+   {
+    "service": "arxiv",
+    "query": "abs:\"explainable boosting\" AND (abs:electrocardiogram OR abs:ECG OR abs:cardiac)",
+    "returned": 0,
+    "top10": []
+   }
+  ],
+  "C5": [
+   {
+    "service": "epmc",
+    "query": "TabPFN AND (electrocardiogram OR \"myocardial infarction\" OR cardiac OR \"acute coronary\")",
+    "hit_count": 73,
+    "top10": [
+     {
+      "title": "Missing-data-aware machine learning prediction of in-hospital major adverse cardiovascular events after primary percutaneous coronary intervention for ST-segment elevation myocardial infarction.",
+      "year": "2026",
+      "doi": "10.1038/s41598-026-54520-1",
+      "pmcid": "PMC13462115"
+     },
+     {
+      "title": "Machine-learning phenotyping and exploratory medication-outcome associations in heart failure with preserved ejection fraction: a multicohort retrospective study.",
+      "year": "2026",
+      "doi": "10.3389/fphar.2026.1838338",
+      "pmcid": "PMC13654846"
+     },
+     {
+      "title": "Empowering atrial fibrillation detection with TabPFN and SHAP interpretation based on ECG-derived features: a dual-center temporal validation study.",
+      "year": "2026",
+      "doi": "10.1186/s12872-026-05936-0",
+      "pmcid": "PMC13285071"
+     },
+     {
+      "title": "Association between early body temperature dynamic trajectory and mortality and infection rates for patients with cardiac arrest in ICU: a retrospective study.",
+      "year": "2026",
+      "doi": "10.21037/jtd-2026-0986",
+      "pmcid": "PMC13559258"
+     },
+     {
+      "title": "A tabular prior-data fitted network-based prediction model integrating ferritin and total iron-binding capacity for 30-day all-cause mortality in critically ill cancer patients.",
+      "year": "2026",
+      "doi": "10.1093/jamiaopen/ooag148",
+      "pmcid": "PMC13425414"
+     },
+     {
+      "title": "3D Cardiac Magnetic Resonance Substrate Features-based Machine-learning Model for Postmyocardial Infarction Risk Stratification: A Multicenter Study.",
+      "year": "2026",
+      "doi": "10.1016/j.cjca.2026.01.064",
+      "pmcid": null
+     },
+     {
+      "title": "Established machine learning matches tabular foundation models in clinical predictions.",
+      "year": "2026",
+      "doi": "10.1186/s12911-026-03654-3",
+      "pmcid": "PMC13599330"
+     },
+     {
+      "title": "Cardiometabolic multimorbidity and atrial fibrillation: insights from traditional statistical and artificial intelligence approaches.",
+      "year": "2026",
+      "doi": "10.1186/s12872-026-06143-7",
+      "pmcid": "PMC13548716"
+     },
+     {
+      "title": "Validation of syncope short-term outcomes prediction by machine learning models in an Italian emergency department cohort.",
+      "year": "2025",
+      "doi": "10.1007/s11739-025-04034-x",
+      "pmcid": "PMC12331830"
+     },
+     {
+      "title": "Foundation Model-Guided Synthetic EHR Release: Performance Enhancement with Privacy Preservation.",
+      "year": "2026",
+      "doi": null,
+      "pmcid": "PMC13274374"
+     }
+    ]
+   },
+   {
+    "service": "arxiv",
+    "query": "abs:TabPFN AND (abs:ECG OR abs:cardiac OR abs:electrocardiogram)",
+    "returned": 0,
+    "top10": []
+   }
+  ],
+  "C6": [
+   {
+    "service": "epmc",
+    "query": "(\"selective classification\" OR abstention OR \"reject option\" OR \"conformal\") AND (\"myocardial infarction\" OR \"acute coronary\" OR occlusion) AND electrocardiogram",
+    "hit_count": 427,
+    "top10": [
+     {
+      "title": "Artificial intelligence in prehospital assessment of acute coronary syndrome: a scoping review.",
+      "year": "2026",
+      "doi": "10.1186/s12873-026-01636-2",
+      "pmcid": "PMC13445775"
+     },
+     {
+      "title": "Per-class conformal risk control for multi-label ECG classification: achieving clinically-justified false negative rate guarantees.",
+      "year": "2026",
+      "doi": "10.1088/1361-6579/aeb3c6",
+      "pmcid": null
+     },
+     {
+      "title": "Artificial Intelligence and Large Language Models Across the Heart Failure Care Pathway: A Narrative Review.",
+      "year": "2026",
+      "doi": "10.3390/jpm16110583",
+      "pmcid": "PMC13803413"
+     },
+     {
+      "title": "ECG-guided culprit-first vs. angiography-based revascularization in STEMI: a real-world retrospective study.",
+      "year": "2026",
+      "doi": "10.1186/s12872-026-06082-3",
+      "pmcid": "PMC13464697"
+     },
+     {
+      "title": "AI-enabled OPM-magnetocardiography for pre-angiography infarct-related artery probability estimation in NSTEMI: a two-campus prospective cohort study.",
+      "year": "2026",
+      "doi": "10.1093/ehjdh/ztag161",
+      "pmcid": "PMC13718593"
+     },
+     {
+      "title": "Chest Radiotherapy Associated Cardiotoxicity: An Update.",
+      "year": "2026",
+      "doi": "10.1007/s11886-026-02437-6",
+      "pmcid": "PMC13714108"
+     },
+     {
+      "title": "Radiation Vasculopathy of the Coronary Arteries: State-of-the Art Review.",
+      "year": "2026",
+      "doi": "10.1161/circulationaha.126.079541",
+      "pmcid": "PMC13681398"
+     },
+     {
+      "title": "The Duke Clinically Linked Electrocardiogram and Arrhythmia Repository.",
+      "year": "2026",
+      "doi": "10.1016/j.jacadv.2026.103381",
+      "pmcid": "PMC13721091"
+     },
+     {
+      "title": "Comparative Efficacy of Transfusion Strategies in Women and Men With Myocardial Infarction and Anemia: Prespecified Secondary Findings From the MINT Trial.",
+      "year": "2026",
+      "doi": "10.1161/circulationaha.125.078320",
+      "pmcid": "PMC13296680"
+     },
+     {
+      "title": "A non-invasive, flexible, lightweight, and wearable system for real-time ECG monitoring in freely moving mice.",
+      "year": "2025",
+      "doi": "10.1038/s41378-025-01013-2",
+      "pmcid": "PMC12623942"
+     }
+    ]
+   }
+  ]
+ }
+}

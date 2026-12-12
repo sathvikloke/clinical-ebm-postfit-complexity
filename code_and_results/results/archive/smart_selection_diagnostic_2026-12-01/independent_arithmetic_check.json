@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "reviewer": "Separate read-only Codex worker; did not import the producer diagnostic script",
+  "scope": "Reconstruct all family summary fields from selected_alpha.csv using aggregate rows only",
+  "max_absolute_error": 5.55e-17,
+  "identity_max_absolute_error": 2.17e-19,
+  "clinical_models_loaded": 0,
+  "clinical_prediction_arrays_read": 0,
+  "caveats": [
+    "Half exact-minimum match rate is not lower than full.",
+    "Hindsight minima are outcome-selected optimistic bounds.",
+    "Contexts are dependent; no causal attribution or population inference."
+  ]
+}

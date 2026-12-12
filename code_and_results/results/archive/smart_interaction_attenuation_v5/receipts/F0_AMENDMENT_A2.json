@@ -1,0 +1,25 @@
+{
+  "amendment": "A2",
+  "utc": "2026-11-30T02:06Z",
+  "f0_sha256": "2489afde8f440ec332e3ee63c01f84149aa1a7eb02ee54865ceb86a865994f6a",
+  "chains_from": "F0_AMENDMENT_A1.json",
+  "chains_from_sha256": "8d135cb2b113d85644e554dce4123a68d2c44f33394c1b618af3a7f0790b509c",
+  "changed_sources": {
+    "scripts/check_smart_interaction_attenuation_v5.py": {
+      "from": "52fab9a3a2364c1b5c4272ab584205e3b238f63c8bb038a69da0aadabf90bb0f",
+      "to": "18f223bcb18d3e44f4ed4e96365d2ae56e6c9da1d260e56139e81b884b4864bb"
+    }
+  },
+  "reason": "Corruption harness defect: materialize() used shutil.copy2, which preserved the 0o444 mode of F0 in the disposable copy, so the stale-freeze injection could not edit its private copy (PermissionError; the real F0 was never written, hash verified 2489afde...). Now copyfile + chmod 0o644 on the private copy only.",
+  "affected_identities": "none: checker corruption harness only",
+  "failed_receipts_preserved": [
+    "corruption harness crash (PermissionError) before receipt write: recorded here",
+    "independent_check/corruption_attempt1_pre_A2_baseline_f0_current.json (all 20 injections detected; baseline flagged the pending checker change)"
+  ],
+  "synthetic_evidence": {
+    "assertions_file": "verification/amendment_A2_assertions.jsonl",
+    "n_assertions": 94,
+    "all_pass": true
+  },
+  "scientific_grid_tolerances_or_caps_changed": false
+}

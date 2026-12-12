@@ -1,0 +1,90 @@
+{
+  "principal_table": {
+    "cells": 35,
+    "differences": [],
+    "exact_float_equal": 35,
+    "max_abs_discrepancy": 0.0,
+    "rows_regenerated": 5,
+    "rows_v3": 5,
+    "rule": "v3 floats from pandas read_csv; regenerated floats from Python float() of the same CSV strings"
+  },
+  "provenance_hashes": [
+    {
+      "expected_sha256": "3cff0af354926a5755d173a9338efc2153f95d0e2358b7863f55cb9ae87b5109",
+      "observed_sha256": "3cff0af354926a5755d173a9338efc2153f95d0e2358b7863f55cb9ae87b5109",
+      "release_path": "results/paper/manuscript_v3_snapshot/manuscript.template.tex",
+      "status": "MATCH",
+      "v3_identity": "template"
+    },
+    {
+      "expected_sha256": "1136180266f066281e285176ec6d6cb671e5d255952c225b4243e3c9cd680cfd",
+      "observed_sha256": "1136180266f066281e285176ec6d6cb671e5d255952c225b4243e3c9cd680cfd",
+      "release_path": "results/paper/manuscript_v3_snapshot/FIGURE_SOURCE_MAP.json",
+      "status": "MATCH",
+      "v3_identity": "figure_map"
+    },
+    {
+      "expected_sha256": "fcc93e389aaa9092dcb91556775a1283a1c6b3557f34779b403cc1f3cf8c4644",
+      "observed_sha256": "12b5f9d0517ad69b271b648d8a3c45ca414c15c99996e2772d8d49c45df2c865",
+      "release_path": "configs/regularized_head_v10.json",
+      "status": "MISMATCH",
+      "v3_identity": "configs/regularized_head_v10.json"
+    },
+    {
+      "expected_sha256": "0ff88a4ddeb8b74f8cee5093c49f368674cf3988dc6a8e2ba045d4d1f80dc42a",
+      "observed_sha256": "0ff88a4ddeb8b74f8cee5093c49f368674cf3988dc6a8e2ba045d4d1f80dc42a",
+      "release_path": "configs/termwise_v11.json",
+      "status": "MATCH",
+      "v3_identity": "configs/termwise_v11.json"
+    },
+    {
+      "expected_sha256": "f55a7fc1e172c895d108daf212e650d39e286f4541810d0d944780829c42eb2c",
+      "observed_sha256": "f55a7fc1e172c895d108daf212e650d39e286f4541810d0d944780829c42eb2c",
+      "release_path": "results/evidence/regularized_head_analysis_v10/DIAGNOSTIC_INTERPRETATION.md",
+      "status": "MATCH",
+      "v3_identity": "docs/results/regularized_head_analysis_v10/DIAGNOSTIC_INTERPRETATION.md"
+    },
+    {
+      "expected_sha256": "3390ef0e030d9ea6ad02658ca6e1eeb653f15466ecf4889222032525e920068a",
+      "observed_sha256": "3390ef0e030d9ea6ad02658ca6e1eeb653f15466ecf4889222032525e920068a",
+      "release_path": "results/evidence/termwise_analysis_v11/ANALYSIS_RECEIPT.json",
+      "status": "MATCH",
+      "v3_identity": "docs/results/termwise_analysis_v11/ANALYSIS_RECEIPT.json"
+    },
+    {
+      "expected_sha256": "5031f03538bb5e71033d7873c97d09e7c5d26954c96668ed1706f1908f769557",
+      "observed_sha256": "5031f03538bb5e71033d7873c97d09e7c5d26954c96668ed1706f1908f769557",
+      "release_path": "results/evidence/termwise_analysis_v11/CODEX_ANALYSIS.md",
+      "status": "MATCH",
+      "v3_identity": "docs/results/termwise_analysis_v11/CODEX_ANALYSIS.md"
+    },
+    {
+      "expected_sha256": "855e4b9a7cd6277016c03c3987fe15c6113fa1c845da36ddf76fa1a9ed298ef8",
+      "observed_sha256": "42248eb5ad3467d02603b979b51f5f413aaa1ae7110b220f78622544d1f6a5cf",
+      "release_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+      "status": "NOT_COMPARABLE_EXTRACTED_BLOCK",
+      "v3_identity": "bibliography_source_sha256 (full v2 manuscript.tex)"
+    }
+  ],
+  "rows": {
+    "fields_compared": 1431,
+    "max_abs_numeric_discrepancy": 4.985611923302713e-11,
+    "mismatches": [],
+    "regenerated_rows": 58,
+    "rule": "v3 stores pandas to_json default (10 decimal) values; numeric match when abs difference <= 1e-10 (one unit of the stored 10th decimal); bool, null-vs-empty and strings exact",
+    "v3_rows": 58
+  },
+  "substitutions": {
+    "differences": [],
+    "identical": true,
+    "regenerated_count": 30,
+    "v3_count": 30
+  },
+  "tex": {
+    "byte_identical": true,
+    "regenerated_sha256": "b33578a835f9c95ca499133a6a1834ff6395ad6b14d8dc29b62bc0374f6fed64",
+    "unified_diff": [],
+    "v3_sha256": "b33578a835f9c95ca499133a6a1834ff6395ad6b14d8dc29b62bc0374f6fed64",
+    "v3_source_map_manuscript_sha256": "b33578a835f9c95ca499133a6a1834ff6395ad6b14d8dc29b62bc0374f6fed64"
+  }
+}

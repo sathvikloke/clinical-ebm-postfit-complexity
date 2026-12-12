@@ -1,0 +1,47 @@
+{
+  "baseline_commit": "e2b1ad1",
+  "scope": "Repository consolidation and aggregate presentation; no new model fitting, inference or real-outcome analysis.",
+  "comment_removal": {
+    "original_python_files_checked": 250,
+    "original_python_files_changed": 244,
+    "docstrings_removed": 657,
+    "explanatory_comments_removed": 777,
+    "shebangs_preserved": 49,
+    "tool_directives_preserved": 233,
+    "executable_ast_equivalence": true,
+    "retired_routing_checker": "scripts/check_handoff.py",
+    "current_python_files_checked": 254,
+    "remaining_explanatory_comments": 0,
+    "remaining_ordinary_docstrings": 0
+  },
+  "historical_results": {
+    "files": 687,
+    "identity": "Byte-identical to Git e2b1ad1; original local files remain intact. Git had previously normalized some CRLF files.",
+    "manifest": "results/archive_manifest.json"
+  },
+  "verification": {
+    "python_compile": "passed",
+    "synthetic_statistics_tests": 76,
+    "synthetic_statistics_failed": 0,
+    "presentation_source_and_output_hashes": "passed",
+    "principal_comparisons": 20,
+    "evaluated_comparisons": 19,
+    "not_evaluated": 1,
+    "plotted_points": 12,
+    "unique_plotted_contrasts": 9,
+    "html_local_links": 21,
+    "presentation_numerical_values_match_original_builder": true,
+    "separate_visual_and_scientific_review": "No material defects found; bounded artifact review, not a new research audit.",
+    "latex_compiled": false,
+    "full_experiment_rerun": false,
+    "linux_ci_portability_amendment": {
+      "initial_run": "https://github.com/shah-aarav/biology-annotation-robustness/actions/runs/47581679759",
+      "initial_result": "75 passed; one exact floating-point comparison failed across BLAS batch sizes",
+      "maximum_observed_absolute_difference": 2.22044605e-16,
+      "repair": "Only BCE/Brier batch-size test comparisons allow absolute tolerance 1e-14, relative tolerance 0. Sampling weights, rankings, policies and within-run prediction alias comparisons remain exact.",
+      "research_code_changed": false,
+      "saved_results_changed": false
+    }
+  },
+  "compatibility": "Historical execution contracts retain original paths and source hashes. Use original checkout and matching local artifacts for historical runs; the four paper builders support this consolidated tree."
+}

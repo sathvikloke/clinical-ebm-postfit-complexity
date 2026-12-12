@@ -1,0 +1,488 @@
+{
+  "utc": "2026-11-30T02:03:06Z",
+  "results": [
+    {
+      "corruption": "UNMODIFIED_parent",
+      "expected_check": null,
+      "n_failed": 1,
+      "pass": false,
+      "failed_checks": [
+        "f0_current"
+      ]
+    },
+    {
+      "corruption": "changed_prediction",
+      "expected_check": "profile_predictions_recomputed",
+      "failed_checks": [
+        "f0_current",
+        "profile_predictions_recomputed"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "profile_predictions_recomputed",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "RAW/alpha_0p0",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": "all eval rows"
+      }
+    },
+    {
+      "corruption": "swapped_row_order",
+      "expected_check": "eval_rows_membership",
+      "failed_checks": [
+        "eval_rows_membership",
+        "f0_current"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "eval_rows_membership",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": "all eval rows"
+      }
+    },
+    {
+      "corruption": "duplicate_omitted_eval_row",
+      "expected_check": "eval_rows_membership",
+      "failed_checks": [
+        "eval_components_recomputed",
+        "eval_rows_membership",
+        "f0_current",
+        "policy_recomputed",
+        "profile_predictions_recomputed"
+      ],
+      "n_failed": 21,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "eval_rows_membership",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": "all eval rows"
+      }
+    },
+    {
+      "corruption": "wrong_feature_order",
+      "expected_check": "feature_order",
+      "failed_checks": [
+        "f0_current",
+        "feature_order"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "feature_order",
+        "pass": false,
+        "artifact": "intake/input_manifest.json",
+        "key": "",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "wrong_parent_hash",
+      "expected_check": "parent_authentication",
+      "failed_checks": [
+        "f0_current",
+        "parent_authentication"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "parent_authentication",
+        "pass": false,
+        "artifact": "artifacts/smart_capacity_alignment/v3/cells/r2027/f0/NAT_F_K50_B16/completion.json",
+        "key": "full/r2027/f0",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "incorrect_source_alias",
+      "expected_check": "parent_authentication",
+      "failed_checks": [
+        "f0_current",
+        "parent_authentication"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "parent_authentication",
+        "pass": false,
+        "artifact": "artifacts/smart_capacity_alignment/v3/cells/r2027/f1/NAT_F_K50_B16/completion.json",
+        "key": "full/r2027/f0",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "lost_failed_attempt",
+      "expected_check": "ledger_ebm_terminal_consistency",
+      "failed_checks": [
+        "f0_current",
+        "ledger_counter",
+        "ledger_ebm_terminal_consistency"
+      ],
+      "n_failed": 3,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "ledger_ebm_terminal_consistency",
+        "pass": false,
+        "artifact": "",
+        "key": "",
+        "observed": "(134, 135)",
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "excessive_retry",
+      "expected_check": "ledger_ebm_max_two",
+      "failed_checks": [
+        "f0_current",
+        "ledger_counter",
+        "ledger_ebm_max_two"
+      ],
+      "n_failed": 3,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "ledger_ebm_max_two",
+        "pass": false,
+        "artifact": "",
+        "key": "",
+        "observed": 3,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "stale_source_freeze",
+      "expected_check": "f0_current",
+      "failed_checks": [
+        "f0_amendment_chain",
+        "f0_current"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "f0_current",
+        "pass": false,
+        "artifact": "freezes/F0.json",
+        "key": "",
+        "observed": "['scripts/check_smart_interaction_attenuation_v5.py']",
+        "expected": "no mismatches",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "modified_calibration_coefficient",
+      "expected_check": "sigmoid_stationarity",
+      "failed_checks": [
+        "cutoff_recomputed",
+        "f0_current",
+        "policy_recomputed",
+        "profile_predictions_recomputed",
+        "sigmoid_stationarity"
+      ],
+      "n_failed": 5,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "sigmoid_stationarity",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "PURE/alpha_0p5/final",
+        "observed": 7.921289800169916,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "cutoff_comparison_reversal",
+      "expected_check": "policy_recomputed",
+      "failed_checks": [
+        "f0_current",
+        "policy_recomputed"
+      ],
+      "n_failed": 10,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "policy_recomputed",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "RAW/alpha_0p0",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "selected_alpha_inconsistent",
+      "expected_check": "selection_recomputed",
+      "failed_checks": [
+        "f0_current",
+        "selection_recomputed"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "selection_recomputed",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "PURE",
+        "observed": 0.75,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "overwritten_sidecar",
+      "expected_check": "freeze_binds_sidecar",
+      "failed_checks": [
+        "f0_current",
+        "freeze_binds_sidecar",
+        "sidecar_recomputed",
+        "sidecar_zero_extension"
+      ],
+      "n_failed": 4,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "freeze_binds_sidecar",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "evaluation_derived_weights",
+      "expected_check": "sidecar_recomputed",
+      "failed_checks": [
+        "f0_current",
+        "sidecar_recomputed"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "sidecar_recomputed",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "transposed_pair_axis",
+      "expected_check": "sidecar_recomputed",
+      "failed_checks": [
+        "f0_current",
+        "sidecar_recomputed"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "sidecar_recomputed",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "omitted_score_remainder",
+      "expected_check": "eval_components_recomputed",
+      "failed_checks": [
+        "eval_components_recomputed",
+        "f0_current",
+        "policy_recomputed",
+        "profile_predictions_recomputed"
+      ],
+      "n_failed": 20,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "eval_components_recomputed",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "attenuated_unseen_marginal_bin",
+      "expected_check": "sidecar_zero_extension",
+      "failed_checks": [
+        "f0_current",
+        "sidecar_recomputed",
+        "sidecar_zero_extension"
+      ],
+      "n_failed": 3,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "sidecar_zero_extension",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "modified_alpha_one_alias",
+      "expected_check": "arm_alias",
+      "failed_checks": [
+        "arm_alias",
+        "f0_current"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "arm_alias",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "GLOBAL",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "pure_replaced_by_raw",
+      "expected_check": "profile_predictions_recomputed",
+      "failed_checks": [
+        "f0_current",
+        "policy_recomputed",
+        "profile_predictions_recomputed"
+      ],
+      "n_failed": 3,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "profile_predictions_recomputed",
+        "pass": false,
+        "artifact": "full/r2027/f0",
+        "key": "PURE/alpha_0p0",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": "all eval rows"
+      }
+    },
+    {
+      "corruption": "incomplete_matrix_presented_ready",
+      "expected_check": "arm_metrics_complete",
+      "failed_checks": [
+        "arm_metrics_complete",
+        "f0_current"
+      ],
+      "n_failed": 2,
+      "detected": true,
+      "nonzero_exit": true,
+      "pass": true,
+      "example": {
+        "check": "arm_metrics_complete",
+        "pass": false,
+        "artifact": "",
+        "key": "",
+        "observed": null,
+        "expected": "",
+        "severity": "error",
+        "coverage": ""
+      }
+    },
+    {
+      "corruption": "hash_cycle",
+      "expected_check": "closure_acyclic",
+      "pass": null,
+      "skipped": "package not closed yet"
+    },
+    {
+      "corruption": "missing_indexed_payload",
+      "expected_check": "artifact_index",
+      "pass": null,
+      "skipped": "package not closed yet"
+    },
+    {
+      "corruption": "extra_unindexed_payload",
+      "expected_check": "artifact_index_unindexed",
+      "pass": null,
+      "skipped": "package not closed yet"
+    }
+  ],
+  "all_pass": false,
+  "checker_sha256": "18f223bcb18d3e44f4ed4e96365d2ae56e6c9da1d260e56139e81b884b4864bb"
+}

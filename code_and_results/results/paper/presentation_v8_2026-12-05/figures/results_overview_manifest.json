@@ -1,0 +1,52 @@
+{
+  "kind": "fixed_aggregate_figure",
+  "figure": "results_overview",
+  "script": "scripts/plot_paper_results.py",
+  "script_sha256": "72d0638d71f16a03592d8b6ead65dab3e4031dc7622adf2fd7366c9c1457428e",
+  "sources": {
+    "v8": {
+      "path": "results/archive/public_selection_analysis_v8/tables/relative_bce.csv",
+      "sha256": "e0890e7bb34e89f30fddafde3561f50ccf620e065cab7c011d8f2b044c101f28",
+      "rows": 246
+    },
+    "v7": {
+      "path": "results/archive/smart_nested_analysis_v7/relative_bce_bands.csv",
+      "sha256": "f5ae540160b56b3519bbc0c19f22eee9b9facdad5063cd5a11bbeb78761a5982",
+      "rows": 60
+    }
+  },
+  "plotted_rows": 12,
+  "unique_aggregate_contrasts": 9,
+  "unit_conversion": "V7 fraction \u00d7 100; v8 already percent",
+  "new_fits": 0,
+  "new_inference": 0,
+  "new_resampling": 0,
+  "selection": "Prespecified v8 full primaries versus GLOBAL; specified matched full/half comparisons, including separate exploratory SMART v7",
+  "outputs": [
+    {
+      "path": "results/paper/figures/results_overview.svg",
+      "sha256": "8331e078dfde364b8c7da922fb1fd3dcf39e4a770be1335e17b5fb81e067dfa6",
+      "bytes": 26313
+    },
+    {
+      "path": "results/paper/figures/results_overview.png",
+      "sha256": "1cbc3dd306c7b267f3e50c6fe8c18bec9b5c86946d74c09492945b4bc4d7175d",
+      "bytes": 239556
+    },
+    {
+      "path": "results/paper/figures/results_overview.pdf",
+      "sha256": "473279fc67f4eb1efe847ded9d48498c31e67b0f1e65350991cebb863dbf799d",
+      "bytes": 28001
+    },
+    {
+      "path": "results/paper/figures/results_overview_inputs.csv",
+      "sha256": "5978e956479073957720e428ee50af80dbe1af37b983c1c7def44af43968938c",
+      "bytes": 6760
+    },
+    {
+      "path": "results/paper/figures/results_overview_notes.md",
+      "sha256": "80a0c87f16fb0f58d1b6da30bbcda4a0743ec4b22c0700a69126d9bb3d965df8",
+      "bytes": 3126
+    }
+  ]
+}

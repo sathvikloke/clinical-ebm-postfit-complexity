@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-06T21:50:31.343109+00:00",
+  "added_cells": 183,
+  "complete_cells": 732,
+  "complete_family_arm_rows": 36,
+  "max_reference_error": 0.0,
+  "new_fits": 0,
+  "new_inference": 0,
+  "new_bootstrap_draws": 0,
+  "original_primary_tables_changed": false,
+  "files": {
+    "SUPPLEMENT_FREEZE.json": "71af44f03a3bb7601a56b5062c241bfed3edd361ae72b8ee0530e356285c464f",
+    "eta_cell_sensitivity_added.csv": "b9822de221d6a4308157ee7bd98cb4b37aed36c07a78d3a5f6863b53384b9ff9",
+    "eta_cell_sensitivity_complete.csv": "8123ad6cc27d57b1f0e729fa358e863bc0f56a83067325eb6c7a826fb0aca724",
+    "eta_summary_added.csv": "8c49b8fd2dca79416e322b540b8559f43dd938f045ace9117c07f3e25f729914",
+    "eta_summary_complete.csv": "e8be8a472e45419502399e398932ec41b06b1f7d7cf8065692bcff25cbc4f394"
+  }
+}

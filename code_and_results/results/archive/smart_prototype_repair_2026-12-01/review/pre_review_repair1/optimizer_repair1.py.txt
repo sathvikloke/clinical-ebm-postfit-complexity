@@ -1,0 +1,321 @@
+"""Synthetic-only nonnegative-L1 logistic term-reweighting solver.
+
+Objective (exactly as specified):
+    F(b, w) = mean( logaddexp(0, b + o + X w) - y (b + o + X w) ) + lam * sum(w),   w >= 0, b free.
+The L1 penalty pulls weights toward ZERO (not toward one); this is the prototype's stated convention, not a frozen
+scientific choice for any clinical experiment. Because w >= 0, lam*sum(w) is linear on the feasible set; the
+proximal step is w <- max(0, v - step*lam).
+
+Solver: FISTA-like accelerated proximal gradient (projected extrapolation, step growth x1.5) with backtracking and gradient-based adaptive restart.
+Stopping: KKT residual <= tol (default 1e-7). Hitting max_iter (default 5000) is NONCONVERGED, not success.
+KKT residual = max( |dF/db|, max_{w_j>0} |g_j + lam|, max_{w_j=0} max(0, -(g_j + lam)) ), g = smooth gradient.
+
+Repair (December 1, after 1e08642): all optimizer controls are validated before any work (a NaN or infinite step0
+previously made the backtracking loop non-terminating); inner backtracking is explicitly capped; a nonfinite smooth
+state stops with a nonconverged status; and an unsuccessful separability LP is reported as indeterminate instead of
+being read as "not separable". The objective and the iteration for valid inputs are unchanged.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+import numpy as np
+from scipy.special import expit
+
+
+class InvalidProblem(ValueError):
+    pass
+
+
+class UnsupportedProblem(ValueError):
+    """e.g. one-class labels: the free intercept has no finite optimum."""
+
+
+class SeparabilityCheckFailed(RuntimeError):
+    """The separability LP did not return a usable certificate; separability is unknown (not 'not separable')."""
+
+
+@dataclass
+class Fit:
+    b: float
+    w: np.ndarray
+    objective: float
+    kkt_residual: float
+    iterations: int
+    converged: bool
+    termination: str
+    step_sizes: list = field(default_factory=list)
+    objective_trace: list = field(default_factory=list)
+    warm_start_projected: bool = False      # a finite negative w0 coordinate was projected to 0 (historical rule)
+    precheck: str | None = None             # lam == 0 only: "separable" | "not_separable" | "indeterminate"
+
+
+def validate(X, y, o, lam):
+    X = np.asarray(X, dtype=np.float64)
+    y = np.asarray(y)
+    o = np.zeros(len(y)) if o is None else np.asarray(o, dtype=np.float64)
+    if X.ndim != 2:
+        raise InvalidProblem("X must be 2-D")
+    if y.ndim != 1 or o.ndim != 1 or len(y) != X.shape[0] or len(o) != X.shape[0]:
+        raise InvalidProblem("row alignment: X, y and o must have the same number of rows")
+    if X.shape[0] == 0:
+        raise InvalidProblem("no rows")
+    if not (np.isfinite(X).all() and np.isfinite(o).all()):
+        raise InvalidProblem("X and o must be finite")
+    if not np.isin(y, (0, 1)).all():
+        raise InvalidProblem("labels must be binary 0/1")
+    if isinstance(lam, (bool, np.bool_)) or not isinstance(lam, (int, float, np.integer, np.floating)) or \
+            not np.isfinite(lam) or lam < 0:
+        raise InvalidProblem("lambda must be a finite nonnegative real number")
+    if y.min() == y.max():
+        raise UnsupportedProblem("one-class labels: free logistic intercept has no finite optimum")
+    return X, y.astype(np.float64), o, float(lam)
+
+
+def smooth(b, w, X, y, o):
+    """Mean logistic loss and its gradient (stable logaddexp / expit)."""
+    eta = b + o + X @ w
+    loss = float(np.mean(np.logaddexp(0.0, eta) - y * eta))
+    r = (expit(eta) - y) / len(y)
+    return loss, float(r.sum()), X.T @ r
+
+
+def objective(b, w, X, y, o, lam):
+    return smooth(b, w, X, y, o)[0] + lam * float(np.sum(w))
+
+
+def kkt(b, w, X, y, o, lam, zero_tol=0.0):
+    _, gb, gw = smooth(b, w, X, y, o)
+    t = gw + lam
+    pos = w > zero_tol
+    parts = [abs(gb)]
+    if pos.any():
+        parts.append(float(np.max(np.abs(t[pos]))))
+    if (~pos).any():
+        parts.append(float(np.max(np.maximum(0.0, -t[~pos]))))
+    return float(max(parts))
+
+
+def _real_scalar(name, v):
+    """A finite-or-not real scalar; booleans, strings, None, arrays and complex values are rejected, not coerced."""
+    if isinstance(v, (bool, np.bool_)) or not isinstance(v, (int, float, np.integer, np.floating)):
+        raise InvalidProblem(f"{name} must be a real scalar (got {type(v).__name__})")
+    return float(v)
+
+
+def _positive_int(name, v):
+    if isinstance(v, (bool, np.bool_)) or not isinstance(v, (int, np.integer)) or int(v) < 1:
+        raise InvalidProblem(f"{name} must be a positive integer (got {v!r})")
+    return int(v)
+
+
+def validate_controls(p, tol, max_iter, w0, b0, step0, max_backtracks):
+    """Validate optimizer controls before any iteration or pre-check.
+
+    tol, step0: finite and strictly positive reals.  b0: finite real.  max_iter, max_backtracks: positive integers.
+    w0: None, or a real numeric vector of exactly length p with finite entries (bool, string, object and complex
+    arrays are rejected; nothing is broadcast). A finite negative w0 coordinate is projected to 0, as before the
+    repair, because the feasible set is w >= 0; the projection is recorded in Fit.warm_start_projected.
+    """
+    tol = _real_scalar("tol", tol)
+    if not (np.isfinite(tol) and tol > 0):
+        raise InvalidProblem("tol must be finite and > 0")
+    step0 = _real_scalar("step0", step0)
+    if not (np.isfinite(step0) and step0 > 0):
+        raise InvalidProblem("step0 must be finite and > 0")
+    b0 = _real_scalar("b0", b0)
+    if not np.isfinite(b0):
+        raise InvalidProblem("b0 must be finite")
+    max_iter = _positive_int("max_iter", max_iter)
+    max_backtracks = _positive_int("max_backtracks", max_backtracks)
+    projected = False
+    if w0 is None:
+        w = np.zeros(p)
+    else:
+        arr = np.asarray(w0)
+        if arr.dtype.kind not in "iuf":
+            raise InvalidProblem(f"w0 must be a real numeric vector (dtype {arr.dtype} rejected)")
+        if arr.ndim != 1 or arr.shape[0] != p:
+            raise InvalidProblem(f"w0 must have shape ({p},), got {arr.shape}")
+        arr = arr.astype(np.float64)
+        if not np.isfinite(arr).all():
+            raise InvalidProblem("w0 must be finite")
+        projected = bool((arr < 0).any())
+        w = np.maximum(0.0, arr)
+    return tol, max_iter, w, b0, step0, max_backtracks, projected
+
+
+@dataclass
+class SeparabilityResult:
+    verdict: str               # "separable" | "not_separable" | "indeterminate"
+    solver_status: int | None
+    solver_message: str
+    optimum: float | None      # max sum t from the LP, when usable
+
+
+def separability_check(X, y, tol=1e-9, feas_tol=1e-7) -> SeparabilityResult:
+    """Exact LP check for a recession direction (db, dw>=0) with s_i=(2y_i-1)(db+X_i dw) >= 0 for all i and
+    > 0 for some i. If one exists, the lam=0 objective has no finite minimizer (repair cycle 1, replaces a
+    weight-threshold heuristic that missed a separable toy case). With lam > 0 the linear penalty bounds the
+    objective along any such direction (dw != 0; dw = 0 would need one-class labels, rejected separately).
+
+    LP: maximize sum t subject to t_i <= s_i, db in [-1,1], dw in [0,1]^p, t in [0,1]^n. The zero vector is always
+    feasible and every variable is boxed, so the LP is always feasible and bounded. Consequently:
+      * status 0 (optimal) with optimum <= tol  -> "not_separable" (optimal value 0 certifies no direction);
+      * status 0 with optimum > tol             -> "separable" only if the returned direction is re-verified;
+      * status 2 (infeasible) or 3 (unbounded)  -> cannot be a correct answer for this LP -> "indeterminate";
+      * status 1 (iteration limit), 4 (numerical difficulties), any other status, a nonfinite optimum or an
+        unverifiable direction                  -> "indeterminate".
+    An infeasibility certificate therefore never stands for nonseparability under this formulation; only an
+    optimal value of 0 does. "indeterminate" is never read as "not separable".
+    """
+    from scipy.optimize import linprog
+    n, p = X.shape
+    sgn = 2.0 * y - 1.0
+    # variables: db, dw (p), t (n); maximize sum t  <=>  minimize -sum t
+    c = np.r_[0.0, np.zeros(p), -np.ones(n)]
+    A = np.c_[-sgn, -(sgn[:, None] * X), np.eye(n)]          # t_i - s_i <= 0
+    res = linprog(c, A_ub=A, b_ub=np.zeros(n), bounds=[(-1, 1)] + [(0, 1)] * p + [(0, 1)] * n, method="highs")
+    status = getattr(res, "status", None)
+    msg = str(getattr(res, "message", ""))
+    fun = getattr(res, "fun", None)
+    if status != 0:
+        return SeparabilityResult("indeterminate", status, msg, None)
+    if fun is None or not np.isfinite(fun):
+        return SeparabilityResult("indeterminate", status, msg + " [nonfinite optimum]", None)
+    opt = float(-fun)
+    if opt <= tol:
+        return SeparabilityResult("not_separable", status, msg, opt)
+    x = getattr(res, "x", None)
+    if x is None or np.size(x) != 1 + p + n or not np.isfinite(x).all():
+        return SeparabilityResult("indeterminate", status, msg + " [no usable direction]", opt)
+    db, dw = float(x[0]), np.asarray(x[1:1 + p], dtype=np.float64)
+    s = sgn * (db + X @ dw)
+    scale = feas_tol * (1.0 + float(np.max(np.abs(X))))
+    if not (np.all(dw >= -feas_tol) and np.all(s >= -scale) and float(np.max(s)) > tol):
+        return SeparabilityResult("indeterminate", status, msg + " [direction failed re-verification]", opt)
+    return SeparabilityResult("separable", status, msg, opt)
+
+
+def separable(X, y, tol=1e-9) -> bool:
+    """Boolean view of separability_check; raises SeparabilityCheckFailed when the LP result is indeterminate."""
+    r = separability_check(X, y, tol)
+    if r.verdict == "indeterminate":
+        raise SeparabilityCheckFailed(f"separability LP indeterminate (status {r.solver_status}): {r.solver_message}")
+    return r.verdict == "separable"
+
+
+def fit(X, y, o=None, lam=0.0, tol=1e-7, max_iter=5000, w0=None, b0=0.0, step0=1.0,
+        max_backtracks=2000) -> Fit:
+    """With lam == 0 an exact separability pre-check runs; a separable problem returns nonconverged
+    'separable_no_finite_optimum' and an indeterminate LP returns nonconverged 'separability_precheck_indeterminate',
+    both without iterating. Real-data designs should use lam > 0.
+
+    max_backtracks caps step halvings per outer iteration (status 'backtracking_limit_nonconverged'). The default
+    2000 exceeds the halvings needed to take any finite positive step below the 1e-20 underflow floor (about 1,090
+    from the largest double), so for valid inputs 'step_underflow' remains the first inner stop, as before.
+    """
+    X, y, o, lam = validate(X, y, o, lam)
+    tol, max_iter, w, b0, step0, max_backtracks, projected = validate_controls(
+        X.shape[1], tol, max_iter, w0, b0, step0, max_backtracks)
+    precheck = None
+    if lam == 0.0:
+        chk = separability_check(X, y)
+        precheck = chk.verdict
+        if chk.verdict != "not_separable":
+            term = "separable_no_finite_optimum" if chk.verdict == "separable" else "separability_precheck_indeterminate"
+            return Fit(b0, np.zeros(X.shape[1]), float("nan"), float("nan"), 0, False, term,
+                       warm_start_projected=projected, precheck=precheck)
+
+    def stop(b, w, it, term, steps, trace):
+        return Fit(b, w, objective(b, w, X, y, o, lam), kkt(b, w, X, y, o, lam), it, False, term, steps, trace,
+                   projected, precheck)
+
+    b = b0
+    zb, zw = b, w.copy()
+    t_acc = 1.0
+    step = step0
+    steps, trace = [], []
+    for it in range(1, max_iter + 1):
+        f_z, gb, gw = smooth(zb, zw, X, y, o)
+        if not (np.isfinite(f_z) and np.isfinite(gb) and np.isfinite(gw).all()):
+            return stop(b, w, it, "nonfinite_numerical_state", steps, trace)
+        n_bt = 0
+        while True:   # backtracking on the smooth part (bounded: underflow floor and explicit cap)
+            nb = zb - step * gb
+            nw = np.maximum(0.0, zw - step * (gw + lam))
+            db, dw = nb - zb, nw - zw
+            f_n = smooth(nb, nw, X, y, o)[0]
+            with np.errstate(over="ignore", invalid="ignore"):
+                bound = f_z + gb * db + gw @ dw + (db * db + dw @ dw) / (2 * step) + 1e-15
+            # an overflowed (inf/nan) bound certifies nothing: before the repair a huge finite step0 was accepted
+            # this way (objective ~4e298, then max_iter); with all quantities finite the test is unchanged
+            if np.isfinite(f_n) and np.isfinite(bound) and f_n <= bound:
+                break
+            step *= 0.5
+            n_bt += 1
+            if step < 1e-20:
+                return stop(b, w, it, "step_underflow", steps, trace)
+            if n_bt >= max_backtracks:
+                return stop(b, w, it, "backtracking_limit_nonconverged", steps, trace)
+        steps.append(step)
+        # adaptive restart if the momentum direction increases the objective
+        restart = ((-db) * (nb - b) + (-dw) @ (nw - w)) > 0   # (z - x_new).(x_new - x_old) > 0
+        t_new = 1.0 if restart else (1 + np.sqrt(1 + 4 * t_acc * t_acc)) / 2
+        mom = 0.0 if restart else (t_acc - 1) / t_new
+        zb = nb + mom * (nb - b)
+        zw = np.maximum(0.0, nw + mom * (nw - w))
+        b, w, t_acc = nb, nw, t_new
+        obj = f_n + lam * float(np.sum(w))
+        trace.append(obj)
+        r = kkt(b, w, X, y, o, lam)
+        if r <= tol:
+            return Fit(b, w, obj, r, it, True, "kkt_tolerance", steps, trace, projected, precheck)
+        step = min(step * 1.5, 1e6)
+    return stop(b, w, max_iter, "max_iter_nonconverged", steps, trace)
+
+
+def reference_fit(X, y, o=None, lam=0.0):
+    """Independent reference: L-BFGS-B on the equivalent smooth bound-constrained problem (w >= 0 makes
+    lam*sum(w) linear). Synthetic fixtures only."""
+    from scipy.optimize import minimize
+    X, y, o, lam = validate(X, y, o, lam)
+    p = X.shape[1]
+
+    def fg(z):
+        b, w = z[0], z[1:]
+        eta = b + o + X @ w
+        r = (expit(eta) - y) / len(y)
+        f = float(np.mean(np.logaddexp(0.0, eta) - y * eta)) + lam * float(np.sum(w))
+        return f, np.concatenate([[r.sum()], X.T @ r + lam])
+    res = minimize(fg, np.zeros(p + 1), jac=True, method="L-BFGS-B", bounds=[(None, None)] + [(0, None)] * p,
+                   options={"maxiter": 20000, "ftol": 1e-15, "gtol": 1e-12})
+    return {"b": float(res.x[0]), "w": res.x[1:], "objective": float(res.fun), "success": bool(res.success),
+            "message": str(res.message)}
+
+
+# --------------------------------------------------------------------------- training-fitted column transform
+@dataclass
+class Transform:
+    mean: np.ndarray
+    scale: np.ndarray
+    zero_scale: np.ndarray
+
+    def apply(self, X):
+        X = np.asarray(X, dtype=np.float64)
+        if X.shape[1] != len(self.mean):
+            raise InvalidProblem("column count differs from the fitted transform")
+        out = (X - self.mean) / self.scale
+        out[:, self.zero_scale] = 0.0      # enforced: zero-scale columns carry no signal (repair cycle 1)
+        return out
+
+
+def fit_transform(X_train, zero_tol=1e-12) -> Transform:
+    """zero-scale test is relative: rms <= zero_tol * max(1, |mean|)."""
+    """Training-only: column mean and RMS of centered values; zero-scale columns flagged, scale set to 1 (the
+    centered column is then identically 0 on training rows). Never recomputed on evaluation rows."""
+    X = np.asarray(X_train, dtype=np.float64)
+    mean = X.mean(axis=0)
+    rms = np.sqrt(np.mean((X - mean) ** 2, axis=0))
+    zero = rms <= zero_tol * np.maximum(1.0, np.abs(mean))
+    return Transform(mean, np.where(zero, 1.0, rms), zero)

@@ -1,0 +1,27 @@
+{
+  "study_id": "smart_diagnosis_2026_11_27",
+  "purpose": "Mechanism diagnosis of the frozen sparse-interaction recipe; training-only probes before selecting any new development comparison recipe",
+  "owner": "Codex",
+  "protected_campaign": "smart_interactions_v1",
+  "source_commit": "e167d3d",
+  "external_access": false,
+  "mechanism": {
+    "contexts": ["repeat2027_fold0_train", "repeat2027_fold0_half0"],
+    "screen_reference_variants": [
+      {"id": "frozen", "max_rounds": 1000, "max_leaves": 3},
+      {"id": "rounds25", "max_rounds": 25, "max_leaves": 3},
+      {"id": "rounds100", "max_rounds": 100, "max_leaves": 3},
+      {"id": "rounds250", "max_rounds": 250, "max_leaves": 3},
+      {"id": "leaves2", "max_rounds": 1000, "max_leaves": 2},
+      {"id": "lambda1", "max_rounds": 1000, "max_leaves": 3, "reg_lambda": 1.0},
+      {"id": "smooth75", "max_rounds": 1000, "max_leaves": 3, "smoothing_rounds": 75},
+      {"id": "missinglow", "max_rounds": 1000, "max_leaves": 3, "missing": "low"}
+    ],
+    "screen_floor_probe": "for each unchanged reference model compare FAST min_hessian=1e-4 with0, min_samples_leaf20; also rank with no init_score at fixed floor1e-4",
+    "pair_learning_probe": "choose ten pairs once using the frozen1000-round reference; refit fresh final EBMs at100,1000,4000 rounds with3leaves, identical pairs and seed; training-only scores and pair-term nonzero/strength",
+    "maximum_fits": 22,
+    "scores": "training BCE,pAUC,AP,AUROC,Brier,probability quantiles,Hessian summary,FAST nonzero counts,zero pair-term counts; no outer or external outcomes evaluated in this phase",
+    "interpretation": "within-context controlled algorithm interventions diagnose mechanism, not generalization; no clinical conclusions"
+  },
+  "preservation": "No changes to original models, configs, predictions or thresholds. New outputs under artifacts/smart_interactions_diagnosis/2026-11-27/; all model/row artifacts ignored. No original external prediction replacement."
+}

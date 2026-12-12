@@ -1,0 +1,18 @@
+{
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "tests/test_two_component_analysis_v9_inputs.py",
+    "tests/test_two_component_analysis_v9_statistics.py",
+    "tests/test_public_selection_analysis_v8_statistics.py",
+    "tests/test_smart_attenuation_analysis_v5_statistics.py",
+    "tests/test_smart_analysis_v4_metrics.py"
+  ],
+  "exit_code": 0,
+  "log_sha256": "23c58545d24ea2dc0aec2063e2c3aa9f5fede84962bab7ef0a9bbfeff6ffafea",
+  "utc": "2026-12-06T05:38:15.944772+00:00"
+}

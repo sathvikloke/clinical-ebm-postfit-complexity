@@ -1,0 +1,11 @@
+{
+  "definition": "(GLOBAL-PURE_ADAPT)/GLOBAL",
+  "unit": "fraction",
+  "point": 0.005297155657971604,
+  "band_lower": -0.001919042942551938,
+  "band_upper": 0.012327001720339311,
+  "valid_draws": 10000,
+  "invalid_draws": 0,
+  "band_status": "available",
+  "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+}

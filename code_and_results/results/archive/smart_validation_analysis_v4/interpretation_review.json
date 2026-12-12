@@ -1,0 +1,15 @@
+{
+  "verdict": "PASS_WITH_SCOPE_LIMITS",
+  "material_issues": 0,
+  "displayed_numeric_cells_checked": 113,
+  "checks": [
+    "primary and secondary interpretation",
+    "fixed-threshold trade-off arithmetic",
+    "subgroup interval wording",
+    "half-sample stability scope",
+    "existing algorithm prior art",
+    "clinical limitations and cohort description"
+  ],
+  "scope": "Read-only aggregate and report review; no outcome-row or bootstrap recomputation",
+  "reviewer": "separate Codex subagent from numerical reviewer"
+}

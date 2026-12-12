@@ -1,0 +1,92 @@
+{
+  "assignment": "public_selection_v8_diabetes_numerical_sensitivity_a2",
+  "owner": "Claude",
+  "analysis_owner": "Codex",
+  "artifact_root": "artifacts/public_selection/v8_diabetes_numerical_sensitivity_a2",
+  "tracked_root": "docs/results/public_selection_v8_diabetes_a2",
+  "original_root": "artifacts/public_selection/v8",
+  "source_sha256": {
+    "configs/public_selection_v8.json": "a175067b5ae9497e2ad3dbb7a8edc075785d2802fe73cea17c1b7c4e6b813edd",
+    "docs/results/public_selection_v8_recovery_a1/ANALYSIS_INPUTS.json": "5433f7aa7708a11a43adcfa5b57fffee86cb7534bc663100b91f608535e73fc2",
+    "artifacts/public_selection/v8/recovery_a1/closures/diabetes/ACTIVE.json": "2a02f831d3433217ed4e2f1447e46413bbd761adff4665baf5718c15605f226a",
+    "artifacts/public_selection/v8/recovery_a1/closures/diabetes/gen_2/F2.json": "a6a8f626a76ea6ecad4c5233520d84a09e485c5a0e11d6a6e76f3df5916de91a",
+    "artifacts/public_selection/v8/recovery_a1/closures/diabetes/gen_2/ARTIFACT_INDEX.json": "a7fdbc7f033d7e9c1ed16995b4961c5704aa9efffe7b45fecb67a4dc76df42e4",
+    "artifacts/public_selection/v8/recovery_a1/lanes/diabetes/exports/arm_references.csv": "fc41e01a21a18088900b60fd0ac2aa626a1e89c17de352babac4e42ff56221f6",
+    "artifacts/public_selection/v8/intake/diabetes/private/cohort.parquet": "9a5e69ac414e4db6cbbba4fbb0efbe9ec39daab3eaeebf389f424267ddee64dc",
+    "artifacts/public_selection/v8/intake/diabetes/private/memberships.parquet": "c2c98288b2bedd81d42bb7ded740717077fb1376d3f30e347ac177112ee81906",
+    "artifacts/public_selection_analysis/v8/ANALYSIS_FREEZE.json": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a",
+    "artifacts/public_selection_analysis/v8/verification/diabetes_diagnosis/reproduce.py": "8c7f1b4f9e38cbc48276bf6587d466fb8cec495934d7cf36d8106b146110086d"
+  },
+  "scope": {
+    "contexts": 45,
+    "calibration_identities": 1685,
+    "legacy_calibrators": 675,
+    "nested_calibrators": 675,
+    "final_alpha_calibrators": 225,
+    "additive_calibrators": 45,
+    "hgb_calibrators": 65,
+    "training_held_files": 870,
+    "grid_cells": 2025,
+    "selector_records": 270,
+    "final_cutoffs": 335,
+    "prediction_profiles": 335,
+    "arm_references": 450,
+    "new_ebm_fits": 0,
+    "new_hgb_fits": 0,
+    "ebm_hgb_inference_calls": 0,
+    "new_datasets": 0
+  },
+  "solver": {
+    "dtype": "float64",
+    "objective": "original unpenalized summed prior-smoothed Platt logistic objective",
+    "initialization": "original coefficients in solver-scaled coordinates for every identity",
+    "clip": 1e-15,
+    "scale_threshold": 30,
+    "target_gradient_inf": 1e-08,
+    "original_gate_gradient_inf": 1e-05,
+    "max_iterations": 100,
+    "max_backtracking_trials": 32,
+    "armijo_c1": 0.0001,
+    "step_factor": 0.5,
+    "roundoff_slack_eps_multiplier": 16,
+    "roundoff_acceptance": "Lnew<=Lold+slack AND abs(c1*step*g_dot_d)<=slack AND new_gradient_inf<old_gradient_inf",
+    "hessian": "finite positive-definite analytic Hessian; direct solve, no jitter/pseudoinverse/penalty",
+    "alternative_real_data_solvers": false
+  },
+  "limits": {
+    "wall_hours": 3,
+    "cleanup_minutes": 15,
+    "workers": 2,
+    "max_newton_iterations": 168500,
+    "max_line_search_trials": 5392000,
+    "paid_compute": false
+  },
+  "freeze_before": [
+    "real calibration optimization",
+    "evaluation raw-profile transformation after training selection freeze"
+  ],
+  "prohibitions": [
+    "original overwrite",
+    "evaluation-label joins",
+    "evaluation performance computation",
+    "new model inference",
+    "HGB recipe retuning",
+    "RAW_BCE selection changes",
+    "unbounded numerical retries",
+    "manuscript",
+    "push"
+  ],
+  "completion_categories": [
+    "COMPLETE_AT_NUMERICAL_TARGET",
+    "PARTIAL_NUMERICAL_FAILURE",
+    "BLOCKED_PROVENANCE",
+    "PARTIAL_TIME_BOUND"
+  ],
+  "prediction_schema": {
+    "row_key": "string",
+    "raw": "float64",
+    "calibrated": "float64",
+    "policy_positive": "bool"
+  },
+  "policy": "calibrated >= float(round_trip_cutoff_repr); exact reread validation"
+}

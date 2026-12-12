@@ -1,0 +1,24 @@
+{
+  "amendment": "A3",
+  "utc": "2026-11-30T02:08Z",
+  "f0_sha256": "2489afde8f440ec332e3ee63c01f84149aa1a7eb02ee54865ceb86a865994f6a",
+  "chains_from": "F0_AMENDMENT_A2.json",
+  "chains_from_sha256": "d99bba23c01fe2204a6a4f623bb07f20fe350a4da558b1f2bfa5855570bb3d95",
+  "changed_sources": {
+    "scripts/check_smart_interaction_attenuation_v5.py": {
+      "from": "18f223bcb18d3e44f4ed4e96365d2ae56e6c9da1d260e56139e81b884b4864bb",
+      "to": "a4ecf673638d39fea5f28d5431051e7dad1abfa600fd1cbbc6d7bba033b8bf22"
+    }
+  },
+  "reason": "Corruption harness defect: the stale-source-freeze injection altered the first F0 source key, which is the (amended) checker itself, so the amendment-chain check fired instead of f0_current (still a nonzero exit). The injection now alters a never-amended source (the coordinator) so the named f0_current check is exercised.",
+  "affected_identities": "none: checker corruption harness only",
+  "failed_receipts_preserved": [
+    "independent_check/corruption_attempt2_stale_freeze_misnamed.json"
+  ],
+  "synthetic_evidence": {
+    "assertions_file": "verification/amendment_A3_assertions.jsonl",
+    "n_assertions": 94,
+    "all_pass": true
+  },
+  "scientific_grid_tolerances_or_caps_changed": false
+}

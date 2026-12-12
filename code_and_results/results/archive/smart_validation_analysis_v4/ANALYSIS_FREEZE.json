@@ -1,0 +1,43 @@
+{
+  "utc": "2026-11-30T00:09:48.283088+00:00",
+  "owner": "Codex",
+  "files": {
+    "configs/smart_validation_analysis_v4.json": "f1137b15014072572802cae2877cdb7e245d7cf04d75da773b216b1feff58719",
+    "configs/smart_validation_v4.json": "61f937798e9371239e3b258ad00a748a6631c901df8463ce7f10916dea2b533f",
+    "configs/smart_validation_analysis_details_v4.json": "c3ea90a4fb71822a7052573ea852b23b90ce382df7c71ed1d301a5e553ffb750",
+    "docs/results/SMART_V4_ANALYSIS_INTAKE_REVIEW_2026-11-29.md": "5dab6d9f1a7b632ebffaf09345b2f989ccf582ea3782a2dc703dd7dd6c2f5e0a",
+    "src/ecg_smart_analysis_v4/__init__.py": "31949c26ba56d3644ceb5fcd86469a573c8e468041044d4fc591ce11c54bc21c",
+    "src/ecg_smart_analysis_v4/metrics.py": "de55349a4ad9791919666fc8cc89206e36ed9dc30e638e164aefef125cf5f01b",
+    "src/ecg_smart_analysis_v4/pipeline.py": "2962b1b4cfd36a55a1dc7a8fa5135bc52831ce1ad8d1b060602c1c040377f727",
+    "scripts/smart_validation_analysis_v4.py": "cb6cfe4daed34cc562688fa45fa75e797ffb7d051a40b037718cf711708ffd31",
+    "tests/test_smart_analysis_v4_metrics.py": "4efeef9a86066ec7e91811f9c1cc9c10043c9e3ce05d5e9dbd4712240df432ec",
+    "tests/test_smart_analysis_v4_pipeline.py": "40f75f885502e8a5ff7b045c33b11457e3210d770099f3d2ab67ead76064b2e2",
+    "artifacts/smart_validation_analysis/v4/verification/intake.json": "fb04b35e287670c315b17b254c729b622659fee7f0b3825bf616779865820845",
+    "artifacts/smart_validation_analysis/v4/verification/synthetic_tests.json": "a06b0155f6c4ccddd660f77e5a77244be90b20c744c0548dd044eb268305548f"
+  },
+  "runtime": {
+    "python": "3.13.9",
+    "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "numpy": "2.1.3",
+      "pandas": "2.2.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "pyarrow": "24.0.0"
+    },
+    "dependency_sources": {
+      "/opt/anaconda3/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py": "dc2ecac6d455ee289850b5432b6e014e6b32f2ec097829cd24d92139912cfe8c",
+      "/opt/anaconda3/lib/python3.13/site-packages/sklearn/metrics/_classification.py": "38a5f69f139fb7094df2c98d7270e5ae24b96c27a98ede671e1356d6e8c5bdcb",
+      "/opt/anaconda3/lib/python3.13/site-packages/sklearn/metrics/_ranking.py": "1d27678dfe81a578645ff053ad1c2a1ddcb211555995663725319028eb1a55ef"
+    },
+    "threads": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "source_F2": "b6cb00ff32d832d43fd4823040e79b9503b5ad79a0e1c64f30766e4a790ce445",
+  "analysis_contract_sha256": "f1137b15014072572802cae2877cdb7e245d7cf04d75da773b216b1feff58719",
+  "outcome_values_read": false
+}

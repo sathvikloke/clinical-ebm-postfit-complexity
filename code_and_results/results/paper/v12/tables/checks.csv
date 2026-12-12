@@ -1,0 +1,68 @@
+check_id,description,tolerance,n_compared,max_discrepancy,outcome,detail
+primary_rows_equal_contrast_rows,"primary.csv rows equal the matching contrasts/relative_bce rows (exact strings of point, ci, means); matching rows sourced once from primary.csv",exact string,108,0.0,PASS,
+key_unique:evidence_long.csv,composite key ['row_id'] unique,exact,8297,0.0,PASS,
+diagnostic_copy_equals_v9:existing_primary,"results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_primary.csv rows equal results/evidence/two_component_analysis_v9/tables/primary.csv by key ['dataset', 'family', 'candidate', 'reference', 'metric', 'scale'] (['point', 'ci_lower', 'ci_upper', 'candidate_mean', 'reference_mean'])",abs 1e-15,36,0.0,PASS,missing=0; rows with any string difference=0; cells differing as binary64=0; displays use the v9 original strings
+diagnostic_copy_equals_v9:existing_relative_bce,"results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_relative_bce.csv rows equal results/evidence/two_component_analysis_v9/tables/relative_bce.csv by key ['dataset', 'family', 'candidate', 'reference', 'metric', 'scale'] (['point', 'ci_lower', 'ci_upper', 'candidate_mean', 'reference_mean'])",abs 1e-15,459,1.3234889800848443e-23,PASS,missing=0; rows with any string difference=38; cells differing as binary64=46; displays use the v9 original strings
+diagnostic_copy_equals_v9:existing_contrasts,"results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_contrasts.csv rows equal results/evidence/two_component_analysis_v9/tables/contrasts.csv by key ['dataset', 'family', 'candidate', 'reference', 'metric'] (['point', 'ci_lower', 'ci_upper', 'candidate_mean', 'reference_mean'])",abs 1e-15,2295,1.0339757656912846e-25,PASS,missing=0; rows with any string difference=25; cells differing as binary64=25; displays use the v9 original strings
+diagnostic_copy_equals_v9:existing_policy_contrasts,"results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_policy_contrasts.csv rows equal results/evidence/two_component_analysis_v9/tables/policy_contrasts.csv by key ['dataset', 'family', 'candidate', 'reference', 'metric'] (['point', 'ci_lower', 'ci_upper', 'candidate_mean', 'reference_mean'])",abs 1e-15,2295,0.0,PASS,missing=0; rows with any string difference=0; cells differing as binary64=0; displays use the v9 original strings
+diagnostic_copy_equals_v9:existing_half_minus_full,"results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_half_minus_full.csv rows equal results/evidence/two_component_analysis_v9/tables/half_minus_full.csv by key ['dataset', 'candidate', 'reference', 'metric', 'scale'] (['point', 'ci_lower', 'ci_upper', 'half_effect', 'full_effect'])",abs 1e-15,1242,1.3234889800848443e-23,PASS,missing=0; rows with any string difference=49; cells differing as binary64=66; displays use the v9 original strings
+diagnostic_copy_equals_v9:existing_policy_metrics,"results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_policy_metrics.csv rows equal results/evidence/two_component_analysis_v9/tables/policy_summary.csv by key ['dataset', 'family', 'arm', 'metric'] (['point', 'ci_lower', 'ci_upper'])",abs 1e-15,1935,0.0,PASS,missing=0; rows with any string difference=0; cells differing as binary64=0; displays use the v9 original strings
+diagnostic_copy_equals_v9:existing_secondary_metrics,"results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_secondary_metrics.csv rows equal results/evidence/two_component_analysis_v9/tables/arm_summary.csv by key ['dataset', 'family', 'arm', 'metric'] (['point', 'ci_lower', 'ci_upper'])",abs 1e-15,1548,0.0,PASS,missing=0; rows with any string difference=0; cells differing as binary64=0; displays use the v9 original strings
+diagnostic_copy_equals_v9:existing_bce_full_half,"results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_bce_full_half.csv rows equal results/evidence/two_component_analysis_v9/tables/arm_summary.csv by key ['dataset', 'family', 'arm', 'metric'] (['point', 'ci_lower', 'ci_upper'])",abs 1e-15,387,0.0,PASS,missing=0; rows with any string difference=0; cells differing as binary64=0; displays use the v9 original strings
+comparator_matrix_equals_v9,comparator_matrix.csv available slots equal v9 arm_summary/policy_summary values,abs 0 (float equality),2310,0.0,PASS,
+cross_version:v10_arm_summary,shared-arm v10 arm_summary values equal the canonical-origin analysis table,abs 1e-12,1185,0.0,PASS,string-identical cells 1185 of 1185
+cross_version:v11_arm_summary,shared-arm v11 arm_summary values equal the canonical-origin analysis table,abs 1e-12,1320,0.0,PASS,string-identical cells 1320 of 1320
+cross_version:v10_policy_summary,shared-arm v10 policy_summary values equal the canonical-origin analysis table,abs 1e-12,1185,0.0,PASS,string-identical cells 1185 of 1185
+key_unique:a1_principal_loss.csv,"composite key ['setting', 'slot'] unique",exact,110,0.0,PASS,
+a2_abs_reconstruction,absolute BCE difference equals candidate_mean - reference_mean (exact decimal of source strings),abs 1e-15,63,2e-16,PASS,
+a2_rel_reconstruction,relative BCE percent equals 100*(candidate_mean-reference_mean)/reference_mean,abs 1e-10 percentage points,63,5.3033209603325e-14,PASS,
+key_unique:a2_paired_primary.csv,"composite key ['comparison', 'setting'] unique",exact,70,0.0,PASS,
+key_unique:a2_paired_contextual.csv,"composite key ['analysis_version', 'setting', 'candidate', 'reference'] unique",exact,183,0.0,PASS,
+a3_half_minus_full_identity_absolute,half_minus_full point equals half_effect - full_effect (absolute scale),abs 1e-15,28,1e-16,PASS,
+a3_half_minus_full_identity_relative,half_minus_full point equals half_effect - full_effect (percentage points),abs 1e-12,28,3e-15,PASS,
+a3_effects_match_setting_contrasts,half_effect/full_effect equal the half/full setting contrast points of the same comparison,abs 1e-12,56,1.0061396160665481e-16,PASS,
+key_unique:a3_half_minus_full.csv,"composite key ['comparison', 'dataset', 'scale'] unique",exact,70,0.0,PASS,
+a4_counts_sum_to_denominator,"per dataset/training/selector, counts over the five alphas sum to contexts_denominator",exact,54,0.0,PASS,
+a4_denominator_matches_catalog,"contexts_denominator equals the v9 context catalog count (3 geographic full, 15 full, 30 half)",exact,54,0.0,PASS,
+a4_counts_match_alias_registry,"alpha counts equal the per-context inherited selector alphas in alias_references.csv (original, non-A2 source experiments)",exact,270,0.0,PASS,
+a4_diabetes_a2_choices_equal_original,Diabetes A2 inherited selector alphas equal the original per context (alias registry),exact,315,0.0,PASS,
+key_unique:a4_alpha_frequency.csv,"composite key ['dataset', 'training', 'selector', 'alpha'] unique",exact,270,0.0,PASS,
+key_unique:a5_hgb_recipe_facts.csv,composite key ['fact_id'] unique,exact,22,0.0,PASS,
+key_unique:a5_hgb_controls.csv,"composite key ['setting', 'control', 'metric', 'kind'] unique",exact,156,0.0,PASS,
+a5_orientation_public_bce_selected_full,"full public HGB4_BCE BCE rounds (9 dp) to the contract orientation values CTG .105768856, Arrhythmia .420864757, Diabetes .299525069",rounding to 9 dp,3,0.0,PASS,
+key_unique:a6_secondary_metrics.csv,"composite key ['setting', 'slot', 'metric'] unique",exact,440,0.0,PASS,
+key_unique:a6_secondary_contrasts.csv,"composite key ['analysis_version', 'setting', 'candidate', 'reference', 'metric'] unique",exact,984,0.0,PASS,
+key_unique:a6_policy_metrics.csv,"composite key ['setting', 'slot', 'metric'] unique",exact,550,0.0,PASS,
+key_unique:a6_policy_contrasts.csv,"composite key ['analysis_version', 'setting', 'candidate', 'reference', 'metric'] unique",exact,1230,0.0,PASS,
+key_unique:a6_policy_provenance.csv,composite key ['arm_class'] unique,exact,6,0.0,PASS,
+key_unique:a7_datasets.csv,composite key ['dataset'] unique,exact,5,0.0,PASS,
+key_unique:a8_coverage.csv,"composite key ['setting', 'method_slot', 'comparator_slot', 'metric', 'kind'] unique",exact,5790,0.0,PASS,
+key_unique:b1_arrhythmia_half_contexts.csv,composite key ['context'] unique,exact,30,0.0,PASS,
+b1_context_count,30 Arrhythmia half contexts present,exact,30,0.0,PASS,
+b1_worst_context_identity,largest signed contribution is arrhythmia/half/r2028/f3/h1,exact,1,0.0,PASS,arrhythmia/half/r2028/f3/h1
+b1_worst_contribution,pooled_context_weight*d_mean of worst context equals .06360423189693312,abs 1e-16,1,0.0,PASS,0.06360423189693312
+b1_net_vs_expected,sum of signed contributions equals .08148426269631484,abs 1e-15,1,0.0,PASS,0.08148426269631484
+b1_net_vs_loss_family,sum of signed contributions equals loss_family contrast_D,abs 1e-15,1,1.3877787807814457e-17,PASS,0.08148426269631485
+b1_share,worst-context share of signed net excess equals 78.05707481698752%,abs 1e-10 pp,1,1.4210854715202004e-14,PASS,78.05707481698751
+b1_alpha,worst context inherited alpha 1.0 with EXACT_A100,exact,1,0.0,PASS,
+b1_sign_counts,"15 contexts favor each method, no ties",exact,30,0.0,PASS,favor_free=15 favor_scalar=15 ties=0
+b1_median,median context d_mean equals -0.0000132143138121 (reported; does not replace the mean result),abs 1e-16,1,3.696451781817767e-18,PASS,-1.3214313812103696e-05
+b1_family_means,weighted context candidate/reference BCE equal loss_family candidate_bce/reference_bce,abs 1e-15,2,1.1102230246251565e-16,PASS,
+key_unique:b1_summary.csv,composite key ['quantity'] unique,exact,21,0.0,PASS,
+key_unique:b1_loss_concentration.csv,"composite key ['scope', 'repeat', 'q'] unique",exact,16,0.0,PASS,
+b2_component_transfer_values,named component-transfer and loss values equal the contract values (float equality of source strings),exact float equality,5,0.0,PASS,
+key_unique:b2_component_transfer.csv,"composite key ['context', 'component'] unique",exact,6,0.0,PASS,
+key_unique:b2_coefficient_summary.csv,"composite key ['dataset', 'training', 'scale', 'term'] unique",exact,54,0.0,PASS,
+key_unique:b2_confident_errors.csv,"composite key ['context', 'arm', 'tau'] unique",exact,732,0.0,PASS,
+key_unique:b2_definitions.csv,composite key ['term'] unique,exact,8,0.0,PASS,
+b3_final_rows,"183 accepted final termwise heads in fit_summary (role=final, status=ACCEPTED)",exact,183,0.0,PASS,
+b3_fit_summary_matches_context_coverage,final fit_summary k/n_active/terms equal context_coverage selected_k/final_n_active/final_terms,exact,183,0.0,PASS,
+key_unique:b3_sparsity_contexts.csv,composite key ['context_id'] unique,exact,183,0.0,PASS,
+b3_reported_full_medians,"full-training median active/terms and active ranges equal 47/124 (45-53), 40/124 (21-49), 20/71 (18-25), 10/329 (4-20), 5/97 (4-6)",exact,5,0.0,PASS,
+b3_paired_loss_contrasts,full Arrhythmia and Diabetes termwise-vs-selected-scalar relative BCE round to +24.163% and +0.967%,rounding to 3 dp,2,0.0,PASS,
+key_unique:b3_sparsity_settings.csv,"composite key ['dataset', 'training'] unique",exact,10,0.0,PASS,
+b3_codex_sparsity_quote,Codex v11 sparsity sentences present verbatim in CODEX_ANALYSIS.md,exact substring,2,0.0,PASS,
+display_rounding,every displayed numeric cell equals the documented rounding (or exact copy) of its source value,exact string,6280,0.0,PASS,
+key_unique:table_source_map.csv,"composite key ['output', 'item'] unique",exact,6607,0.0,PASS,
+key_unique:availability_issues.csv,composite key ['issue_id'] unique,exact,4,0.0,PASS,
+key_unique:checks.csv,composite key ['check_id'] unique,exact,67,0.0,PASS,

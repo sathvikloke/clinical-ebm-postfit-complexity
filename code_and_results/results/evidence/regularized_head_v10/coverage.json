@@ -1,0 +1,86 @@
+{
+ "a2_override_panels": 1,
+ "adopted_after_interruption": 0,
+ "boundary_selections": 114,
+ "contexts_accepted": 183,
+ "contexts_blocked": 0,
+ "contexts_expected": 183,
+ "contexts_with_terminal_disposition": 183,
+ "evaluation_values_read_before_F1": false,
+ "exports": 183,
+ "exports_alias": 114,
+ "exports_new_files": 69,
+ "final_new_fits": 69,
+ "final_reuse_v9_free": 114,
+ "inner_accepted": 4392,
+ "inner_identities_expected": 4392,
+ "inner_identities_terminal": 4392,
+ "nested_panels": 1647,
+ "new_parent_fits": 0,
+ "parent_inference": 0,
+ "ridge_evaluation_label_joins": 0,
+ "scientific_attempt_starts": 4461,
+ "second_attempts": 0,
+ "selected_lambda_by_block": {
+  "arrhythmia": {
+   "0.0": 19,
+   "0.0001": 2,
+   "0.001": 4,
+   "0.01": 10,
+   "0.1": 9,
+   "1.0": 1,
+   "10.0": 0,
+   "1e-05": 0
+  },
+  "ctg": {
+   "0.0": 35,
+   "0.0001": 4,
+   "0.001": 5,
+   "0.01": 0,
+   "0.1": 0,
+   "1.0": 0,
+   "10.0": 0,
+   "1e-05": 1
+  },
+  "diabetes": {
+   "0.0": 29,
+   "0.0001": 0,
+   "0.001": 8,
+   "0.01": 8,
+   "0.1": 0,
+   "1.0": 0,
+   "10.0": 0,
+   "1e-05": 0
+  },
+  "smart_development": {
+   "0.0": 29,
+   "0.0001": 2,
+   "0.001": 3,
+   "0.01": 11,
+   "0.1": 0,
+   "1.0": 0,
+   "10.0": 0,
+   "1e-05": 0
+  },
+  "smart_transport": {
+   "0.0": 2,
+   "0.0001": 0,
+   "0.001": 1,
+   "0.01": 0,
+   "0.1": 0,
+   "1.0": 0,
+   "10.0": 0,
+   "1e-05": 0
+  }
+ },
+ "selected_lambda_counts": {
+  "0.0": 114,
+  "0.0001": 8,
+  "0.001": 21,
+  "0.01": 29,
+  "0.1": 9,
+  "1.0": 1,
+  "10.0": 0,
+  "1e-05": 1
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "status": "DETERMINISTIC_ANALYSIS_COMPLETE",
+  "freeze_sha256": "c0fb069909c93025c5430343480f80934b74e9c640648f187ade128e753f6beb",
+  "inventory": {
+    "dataset": "diabetes",
+    "rows": 20000,
+    "events": 1832,
+    "groups": 20000,
+    "arm_cells": 450,
+    "contexts": 45,
+    "unique_prediction_files": 185,
+    "unit": "one eligibility-selected encounter per patient (numeric-ID rule, not chronological)",
+    "evidence_status": "as_executed_numerical_gate_failed"
+  },
+  "profile_count": 335,
+  "cells": 450,
+  "cell_metric_pairs": 4500,
+  "arm_metric_pairs": 200,
+  "contrast_pairs": 360,
+  "source_payload_files_authenticated": 4149,
+  "all_selected_profiles_unchanged": true,
+  "raw_scores_identical": true,
+  "policy_decision_changes": 0,
+  "max_probability_change": 4.2764219942981185e-08,
+  "max_cell_metric_change": {
+    "ap": 0.0,
+    "auroc": 0.0,
+    "bce": 1.9473167522932044e-10,
+    "brier": 4.288815136366253e-11,
+    "pauc": 0.0
+  },
+  "max_arm_metric_change": {
+    "ap": 0.0,
+    "auroc": 0.0,
+    "bce": 8.593792344413487e-12,
+    "brier": 1.588063014423824e-12,
+    "pauc": 0.0
+  },
+  "max_contrast_change": {
+    "ap": 0.0,
+    "auroc": 0.0,
+    "bce": 1.2739420629515052e-11,
+    "brier": 2.4552720967463415e-12,
+    "pauc": 0.0
+  },
+  "max_reference_error": 1.9984014443252818e-15,
+  "max_original_aggregate_reproduction_error": 1.1102230246251565e-16,
+  "uniform_absolute_bce_arm_change_bound": 6.464691704177739e-08,
+  "uniform_absolute_brier_arm_change_bound": 3.223528444173951e-08,
+  "new_fits": 0,
+  "new_model_inference": 0,
+  "new_resampling": 0,
+  "qualification": "Original gate remains failed; A2 converged with disclosed 38 real prefreeze solves."
+}

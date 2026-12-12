@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-30T03:08:27.073715+00:00",
+  "status": "NUMERICAL_ANALYSIS_COMPLETE_INTERPRETATION_PENDING",
+  "freeze_sha256": "23304350cd67bc7fc51a787a45f58b19ad1e51043d511e48ce74931a0ec37f12",
+  "draws": 10000,
+  "weight_sha256": "720b01f80f55c5cba175a749eaff058147b1a8aa20f17c7749a476f3092eeada",
+  "elapsed_seconds": 113.19178150000516,
+  "record_count": 4026,
+  "events": 210,
+  "groups": 4023,
+  "point_metric_checks": 7350,
+  "overall_contrast_bands": 190,
+  "policy_contrast_bands": 95,
+  "new_fits": 0,
+  "new_inference": 0,
+  "external_data_read": false,
+  "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+}

@@ -1,0 +1,337 @@
+{
+  "study_id": "smart_recipe_shrinkage_v6",
+  "status": "SPECIFIED_NOT_IMPLEMENTED_NOT_RUN",
+  "date_local": "2026-11-29",
+  "timezone": "America/Chicago",
+  "source_state_commit": "e4fc8ac",
+  "execution_owner": "Claude",
+  "final_analysis_interpretation_owner": "Codex",
+  "purpose": "Exploratory matched fixed-recipe full/half RAW shrinkage and one conservative training-only selector; no new independent-validation claim.",
+  "data": {
+    "derivation": "artifacts/public_readiness/acs/SMART_Derivation_dataset.csv",
+    "sha256": "f0f0ee9906af1c5c70ef2195d1ff5f68f26ff7e302aad28a3251ef66efba0e91",
+    "rows": 4026,
+    "events": 210,
+    "label": "Outcome_Occlusion_MI",
+    "feature_manifest": "artifacts/smart_reciprocal/v1/intake/feature_manifest.json",
+    "feature_manifest_sha256": "0238d751bbe8eabe865031d54ab0107451f7625c74ed9ceec6dfddacecbbb398",
+    "ordered_features": "full_predictors74",
+    "groups": 4023,
+    "group_meaning": "original exact full74 predictor vectors; not verified patient/site IDs",
+    "external_scoring": false,
+    "external_rows_read": false,
+    "new_data_training": false
+  },
+  "partitions": {
+    "repeats": [
+      2027,
+      2028,
+      2029
+    ],
+    "outer_folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "halves": [
+      0,
+      1
+    ],
+    "calibration_folds": 3,
+    "inherit_original_memberships": true,
+    "sources": [
+      "artifacts/smart_reciprocal/v1/intake/private/groups.parquet",
+      "artifacts/smart_reciprocal/v1/intake/private/splits.parquet",
+      "artifacts/smart_interactions/v1/intake/private/half_assignments.parquet"
+    ],
+    "seed_and_bags": "Frozen v3/v2 seed salt smart_repair_dev_v2, original sorted row indices, purpose learner/bag, bag indices0-3; explicit first six-fold StratifiedGroupKFold split. Never use v6 salt."
+  },
+  "recipe": {
+    "kind": "ebm",
+    "k": 50,
+    "bins": 16,
+    "max_bins": 128,
+    "reg_lambda": 1.0,
+    "effective_constructor": "ecg_smart_validation_v4.final.build and fit_on_rows, frozen v3 REG constructor; resolve and hash every effective default",
+    "outer_bags": 4,
+    "inner_bags": 0,
+    "max_rounds": 5000,
+    "early_stopping_rounds": 100,
+    "early_stopping_tolerance": 1e-05,
+    "learning_rate": 0.015,
+    "max_leaves": 2,
+    "min_samples_leaf": 20,
+    "min_hessian": 0.0001,
+    "smoothing_rounds": 75,
+    "interaction_smoothing_rounds": 75,
+    "greedy_ratio": 10,
+    "cyclic_progress": false,
+    "missing": "separate",
+    "class_weight": null,
+    "n_jobs": 1,
+    "validation_size": 0.15,
+    "validation_note": "Explicit group-safe bags determine membership, not implicit row splitting"
+  },
+  "reuse": {
+    "exact_full_parents": [
+      "r2028/f0",
+      "r2028/f3",
+      "r2028/f4"
+    ],
+    "full_parent_pattern": "artifacts/smart_capacity_alignment/v3/cells/r{repeat}/f{fold}/NAT_F_K50_B16/completion.json",
+    "full_profiles": [
+      "r2028/f0",
+      "r2028/f3"
+    ],
+    "half_parent_pattern": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r{repeat}/f{fold}/h{half}/completion.json",
+    "v5_profile_root": "artifacts/smart_interaction_attenuation/v5/private/parents",
+    "source_map": "docs/research/SMART_V6_REUSE_MAP_2026-11-29.md",
+    "new_full_parents": 12,
+    "reused_full_parents": 3,
+    "new_full_clones": 39,
+    "reused_full_clones": 6,
+    "new_half_fits": 0,
+    "reused_half_parents": 30,
+    "reused_half_clones": 90,
+    "baseline_fits": 0,
+    "recovery_fits_for_missing_historical_sources": 0,
+    "controls": "Reuse matching v5 authenticated full and half ADD_F/HGB4_F controls; no new calibrators. Full/half control tuning not matched.",
+    "f0_rule": "Retain original F0/acceptance identity; reference from v6 F0 without rewriting or substituting v6 F0."
+  },
+  "profiles": {
+    "alphas": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "basis": "RAW only",
+    "score": "z_alpha=z_base+(alpha-1)*sum(original pair contributions)",
+    "new_full_profile_pipelines": 13,
+    "new_profiles": 65,
+    "reused_profiles": 160,
+    "total_profiles": 225,
+    "new_meta_sigmoids": 195,
+    "new_final_sigmoids": 65,
+    "new_sigmoids_total": 260,
+    "reused_sigmoid_identities": 640,
+    "calibration": "Exact v5 clipped-logit sigmoid, original prior smoothing/sign/optimizer and flags; no separate parent GLOBAL sigmoid fit",
+    "calibration_clip": 1e-15,
+    "policy": "v5 unique ascending calibrated training OOF scores plus nextafter(max,+inf); lowest threshold with specificity>=0.90; positive iff p>=cutoff; preserve sentinel",
+    "no_clone_from_full_parent": true,
+    "no_new_pure_profiles": true,
+    "forbidden_legacy_helpers": "Do not call v4 calibrate_and_fit wholesale or verifier sigmoid refits; build/fit_on_rows plus the five profile pipelines only."
+  },
+  "selectors": {
+    "RAW_ADAPT": "Minimum mean of three meta-fold BCEs; smallest alpha with mean<=minimum+1e-12",
+    "RAW_1SE_BASELINE": "Compute original RAW_ADAPT best. SE=sample_std(best three meta-fold losses,ddof=1)/sqrt(3). Choose largest alpha with mean<=bestmean+SE+1e-12. Alias existing final profile calibrator/cutoff/predictions. Larger alpha means less intervention, not lower model complexity.",
+    "tie_tolerance": 1e-12,
+    "new_selector_records": 45,
+    "training_only": true,
+    "heuristic_not_inference": true,
+    "extra_fit_cost": 0,
+    "reject": "Missing/duplicate/nonfinite meta-fold entries, inconsistent means, foreign alpha, outer outcome or metric fields, unmatched source hash"
+  },
+  "arms": [
+    "GLOBAL",
+    "RAW_ZERO",
+    "RAW_ADAPT",
+    "RAW_1SE_BASELINE",
+    "ADD_F",
+    "HGB4_F"
+  ],
+  "matrix": {
+    "full_parent_contexts": 15,
+    "half_parent_contexts": 30,
+    "full_arm_cells": 90,
+    "half_arm_cells": 180,
+    "total_arm_cells": 270,
+    "controls_reused": 90,
+    "profile_evaluations": 225,
+    "training_fold_loss_entries": 675,
+    "comparisons_per_lane": 10
+  },
+  "evaluation": {
+    "views": [
+      "raw",
+      "calibrated"
+    ],
+    "metrics": [
+      "bce",
+      "brier",
+      "ap",
+      "auroc",
+      "pauc"
+    ],
+    "pauc_max_fpr": 0.1,
+    "pauc_definition": "McClish standardized, matching sklearn roc_auc_score(max_fpr=0.1)",
+    "primary": {
+      "lane": "full",
+      "view": "calibrated",
+      "metric": "bce",
+      "candidate": "RAW_1SE_BASELINE",
+      "comparator": "GLOBAL"
+    },
+    "contrasts": [
+      [
+        "RAW_1SE_BASELINE",
+        "GLOBAL"
+      ],
+      [
+        "RAW_ADAPT",
+        "GLOBAL"
+      ],
+      [
+        "RAW_1SE_BASELINE",
+        "RAW_ADAPT"
+      ],
+      [
+        "RAW_ZERO",
+        "GLOBAL"
+      ],
+      [
+        "RAW_ADAPT",
+        "RAW_ZERO"
+      ],
+      [
+        "RAW_1SE_BASELINE",
+        "RAW_ZERO"
+      ],
+      [
+        "RAW_1SE_BASELINE",
+        "ADD_F"
+      ],
+      [
+        "RAW_1SE_BASELINE",
+        "HGB4_F"
+      ],
+      [
+        "RAW_ADAPT",
+        "ADD_F"
+      ],
+      [
+        "RAW_ADAPT",
+        "HGB4_F"
+      ]
+    ],
+    "aggregation": "Per original outer fold; mean two half-model metric values before fold means when half; equal5fold mean within repeat, then equal3repeat mean. Never ensemble probabilities or pool repeated rows as independent people.",
+    "training_amount_interaction": "For RAW_ADAPT and RAW_1SE_BASELINE: (half intervention-minus-GLOBAL)-(full intervention-minus-GLOBAL), aligned fold/repeat, each metric/view. Descriptive matched-procedure comparison.",
+    "policies": [
+      "tp",
+      "fp",
+      "tn",
+      "fn",
+      "sensitivity",
+      "specificity",
+      "ppv",
+      "npv",
+      "flagged_fraction"
+    ],
+    "stability_arms": [
+      "GLOBAL",
+      "RAW_ADAPT",
+      "RAW_1SE_BASELINE"
+    ],
+    "stability": [
+      "spearman",
+      "mean_absolute_probability_difference",
+      "policy_agreement",
+      "selected_alpha_agreement"
+    ],
+    "new_subgroups": false,
+    "claude_final_intervals_or_pvalues": false,
+    "claude_final_interpretation": false
+  },
+  "tolerances": {
+    "historical_raw_oof_bridge_max_abs": 1e-10,
+    "score_reconstruction_abs": 1e-09,
+    "alpha1_probability_abs": 1e-12,
+    "calibrator_application_abs": 1e-12,
+    "sigmoid_gradient_infinity_norm": 1e-05,
+    "point_metric_abs": 1e-12,
+    "formula": "inherit v5 clipping and objective checks; no checker refits or outcome-dependent widening"
+  },
+  "data_eligibility": {
+    "source_memo": "docs/research/SMART_V6_VALIDATION_ELIGIBILITY_2026-11-29.md",
+    "max_candidates": 5,
+    "max_new_primary_pages": 8,
+    "active_minutes_cap": 60,
+    "row_downloads": false,
+    "external_label_inspection": false,
+    "candidate_model_fits": 0,
+    "new_external_scoring": false,
+    "finish_if_none_verified": true,
+    "does_not_block_core": true,
+    "required_fields": [
+      "cohort",
+      "source_url",
+      "outcome_definition",
+      "input_measurement_origin",
+      "feature_compatibility",
+      "access_terms",
+      "overlap",
+      "identity_availability",
+      "eligibility",
+      "exact_unresolved_dependency"
+    ]
+  },
+  "operations": {
+    "output_root": "artifacts/smart_recipe_shrinkage/v6",
+    "tracked_root": "docs/results/smart_recipe_shrinkage_v6",
+    "master": "docs/superpowers/plans/2026-11-29-claude-smart-recipe-shrinkage-v6.md",
+    "return": "docs/results/SMART_RECIPE_SHRINKAGE_V6_RETURN_2026-11-29.md",
+    "max_workers": 4,
+    "threads_per_fit": 1,
+    "active_execution_wall_cap_hours": 20,
+    "new_ebm_identity_cap": 51,
+    "ebm_attempt_cap": 102,
+    "new_sigmoid_identity_cap": 260,
+    "sigmoid_attempt_cap": 520,
+    "attempts_per_identity": 2,
+    "first_identity_workers": 1,
+    "one_coordinator": true,
+    "technical_retries_only": true,
+    "paid_compute": false,
+    "gpu_required": false,
+    "old_coordinators": false,
+    "manuscript_drafting_this_assignment": false,
+    "outcome_based_additions": false,
+    "independent_check_on_new_work": true,
+    "preserve_all_results": true,
+    "shutdown": {
+      "stop_new_fit_dispatch_active_hours": 18,
+      "running_fit_grace_minutes": 5,
+      "reserve_verify_package_hours": 2,
+      "hard_stop_active_hours": 20,
+      "scope": "only owned v6 workers; preserve and count interrupted attempts; write partial return"
+    }
+  },
+  "schedule": {
+    "start": "immediately after complete read and focused freeze",
+    "first_complete_return_target": "within6elapsedhours after Claude acknowledgment; planning target, not measured completion promise",
+    "contribution_scope_checkpoint": "2026-12-07",
+    "optional_validation_specification_freeze": "2026-12-15",
+    "intended_results_freeze": "2026-12-22",
+    "complete_draft_target": "2027-01-05",
+    "revised_draft_target": "2027-01-15",
+    "after_return": "Codex final analysis and explicit contribution/write-or-redirect decision; no further training automatically assigned",
+    "implementation_target": "within2elapsedhours; report measured bottleneck if exceeded"
+  },
+  "routing": {
+    "scope": "Complete matrix regardless of scores; mechanical descriptions only",
+    "integrity_first": true,
+    "categories": [
+      "COMPLETE_FAVORABLE_POINT_PATTERN",
+      "COMPLETE_MIXED_OR_NULL",
+      "COMPLETE_ADVERSE_POINT_PATTERN",
+      "PARTIAL_RESOURCE_OR_IDENTITY_BLOCK"
+    ],
+    "favorable_point_pattern": "RAW_1SE_BASELINE calibrated BCE below GLOBAL and RAW_ADAPT in both lane overall means, with no negative overall calibrated AP or calibrated pAUC differences vs GLOBAL in either lane. Not significance, clinical threshold, or authority to expand work.",
+    "adverse_point_pattern": "RAW_1SE_BASELINE calibrated BCE above GLOBAL in both lane overall means.",
+    "otherwise": "COMPLETE_MIXED_OR_NULL; retain small favorable effects and no-effect aliases explicitly",
+    "no_positive_result_requirement": true
+  }
+}

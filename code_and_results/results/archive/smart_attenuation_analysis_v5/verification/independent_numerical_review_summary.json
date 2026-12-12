@@ -1,0 +1,447 @@
+{
+  "schema": "independent_v5_numerical_review.v1",
+  "started_utc": "2026-11-30T03:10:44.917858+00:00",
+  "completed_utc": "2026-11-30T03:10:50.132131+00:00",
+  "reviewer": "Codex delegated reviewer /root/v5_final_numerical_review",
+  "scope": {
+    "saved_development_predictions_only": true,
+    "new_model_fits": 0,
+    "model_loading": false,
+    "new_inference": false,
+    "external_data_access": false,
+    "source_edits": false,
+    "scientific_verdict_issued": false
+  },
+  "numerical_review_status": "NO_DISCREPANCY_FOUND",
+  "source_review": {
+    "nested_aggregation": "equal half metrics within fold, equal 5-fold mean, equal 3-repeat mean",
+    "resampling": "one sorted exact-vector-group multinomial draw shared across every arm, view, repeat and half",
+    "invalid_handling": "nonfinite constituents propagate; band unavailable below 9900 defined draws; no redraw",
+    "exposure": "post-result fixed-prediction group-reweighting bands; no nominal 95% population coverage or multiplicity claim",
+    "relative_bce": "(GLOBAL-PURE_ADAPT)/GLOBAL, separately calculated at original point and each draw"
+  },
+  "scalar_check_categories": {
+    "direct_original_point_metrics": {
+      "checks": 3300,
+      "max_abs_error": 1.3877787807814457e-16
+    },
+    "direct_original_policy_counts": {
+      "checks": 1320,
+      "max_abs_error": 0.0
+    },
+    "independent_weighted_metric_draws": {
+      "checks": 2250,
+      "max_abs_error": 3.3306690738754696e-16
+    },
+    "independent_weighted_policy_draws": {
+      "checks": 1125,
+      "max_abs_error": 0.0
+    },
+    "repeat_equal_fold_points": {
+      "checks": 450,
+      "max_abs_error": 2.220446049250313e-16
+    },
+    "absolute_band_arithmetic": {
+      "checks": 450,
+      "max_abs_error": 1.3877787807814457e-16
+    },
+    "contrast_band_arithmetic": {
+      "checks": 570,
+      "max_abs_error": 2.907830226606123e-16
+    },
+    "policy_band_arithmetic": {
+      "checks": 285,
+      "max_abs_error": 9.974659986866641e-17
+    },
+    "relative_bce_arithmetic": {
+      "checks": 3,
+      "max_abs_error": 4.3107878378023656e-16
+    }
+  },
+  "boolean_checks": {
+    "total": 2653,
+    "passed": 2653,
+    "failed": 0
+  },
+  "draw_indices_recomputed": [
+    0,
+    127,
+    128,
+    4999,
+    9999
+  ],
+  "rng_draws_replayed_for_checksum": 10000,
+  "weight_sha256": "720b01f80f55c5cba175a749eaff058147b1a8aa20f17c7749a476f3092eeada",
+  "coverage": {
+    "logical_cells": 330,
+    "metric_draw_keys": 90,
+    "policy_draw_keys": 45,
+    "arm_bands": 150,
+    "contrast_bands": 190,
+    "policy_bands": 95,
+    "repeat_points": 450
+  },
+  "primary_original_values": {
+    "GLOBAL_calibrated_bce": 0.1281026773375116,
+    "PURE_ADAPT_calibrated_bce": 0.12742409751545195,
+    "PURE_ADAPT_minus_GLOBAL_bce": -0.0006785798220596551
+  },
+  "primary_relative_bce": {
+    "definition": "(GLOBAL-PURE_ADAPT)/GLOBAL",
+    "unit": "fraction",
+    "point": 0.005297155657971604,
+    "band_lower": -0.001919042942551938,
+    "band_upper": 0.012327001720339311,
+    "valid_draws": 10000,
+    "invalid_draws": 0,
+    "band_status": "available",
+    "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+  },
+  "key_comparator_rows": [
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "GLOBAL",
+      "view": "calibrated",
+      "metric": "pauc",
+      "point": 0.00079246034813,
+      "band_lower": -0.0030494760874792,
+      "band_upper": 0.0046423147061728,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "GLOBAL",
+      "view": "calibrated",
+      "metric": "ap",
+      "point": -0.0018751681295102,
+      "band_lower": -0.0087877020365269,
+      "band_upper": 0.005237656155432,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "GLOBAL",
+      "view": "calibrated",
+      "metric": "auroc",
+      "point": 0.0024072415672558,
+      "band_lower": 0.0004860709197857,
+      "band_upper": 0.0044335372131586,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "GLOBAL",
+      "view": "calibrated",
+      "metric": "bce",
+      "point": -0.0006785798220596,
+      "band_lower": -0.0016137902392112,
+      "band_upper": 0.0002429324928408,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "GLOBAL",
+      "view": "calibrated",
+      "metric": "brier",
+      "point": 8.843421474369802e-05,
+      "band_lower": -0.0001940664774495,
+      "band_upper": 0.0003773949185482,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "RAW_ADAPT",
+      "view": "calibrated",
+      "metric": "pauc",
+      "point": 0.000220945569414,
+      "band_lower": -0.0025453275980591,
+      "band_upper": 0.002891190162264,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "RAW_ADAPT",
+      "view": "calibrated",
+      "metric": "ap",
+      "point": -0.0029629105815488,
+      "band_lower": -0.0077745485247655,
+      "band_upper": 0.001981989731742,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "RAW_ADAPT",
+      "view": "calibrated",
+      "metric": "auroc",
+      "point": -0.0002415277013162,
+      "band_lower": -0.0019108228451876,
+      "band_upper": 0.0013683994524617,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "RAW_ADAPT",
+      "view": "calibrated",
+      "metric": "bce",
+      "point": 0.0002615584979735,
+      "band_lower": -0.0004968724631552,
+      "band_upper": 0.0010025672562958,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "RAW_ADAPT",
+      "view": "calibrated",
+      "metric": "brier",
+      "point": 0.0002147179394094,
+      "band_lower": -1.112980393099573e-05,
+      "band_upper": 0.0004409893447003,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "ADD_F",
+      "view": "calibrated",
+      "metric": "pauc",
+      "point": 0.0041656033055905,
+      "band_lower": -0.0043417730313904,
+      "band_upper": 0.0124591187583733,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "ADD_F",
+      "view": "calibrated",
+      "metric": "ap",
+      "point": 0.007909137820064,
+      "band_lower": -0.007588587727878,
+      "band_upper": 0.0242608499026477,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "ADD_F",
+      "view": "calibrated",
+      "metric": "auroc",
+      "point": 0.0005629681892428,
+      "band_lower": -0.0063427429451811,
+      "band_upper": 0.0069947083482675,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "ADD_F",
+      "view": "calibrated",
+      "metric": "bce",
+      "point": -0.0004276935312394,
+      "band_lower": -0.0034030065426057,
+      "band_upper": 0.0026389997431138,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "ADD_F",
+      "view": "calibrated",
+      "metric": "brier",
+      "point": -0.0004894539655183,
+      "band_lower": -0.0012575258337219,
+      "band_upper": 0.0002619979157706,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "HGB24_F",
+      "view": "calibrated",
+      "metric": "pauc",
+      "point": 0.0053123225363202,
+      "band_lower": -0.006818624686899,
+      "band_upper": 0.0165629493823934,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "HGB24_F",
+      "view": "calibrated",
+      "metric": "ap",
+      "point": 9.656272758836366e-05,
+      "band_lower": -0.0226734890051739,
+      "band_upper": 0.0223627044143391,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "HGB24_F",
+      "view": "calibrated",
+      "metric": "auroc",
+      "point": 0.0024063840928755,
+      "band_lower": -0.0062490909295213,
+      "band_upper": 0.010484411531561,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "HGB24_F",
+      "view": "calibrated",
+      "metric": "bce",
+      "point": -0.0018471381368473,
+      "band_lower": -0.0061336544886756,
+      "band_upper": 0.0027548335362881,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "HGB24_F",
+      "view": "calibrated",
+      "metric": "brier",
+      "point": 8.326888867620878e-05,
+      "band_lower": -0.0010055871650781,
+      "band_upper": 0.0011887773870806,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "HGB4_F",
+      "view": "calibrated",
+      "metric": "pauc",
+      "point": 0.002456602808678,
+      "band_lower": -0.0098610980982739,
+      "band_upper": 0.0144048424990237,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "HGB4_F",
+      "view": "calibrated",
+      "metric": "ap",
+      "point": -0.0055614960900033,
+      "band_lower": -0.0290063608777498,
+      "band_upper": 0.0176423578368738,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "HGB4_F",
+      "view": "calibrated",
+      "metric": "auroc",
+      "point": 0.0009116572890239,
+      "band_lower": -0.0091673935734068,
+      "band_upper": 0.0102422009753334,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "HGB4_F",
+      "view": "calibrated",
+      "metric": "bce",
+      "point": 0.0013218801665651,
+      "band_lower": -0.002861423434486,
+      "band_upper": 0.0057660458596715,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    },
+    {
+      "family": "full",
+      "candidate": "PURE_ADAPT",
+      "comparator": "HGB4_F",
+      "view": "calibrated",
+      "metric": "brier",
+      "point": 0.0004458981592966,
+      "band_lower": -0.0006399654863952,
+      "band_upper": 0.001554381380537,
+      "valid_draws": 10000,
+      "invalid_draws": 0,
+      "band_status": "available"
+    }
+  ],
+  "finiteness": {
+    "metric_draw_nonfinite": 0,
+    "policy_draw_nonfinite": 0,
+    "contrast_rows_with_invalid_draws": 0,
+    "policy_rows_with_invalid_draws": 0
+  },
+  "failures": [],
+  "limitations": [
+    "This independently checks every reported band from stored draws, but recomputes five of 10000 weighted metric draws from saved probabilities.",
+    "Recomputed all 330 named-arm point metric vectors in both views; fixed-alpha profile point metrics rely on the separate producer/reference receipt.",
+    "No fitted model, alpha-selection procedure, new prediction, clinical interpretation, or unseen-cohort validation is performed.",
+    "Exact-vector groups are not established patient/site identities; resampling conditions on fitted scores and chosen models.",
+    "Source-package integrity work by the separate evidence reviewer is cited, not falsely claimed as rerun here."
+  ],
+  "command_results": [
+    {
+      "command": "Independent in-memory Python numerical review of saved development arrays and stored draws",
+      "exit_code": 0
+    }
+  ]
+}

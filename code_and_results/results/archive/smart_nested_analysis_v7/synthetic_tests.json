@@ -1,0 +1,25 @@
+{
+  "command": "PYTHONPATH='<research_checkout>/src' '<research_checkout>/.venv/bin/python' -m pytest -q -p no:cacheprovider tests/test_smart_nested_analysis_v7.py",
+  "argv": [
+    "<research_checkout>/.venv/bin/python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "tests/test_smart_nested_analysis_v7.py"
+  ],
+  "cwd": "<research_checkout>",
+  "started_utc": "2026-12-03T01:43:37.678597+00:00",
+  "finished_utc": "2026-12-03T01:43:39.051362+00:00",
+  "stdout": ".............................................                            [100%]\n45 passed in 1.01s\n",
+  "stderr": "",
+  "exit_code": 0,
+  "synthetic_only": true,
+  "source_sha256": {
+    "src/ecg_smart_nested_analysis_v7/__init__.py": "a8dbb8dcf385aa7158da0e1b8b06c795c2fff3c5a8b0701b67f92bec8b2e61d9",
+    "src/ecg_smart_nested_analysis_v7/pipeline.py": "9b9687eb209723efc51e37528805f988001bf6fd54426237ea7b99d961fd7b33",
+    "scripts/smart_nested_analysis_v7.py": "72057a943d31e044fe9d7106430e5a34297bd45aa1316c737846f4041fd96793",
+    "tests/test_smart_nested_analysis_v7.py": "8fba155886ec5775288e5a62462e5e73b15bc8f9ab557ff39eb7d7afe51aec8d"
+  }
+}

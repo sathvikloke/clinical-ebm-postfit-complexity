@@ -1,0 +1,13 @@
+{
+ "degenerate_flag_true": 0,
+ "effective_slope_max": 1.3116353872905677,
+ "effective_slope_median": 0.8619891338265047,
+ "effective_slope_min": 0.38236161389386114,
+ "held_bce_clipped_values": 0,
+ "held_logit_clipped_values": 0,
+ "nonpositive_effective_slope": 0,
+ "orientation_flag_true": 0,
+ "raw_bce_clipped_values": 0,
+ "sigmoids": 670,
+ "with_warnings": 0
+}

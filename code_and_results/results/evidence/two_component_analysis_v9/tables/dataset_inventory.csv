@@ -1,0 +1,6 @@
+block,rows,events,groups,contexts,arm_cells,new_profiles,endpoint,features,design,units,evaluation_outcomes_previously_exposed
+smart_transport,3287,209,3287,3,117,33,Occlusion myocardial infarction,74,"External geographic cohort, three saved fits",Exact original feature-vector groups; patient identity unverified,True
+ctg,2126,471,2112,45,1800,495,Suspect or pathological fetal state versus normal,21,Three repeated five-fold evaluations; full and complementary half training,Exact original feature-vector groups; patient identity unverified,True
+arrhythmia,430,185,430,45,1800,495,Defined arrhythmia versus normal; class 16 excluded,279,Three repeated five-fold evaluations; full and complementary half training,Exact original feature-vector groups; patient identity unverified,True
+diabetes,20000,1832,20000,45,2475,495,Readmission within 30 days versus no or later readmission,47,Three repeated five-fold evaluations; full and complementary half training,"One eligibility-selected encounter per patient; numeric-ID selection, not chronological",True
+smart_development,4026,210,4023,45,1755,495,Occlusion myocardial infarction,74,Three repeated five-fold evaluations; full and complementary half training,Exact original feature-vector groups; patient identity unverified,True

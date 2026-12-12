@@ -1,0 +1,55 @@
+{
+ "reader": "coordinator Claude instance (did not write the L2 extractions); same model family as the extractor, so this is a separate-reader self-consistency check, not independent human review",
+ "method": "targeted grep/read of cached primary texts (artifacts/smart_methods_evidence/2026-12-01/literature/text/) and historical P0001 full text",
+ "checked_utc": "2026-12-01T06:18Z (approximate; within 06:13-06:20Z by file times)",
+ "items": [
+  {
+   "claim": "L01 Algorithm 1: fitted EBM term contributions (pairs included) become LASSO features; coefficients rescale terms via scale() without refitting the EBM; step 4 selects lambda on the test set",
+   "locator": "arXiv 2311.07452v1 Algorithm 1 (text lines 194-215); scale()/sweep() usage lines 467-474",
+   "result": "VERIFIED"
+  },
+  {
+   "claim": "L01 authors acknowledge test-set lambda selection as leakage",
+   "locator": "Sec 3.2 CoIL example, text line 557-559 with footnote 5",
+   "result": "VERIFIED"
+  },
+  {
+   "claim": "L01 recommends nonnegative LASSO",
+   "locator": "text line 177-180",
+   "result": "VERIFIED_WITH_WORDING_CORRECTION",
+   "correction": "authors write that it 'seems intuitive' to force nonnegative coefficients; treat as a suggestion, not a strong recommendation"
+  },
+  {
+   "claim": "L01 CoIL: deviance 0.420 vs 0.414, AUROC 0.728 vs 0.755, 134 vs 131 holders in top 800 (reduced vs original)",
+   "locator": "text lines 554-562; R output lines 631-731",
+   "result": "VERIFIED"
+  },
+  {
+   "claim": "L10: estimated vs optimal shrinkage typically negatively correlated (Firth exception); shrinkage improved calibration slope on average but often increased between-sample variability",
+   "locator": "Abstract (text lines 44-54)",
+   "result": "VERIFIED"
+  },
+  {
+   "claim": "L10: uniform shrinkage has the same c-statistic as ML by design",
+   "locator": "Results, text lines 434-435",
+   "result": "VERIFIED_WITH_LOCATOR_CORRECTION",
+   "correction": "located in Results (c-statistic paragraph), not Sec 3.1 as listed"
+  },
+  {
+   "claim": "L02: authors believe regularizing interaction effects could improve predictive accuracy (belief, not experiment); post-hoc regularization described as ongoing/preliminary",
+   "locator": "arXiv 1911.04974v3 text lines 672-676 and 798-804",
+   "result": "VERIFIED"
+  },
+  {
+   "claim": "L16: derivation cohort 4,026 consecutive patients, 5.2% OMI; classifiers calibrated; 'Brier' absent from stored text",
+   "locator": "historical P0001.txt line 14, line 68; grep count 0",
+   "result": "VERIFIED",
+   "note": "Extended Data not inspected; absence of Brier in stored main text is not proof that no proper scoring rule was reported anywhere"
+  }
+ ],
+ "corrections_applied_to_packet": "wording/locator refinements recorded here; L2 files left as written by their owner (correction log in README)",
+ "unresolved": [
+  "one-SE rule primary origin (L21 blocked)",
+  "L16 Extended Data calibration content"
+ ]
+}

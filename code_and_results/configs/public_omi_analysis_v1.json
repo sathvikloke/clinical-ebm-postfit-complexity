@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "analysis_version": "v1",
+  "artifact_root": "artifacts/public_omi",
+  "output_root": "artifacts/public_omi_analysis/v1",
+  "prompt": "docs/superpowers/plans/2026-11-18-codex-results-analysis.md",
+  "bstar": "C_AUX_STEMI",
+  "freeze_digest": "e63d0906b6e3b08b301e2b8862ffa84b64de0d0b5c42266970e75d0b045731c1",
+  "seeds": [
+    2027,
+    2028,
+    2029
+  ],
+  "primary": {
+    "population": "representative",
+    "metric": "pauc",
+    "max_fpr": 0.1,
+    "contrast": "mean of within-seed M_FULL minus frozen C_AUX_STEMI",
+    "aggregation": "mean_metrics_not_ensemble"
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20261118,
+    "generator": "PCG64",
+    "representative": "OMI-stratified patient draws with fixed class counts",
+    "all_records": "unstratified patient cluster draws SeedSequence([20261118,1]); recordweighted metric",
+    "checkpoint_replicates": 1000,
+    "quantile_method": "linear",
+    "interval": "percentile",
+    "level": 0.95,
+    "max_candidate_draws": 100000,
+    "conditional_on": "three frozen fits and observed prevalence for stratified representative analysis"
+  },
+  "capacity": {
+    "fractions": [
+      0.1,
+      0.2
+    ],
+    "rounding": "floor",
+    "ranking": "descending raw logit, ascending sha256(UTF8 record_key), ascending record_key",
+    "subgroups": "inherit full representative policy",
+    "bootstrap": "fixed original decision vector, no reranking"
+  },
+  "threshold": {
+    "source": "frozen validation-negative raw logit order statistic ceil(.90*n)-1",
+    "decision": "strict > cutoff; ties negative"
+  },
+  "calibration": {
+    "brier": "mean squared probability error",
+    "bce": "mean logaddexp(0,z)-y*z",
+    "ece": "10 equalwidth probability bins leftclosedrightopen,lastincludes1; descriptive"
+  },
+  "subgroups": {
+    "variables": [
+      "stemi",
+      "age",
+      "gender",
+      "Paced",
+      "VF_VT",
+      "Prior_PCI"
+    ],
+    "age_bins": [
+      0,
+      50,
+      65,
+      80,
+      121
+    ],
+    "age_valid_range": [
+      0,
+      120
+    ],
+    "gender": "preserve source codes without inferred meaning",
+    "binary_flags": "exact 0/1 or unknown",
+    "sparse_n": 50,
+    "minimum_class_for_ci": 10,
+    "unknown": "separate category",
+    "sensitivity": "full STEMI stratum; positive count denominator"
+  },
+  "timing": {
+    "masks": [
+      "window_le_360min",
+      "window_le_1440min"
+    ],
+    "representative": "frozen original representative, no replacement",
+    "interval_rule": "use frozen masks unchanged"
+  },
+  "multiplicity": {
+    "primary": 1,
+    "E2": 5,
+    "E3": 3,
+    "E5": 4,
+    "E6": 1,
+    "adjustment": "family-specific Bonferroni percentile intervals on pAUC; no global project error control; other comparisons descriptive"
+  },
+  "undefined": "null and reason; no zero substitution",
+  "uncertainty_subgroups": "full-population shared draws filtered to subgroup; report conditional validrep handling",
+  "provenance": "Analysis-detail supplement specified before final outcome evaluation; local protocol, not external preregistration",
+  "primary_target": "IEEE BIBM",
+  "paper_drafting": false,
+  "credentialed_data_required": false
+}

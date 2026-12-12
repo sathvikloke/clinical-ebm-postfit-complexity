@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\caption{Full-training calibrated BCE: candidate loss and relative change (\%) versus each reference. Negative changes favor the candidate.}
+\label{tab:principal}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Dataset & Candidate BCE & GLOBAL & Legacy & Additive EBM & HGB ranking & HGB raw BCE \\
+\midrule
+SMART geographic & 0.156909 & \shortstack{-1.21\\{[-2.17, -0.30]}} & \shortstack{0.00\\{[0.00, 0.00]}} & \shortstack{-0.66\\{[-2.93, +1.83]}} & \shortstack{-0.81\\{[-4.65, +2.98]}} & NE \\
+CTG & 0.120842 & \shortstack{0.00\\{[0.00, 0.00]}} & \shortstack{0.00\\{[0.00, 0.00]}} & \shortstack{-9.46\\{[-13.48, -5.35]}} & \shortstack{+14.25\\{[+6.85, +22.18]}} & \shortstack{+14.25\\{[+6.85, +22.18]}} \\
+Arrhythmia & 0.411724 & \shortstack{-4.48\\{[-7.78, -1.26]}} & \shortstack{-0.08\\{[-1.44, +1.25]}} & \shortstack{+1.62\\{[-0.32, +3.64]}} & \shortstack{-0.90\\{[-7.27, +5.94]}} & \shortstack{-2.17\\{[-8.61, +4.56]}} \\
+Diabetes* & 0.294433 & \shortstack{0.00\\{[0.00, 0.00]}} & \shortstack{0.00\\{[0.00, 0.00]}} & \shortstack{-0.54\\{[-0.75, -0.33]}} & \shortstack{-1.75\\{[-2.21, -1.30]}} & \shortstack{-1.70\\{[-2.16, -1.25]}} \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\textwidth}\footnotesize
+Candidate: nested minimum for SMART; nested paired allowance otherwise. Entries are relative BCE changes with 95\% descriptive fixed-prediction reweighting ranges, not population confidence intervals. Negative favors the candidate; BCE uses natural logarithms. GLOBAL is the equally calibrated interaction parent; additive EBM is separately fitted. HGB references use ranking or raw-BCE selection over four recipes, not optimization of final calibrated loss. NE = not evaluated. SMART geographic evaluation is retrospective. * Diabetes: original numerical gate failed; converged A2 sensitivity changed no selections or decisions and changed overall BCE by at most 8.594e-12. See companion notes for full provenance and interpretation limits.
+\end{minipage}
+\end{table*}

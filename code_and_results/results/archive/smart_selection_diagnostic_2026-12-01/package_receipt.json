@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-12-02T04:53:30.581026+00:00",
+  "status": "DESCRIPTIVE_DIAGNOSTIC_AND_INDEPENDENT_CHECK_COMPLETE",
+  "files": [
+    {
+      "path": "alpha_distribution.csv",
+      "bytes": 183,
+      "sha256": "4a55443db3b2be648ab47a0a99aa46453e4b09c82b90696562a8bb7245488cdb"
+    },
+    {
+      "path": "analysis_spec.md",
+      "bytes": 2659,
+      "sha256": "e941c7b5b603ffa825459aef3792d2d89ff3e1a05dcdcf2463510eeb60abe26a"
+    },
+    {
+      "path": "context_diagnostic.csv",
+      "bytes": 7983,
+      "sha256": "673e65cb1353e554ddf2db601840b89d71a1205af86dd6b9329b49f968b294c2"
+    },
+    {
+      "path": "family_summary.csv",
+      "bytes": 713,
+      "sha256": "ba57bafb3928aa79e680f3a0d9a76e121294ffdb33d9988c38a1089decc23c47"
+    },
+    {
+      "path": "freeze.json",
+      "bytes": 669,
+      "sha256": "3867693ec28c36e5d0b7a8d94b43a266674677f8e5c86223d6542194dca98ee1"
+    },
+    {
+      "path": "independent_arithmetic_check.json",
+      "bytes": 591,
+      "sha256": "311fa7507594770481167d769fdccb73b48e9027030226ca86837402572f83f6"
+    },
+    {
+      "path": "repeat_summary.csv",
+      "bytes": 1084,
+      "sha256": "9e54fa38631bad008ef27c36bac658defce64ea30664f1d2ae7177aa5167b373"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 555,
+      "sha256": "6dccfa156c9835f2b606c3c9d63d98110de85eaeec9418ecb966e40e5537e4d6"
+    }
+  ]
+}

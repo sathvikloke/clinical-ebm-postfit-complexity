@@ -1,0 +1,145 @@
+{
+ "checker_repair_history": [
+  "attempt 1 corruption run: clean copy falsely rejected because pandas' default CSV float parser is not round-trip exact (last-digit differences); checker switched to float_precision='round_trip'; producer data unchanged; receipt kept as independent_check/corruption_attempt1_clean_copy_false_reject_csv_parse.json",
+  "added direct selector grid/rule-vs-configuration check after the swapped-source fixture was caught only indirectly",
+  "extended for the A1 partial context (blocked fold, BLOCKED selectors, 7 arm references, deterministic single-class bag reproduction)"
+ ],
+ "corruption": {
+  "all_rejected": true,
+  "clean_copy": "pass",
+  "context": "full/r2027/f1",
+  "fixtures": [
+   {
+    "fixture": "altered_source_hash",
+    "reason": "Fail('original component source hash')",
+    "rejected": true
+   },
+   {
+    "fixture": "missing_inner_fold",
+    "reason": "Fail('c0 w1: inner fold not reproducible')",
+    "rejected": true
+   },
+   {
+    "fixture": "duplicate_row",
+    "reason": "Fail('duplicate row in membership table')",
+    "rejected": true
+   },
+   {
+    "fixture": "held_j_ancestor_contamination",
+    "reason": "Fail('c0: held fold differs from original calibration fold')",
+    "rejected": true
+   },
+   {
+    "fixture": "wrong_inner_fold",
+    "reason": "Fail('c1 w0: inner fold not reproducible')",
+    "rejected": true
+   },
+   {
+    "fixture": "wrong_selector_profile",
+    "reason": "Fail('NEST_CAL_MIN: selected alpha 0.0 != independent 1.0')",
+    "rejected": true
+   },
+   {
+    "fixture": "incorrect_tie_direction",
+    "reason": "Fail('NEST_CAL_PAIRED: selected alpha 0.0 != independent 1.0')",
+    "rejected": true
+   },
+   {
+    "fixture": "swapped_selector_source",
+    "reason": "Fail('NEST_CAL_MIN: grid differs from configuration')",
+    "rejected": true
+   },
+   {
+    "fixture": "missing_alpha_cell",
+    "reason": "Fail('loss table keys')",
+    "rejected": true
+   },
+   {
+    "fixture": "duplicate_alpha_cell",
+    "reason": "Fail('loss table keys')",
+    "rejected": true
+   },
+   {
+    "fixture": "changed_final_threshold",
+    "reason": "Fail('GLOBAL: alias cutoff_repr differs from selected source')",
+    "rejected": true
+   },
+   {
+    "fixture": "mismatched_alias",
+    "reason": "Fail('NEST_CAL_MIN: alias calibrated_digest differs from selected source')",
+    "rejected": true
+   },
+   {
+    "fixture": "altered_training_loss",
+    "reason": "Fail('freeze grid differs from loss table')",
+    "rejected": true
+   },
+   {
+    "fixture": "altered_inner_payload",
+    "reason": "Fail('c2 w1: inner payload hash components.parquet')",
+    "rejected": true
+   }
+  ]
+ },
+ "independent_checker_sha256": "b8ea2dcf7455560315af921e0ead4880da335a84dd8923c205a4e91fab1eb5de",
+ "independent_full_check": {
+  "counts": {
+   "arm_cells": 405,
+   "blocked_contexts": 1,
+   "contexts_checked": 45,
+   "inner_completions": 404,
+   "ledger_completed": {
+    "ebm": 404,
+    "sigmoid": 670
+   },
+   "ledger_failed": {
+    "ebm": 0,
+    "sigmoid": 0
+   },
+   "ledger_started": {
+    "ebm": 404,
+    "sigmoid": 670
+   },
+   "loss_entries": 2025,
+   "loss_entries_finite": 2020,
+   "loss_keys_unique": 2025,
+   "profiles": 225,
+   "selector_records": 270,
+   "sigmoid_receipts": 670
+  },
+  "expected_counts": {
+   "arm_cells": 405,
+   "contexts_checked": 45,
+   "inner_completions": 404,
+   "loss_entries": 2025,
+   "loss_entries_finite": 2020,
+   "loss_keys_unique": 2025,
+   "profiles": 225,
+   "selector_records": 270,
+   "sigmoid_receipts": 670
+  },
+  "expected_counts_ok": true,
+  "failures": [],
+  "max_platt_gradient": 5.781721784587216e-09,
+  "models_refit": 0,
+  "outer_labels_read": false,
+  "pass": true,
+  "protected_inputs": {
+   "changed": [],
+   "n": 280,
+   "v6_F2": "37ae657661dafefd4e25aa90c4994612dc77e5db55f8f844b21d779df40f1469"
+  },
+  "seconds": 14.521450996398926
+ },
+ "legacy_reproduction": "For all 45 contexts the saved v6 meta-fold calibrated losses were recomputed from the saved component tables and saved meta-j calibrators with exact equality (|diff| = 0 at intake; <= 1e-15 in the checker), and LEGACY_CAL_MIN / LEGACY_CAL_ABS1SE reproduce v6 RAW_ADAPT / RAW_1SE_BASELINE in 45/45 contexts.",
+ "loss_recompute_max_abs_over_contexts": 5.551115123125783e-17,
+ "producer_tests": {
+  "exit": 0,
+  "receipt": "tests_run1.json",
+  "tail": [
+   "",
+   "-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html",
+   "39 passed, 1 warning in 1.63s"
+  ]
+ }
+}

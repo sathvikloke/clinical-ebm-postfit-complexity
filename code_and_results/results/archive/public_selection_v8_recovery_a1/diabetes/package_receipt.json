@@ -1,0 +1,66 @@
+{
+ "F2_path": "artifacts/public_selection/v8/recovery_a1/closures/diabetes/gen_2/F2.json",
+ "F2_sha256": "a6a8f626a76ea6ecad4c5233520d84a09e485c5a0e11d6a6e76f3df5916de91a",
+ "files": [
+  {
+   "bytes": 247553,
+   "path": "arm_references.csv",
+   "sha256": "fc41e01a21a18088900b60fd0ac2aa626a1e89c17de352babac4e42ff56221f6"
+  },
+  {
+   "bytes": 48053,
+   "path": "checker_receipt.json",
+   "sha256": "05445913ef41f242e0f86fbde8749f0e84c9a0ef918f5da89301b956fc63181f"
+  },
+  {
+   "bytes": 3026,
+   "path": "context_status.csv",
+   "sha256": "78d2a746ed7d0aed9646eecae419a54814721de1c1d19de20d62e9862140e9a0"
+  },
+  {
+   "bytes": 6957,
+   "path": "corruption_receipt.json",
+   "sha256": "53feb71e0136565e2c009606de5c95492e11c513c623ee279000cd1e1cf81576"
+  },
+  {
+   "bytes": 420,
+   "path": "cost.json",
+   "sha256": "b326bf15272d2300ba450df235353691527c18896c9c6c63dce72db5bc0d812b"
+  },
+  {
+   "bytes": 141,
+   "path": "coverage_summary.csv",
+   "sha256": "d55c61a2e287f3329eacb0e3dd31057c8f7dda9c98a0fd04a8f9bb39500530e1"
+  },
+  {
+   "bytes": 1225,
+   "path": "export_summary.json",
+   "sha256": "e9b0aaf70b1ca0ba106e183b064d5c8744e5c09c14f98f670f99b7dd58f4fec8"
+  },
+  {
+   "bytes": 82289,
+   "path": "hgb_selectors.csv",
+   "sha256": "44098e8887f5a566ba06619dc79dbf45adcfb07d914a2ab5faf5b5c0c6becd15"
+  },
+  {
+   "bytes": 8339,
+   "path": "intake_summary.json",
+   "sha256": "c9bbcd979cb1e8ae07e763e13cba8c48e326cc09a7d712beca8ea3648898dc91"
+  },
+  {
+   "bytes": 110528,
+   "path": "selectors.csv",
+   "sha256": "131d07cf3dffa8a49de1f9dec3eb4847d79f42612ee873e8a638b76e64e632c9"
+  },
+  {
+   "bytes": 439813,
+   "path": "training_control_losses.csv",
+   "sha256": "3685aa784a51b52b4cf90b018b5be194dcd0758c185b8b5d42de520393f7ec80"
+  }
+ ],
+ "generation": 2,
+ "kind": "v8_A1_portable_receipt",
+ "lane": "diabetes",
+ "status": "PARTIAL_VERIFIED_FOR_CODEX",
+ "utc": "2026-12-04T00:24:06Z"
+}

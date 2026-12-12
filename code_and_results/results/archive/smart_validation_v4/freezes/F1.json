@@ -1,0 +1,4727 @@
+{
+  "f0_sha256": "c6bd6c60df9fe19c55d9feeceacf19f73f06cbb06a0a78dcf2a284790d35f616",
+  "f0_identity_digest": "cd42b8bde588fc75d8525d82e0b61391eecf7d9cab372f2d65fc4afe62a92a45",
+  "f0_amendments": {
+    "F0_AMENDMENT_A1.json": "02becb0f8106627549dc01dee519409e431ac9f379372fdb7a4337398f2ebfea"
+  },
+  "inventory": [
+    {
+      "arm": "NAT_F_ADAPT",
+      "repeat": 2027,
+      "role": "primary",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/NAT_F_ADAPT/r2027/completion.json",
+      "completion_sha256": "680202b2781884e55cb8b66e7c5a4bec8fd7c9e4c7bb99748d8a0e4dc8916f2c",
+      "physical_owner": "v4:NAT_F_ADAPT:r2027",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/NAT_F_ADAPT/r2027/attempt_001/model.joblib",
+      "model_sha256": "a191cc5af632de4cd1e26040bd45fc4a93d6d62fdc17c2fbda1a7ea87884df77",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/NAT_F_ADAPT/r2027/attempt_001/calibrator.json",
+      "calibrator_sha256": "748ac45176182d031b949784d07e4521562c6895d35925861588255690ec938c",
+      "calibration": {
+        "a_": -0.8910729489877001,
+        "b_": 0.032439727484840926,
+        "effective_slope": 0.8910729489877001,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.07718885935961166,
+      "cutoff_repr": "0.07718885935961166",
+      "model_identity": "5f80db37691502e527e27ae028adefac9d42a9dc030b997c9bb4c6d563573d9b",
+      "selection_rule": "v3 two-stage: within-capacity winner, then among six winners in capacity order",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 10,
+        "bins": 16,
+        "max_bins": 64,
+        "reg_lambda": 1.0
+      },
+      "selected_position": 1,
+      "inner_scores": "private/final/NAT_F_ADAPT/r2027/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/NAT_F_ADAPT/r2027/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 74,
+        "n_pairs": 10,
+        "nonzero_mains": 74,
+        "nonzero_pairs": 10,
+        "total_cells": 7184,
+        "pair_cells": 2560,
+        "pairs": [
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            50
+          ],
+          [
+            4,
+            70
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            31,
+            55
+          ],
+          [
+            40,
+            50
+          ],
+          [
+            63,
+            71
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            67,
+            71
+          ]
+        ],
+        "pair_names": [
+          [
+            "QRSd",
+            "TCRTangle"
+          ],
+          [
+            "QRSd",
+            "TCRT"
+          ],
+          [
+            "QRSd",
+            "vat_V2"
+          ],
+          [
+            "mfpQRSaxis",
+            "tamp_V3"
+          ],
+          [
+            "QRSTangle",
+            "TpTe"
+          ],
+          [
+            "STT_PCAratio",
+            "st80_aVF"
+          ],
+          [
+            "rmsVar",
+            "vat_V2"
+          ],
+          [
+            "tamp_II",
+            "tamp_V4"
+          ],
+          [
+            "tamp_III",
+            "tamp_V4"
+          ],
+          [
+            "tamp_aVF",
+            "tamp_V4"
+          ]
+        ],
+        "n_features": 74
+      },
+      "model_bytes": 497243,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "NAT_C_ADAPT",
+      "repeat": 2027,
+      "role": "input ablation",
+      "input": "C",
+      "features": [
+        "Age",
+        "HR",
+        "QRSd",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "eff70750216086e0610309f606c76a674ca1eeb4ce29951de64b5090c80f2b64",
+      "disposition": "completed_verified",
+      "completion": "private/final/NAT_C_ADAPT/r2027/completion.json",
+      "completion_sha256": "abf1607dd1ba0fcebc80522174bb0ce09850bab2a3fd14033fc0c6adf2a1d832",
+      "physical_owner": "v4:NAT_C_ADAPT:r2027",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/NAT_C_ADAPT/r2027/attempt_001/model.joblib",
+      "model_sha256": "d496963c4d704195a108091817506f3cf547b47873d735bf3ef359bc43252b1c",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/NAT_C_ADAPT/r2027/attempt_001/calibrator.json",
+      "calibrator_sha256": "0b3c477ddcc02b00a1a1d75094477e17ff6c99361f0c42b63981763e201812ea",
+      "calibration": {
+        "a_": -0.8996656464039329,
+        "b_": 0.18290638113352453,
+        "effective_slope": 0.8996656464039329,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.09268390723669805,
+      "cutoff_repr": "0.09268390723669805",
+      "model_identity": "3fba9ade7e398a86d790918600e835d5d5ca88e6383e102386057a187f28012a",
+      "selection_rule": "v3 two-stage: within-capacity winner, then among six winners in capacity order",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 10,
+        "bins": 32,
+        "max_bins": 64,
+        "reg_lambda": 1.0
+      },
+      "selected_position": 5,
+      "inner_scores": "private/final/NAT_C_ADAPT/r2027/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/NAT_C_ADAPT/r2027/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 25,
+        "n_pairs": 10,
+        "nonzero_mains": 25,
+        "nonzero_pairs": 10,
+        "total_cells": 11839,
+        "pair_cells": 10240,
+        "pairs": [
+          [
+            4,
+            10
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            18,
+            22
+          ]
+        ],
+        "pair_names": [
+          [
+            "st80_III",
+            "st80_V4"
+          ],
+          [
+            "st80_III",
+            "tamp_V4"
+          ],
+          [
+            "st80_aVL",
+            "st80_V4"
+          ],
+          [
+            "st80_aVF",
+            "st80_V4"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V4"
+          ],
+          [
+            "st80_V4",
+            "st80_V6"
+          ],
+          [
+            "st80_V4",
+            "tamp_III"
+          ],
+          [
+            "st80_V4",
+            "tamp_aVL"
+          ],
+          [
+            "tamp_III",
+            "tamp_V4"
+          ],
+          [
+            "tamp_aVF",
+            "tamp_V4"
+          ]
+        ],
+        "n_features": 25
+      },
+      "model_bytes": 699707,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "NAT_F_K10_B16",
+      "repeat": 2027,
+      "role": "fixed-capacity secondary",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "aliased_verified",
+      "completion": "private/final/NAT_F_K10_B16/r2027/completion.json",
+      "completion_sha256": "71dcd7be2ed2dd37a2c08384854c67fa02bb3d000371b46a2ef9b2370b7f0723",
+      "physical_owner": "v4:NAT_F_ADAPT:r2027",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/NAT_F_ADAPT/r2027/attempt_001/model.joblib",
+      "model_sha256": "a191cc5af632de4cd1e26040bd45fc4a93d6d62fdc17c2fbda1a7ea87884df77",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/NAT_F_ADAPT/r2027/attempt_001/calibrator.json",
+      "calibrator_sha256": "748ac45176182d031b949784d07e4521562c6895d35925861588255690ec938c",
+      "calibration": {
+        "a_": -0.8910729489877001,
+        "b_": 0.032439727484840926,
+        "effective_slope": 0.8910729489877001,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.07718885935961166,
+      "cutoff_repr": "0.07718885935961166",
+      "model_identity": "5f80db37691502e527e27ae028adefac9d42a9dc030b997c9bb4c6d563573d9b",
+      "selection_rule": "v3 two-stage: within-capacity winner, then among six winners in capacity order",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 10,
+        "bins": 16,
+        "max_bins": 64,
+        "reg_lambda": 1.0
+      },
+      "selected_position": 1,
+      "inner_scores": "private/final/NAT_F_ADAPT/r2027/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/NAT_F_ADAPT/r2027/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 74,
+        "n_pairs": 10,
+        "nonzero_mains": 74,
+        "nonzero_pairs": 10,
+        "total_cells": 7184,
+        "pair_cells": 2560,
+        "pairs": [
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            50
+          ],
+          [
+            4,
+            70
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            31,
+            55
+          ],
+          [
+            40,
+            50
+          ],
+          [
+            63,
+            71
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            67,
+            71
+          ]
+        ],
+        "pair_names": [
+          [
+            "QRSd",
+            "TCRTangle"
+          ],
+          [
+            "QRSd",
+            "TCRT"
+          ],
+          [
+            "QRSd",
+            "vat_V2"
+          ],
+          [
+            "mfpQRSaxis",
+            "tamp_V3"
+          ],
+          [
+            "QRSTangle",
+            "TpTe"
+          ],
+          [
+            "STT_PCAratio",
+            "st80_aVF"
+          ],
+          [
+            "rmsVar",
+            "vat_V2"
+          ],
+          [
+            "tamp_II",
+            "tamp_V4"
+          ],
+          [
+            "tamp_III",
+            "tamp_V4"
+          ],
+          [
+            "tamp_aVF",
+            "tamp_V4"
+          ]
+        ],
+        "n_features": 74
+      },
+      "model_bytes": 497243,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": "NAT_F_ADAPT"
+    },
+    {
+      "arm": "ADD_F",
+      "repeat": 2027,
+      "role": "main-effect control",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/ADD_F/r2027/completion.json",
+      "completion_sha256": "732d538a7c372ec7d86595d911767ca0735eebc66fe156c577a9731d02efe55e",
+      "physical_owner": "v4:ADD_F:r2027",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/ADD_F/r2027/attempt_001/model.joblib",
+      "model_sha256": "453761fd9e26d4d164a721103c72f8e291ba07a9203696504d5dbdaeb37389dd",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/ADD_F/r2027/attempt_001/calibrator.json",
+      "calibrator_sha256": "2c74ffd3cfb29ca74332ce41c2cd302fd9ad8e8ba03db2def309194d4f087bf7",
+      "calibration": {
+        "a_": -1.0618241901703107,
+        "b_": -0.17692205342282838,
+        "effective_slope": 1.0618241901703107,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.07765384450801399,
+      "cutoff_repr": "0.07765384450801399",
+      "model_identity": "fee73f6e572fe32b5d7e8a6ab0d925913b2928fdd2eab2f569f894ee6efe0aab",
+      "selection_rule": "select_candidate pAUC/AP/BCE/order",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 0,
+        "bins": 16,
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "selected_position": 3,
+      "inner_scores": "private/final/ADD_F/r2027/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/ADD_F/r2027/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 74,
+        "n_pairs": 0,
+        "nonzero_mains": 74,
+        "nonzero_pairs": 0,
+        "total_cells": 8919,
+        "pair_cells": 0,
+        "pairs": [],
+        "pair_names": [],
+        "n_features": 74
+      },
+      "model_bytes": 624011,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "HGB24_F",
+      "repeat": 2027,
+      "role": "expanded-search comparator",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/HGB24_F/r2027/completion.json",
+      "completion_sha256": "482f9b18c7d9faaf7154188a29c38eea291808451a8d5181e11aa5df33f40ff1",
+      "physical_owner": "v4:HGB24_F:r2027",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/HGB24_F/r2027/attempt_001/model.joblib",
+      "model_sha256": "cd041f3bcaa156ce097cddf430f47226328882be66defb692856a17f71bb6752",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/HGB24_F/r2027/attempt_001/calibrator.json",
+      "calibrator_sha256": "2ecf974214b9c8cac32307fe4474ad1b110dd7ae1194b12a3a51fd85911b6fda",
+      "calibration": {
+        "a_": -0.7247756115729629,
+        "b_": -0.7791424396283918,
+        "effective_slope": 0.7247756115729629,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.07129903696852646,
+      "cutoff_repr": "0.07129903696852646",
+      "model_identity": "52edcccfa340361bbe8d8e4853422c8e94725b8d858910168685902591a10a02",
+      "selection_rule": "select_candidate pAUC/AP/BCE/order",
+      "selected_recipe": {
+        "kind": "hgb",
+        "max_leaf_nodes": 31,
+        "l2_regularization": 1.0,
+        "min_samples_leaf": 10
+      },
+      "selected_position": 18,
+      "inner_scores": "private/final/HGB24_F/r2027/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/HGB24_F/r2027/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 12200,
+        "total_leaves": 6200,
+        "n_features": 74
+      },
+      "model_bytes": 863766,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "HGB24_C",
+      "repeat": 2027,
+      "role": "compact expanded comparator",
+      "input": "C",
+      "features": [
+        "Age",
+        "HR",
+        "QRSd",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "eff70750216086e0610309f606c76a674ca1eeb4ce29951de64b5090c80f2b64",
+      "disposition": "completed_verified",
+      "completion": "private/final/HGB24_C/r2027/completion.json",
+      "completion_sha256": "7d262ae80171fceaa299a1e370ce82a6a177363c8c93b28c8e9a02dc9afcb836",
+      "physical_owner": "v4:HGB24_C:r2027",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/HGB24_C/r2027/attempt_001/model.joblib",
+      "model_sha256": "48062da62bdfd8e1dbefb98b48e27eea9a6481f3e334b8d0408173ca90693258",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/HGB24_C/r2027/attempt_001/calibrator.json",
+      "calibrator_sha256": "b3ef2f120c839fc44b972054fb2230cb0257a9f364c85ad6e6eff9781d4eccf3",
+      "calibration": {
+        "a_": -1.0549413457186816,
+        "b_": -0.2553502978735547,
+        "effective_slope": 1.0549413457186816,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.08614554226451776,
+      "cutoff_repr": "0.08614554226451776",
+      "model_identity": "868d51b233165cbceaa25ab158f3328f125806f1eb1b6c2ba1e3010032d29262",
+      "selection_rule": "select_candidate pAUC/AP/BCE/order",
+      "selected_recipe": {
+        "kind": "hgb",
+        "max_leaf_nodes": 7,
+        "l2_regularization": 10.0,
+        "min_samples_leaf": 20
+      },
+      "selected_position": 5,
+      "inner_scores": "private/final/HGB24_C/r2027/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/HGB24_C/r2027/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 2600,
+        "total_leaves": 1400,
+        "n_features": 25
+      },
+      "model_bytes": 237760,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "HGB4_F",
+      "repeat": 2027,
+      "role": "primary comparator",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "historical_reuse_verified",
+      "completion": "private/final/HGB4_F/r2027/completion.json",
+      "completion_sha256": "e135f3b13a639ae3ae2fcd7526d4585e8150e02f24dee47d2b4eb1545f0e6fce",
+      "physical_owner": "v1:F_HGB_NATIVE:r2027",
+      "source_campaign": "smart_interactions_v1 E7",
+      "model_path": "artifacts/smart_interactions/v1/cells/E7/r2027/full/F_HGB_NATIVE/e95d1ff0680c434c/attempt_001/model.joblib",
+      "model_sha256": "344568e6a05566716f3d2880c4f8e3cdbe92dbbd0c766721eff0663627999bff",
+      "calibrator_path": "artifacts/smart_interactions/v1/cells/E7/r2027/full/F_HGB_NATIVE/e95d1ff0680c434c/attempt_001/calibrator.json",
+      "calibrator_sha256": "ea4d69d40d07720c0dbcc3108888e00b2ef78102c1dd2083c144cbd3255d62f9",
+      "calibration": {
+        "a_": -1.1113950726389494,
+        "b_": -0.4994338446379483,
+        "degenerate_flag": false,
+        "effective_slope": 1.1113950726389494,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))",
+        "formula_vs_sklearn_max_abs": 0.0,
+        "oof_clipped": 0,
+        "orientation_flag": false
+      },
+      "cutoff": 0.07968935810651126,
+      "cutoff_repr": "0.07968935810651126",
+      "model_identity": "e95d1ff0680c434ceff7858727f003dc0b058e5450665b85c64351cb7303bed8",
+      "selection_rule": "v1 four-candidate select_candidate (historical, unchanged)",
+      "selected_recipe": {
+        "l2_regularization": 10.0,
+        "max_leaf_nodes": 7
+      },
+      "inner_scores": "artifacts/smart_interactions/v1/cells/E7/r2027/full/F_HGB_NATIVE/e95d1ff0680c434c/attempt_001/inner_scores.csv",
+      "calibration_oof": "artifacts/smart_interactions/v1/cells/E7/r2027/full/F_HGB_NATIVE/e95d1ff0680c434c/attempt_001/oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 2600,
+        "total_leaves": 1400,
+        "n_features": 74
+      },
+      "model_bytes": 118284,
+      "seed_scheme": "v1 derive_seed(repeat, rows, 'final_learner') with campaign salt smart_interactions_v1"
+    },
+    {
+      "arm": "HGB4_C",
+      "repeat": 2027,
+      "role": "compact historical comparator",
+      "input": "C",
+      "features": [
+        "Age",
+        "HR",
+        "QRSd",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "eff70750216086e0610309f606c76a674ca1eeb4ce29951de64b5090c80f2b64",
+      "disposition": "historical_reuse_verified",
+      "completion": "private/final/HGB4_C/r2027/completion.json",
+      "completion_sha256": "dfa3d42085d095e96e69dcccfdda371427622a9b165e417a85e85cd42df3c80a",
+      "physical_owner": "v1:C_HGB_NATIVE:r2027",
+      "source_campaign": "smart_interactions_v1 E7",
+      "model_path": "artifacts/smart_interactions/v1/cells/E7/r2027/full/C_HGB_NATIVE/3078004d76c8c0b8/attempt_001/model.joblib",
+      "model_sha256": "1f604cf693260d212e02e57ed4b35794eaeb74c8d907d35bef04e7bf86d5d14e",
+      "calibrator_path": "artifacts/smart_interactions/v1/cells/E7/r2027/full/C_HGB_NATIVE/3078004d76c8c0b8/attempt_001/calibrator.json",
+      "calibrator_sha256": "621fcf81f55d7214ea11c91d98f237ec6083ccc23a963ea3b78dd18467c1c2a8",
+      "calibration": {
+        "a_": -1.0549413457186816,
+        "b_": -0.2553502978735547,
+        "degenerate_flag": false,
+        "effective_slope": 1.0549413457186816,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))",
+        "formula_vs_sklearn_max_abs": 0.0,
+        "oof_clipped": 0,
+        "orientation_flag": false
+      },
+      "cutoff": 0.08614554226451776,
+      "cutoff_repr": "0.08614554226451776",
+      "model_identity": "3078004d76c8c0b8daa68abfd33d0d0f9a13573211fea41f96fb3e4582f8cbd6",
+      "selection_rule": "v1 four-candidate select_candidate (historical, unchanged)",
+      "selected_recipe": {
+        "l2_regularization": 10.0,
+        "max_leaf_nodes": 7
+      },
+      "inner_scores": "artifacts/smart_interactions/v1/cells/E7/r2027/full/C_HGB_NATIVE/3078004d76c8c0b8/attempt_001/inner_scores.csv",
+      "calibration_oof": "artifacts/smart_interactions/v1/cells/E7/r2027/full/C_HGB_NATIVE/3078004d76c8c0b8/attempt_001/oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 2600,
+        "total_leaves": 1400,
+        "n_features": 25
+      },
+      "model_bytes": 68583,
+      "seed_scheme": "v1 derive_seed(repeat, rows, 'final_learner') with campaign salt smart_interactions_v1"
+    },
+    {
+      "arm": "NAT_F_ADAPT",
+      "repeat": 2028,
+      "role": "primary",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/NAT_F_ADAPT/r2028/completion.json",
+      "completion_sha256": "ac1c123fc25776b69422d438e653fcbd740fddcf9c0a2248dbcfb789e88b218d",
+      "physical_owner": "v4:NAT_F_ADAPT:r2028",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/NAT_F_ADAPT/r2028/attempt_001/model.joblib",
+      "model_sha256": "ed23fad22dbf390086c965f749fd13dce2737c35d9520c77340a9390502fbea3",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/NAT_F_ADAPT/r2028/attempt_001/calibrator.json",
+      "calibrator_sha256": "56d353c775fccc6a0c87e17ad1b86286420a6d9a99cd030030ff29d728e35919",
+      "calibration": {
+        "a_": -0.9047704624458133,
+        "b_": 0.01557476929996107,
+        "effective_slope": 0.9047704624458133,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.07403674625146274,
+      "cutoff_repr": "0.07403674625146274",
+      "model_identity": "1157cd20f0144244a1535c2b79d0e28cc78ffbde7826b95b11cb92bda301d703",
+      "selection_rule": "v3 two-stage: within-capacity winner, then among six winners in capacity order",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 50,
+        "bins": 16,
+        "max_bins": 128,
+        "reg_lambda": 0.0
+      },
+      "selected_position": 18,
+      "inner_scores": "private/final/NAT_F_ADAPT/r2028/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/NAT_F_ADAPT/r2028/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 74,
+        "n_pairs": 50,
+        "nonzero_mains": 74,
+        "nonzero_pairs": 50,
+        "total_cells": 21719,
+        "pair_cells": 12800,
+        "pairs": [
+          [
+            0,
+            6
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            47
+          ],
+          [
+            3,
+            50
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            4,
+            52
+          ],
+          [
+            4,
+            70
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            7,
+            58
+          ],
+          [
+            8,
+            58
+          ],
+          [
+            9,
+            58
+          ],
+          [
+            14,
+            35
+          ],
+          [
+            14,
+            66
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            15,
+            42
+          ],
+          [
+            19,
+            41
+          ],
+          [
+            24,
+            29
+          ],
+          [
+            24,
+            63
+          ],
+          [
+            24,
+            65
+          ],
+          [
+            24,
+            67
+          ],
+          [
+            24,
+            72
+          ],
+          [
+            24,
+            73
+          ],
+          [
+            25,
+            56
+          ],
+          [
+            30,
+            41
+          ],
+          [
+            31,
+            55
+          ],
+          [
+            33,
+            55
+          ],
+          [
+            33,
+            56
+          ],
+          [
+            33,
+            67
+          ],
+          [
+            33,
+            68
+          ],
+          [
+            36,
+            58
+          ],
+          [
+            37,
+            45
+          ],
+          [
+            40,
+            50
+          ],
+          [
+            41,
+            67
+          ],
+          [
+            45,
+            58
+          ],
+          [
+            49,
+            52
+          ],
+          [
+            53,
+            57
+          ],
+          [
+            54,
+            66
+          ],
+          [
+            55,
+            59
+          ],
+          [
+            55,
+            70
+          ],
+          [
+            55,
+            72
+          ],
+          [
+            58,
+            68
+          ],
+          [
+            59,
+            60
+          ],
+          [
+            59,
+            61
+          ],
+          [
+            59,
+            67
+          ],
+          [
+            60,
+            61
+          ],
+          [
+            63,
+            70
+          ],
+          [
+            63,
+            71
+          ]
+        ],
+        "pair_names": [
+          [
+            "Age",
+            "txzQRSaxis"
+          ],
+          [
+            "QRSd",
+            "TCRTangle"
+          ],
+          [
+            "QRSd",
+            "TCRT"
+          ],
+          [
+            "QRSd",
+            "ramp_V4"
+          ],
+          [
+            "QRSd",
+            "vat_V2"
+          ],
+          [
+            "mfpQRSaxis",
+            "QRS_PCAratio"
+          ],
+          [
+            "mfpQRSaxis",
+            "st80_I"
+          ],
+          [
+            "mfpQRSaxis",
+            "tamp_V3"
+          ],
+          [
+            "fpTaxis",
+            "spatialTaxisDev"
+          ],
+          [
+            "fpTaxis",
+            "TpTe"
+          ],
+          [
+            "QRSTangle",
+            "TpTe"
+          ],
+          [
+            "QRSTangle",
+            "st80_V3"
+          ],
+          [
+            "mQRSTangle",
+            "st80_V3"
+          ],
+          [
+            "TCRTangle",
+            "st80_V3"
+          ],
+          [
+            "fpTinfl1Axis",
+            "STNDPV"
+          ],
+          [
+            "fpTinfl1Axis",
+            "tamp_aVL"
+          ],
+          [
+            "fpTinfl1Mag",
+            "STT_PCAratio"
+          ],
+          [
+            "fpTinfl1Mag",
+            "latConcaveAmp"
+          ],
+          [
+            "spatialTaxisDev",
+            "MIsz"
+          ],
+          [
+            "TpTe",
+            "QRS_PCAratio"
+          ],
+          [
+            "TpTe",
+            "tamp_II"
+          ],
+          [
+            "TpTe",
+            "tamp_aVR"
+          ],
+          [
+            "TpTe",
+            "tamp_aVF"
+          ],
+          [
+            "TpTe",
+            "tamp_V5"
+          ],
+          [
+            "TpTe",
+            "tamp_V6"
+          ],
+          [
+            "pctRNDPV",
+            "st80_V1"
+          ],
+          [
+            "J_PCAratio",
+            "MIsz"
+          ],
+          [
+            "STT_PCAratio",
+            "st80_aVF"
+          ],
+          [
+            "RNDPV",
+            "st80_aVF"
+          ],
+          [
+            "RNDPV",
+            "st80_V1"
+          ],
+          [
+            "RNDPV",
+            "tamp_aVF"
+          ],
+          [
+            "RNDPV",
+            "tamp_V1"
+          ],
+          [
+            "TNDPV",
+            "st80_V3"
+          ],
+          [
+            "pcaTamp",
+            "ramp_III"
+          ],
+          [
+            "rmsVar",
+            "vat_V2"
+          ],
+          [
+            "MIsz",
+            "tamp_aVF"
+          ],
+          [
+            "ramp_III",
+            "st80_V3"
+          ],
+          [
+            "vat_III",
+            "st80_I"
+          ],
+          [
+            "st80_III",
+            "st80_V2"
+          ],
+          [
+            "st80_aVL",
+            "tamp_aVL"
+          ],
+          [
+            "st80_aVF",
+            "st80_V4"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V3"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V5"
+          ],
+          [
+            "st80_V3",
+            "tamp_V1"
+          ],
+          [
+            "st80_V4",
+            "st80_V5"
+          ],
+          [
+            "st80_V4",
+            "st80_V6"
+          ],
+          [
+            "st80_V4",
+            "tamp_aVF"
+          ],
+          [
+            "st80_V5",
+            "st80_V6"
+          ],
+          [
+            "tamp_II",
+            "tamp_V3"
+          ],
+          [
+            "tamp_II",
+            "tamp_V4"
+          ]
+        ],
+        "n_features": 74
+      },
+      "model_bytes": 1360491,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "NAT_C_ADAPT",
+      "repeat": 2028,
+      "role": "input ablation",
+      "input": "C",
+      "features": [
+        "Age",
+        "HR",
+        "QRSd",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "eff70750216086e0610309f606c76a674ca1eeb4ce29951de64b5090c80f2b64",
+      "disposition": "completed_verified",
+      "completion": "private/final/NAT_C_ADAPT/r2028/completion.json",
+      "completion_sha256": "f973476f5557ec14218f6c6d36e85a96d1451238217f9462b0c42fa3a751aa40",
+      "physical_owner": "v4:NAT_C_ADAPT:r2028",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/NAT_C_ADAPT/r2028/attempt_001/model.joblib",
+      "model_sha256": "3c619a8dc4d70b305be8136b580f1c75c5d46a8ed96f1f214e88f44290e84d43",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/NAT_C_ADAPT/r2028/attempt_001/calibrator.json",
+      "calibrator_sha256": "76879f0bad7778dbadcb503badfd3d8165b1f7fed3fd5f122d1b5f1f5454fe8a",
+      "calibration": {
+        "a_": -0.8611548028654353,
+        "b_": 0.21003957633782167,
+        "effective_slope": 0.8611548028654353,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.08629285742849595,
+      "cutoff_repr": "0.08629285742849595",
+      "model_identity": "7da4c6c2af66f3415fc7a6c139c4335e1d970a9a0ef9b6b884850a2cdfa0c84c",
+      "selection_rule": "v3 two-stage: within-capacity winner, then among six winners in capacity order",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 50,
+        "bins": 32,
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "selected_position": 23,
+      "inner_scores": "private/final/NAT_C_ADAPT/r2028/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/NAT_C_ADAPT/r2028/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 25,
+        "n_pairs": 50,
+        "nonzero_mains": 25,
+        "nonzero_pairs": 50,
+        "total_cells": 54325,
+        "pair_cells": 51200,
+        "pairs": [
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            4,
+            24
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            17
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            6,
+            20
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            9,
+            14
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            12,
+            21
+          ],
+          [
+            14,
+            21
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            18,
+            21
+          ],
+          [
+            18,
+            22
+          ]
+        ],
+        "pair_names": [
+          [
+            "st80_III",
+            "st80_V2"
+          ],
+          [
+            "st80_III",
+            "st80_V3"
+          ],
+          [
+            "st80_III",
+            "st80_V4"
+          ],
+          [
+            "st80_III",
+            "tamp_V3"
+          ],
+          [
+            "st80_III",
+            "tamp_V4"
+          ],
+          [
+            "st80_III",
+            "tamp_V5"
+          ],
+          [
+            "st80_III",
+            "tamp_V6"
+          ],
+          [
+            "st80_aVL",
+            "st80_V3"
+          ],
+          [
+            "st80_aVL",
+            "st80_V4"
+          ],
+          [
+            "st80_aVL",
+            "tamp_aVL"
+          ],
+          [
+            "st80_aVL",
+            "tamp_V4"
+          ],
+          [
+            "st80_aVL",
+            "tamp_V6"
+          ],
+          [
+            "st80_aVF",
+            "st80_V2"
+          ],
+          [
+            "st80_aVF",
+            "st80_V3"
+          ],
+          [
+            "st80_aVF",
+            "st80_V4"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V2"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V3"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V4"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V5"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V6"
+          ],
+          [
+            "st80_V1",
+            "st80_V3"
+          ],
+          [
+            "st80_V1",
+            "st80_V4"
+          ],
+          [
+            "st80_V3",
+            "st80_V5"
+          ],
+          [
+            "st80_V3",
+            "st80_V6"
+          ],
+          [
+            "st80_V3",
+            "tamp_II"
+          ],
+          [
+            "st80_V3",
+            "tamp_III"
+          ],
+          [
+            "st80_V3",
+            "tamp_aVR"
+          ],
+          [
+            "st80_V3",
+            "tamp_aVL"
+          ],
+          [
+            "st80_V3",
+            "tamp_aVF"
+          ],
+          [
+            "st80_V3",
+            "tamp_V1"
+          ],
+          [
+            "st80_V4",
+            "st80_V5"
+          ],
+          [
+            "st80_V4",
+            "st80_V6"
+          ],
+          [
+            "st80_V4",
+            "tamp_II"
+          ],
+          [
+            "st80_V4",
+            "tamp_III"
+          ],
+          [
+            "st80_V4",
+            "tamp_aVL"
+          ],
+          [
+            "st80_V4",
+            "tamp_aVF"
+          ],
+          [
+            "st80_V4",
+            "tamp_V5"
+          ],
+          [
+            "st80_V5",
+            "tamp_V3"
+          ],
+          [
+            "st80_V6",
+            "tamp_III"
+          ],
+          [
+            "st80_V6",
+            "tamp_aVF"
+          ],
+          [
+            "st80_V6",
+            "tamp_V3"
+          ],
+          [
+            "tamp_II",
+            "tamp_V3"
+          ],
+          [
+            "tamp_II",
+            "tamp_V4"
+          ],
+          [
+            "tamp_III",
+            "tamp_V3"
+          ],
+          [
+            "tamp_III",
+            "tamp_V4"
+          ],
+          [
+            "tamp_III",
+            "tamp_V5"
+          ],
+          [
+            "tamp_aVL",
+            "tamp_V4"
+          ],
+          [
+            "tamp_aVL",
+            "tamp_V5"
+          ],
+          [
+            "tamp_aVF",
+            "tamp_V3"
+          ],
+          [
+            "tamp_aVF",
+            "tamp_V4"
+          ]
+        ],
+        "n_features": 25
+      },
+      "model_bytes": 3104123,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "NAT_F_K10_B16",
+      "repeat": 2028,
+      "role": "fixed-capacity secondary",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/NAT_F_K10_B16/r2028/completion.json",
+      "completion_sha256": "3d267d2683515456b5d9d64160cf7cbfe484d6f7d0dcd3cefa07c41efb43303f",
+      "physical_owner": "v4:NAT_F_K10_B16:r2028",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/NAT_F_K10_B16/r2028/attempt_001/model.joblib",
+      "model_sha256": "ca8ee426cdea24ced337365a461046c81abfd657ef9021e67e24a185c21453eb",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/NAT_F_K10_B16/r2028/attempt_001/calibrator.json",
+      "calibrator_sha256": "028c917db85cfadabcd89d924670c4e21bfbb1b10b47435c4498f7bf692dec21",
+      "calibration": {
+        "a_": -0.986062049085226,
+        "b_": -0.0357882640880099,
+        "effective_slope": 0.986062049085226,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.07726752498747913,
+      "cutoff_repr": "0.07726752498747913",
+      "model_identity": "2b234ab11d7391bcb679c6d6dbe277a206da2aaf22b7d26fd4a6fbc1a18bbe19",
+      "selection_rule": "stage-1 winner within the fixed capacity",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 10,
+        "bins": 16,
+        "max_bins": 128,
+        "reg_lambda": 0.0
+      },
+      "selected_position": 2,
+      "inner_scores": "private/final/NAT_F_ADAPT/r2028/completion.json",
+      "calibration_oof": "private/final/NAT_F_K10_B16/r2028/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 74,
+        "n_pairs": 10,
+        "nonzero_mains": 74,
+        "nonzero_pairs": 10,
+        "total_cells": 11479,
+        "pair_cells": 2560,
+        "pairs": [
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            47
+          ],
+          [
+            3,
+            50
+          ],
+          [
+            4,
+            70
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            24,
+            63
+          ],
+          [
+            33,
+            56
+          ],
+          [
+            53,
+            57
+          ],
+          [
+            63,
+            71
+          ]
+        ],
+        "pair_names": [
+          [
+            "QRSd",
+            "TCRTangle"
+          ],
+          [
+            "QRSd",
+            "TCRT"
+          ],
+          [
+            "QRSd",
+            "ramp_V4"
+          ],
+          [
+            "QRSd",
+            "vat_V2"
+          ],
+          [
+            "mfpQRSaxis",
+            "tamp_V3"
+          ],
+          [
+            "QRSTangle",
+            "TpTe"
+          ],
+          [
+            "TpTe",
+            "tamp_II"
+          ],
+          [
+            "RNDPV",
+            "st80_V1"
+          ],
+          [
+            "st80_III",
+            "st80_V2"
+          ],
+          [
+            "tamp_II",
+            "tamp_V4"
+          ]
+        ],
+        "n_features": 74
+      },
+      "model_bytes": 772219,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "ADD_F",
+      "repeat": 2028,
+      "role": "main-effect control",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/ADD_F/r2028/completion.json",
+      "completion_sha256": "bad9997b001cefe7272b3da38e4c62037b63011463b6e7908366cc6247e18ff2",
+      "physical_owner": "v4:ADD_F:r2028",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/ADD_F/r2028/attempt_001/model.joblib",
+      "model_sha256": "0d0d0f152dbfe55d91dbf1aef2a25bdc88963c3839a53eeb02a6d78c8dedcd71",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/ADD_F/r2028/attempt_001/calibrator.json",
+      "calibrator_sha256": "c2fc46c128464c15c63ab02f3eda6917b262925a24b9bebeed30ba9c0fc574ed",
+      "calibration": {
+        "a_": -1.117690862180988,
+        "b_": -0.28746066713557755,
+        "effective_slope": 1.117690862180988,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.07810798611364994,
+      "cutoff_repr": "0.07810798611364994",
+      "model_identity": "cbdfbe5cdd14c9b47147ff417fcd0cb0a6c916177cc0494ee34499d4e3c19769",
+      "selection_rule": "select_candidate pAUC/AP/BCE/order",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 0,
+        "bins": 16,
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "selected_position": 3,
+      "inner_scores": "private/final/ADD_F/r2028/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/ADD_F/r2028/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 74,
+        "n_pairs": 0,
+        "nonzero_mains": 74,
+        "nonzero_pairs": 0,
+        "total_cells": 8919,
+        "pair_cells": 0,
+        "pairs": [],
+        "pair_names": [],
+        "n_features": 74
+      },
+      "model_bytes": 624011,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "HGB24_F",
+      "repeat": 2028,
+      "role": "expanded-search comparator",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/HGB24_F/r2028/completion.json",
+      "completion_sha256": "fbb327ba237c8ffbc40ab6c76e61c63291c89c490137b245b060431b9bfaf4d9",
+      "physical_owner": "v4:HGB24_F:r2028",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/HGB24_F/r2028/attempt_001/model.joblib",
+      "model_sha256": "3a67657dfb0c742345543e66dfd7f7a0f647f30b5dce38ea4404048ef20a9774",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/HGB24_F/r2028/attempt_001/calibrator.json",
+      "calibrator_sha256": "8124b27f1d136ba9251b7d99bc14b8896f132b42c4eb0dee36e6d904f65dbb24",
+      "calibration": {
+        "a_": -0.9815012575041638,
+        "b_": -0.40417877324201484,
+        "effective_slope": 0.9815012575041638,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.07021980598558374,
+      "cutoff_repr": "0.07021980598558374",
+      "model_identity": "916825cde51c36c64b104e8ff0af0628f274909b276d19fdde013311780e94b2",
+      "selection_rule": "select_candidate pAUC/AP/BCE/order",
+      "selected_recipe": {
+        "kind": "hgb",
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0,
+        "min_samples_leaf": 10
+      },
+      "selected_position": 2,
+      "inner_scores": "private/final/HGB24_F/r2028/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/HGB24_F/r2028/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 2600,
+        "total_leaves": 1400,
+        "n_features": 74
+      },
+      "model_bytes": 326166,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "HGB24_C",
+      "repeat": 2028,
+      "role": "compact expanded comparator",
+      "input": "C",
+      "features": [
+        "Age",
+        "HR",
+        "QRSd",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "eff70750216086e0610309f606c76a674ca1eeb4ce29951de64b5090c80f2b64",
+      "disposition": "completed_verified",
+      "completion": "private/final/HGB24_C/r2028/completion.json",
+      "completion_sha256": "3afa392b24f3d08806f98c5cb2f6b3cda25ff462babbe9d0d7e0c8cd5ee484bc",
+      "physical_owner": "v4:HGB24_C:r2028",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/HGB24_C/r2028/attempt_001/model.joblib",
+      "model_sha256": "e9017724df6101aebf5aaaadeba237bc4220d9540dd9a1480c731409e4a30f52",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/HGB24_C/r2028/attempt_001/calibrator.json",
+      "calibrator_sha256": "d2ea0feaa1a0177a7a6b58f6b72666f88033d8636418c97de17474ad1aa969c9",
+      "calibration": {
+        "a_": -0.934523363976922,
+        "b_": -0.11644040545487941,
+        "effective_slope": 0.934523363976922,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.08300550637740409,
+      "cutoff_repr": "0.08300550637740409",
+      "model_identity": "277bcfe6ffdcd9085fe9e9bf09a4fdb113bce59c2de4220de2d1e9ffafaa164e",
+      "selection_rule": "select_candidate pAUC/AP/BCE/order",
+      "selected_recipe": {
+        "kind": "hgb",
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0,
+        "min_samples_leaf": 20
+      },
+      "selected_position": 3,
+      "inner_scores": "private/final/HGB24_C/r2028/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/HGB24_C/r2028/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 2600,
+        "total_leaves": 1400,
+        "n_features": 25
+      },
+      "model_bytes": 237760,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "HGB4_F",
+      "repeat": 2028,
+      "role": "primary comparator",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "historical_reuse_verified",
+      "completion": "private/final/HGB4_F/r2028/completion.json",
+      "completion_sha256": "12970528dec54d83f7b516f0649e4d7fe5cde804feb61ba40255687db768fc2c",
+      "physical_owner": "v1:F_HGB_NATIVE:r2028",
+      "source_campaign": "smart_interactions_v1 E7",
+      "model_path": "artifacts/smart_interactions/v1/cells/E7/r2028/full/F_HGB_NATIVE/fe7233fe2fe67156/attempt_001/model.joblib",
+      "model_sha256": "fc798638a21909aff1d2a6b0c36231347803a3d56441448c2dac32f7521eba84",
+      "calibrator_path": "artifacts/smart_interactions/v1/cells/E7/r2028/full/F_HGB_NATIVE/fe7233fe2fe67156/attempt_001/calibrator.json",
+      "calibrator_sha256": "017a72eb972a3d7c757cfd93bcdf379384814ca3a45d0684fd25404324e199ed",
+      "calibration": {
+        "a_": -0.9811673476624381,
+        "b_": -0.40344114928836516,
+        "degenerate_flag": false,
+        "effective_slope": 0.9811673476624381,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))",
+        "formula_vs_sklearn_max_abs": 0.0,
+        "oof_clipped": 0,
+        "orientation_flag": false
+      },
+      "cutoff": 0.07166214283742499,
+      "cutoff_repr": "0.07166214283742499",
+      "model_identity": "fe7233fe2fe67156bb52052e1f7f1b03cf1d6c921db2a5f1e6a57876139958c7",
+      "selection_rule": "v1 four-candidate select_candidate (historical, unchanged)",
+      "selected_recipe": {
+        "l2_regularization": 1.0,
+        "max_leaf_nodes": 7
+      },
+      "inner_scores": "artifacts/smart_interactions/v1/cells/E7/r2028/full/F_HGB_NATIVE/fe7233fe2fe67156/attempt_001/inner_scores.csv",
+      "calibration_oof": "artifacts/smart_interactions/v1/cells/E7/r2028/full/F_HGB_NATIVE/fe7233fe2fe67156/attempt_001/oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 2600,
+        "total_leaves": 1400,
+        "n_features": 74
+      },
+      "model_bytes": 119913,
+      "seed_scheme": "v1 derive_seed(repeat, rows, 'final_learner') with campaign salt smart_interactions_v1"
+    },
+    {
+      "arm": "HGB4_C",
+      "repeat": 2028,
+      "role": "compact historical comparator",
+      "input": "C",
+      "features": [
+        "Age",
+        "HR",
+        "QRSd",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "eff70750216086e0610309f606c76a674ca1eeb4ce29951de64b5090c80f2b64",
+      "disposition": "historical_reuse_verified",
+      "completion": "private/final/HGB4_C/r2028/completion.json",
+      "completion_sha256": "015ab6dccc02adc45581941be904550c3c4cfcfd1215dd78794afd832083839c",
+      "physical_owner": "v1:C_HGB_NATIVE:r2028",
+      "source_campaign": "smart_interactions_v1 E7",
+      "model_path": "artifacts/smart_interactions/v1/cells/E7/r2028/full/C_HGB_NATIVE/eed1b3904e3030c9/attempt_001/model.joblib",
+      "model_sha256": "87ca178accdd6333f2eed526fc1ca28372d5ca1756f0ea0dd79861be7f089b7e",
+      "calibrator_path": "artifacts/smart_interactions/v1/cells/E7/r2028/full/C_HGB_NATIVE/eed1b3904e3030c9/attempt_001/calibrator.json",
+      "calibrator_sha256": "1431800982df1725ac4d3322e9b57e41d95c5c22c4153a5230b8c9b5830b9172",
+      "calibration": {
+        "a_": -0.934523363976922,
+        "b_": -0.11644040545487941,
+        "degenerate_flag": false,
+        "effective_slope": 0.934523363976922,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))",
+        "formula_vs_sklearn_max_abs": 0.0,
+        "oof_clipped": 0,
+        "orientation_flag": false
+      },
+      "cutoff": 0.08300550637740409,
+      "cutoff_repr": "0.08300550637740409",
+      "model_identity": "eed1b3904e3030c94b90ddef443770638b3d77a8c71b4d31d6a5d05e55f89a97",
+      "selection_rule": "v1 four-candidate select_candidate (historical, unchanged)",
+      "selected_recipe": {
+        "l2_regularization": 1.0,
+        "max_leaf_nodes": 7
+      },
+      "inner_scores": "artifacts/smart_interactions/v1/cells/E7/r2028/full/C_HGB_NATIVE/eed1b3904e3030c9/attempt_001/inner_scores.csv",
+      "calibration_oof": "artifacts/smart_interactions/v1/cells/E7/r2028/full/C_HGB_NATIVE/eed1b3904e3030c9/attempt_001/oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 2600,
+        "total_leaves": 1400,
+        "n_features": 25
+      },
+      "model_bytes": 69621,
+      "seed_scheme": "v1 derive_seed(repeat, rows, 'final_learner') with campaign salt smart_interactions_v1"
+    },
+    {
+      "arm": "NAT_F_ADAPT",
+      "repeat": 2029,
+      "role": "primary",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/NAT_F_ADAPT/r2029/completion.json",
+      "completion_sha256": "fea8605d347bdd9085c09acabbe3319b75fff57747bfa1e9f82904cff440cb54",
+      "physical_owner": "v4:NAT_F_ADAPT:r2029",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/NAT_F_ADAPT/r2029/attempt_001/model.joblib",
+      "model_sha256": "ffd3c206ddc89cbac1855f9b6505e62b69ebba80137189c24f05f1b77eaaf9ba",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/NAT_F_ADAPT/r2029/attempt_001/calibrator.json",
+      "calibrator_sha256": "455910805dbfa560cc6fb9c7e0239a80e214aaf7f6aa543ebf6274f90f2c5c86",
+      "calibration": {
+        "a_": -0.8490230457353172,
+        "b_": 0.10186549853021784,
+        "effective_slope": 0.8490230457353172,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.07589312850629962,
+      "cutoff_repr": "0.07589312850629962",
+      "model_identity": "1c9b88ca591a5f7c8a173a6bc6b2bb2f6fa4add6ebbc886c3bfae75865ca1c36",
+      "selection_rule": "v3 two-stage: within-capacity winner, then among six winners in capacity order",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 50,
+        "bins": 32,
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "selected_position": 23,
+      "inner_scores": "private/final/NAT_F_ADAPT/r2029/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/NAT_F_ADAPT/r2029/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 74,
+        "n_pairs": 50,
+        "nonzero_mains": 74,
+        "nonzero_pairs": 50,
+        "total_cells": 60119,
+        "pair_cells": 51200,
+        "pairs": [
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            47
+          ],
+          [
+            3,
+            50
+          ],
+          [
+            4,
+            14
+          ],
+          [
+            4,
+            29
+          ],
+          [
+            4,
+            57
+          ],
+          [
+            4,
+            70
+          ],
+          [
+            5,
+            19
+          ],
+          [
+            5,
+            61
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            7,
+            58
+          ],
+          [
+            8,
+            58
+          ],
+          [
+            14,
+            61
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            16,
+            55
+          ],
+          [
+            19,
+            46
+          ],
+          [
+            19,
+            52
+          ],
+          [
+            19,
+            64
+          ],
+          [
+            19,
+            67
+          ],
+          [
+            22,
+            46
+          ],
+          [
+            24,
+            50
+          ],
+          [
+            24,
+            63
+          ],
+          [
+            24,
+            65
+          ],
+          [
+            24,
+            67
+          ],
+          [
+            24,
+            72
+          ],
+          [
+            24,
+            73
+          ],
+          [
+            26,
+            50
+          ],
+          [
+            31,
+            55
+          ],
+          [
+            31,
+            60
+          ],
+          [
+            31,
+            70
+          ],
+          [
+            32,
+            65
+          ],
+          [
+            35,
+            58
+          ],
+          [
+            35,
+            71
+          ],
+          [
+            40,
+            50
+          ],
+          [
+            43,
+            58
+          ],
+          [
+            45,
+            58
+          ],
+          [
+            49,
+            64
+          ],
+          [
+            53,
+            57
+          ],
+          [
+            54,
+            57
+          ],
+          [
+            55,
+            59
+          ],
+          [
+            55,
+            70
+          ],
+          [
+            59,
+            63
+          ],
+          [
+            59,
+            66
+          ],
+          [
+            59,
+            67
+          ],
+          [
+            61,
+            67
+          ],
+          [
+            63,
+            70
+          ],
+          [
+            63,
+            71
+          ],
+          [
+            64,
+            71
+          ],
+          [
+            67,
+            71
+          ]
+        ],
+        "pair_names": [
+          [
+            "QRSd",
+            "TCRTangle"
+          ],
+          [
+            "QRSd",
+            "TCRT"
+          ],
+          [
+            "QRSd",
+            "ramp_V4"
+          ],
+          [
+            "QRSd",
+            "vat_V2"
+          ],
+          [
+            "mfpQRSaxis",
+            "fpTinfl1Axis"
+          ],
+          [
+            "mfpQRSaxis",
+            "QRS_PCAratio"
+          ],
+          [
+            "mfpQRSaxis",
+            "st80_V2"
+          ],
+          [
+            "mfpQRSaxis",
+            "tamp_V3"
+          ],
+          [
+            "fpTaxis",
+            "spatialTaxisDev"
+          ],
+          [
+            "fpTaxis",
+            "st80_V6"
+          ],
+          [
+            "QRSTangle",
+            "TpTe"
+          ],
+          [
+            "QRSTangle",
+            "st80_V3"
+          ],
+          [
+            "mQRSTangle",
+            "st80_V3"
+          ],
+          [
+            "fpTinfl1Axis",
+            "st80_V6"
+          ],
+          [
+            "fpTinfl1Mag",
+            "STT_PCAratio"
+          ],
+          [
+            "PCA1",
+            "st80_aVF"
+          ],
+          [
+            "spatialTaxisDev",
+            "ramp_aVL"
+          ],
+          [
+            "spatialTaxisDev",
+            "st80_I"
+          ],
+          [
+            "spatialTaxisDev",
+            "tamp_III"
+          ],
+          [
+            "spatialTaxisDev",
+            "tamp_aVF"
+          ],
+          [
+            "TMDpost",
+            "ramp_aVL"
+          ],
+          [
+            "TpTe",
+            "vat_V2"
+          ],
+          [
+            "TpTe",
+            "tamp_II"
+          ],
+          [
+            "TpTe",
+            "tamp_aVR"
+          ],
+          [
+            "TpTe",
+            "tamp_aVF"
+          ],
+          [
+            "TpTe",
+            "tamp_V5"
+          ],
+          [
+            "TpTe",
+            "tamp_V6"
+          ],
+          [
+            "pctJNDPV",
+            "vat_V2"
+          ],
+          [
+            "STT_PCAratio",
+            "st80_aVF"
+          ],
+          [
+            "STT_PCAratio",
+            "st80_V5"
+          ],
+          [
+            "STT_PCAratio",
+            "tamp_V3"
+          ],
+          [
+            "T_PCAratio",
+            "tamp_aVR"
+          ],
+          [
+            "STNDPV",
+            "st80_V3"
+          ],
+          [
+            "STNDPV",
+            "tamp_V4"
+          ],
+          [
+            "rmsVar",
+            "vat_V2"
+          ],
+          [
+            "antConcaveAmp",
+            "st80_V3"
+          ],
+          [
+            "ramp_III",
+            "st80_V3"
+          ],
+          [
+            "vat_III",
+            "tamp_III"
+          ],
+          [
+            "st80_III",
+            "st80_V2"
+          ],
+          [
+            "st80_aVL",
+            "st80_V2"
+          ],
+          [
+            "st80_aVF",
+            "st80_V4"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V3"
+          ],
+          [
+            "st80_V4",
+            "tamp_II"
+          ],
+          [
+            "st80_V4",
+            "tamp_aVL"
+          ],
+          [
+            "st80_V4",
+            "tamp_aVF"
+          ],
+          [
+            "st80_V6",
+            "tamp_aVF"
+          ],
+          [
+            "tamp_II",
+            "tamp_V3"
+          ],
+          [
+            "tamp_II",
+            "tamp_V4"
+          ],
+          [
+            "tamp_III",
+            "tamp_V4"
+          ],
+          [
+            "tamp_aVF",
+            "tamp_V4"
+          ]
+        ],
+        "n_features": 74
+      },
+      "model_bytes": 3515787,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "NAT_C_ADAPT",
+      "repeat": 2029,
+      "role": "input ablation",
+      "input": "C",
+      "features": [
+        "Age",
+        "HR",
+        "QRSd",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "eff70750216086e0610309f606c76a674ca1eeb4ce29951de64b5090c80f2b64",
+      "disposition": "completed_verified",
+      "completion": "private/final/NAT_C_ADAPT/r2029/completion.json",
+      "completion_sha256": "850b8d545a83313626685aac749f7e42422cdd169e0043ac9bbb036613208e98",
+      "physical_owner": "v4:NAT_C_ADAPT:r2029",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/NAT_C_ADAPT/r2029/attempt_001/model.joblib",
+      "model_sha256": "af719d2f38977997ca816f2d1c64807d9f8d6f6492bcdaff8a526675f544cf8b",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/NAT_C_ADAPT/r2029/attempt_001/calibrator.json",
+      "calibrator_sha256": "d85f14d6aeac2c59651f49f99949e38981e21bb8638d9d33cfa661934a905c29",
+      "calibration": {
+        "a_": -0.9075831935407698,
+        "b_": 0.12634279246659116,
+        "effective_slope": 0.9075831935407698,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.09217100665532373,
+      "cutoff_repr": "0.09217100665532373",
+      "model_identity": "e46aa5d695a0532f8dcfeb77dbccbd3ccb9b26ce5eb78f67a1e8e46655db990b",
+      "selection_rule": "v3 two-stage: within-capacity winner, then among six winners in capacity order",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 50,
+        "bins": 32,
+        "max_bins": 64,
+        "reg_lambda": 0.0
+      },
+      "selected_position": 20,
+      "inner_scores": "private/final/NAT_C_ADAPT/r2029/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/NAT_C_ADAPT/r2029/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 25,
+        "n_pairs": 50,
+        "nonzero_mains": 25,
+        "nonzero_pairs": 50,
+        "total_cells": 52799,
+        "pair_cells": 51200,
+        "pairs": [
+          [
+            3,
+            24
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            4,
+            22
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            4,
+            24
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            17
+          ],
+          [
+            5,
+            22
+          ],
+          [
+            5,
+            24
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            6,
+            21
+          ],
+          [
+            6,
+            22
+          ],
+          [
+            6,
+            23
+          ],
+          [
+            6,
+            24
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            10,
+            23
+          ],
+          [
+            10,
+            24
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            11,
+            21
+          ],
+          [
+            11,
+            22
+          ],
+          [
+            11,
+            23
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            12,
+            22
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            14,
+            22
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            17,
+            22
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            18,
+            22
+          ]
+        ],
+        "pair_names": [
+          [
+            "st80_I",
+            "tamp_V6"
+          ],
+          [
+            "st80_III",
+            "st80_V2"
+          ],
+          [
+            "st80_III",
+            "st80_V3"
+          ],
+          [
+            "st80_III",
+            "st80_V4"
+          ],
+          [
+            "st80_III",
+            "st80_V5"
+          ],
+          [
+            "st80_III",
+            "tamp_V3"
+          ],
+          [
+            "st80_III",
+            "tamp_V4"
+          ],
+          [
+            "st80_III",
+            "tamp_V5"
+          ],
+          [
+            "st80_III",
+            "tamp_V6"
+          ],
+          [
+            "st80_aVL",
+            "st80_V3"
+          ],
+          [
+            "st80_aVL",
+            "st80_V4"
+          ],
+          [
+            "st80_aVL",
+            "tamp_aVL"
+          ],
+          [
+            "st80_aVL",
+            "tamp_V4"
+          ],
+          [
+            "st80_aVL",
+            "tamp_V6"
+          ],
+          [
+            "st80_aVF",
+            "st80_V3"
+          ],
+          [
+            "st80_aVF",
+            "st80_V4"
+          ],
+          [
+            "st80_aVF",
+            "st80_V5"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V3"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V4"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V5"
+          ],
+          [
+            "st80_aVF",
+            "tamp_V6"
+          ],
+          [
+            "st80_V1",
+            "st80_V4"
+          ],
+          [
+            "st80_V3",
+            "tamp_I"
+          ],
+          [
+            "st80_V3",
+            "tamp_III"
+          ],
+          [
+            "st80_V3",
+            "tamp_aVL"
+          ],
+          [
+            "st80_V4",
+            "st80_V5"
+          ],
+          [
+            "st80_V4",
+            "st80_V6"
+          ],
+          [
+            "st80_V4",
+            "tamp_I"
+          ],
+          [
+            "st80_V4",
+            "tamp_II"
+          ],
+          [
+            "st80_V4",
+            "tamp_III"
+          ],
+          [
+            "st80_V4",
+            "tamp_aVL"
+          ],
+          [
+            "st80_V4",
+            "tamp_aVF"
+          ],
+          [
+            "st80_V4",
+            "tamp_V5"
+          ],
+          [
+            "st80_V4",
+            "tamp_V6"
+          ],
+          [
+            "st80_V5",
+            "tamp_I"
+          ],
+          [
+            "st80_V5",
+            "tamp_aVL"
+          ],
+          [
+            "st80_V5",
+            "tamp_V3"
+          ],
+          [
+            "st80_V5",
+            "tamp_V4"
+          ],
+          [
+            "st80_V5",
+            "tamp_V5"
+          ],
+          [
+            "st80_V6",
+            "tamp_III"
+          ],
+          [
+            "st80_V6",
+            "tamp_aVF"
+          ],
+          [
+            "st80_V6",
+            "tamp_V4"
+          ],
+          [
+            "tamp_I",
+            "tamp_V4"
+          ],
+          [
+            "tamp_II",
+            "tamp_V4"
+          ],
+          [
+            "tamp_III",
+            "tamp_V3"
+          ],
+          [
+            "tamp_III",
+            "tamp_V4"
+          ],
+          [
+            "tamp_III",
+            "tamp_V5"
+          ],
+          [
+            "tamp_aVL",
+            "tamp_V4"
+          ],
+          [
+            "tamp_aVL",
+            "tamp_V5"
+          ],
+          [
+            "tamp_aVF",
+            "tamp_V4"
+          ]
+        ],
+        "n_features": 25
+      },
+      "model_bytes": 3006107,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "NAT_F_K10_B16",
+      "repeat": 2029,
+      "role": "fixed-capacity secondary",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/NAT_F_K10_B16/r2029/completion.json",
+      "completion_sha256": "96460366a167611667e52f48e58bde882e1433ebaab8b91239bb0f8f8028a383",
+      "physical_owner": "v4:NAT_F_K10_B16:r2029",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/NAT_F_K10_B16/r2029/attempt_001/model.joblib",
+      "model_sha256": "7d8f0bc44773ee3c22e5c1546856ab4672e91209b814b4723f210773d630cd20",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/NAT_F_K10_B16/r2029/attempt_001/calibrator.json",
+      "calibrator_sha256": "d62361479437ea768483e022a00319b65c574c2c0217f0cdf3a0ff58ebb04840",
+      "calibration": {
+        "a_": -0.9573263368123944,
+        "b_": -0.03590107874868729,
+        "effective_slope": 0.9573263368123944,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.07811654866266862,
+      "cutoff_repr": "0.07811654866266862",
+      "model_identity": "9ab5f251b0c60b99c882c444e56ddf1f25c72ebd22c2604d7add8bad0f2982b1",
+      "selection_rule": "stage-1 winner within the fixed capacity",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 10,
+        "bins": 16,
+        "max_bins": 128,
+        "reg_lambda": 1.0
+      },
+      "selected_position": 3,
+      "inner_scores": "private/final/NAT_F_ADAPT/r2029/completion.json",
+      "calibration_oof": "private/final/NAT_F_K10_B16/r2029/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 74,
+        "n_pairs": 10,
+        "nonzero_mains": 74,
+        "nonzero_pairs": 10,
+        "total_cells": 11479,
+        "pair_cells": 2560,
+        "pairs": [
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            50
+          ],
+          [
+            4,
+            70
+          ],
+          [
+            7,
+            24
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            31,
+            55
+          ],
+          [
+            35,
+            58
+          ],
+          [
+            40,
+            50
+          ],
+          [
+            53,
+            57
+          ]
+        ],
+        "pair_names": [
+          [
+            "QRSd",
+            "TCRTangle"
+          ],
+          [
+            "QRSd",
+            "TCRT"
+          ],
+          [
+            "QRSd",
+            "vat_V2"
+          ],
+          [
+            "mfpQRSaxis",
+            "tamp_V3"
+          ],
+          [
+            "QRSTangle",
+            "TpTe"
+          ],
+          [
+            "fpTinfl1Mag",
+            "STT_PCAratio"
+          ],
+          [
+            "STT_PCAratio",
+            "st80_aVF"
+          ],
+          [
+            "STNDPV",
+            "st80_V3"
+          ],
+          [
+            "rmsVar",
+            "vat_V2"
+          ],
+          [
+            "st80_III",
+            "st80_V2"
+          ]
+        ],
+        "n_features": 74
+      },
+      "model_bytes": 772379,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "ADD_F",
+      "repeat": 2029,
+      "role": "main-effect control",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/ADD_F/r2029/completion.json",
+      "completion_sha256": "a2e7693e9854ba8996bcc72e5009bbae8ca8986be0ab63c40b77a53caa99c77a",
+      "physical_owner": "v4:ADD_F:r2029",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/ADD_F/r2029/attempt_001/model.joblib",
+      "model_sha256": "8d2e256d4441730ae2c53e7163698b0b6a69fce34cf24f38f0e8babb45edb71e",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/ADD_F/r2029/attempt_001/calibrator.json",
+      "calibrator_sha256": "937c4a5343d65ca5e8615fcfcbf27c235e6988ea8f9185f7309899c7ced297ed",
+      "calibration": {
+        "a_": -1.0226138125733442,
+        "b_": -0.12429954084769418,
+        "effective_slope": 1.0226138125733442,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.0797115300302128,
+      "cutoff_repr": "0.0797115300302128",
+      "model_identity": "0b83a86838f0d0e53ed170547794bc19205e9a2d9d5bfffc59f0835decf18d0f",
+      "selection_rule": "select_candidate pAUC/AP/BCE/order",
+      "selected_recipe": {
+        "kind": "ebm",
+        "k": 0,
+        "bins": 16,
+        "max_bins": 64,
+        "reg_lambda": 1.0
+      },
+      "selected_position": 1,
+      "inner_scores": "private/final/ADD_F/r2029/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/ADD_F/r2029/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_main": 74,
+        "n_pairs": 0,
+        "nonzero_mains": 74,
+        "nonzero_pairs": 0,
+        "total_cells": 4624,
+        "pair_cells": 0,
+        "pairs": [],
+        "pair_names": [],
+        "n_features": 74
+      },
+      "model_bytes": 349035,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "HGB24_F",
+      "repeat": 2029,
+      "role": "expanded-search comparator",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "completed_verified",
+      "completion": "private/final/HGB24_F/r2029/completion.json",
+      "completion_sha256": "710070403b7bf1c825fb918b457f8f2c74b556f34c2baf43aba63c03fbdcfee1",
+      "physical_owner": "v4:HGB24_F:r2029",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/HGB24_F/r2029/attempt_001/model.joblib",
+      "model_sha256": "51a38a5824f79dd752968da8851df61195c0853d363965c4ed9448b428e8ce7f",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/HGB24_F/r2029/attempt_001/calibrator.json",
+      "calibrator_sha256": "4d8f94336c5d144e43a64c326fac8d03ca10a24655f82ce20986a5767403ec50",
+      "calibration": {
+        "a_": -0.752688090162914,
+        "b_": -0.4331860999196671,
+        "effective_slope": 0.752688090162914,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.0704407262181682,
+      "cutoff_repr": "0.0704407262181682",
+      "model_identity": "e00f55c2c6801d4a604b66c41b613161bd449fc1e5a2750156c3185b259f39c1",
+      "selection_rule": "select_candidate pAUC/AP/BCE/order",
+      "selected_recipe": {
+        "kind": "hgb",
+        "max_leaf_nodes": 15,
+        "l2_regularization": 1.0,
+        "min_samples_leaf": 20
+      },
+      "selected_position": 11,
+      "inner_scores": "private/final/HGB24_F/r2029/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/HGB24_F/r2029/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 5800,
+        "total_leaves": 3000,
+        "n_features": 74
+      },
+      "model_bytes": 505366,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "HGB24_C",
+      "repeat": 2029,
+      "role": "compact expanded comparator",
+      "input": "C",
+      "features": [
+        "Age",
+        "HR",
+        "QRSd",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "eff70750216086e0610309f606c76a674ca1eeb4ce29951de64b5090c80f2b64",
+      "disposition": "completed_verified",
+      "completion": "private/final/HGB24_C/r2029/completion.json",
+      "completion_sha256": "bf2e65773871bf76f98eb08fd5268e208cf9bafac781bcc108c488d03c47d5f4",
+      "physical_owner": "v4:HGB24_C:r2029",
+      "source_campaign": "smart_validation_v4",
+      "model_path": "artifacts/smart_validation/v4/private/final/HGB24_C/r2029/attempt_001/model.joblib",
+      "model_sha256": "d65adb275f0eb87066450eccd78fcae0fd3e0fdb56686429aee160c5862c653c",
+      "calibrator_path": "artifacts/smart_validation/v4/private/final/HGB24_C/r2029/attempt_001/calibrator.json",
+      "calibrator_sha256": "50b207f4239bf248eb4903b61daa122cf0e54c3201a21b8ba63b744e19ed7435",
+      "calibration": {
+        "a_": -0.911713942431355,
+        "b_": -0.056462580234280475,
+        "effective_slope": 0.911713942431355,
+        "oof_clipped": 0,
+        "formula_vs_sklearn_max_abs": 0.0,
+        "orientation_flag": false,
+        "degenerate_flag": false,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))"
+      },
+      "cutoff": 0.08212878089166406,
+      "cutoff_repr": "0.08212878089166406",
+      "model_identity": "9c0e0089d3518dc539fbc28d0716a54942c9b93a1e6ef19e12cdf8f1ba366df9",
+      "selection_rule": "select_candidate pAUC/AP/BCE/order",
+      "selected_recipe": {
+        "kind": "hgb",
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0,
+        "min_samples_leaf": 10
+      },
+      "selected_position": 2,
+      "inner_scores": "private/final/HGB24_C/r2029/attempt_001/inner_scores.csv",
+      "calibration_oof": "private/final/HGB24_C/r2029/attempt_001/calibration_oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 2600,
+        "total_leaves": 1400,
+        "n_features": 25
+      },
+      "model_bytes": 237760,
+      "seed_scheme": "v2 seed(repeat,rows,'learner') via frozen v2 helper",
+      "alias_of": null
+    },
+    {
+      "arm": "HGB4_F",
+      "repeat": 2029,
+      "role": "primary comparator",
+      "input": "F",
+      "features": [
+        "Age",
+        "HR",
+        "PR",
+        "QRSd",
+        "mfpQRSaxis",
+        "fpTaxis",
+        "txzQRSaxis",
+        "QRSTangle",
+        "mQRSTangle",
+        "TCRTangle",
+        "TCRT",
+        "TampInfl1",
+        "Tamp",
+        "TrelAmp",
+        "fpTinfl1Axis",
+        "fpTinfl1Mag",
+        "PCA1",
+        "PCA2",
+        "PCA3",
+        "spatialTaxisDev",
+        "TMD",
+        "TMDpre",
+        "TMDpost",
+        "JTc",
+        "TpTe",
+        "pctRNDPV",
+        "pctJNDPV",
+        "pctSTNDPV",
+        "pctTNDPV",
+        "QRS_PCAratio",
+        "J_PCAratio",
+        "STT_PCAratio",
+        "T_PCAratio",
+        "RNDPV",
+        "JNDPV",
+        "STNDPV",
+        "TNDPV",
+        "pcaTamp",
+        "Tasym",
+        "rmsMin",
+        "rmsVar",
+        "MIsz",
+        "latConcaveAmp",
+        "antConcaveAmp",
+        "qdur_aVF",
+        "ramp_III",
+        "ramp_aVL",
+        "ramp_V4",
+        "vat_II",
+        "vat_III",
+        "vat_V2",
+        "vat_V4",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+      "disposition": "historical_reuse_verified",
+      "completion": "private/final/HGB4_F/r2029/completion.json",
+      "completion_sha256": "a46bf96c036df8c9a30e185c94e4f7188b70e18b6923329ef2255f0855c337bc",
+      "physical_owner": "v1:F_HGB_NATIVE:r2029",
+      "source_campaign": "smart_interactions_v1 E7",
+      "model_path": "artifacts/smart_interactions/v1/cells/E7/r2029/full/F_HGB_NATIVE/f9ff401eec4107a1/attempt_001/model.joblib",
+      "model_sha256": "370caaed4352a5f71f43d6500cd8e532a1774e053dfbd4a4b82a31b54c693712",
+      "calibrator_path": "artifacts/smart_interactions/v1/cells/E7/r2029/full/F_HGB_NATIVE/f9ff401eec4107a1/attempt_001/calibrator.json",
+      "calibrator_sha256": "8d1dee951b199c230bac87d694b99b45b5b5663844b173d0bb8095c8c708ef5b",
+      "calibration": {
+        "a_": -0.752688090162914,
+        "b_": -0.4331860999196671,
+        "degenerate_flag": false,
+        "effective_slope": 0.752688090162914,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))",
+        "formula_vs_sklearn_max_abs": 0.0,
+        "oof_clipped": 0,
+        "orientation_flag": false
+      },
+      "cutoff": 0.0704407262181682,
+      "cutoff_repr": "0.0704407262181682",
+      "model_identity": "f9ff401eec4107a1113bd3ab5c1186256b1d69b33b11e6b266d8fc145eccd32c",
+      "selection_rule": "v1 four-candidate select_candidate (historical, unchanged)",
+      "selected_recipe": {
+        "l2_regularization": 1.0,
+        "max_leaf_nodes": 15
+      },
+      "inner_scores": "artifacts/smart_interactions/v1/cells/E7/r2029/full/F_HGB_NATIVE/f9ff401eec4107a1/attempt_001/inner_scores.csv",
+      "calibration_oof": "artifacts/smart_interactions/v1/cells/E7/r2029/full/F_HGB_NATIVE/f9ff401eec4107a1/attempt_001/oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 5800,
+        "total_leaves": 3000,
+        "n_features": 74
+      },
+      "model_bytes": 203670,
+      "seed_scheme": "v1 derive_seed(repeat, rows, 'final_learner') with campaign salt smart_interactions_v1"
+    },
+    {
+      "arm": "HGB4_C",
+      "repeat": 2029,
+      "role": "compact historical comparator",
+      "input": "C",
+      "features": [
+        "Age",
+        "HR",
+        "QRSd",
+        "st80_I",
+        "st80_III",
+        "st80_aVL",
+        "st80_aVF",
+        "st80_V1",
+        "st80_V2",
+        "st80_V3",
+        "st80_V4",
+        "st80_V5",
+        "st80_V6",
+        "tamp_I",
+        "tamp_II",
+        "tamp_III",
+        "tamp_aVR",
+        "tamp_aVL",
+        "tamp_aVF",
+        "tamp_V1",
+        "tamp_V2",
+        "tamp_V3",
+        "tamp_V4",
+        "tamp_V5",
+        "tamp_V6"
+      ],
+      "feature_digest": "eff70750216086e0610309f606c76a674ca1eeb4ce29951de64b5090c80f2b64",
+      "disposition": "historical_reuse_verified",
+      "completion": "private/final/HGB4_C/r2029/completion.json",
+      "completion_sha256": "219d129f12811da1e684b187b664c92cce6fd5ae11e9d169e0d77b5d898437e0",
+      "physical_owner": "v1:C_HGB_NATIVE:r2029",
+      "source_campaign": "smart_interactions_v1 E7",
+      "model_path": "artifacts/smart_interactions/v1/cells/E7/r2029/full/C_HGB_NATIVE/622f6ff4ec2c7655/attempt_001/model.joblib",
+      "model_sha256": "e9beacd73834e82dd7aa111dab0489fb8b7d167a905bb16ab4e9e4b5a5305b75",
+      "calibrator_path": "artifacts/smart_interactions/v1/cells/E7/r2029/full/C_HGB_NATIVE/622f6ff4ec2c7655/attempt_001/calibrator.json",
+      "calibrator_sha256": "c642ffb3f01c2b9aa27c43e71efaef14cbb034153b2c8bc2c4ceab734d247952",
+      "calibration": {
+        "a_": -0.9849671940045037,
+        "b_": -0.12421994229788225,
+        "degenerate_flag": false,
+        "effective_slope": 0.9849671940045037,
+        "formula": "calibrated = expit(-(a_*logit(clip(p,1e-15,1-1e-15)) + b_))",
+        "formula_vs_sklearn_max_abs": 0.0,
+        "oof_clipped": 0,
+        "orientation_flag": false
+      },
+      "cutoff": 0.09214676531964848,
+      "cutoff_repr": "0.09214676531964848",
+      "model_identity": "622f6ff4ec2c76554c7814935db3403f2d0a87d9fd747d8dee636dd0c7f10ea7",
+      "selection_rule": "v1 four-candidate select_candidate (historical, unchanged)",
+      "selected_recipe": {
+        "l2_regularization": 10.0,
+        "max_leaf_nodes": 7
+      },
+      "inner_scores": "artifacts/smart_interactions/v1/cells/E7/r2029/full/C_HGB_NATIVE/622f6ff4ec2c7655/attempt_001/inner_scores.csv",
+      "calibration_oof": "artifacts/smart_interactions/v1/cells/E7/r2029/full/C_HGB_NATIVE/622f6ff4ec2c7655/attempt_001/oof.parquet",
+      "terms": {
+        "n_iter": 200,
+        "n_trees": 200,
+        "total_nodes": 2600,
+        "total_leaves": 1400,
+        "n_features": 25
+      },
+      "model_bytes": 68586,
+      "seed_scheme": "v1 derive_seed(repeat, rows, 'final_learner') with campaign salt smart_interactions_v1"
+    }
+  ],
+  "inventory_digest": "51aca02652c6aa902633e37d46f252df8835d3f3f744bbeb62f51785e73c28f2",
+  "analysis_contract_sha256": "f1137b15014072572802cae2877cdb7e245d7cf04d75da773b216b1feff58719",
+  "config_sha256": "61f937798e9371239e3b258ad00a748a6631c901df8463ce7f10916dea2b533f",
+  "external_reader": "csv.reader header-name check (duplicates/missing rejected) then pandas.read_csv(usecols=exact ordered predictor allowlist, dtype=str, keep_default_na=False, na_filter=False), explicit reorder, outcome-absent assertions, inherited strict numeric parser",
+  "external_reader_source_sha256": "bc3940cb6e33a80b5ec39879d54bbc20e98f4693e293868d36e9287e21d02182",
+  "allowlist": [
+    "Age",
+    "HR",
+    "PR",
+    "QRSd",
+    "mfpQRSaxis",
+    "fpTaxis",
+    "txzQRSaxis",
+    "QRSTangle",
+    "mQRSTangle",
+    "TCRTangle",
+    "TCRT",
+    "TampInfl1",
+    "Tamp",
+    "TrelAmp",
+    "fpTinfl1Axis",
+    "fpTinfl1Mag",
+    "PCA1",
+    "PCA2",
+    "PCA3",
+    "spatialTaxisDev",
+    "TMD",
+    "TMDpre",
+    "TMDpost",
+    "JTc",
+    "TpTe",
+    "pctRNDPV",
+    "pctJNDPV",
+    "pctSTNDPV",
+    "pctTNDPV",
+    "QRS_PCAratio",
+    "J_PCAratio",
+    "STT_PCAratio",
+    "T_PCAratio",
+    "RNDPV",
+    "JNDPV",
+    "STNDPV",
+    "TNDPV",
+    "pcaTamp",
+    "Tasym",
+    "rmsMin",
+    "rmsVar",
+    "MIsz",
+    "latConcaveAmp",
+    "antConcaveAmp",
+    "qdur_aVF",
+    "ramp_III",
+    "ramp_aVL",
+    "ramp_V4",
+    "vat_II",
+    "vat_III",
+    "vat_V2",
+    "vat_V4",
+    "st80_I",
+    "st80_III",
+    "st80_aVL",
+    "st80_aVF",
+    "st80_V1",
+    "st80_V2",
+    "st80_V3",
+    "st80_V4",
+    "st80_V5",
+    "st80_V6",
+    "tamp_I",
+    "tamp_II",
+    "tamp_III",
+    "tamp_aVR",
+    "tamp_aVL",
+    "tamp_aVF",
+    "tamp_V1",
+    "tamp_V2",
+    "tamp_V3",
+    "tamp_V4",
+    "tamp_V5",
+    "tamp_V6"
+  ],
+  "allowlist_digest": "94c6890a1ac44d751cf660242575e5f13e767d2237a7758d4d85deba26c8728b",
+  "preexport_sha256": "8e08f92d4100a40a2b23277ba924bd39ee90340a72216d11fbb3d06672afa462",
+  "independent_preexport_sha256": "54872a32514f515b0cfe89d45d72681e3dafafa03a5406a09c940b0b3872ff0a",
+  "evidence_tables": {
+    "tables/complexity.csv": "9dbf1f705bd8a6651c2f25a4266718d56b42f33778c5ea654d817f56781fbd2a",
+    "tables/final_inventory.csv": "77547dd21b3fee37f94f6bf6ceb3796367ff61ec32576b7f3872a2a53afb6f5a",
+    "tables/final_pair_inventory.csv": "9c3b9e2a7fd4519f49bb553080a44d04fa9883f8384d206755db5e2b57f9be73",
+    "tables/final_selection.csv": "a47f18a3ce4eccbf7bd42d2470a852e02d2b47496b9e6e4150db81dca83bc4be",
+    "tables/final_training_controls.csv": "ebb0186ac782661e8738bcc92477a001335b9cf441d561ef9bf3fe83c5fd1414",
+    "tables/fit_ledger.json": "9f79dfc8f405e697fd751eff02c0ec9a2d72b119dc389f94270a05e6dd1270ba",
+    "tables/latency.csv": "a12b7c35d039a0c567b3d1f311572030bb575a319049f74a159be3e5693f6298",
+    "tables/latency_context.json": "a25b97e913cca344ae89d1d7d5b134f05e009e2ccb1414cd9b45c48b6c0cbacd",
+    "tables/latency_samples.csv": "3a25c130261ad4afe452ce92c45164c2c48adb998648c1ba037a132b9bd22e4e",
+    "tables/source_evidence/SOURCE_EVIDENCE.md": "2f8b567ca6666b5ec482fde8b08a471550ae4e1388e0c04c0433418148c6c456",
+    "tables/source_evidence/feature_dictionary.csv": "b5a15fca93b7ad159972b48111d1d185e07a5a3c618a6225ae73b5db2a16794f",
+    "tables/source_evidence/targeted_sources.csv": "a9241a7d218ded0ede80df283b00ac8505ba1aa0f28d1fd03a4238a31a80be45",
+    "tables/stability_coverage.csv": "6c9e5389bd569e79083832c6ad8b7910f6c61d3cdebf34930abdaf3c40222408",
+    "tables/stability_paired_halves.csv": "8655706067967713cc85596d91dc7c3fdb946d1326ff199333c729a268d7596e",
+    "tables/stability_summary.csv": "e3431de9fd7bdc5ef192d908abbd10eecac0cc973be43ced74b9a602141566c0"
+  },
+  "fit_ledger_sha256": "9f79dfc8f405e697fd751eff02c0ec9a2d72b119dc389f94270a05e6dd1270ba",
+  "bi1": "BI-1 source previews and prior v1 predictor exports retained; no wholly-unseen claim",
+  "utc_immediately_before_external_read": "2026-11-29T07:40:06Z",
+  "note": "Outcome direction did not affect this gate."
+}

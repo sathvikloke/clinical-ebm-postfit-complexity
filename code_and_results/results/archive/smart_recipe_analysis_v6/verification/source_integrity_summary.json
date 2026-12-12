@@ -1,0 +1,91 @@
+{
+  "kind": "codex_independent_v6_source_integrity",
+  "created_utc": "2026-12-01T05:39:27.108224+00:00",
+  "scope": "Saved bytes, JSON/CSV/Parquet parsing and exact count/linkage checks only; no model loading, fitting, inference, metrics or confidence intervals. No project verifier imported or invoked.",
+  "command_exit_code": 0,
+  "integrity_status": "PASS",
+  "reporting_status": "PROVENANCE_WORDING_DEFECT",
+  "n_checks": 3976,
+  "n_failed": 0,
+  "failed": [],
+  "counts": {
+    "event_rows": 622,
+    "ebm_parents": 12,
+    "ebm_clones": 39,
+    "sigmoid_meta": 195,
+    "sigmoid_final": 65,
+    "ebm_start": 51,
+    "ebm_complete": 51,
+    "sigmoid_start": 260,
+    "sigmoid_complete": 260,
+    "internal_bags": 204,
+    "accepted_tasks": 96,
+    "contexts": 45,
+    "profile_freezes": 225,
+    "prediction_profiles": 225,
+    "prediction_rows": 181170,
+    "label_rows": 36234,
+    "new_profiles": 65,
+    "reused_profiles": 160,
+    "new_sigmoid_records": 260,
+    "reused_sigmoid_records": 640,
+    "reused_prediction_equal_contexts": 32,
+    "new_ebm_completion_files": 51,
+    "cells": 270,
+    "selectors": 45,
+    "controls": 90
+  },
+  "bound_source_package": {
+    "ARTIFACT_INDEX.json": {
+      "path": "<research_checkout>/artifacts/smart_recipe_shrinkage/v6/ARTIFACT_INDEX.json",
+      "sha256": "b83dd26cbe1ab8e0e5b291fecb9c25694e6d7e30af6bfd7dae739116186e8353",
+      "bytes": 228290,
+      "mtime_utc": "2026-11-30T04:37:22.750116+00:00"
+    },
+    "freezes/F0.json": {
+      "path": "<research_checkout>/artifacts/smart_recipe_shrinkage/v6/freezes/F0.json",
+      "sha256": "188f4799abd40025e32be802c5645ca91d560dceca83da218ebffc1daaa0ccb8",
+      "bytes": 14216,
+      "mtime_utc": "2026-11-30T04:34:12.113840+00:00"
+    },
+    "freezes/F0_AMENDMENT_A1.json": {
+      "path": "<research_checkout>/artifacts/smart_recipe_shrinkage/v6/freezes/F0_AMENDMENT_A1.json",
+      "sha256": "90cadf695f32cfffd196d3203cbf0b2fd4fb09926afedaf6b8231b833a740910",
+      "bytes": 1044,
+      "mtime_utc": "2026-11-30T04:36:11.503632+00:00"
+    },
+    "freezes/F2.json": {
+      "path": "<research_checkout>/artifacts/smart_recipe_shrinkage/v6/freezes/F2.json",
+      "sha256": "37ae657661dafefd4e25aa90c4994612dc77e5db55f8f844b21d779df40f1469",
+      "bytes": 1382,
+      "mtime_utc": "2026-11-30T04:37:23.633865+00:00"
+    },
+    "completion.json": {
+      "path": "<research_checkout>/artifacts/smart_recipe_shrinkage/v6/completion.json",
+      "sha256": "1789f4aed57b45e331b99e60535144ecb5f5304f17aaa8ccaf48b1a54769d8e6",
+      "bytes": 721,
+      "mtime_utc": "2026-11-30T04:38:31.580705+00:00"
+    },
+    "CODEX_RETURN.md": {
+      "path": "<research_checkout>/artifacts/smart_recipe_shrinkage/v6/CODEX_RETURN.md",
+      "sha256": "e0aef7eb3d972ef86752aa488658c119493b87680307c60809ba654ff99b6c48",
+      "bytes": 9123,
+      "mtime_utc": "2026-11-30T04:38:30.735728+00:00"
+    }
+  },
+  "provenance_discrepancies": [
+    {
+      "severity": "reporting",
+      "field": "launch HEAD",
+      "return": "b7e6506",
+      "sealed_intake": "2ef3d13722107cf28c2b50185d0a887172ba8377",
+      "finding": "Return prose names an earlier repository commit. Intake and source hashes are retained; effective source hash checks pass. Do not repeat b7e6506 as verified launch HEAD."
+    }
+  ],
+  "limitations": [
+    "Hash agreement authenticates saved bytes against freezes; it does not independently replay model training or establish data-access behavior.",
+    "Producer 314 checks, prior independent checker 1297 checks, and 9 corruption cases remain preserved receipts; this task does not claim to have rerun them.",
+    "Final statistics and interpretation belong to the parent analysis."
+  ],
+  "full_private_receipt_sha256": "b5fac5a2574229f7679d616a6450773d3d9f9b3a9bbef3c02f6932396c4a9353"
+}

@@ -1,0 +1,8 @@
+{
+  "exit_code": 0,
+  "rows": 915,
+  "maximum_absolute_table_error": 9.996344030316351e-17,
+  "maximum_free_minus_restricted_saved_objective": -5.48994941174108e-09,
+  "source": "Authenticated saved fit_summary.csv mean_objective fields; objectives themselves were not independently re-evaluated on training arrays and no optimization was performed.",
+  "verifier_sha256": "8037dab0e15d8b008fcaa47cbef014b4b2c8bc76a56fc9f1d71808b1364a776f"
+}

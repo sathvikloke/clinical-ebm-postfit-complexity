@@ -1,0 +1,66 @@
+{
+ "status": "PROPOSED_NOT_EXECUTED",
+ "design": "L-a (one prespecified lambda), dictionary choice open",
+ "per_context": {
+  "new_base_ebm_fits": 9,
+  "reused_base_models": 4,
+  "term_extraction_inference_calls": 13,
+  "head_path_fits": 4,
+  "final_sigmoid_fits": 1,
+  "new_partition_assignments": 3
+ },
+ "total_45_contexts": {
+  "new_base_ebm_fits": 405,
+  "reused_base_models": 180,
+  "term_extraction_inference_calls": 585,
+  "head_path_fits": 180,
+  "final_sigmoid_fits": 45,
+  "new_partition_assignments": 135
+ },
+ "derivation": {
+  "new_base_ebm_fits": "3 calibration systems x 3 internal folds of T\\Cc",
+  "reused_base_models": "final parent B_T + 3 existing clones (= B_{T\\Cc} and the final-head internal cross-fit)",
+  "term_extraction_inference_calls": "unique (model,rows) extractions: 3 clones on their held Cc (shared by final-head features and calibration-layer scoring) + 9 internal bases on I'_k + parent B_T on E = 13 (repair cycle 1: was double-counted as 16)",
+  "head_path_fits": "H_T + 3 x H_{T\\Cc}",
+  "final_sigmoid_fits": "one per context on whole-system OOF logits"
+ },
+ "L-b_additional": {
+  "new_base_ebm_fits_per_context": 36,
+  "total": 1620,
+  "extra_extraction_calls_per_context": "36 internal-base extractions on their held rows (+1,620 total)",
+  "extra_head_path_fits_per_context": "3 nested-fold heads per selected head x 4 heads = 12 (+540 total)",
+  "note": "only if lambda is selected rather than prespecified (L-a)"
+ },
+ "reuse_allowed": [
+  "v6 full fixed parents (12 new + 3 v3) and v4 half parents as B_T",
+  "v5/v6 calibration clones as B_{T\\Cc}",
+  "original outer/calibration partitions and groups",
+  "GLOBAL/RAW/ADD_F/HGB4_F saved predictions as controls"
+ ],
+ "reuse_rejected": [
+  "v6 component arrays (z_base,I_raw only; no per-term columns)",
+  "v6 meta-fold BCE as head-selection data (not nested)",
+  "v6 sigmoids/cutoffs for TERM_HEAD (different system)",
+  "native column positions as term identities"
+ ],
+ "new_arrays_required": [
+  "canonical per-pair OOF contribution matrices per layer",
+  "whole-system OOF logits per calibration fold",
+  "E-row term contributions of B_T"
+ ],
+ "measured_reference_throughput_not_a_forecast": {
+  "v6_ebm_fit_wall_sum_s_for_51": 141.4,
+  "v6_sigmoid_fits_260_s": 0.18,
+  "note": "head path fits unprofiled; synthetic timings are toy-hardware only"
+ },
+ "executed_in_this_assignment": {
+  "clinical_fits": 0,
+  "clinical_inference_calls": 0,
+  "clinical_outcome_reads": 0,
+  "synthetic_optimizer_fits": 16,
+  "synthetic_reference_fits": 16,
+  "synthetic_test_fits": "inside pytest (28 tests)"
+ },
+ "lambda_constraint": "lambda must be > 0 for real-data heads: at lambda=0 separable layers have no finite optimum (synthetic LP pre-check implemented)",
+ "repair_cycle_1": "O4 defects D1-D3 repaired; see review/repair_log.md"
+}

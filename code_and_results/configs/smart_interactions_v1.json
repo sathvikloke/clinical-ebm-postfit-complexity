@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "study_id": "smart_interactions_v1",
+  "status": "SPECIFIED_NOT_EXECUTED",
+  "local_date": "2026-11-26",
+  "recipient": "Claude",
+  "analysis_owner": "Codex",
+  "active_handoff": "docs/superpowers/plans/2026-11-26-claude-sparse-interaction-campaign.md",
+  "root": "artifacts/smart_interactions/v1",
+  "basis_commit": "5c17d7f",
+  "question": "Can frequency-aggregated selection of ten pairwise ECG terms improve discrimination or reproducibility against ordinary and resampling-matched selectors at fixed model size?",
+  "novelty_scope": "Adaptation and rigorous application-specific methods evaluation; not invention of GA2M, FAST, stability selection or causal interaction discovery.",
+  "inputs": {
+    "derivation": "artifacts/public_readiness/acs/SMART_Derivation_dataset.csv",
+    "derivation_sha256": "f0f0ee9906af1c5c70ef2195d1ff5f68f26ff7e302aad28a3251ef66efba0e91",
+    "external": "artifacts/public_readiness/acs/SMART_External_validation_dataset.csv",
+    "external_sha256": "dc35bc719624b16487e9a0863eaf13e162f3e2eceeae1640c2999b46b516071d",
+    "derivation_rows": 4026,
+    "derivation_events": 210,
+    "label": "Outcome_Occlusion_MI",
+    "feature_source": "artifacts/smart_reciprocal/v1/intake/feature_manifest.json",
+    "feature_contract": "use exact ordered full_predictors74 and compact_predictors25 from frozen feature manifest; compact must also match configs/smart_reciprocal_v1.json features.compact; never infer predictors by dropping label",
+    "group_source": "artifacts/smart_reciprocal/v1/intake/private/groups.parquet",
+    "split_source": "artifacts/smart_reciprocal/v1/intake/private/splits.parquet",
+    "reuse_original_groups_and_splits": true,
+    "identifiers": "released row indices and full74 exact-duplicate groups, not verified patient or site IDs",
+    "external_preview_incident": "BI-1: public GitHub header range request had unlogged actual byte count and notebook preview exposed about five external rows; outcome visibility unknown. No project-specific external model performance is documented. Preserve this caveat; no wholly-unseen assertion.",
+    "feature_manifest_sha256": "0238d751bbe8eabe865031d54ab0107451f7625c74ed9ceec6dfddacecbbb398"
+  },
+  "repeats": [
+    2027,
+    2028,
+    2029
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "primary_arm": "C_FREQ10",
+  "primary_arms": [
+    "C_EBM0",
+    "C_FAST10",
+    "C_FREQ10",
+    "C_MEAN10",
+    "C_RAND10_A",
+    "C_RAND10_B",
+    "C_RAND10_C",
+    "C_HGB_NATIVE",
+    "F_HGB_NATIVE"
+  ],
+  "curve_arms": [
+    "C_FAST5",
+    "C_FAST20",
+    "C_FREQ5",
+    "C_FREQ20"
+  ],
+  "half_sample_arms": [
+    "C_EBM0",
+    "C_FAST10",
+    "C_FREQ10",
+    "C_MEAN10",
+    "C_HGB_NATIVE"
+  ],
+  "adequacy_arms": [
+    "C_EBM0",
+    "C_FAST10",
+    "C_FREQ10"
+  ],
+  "matrix": {
+    "primary_outer_cells": 135,
+    "complexity_curve_outer_cells": 60,
+    "half_sample_cells": 150,
+    "half_sample_design": "one complementary group-stratified split per existing outer-training partition; both halves, five arms, all fifteen outer partitions; fixed recipe, no half-specific tuning",
+    "adequacy_cells": 9,
+    "adequacy_design": "outer fold0 in each repeat, three EBM arms; reuse parent selected max_leaves, replace max_rounds with16000; diagnostic only, never promote into primary or external recipe",
+    "total_development_cells": 354,
+    "final_full_derivation_models": 27,
+    "external_exports": 27,
+    "primary_and_curve_base_fit_request_cap": 3120,
+    "half_sample_base_fit_request_cap": 600,
+    "adequacy_base_fit_request_cap": 36,
+    "final_base_fit_request_cap": 432,
+    "base_fit_request_cap": 4188,
+    "screening_context_cap": 246,
+    "screening_models_per_context_cap": 13,
+    "screening_fit_cap": 3198,
+    "total_training_fit_request_cap_before_retries": 7386,
+    "count_note": "These are conservative DAG request maxima with exact-context caches. A cell is not a fit. Internal bags=1. Reuse can lower actual fits, never omit required cell artifacts. Adequacy reuses exact screening contexts; no new selector recipe."
+  },
+  "ebm": {
+    "package": "interpret-core==0.7.8",
+    "feature_types": "continuous for each numeric input",
+    "max_bins": 128,
+    "max_interaction_bins": 16,
+    "learning_rate": 0.03,
+    "min_samples_leaf": 20,
+    "outer_bags": 1,
+    "inner_bags": 0,
+    "validation_size": 0,
+    "early_stopping_rounds": 0,
+    "greedy_ratio": 0,
+    "cyclic_progress": true,
+    "smoothing_rounds": 0,
+    "interaction_smoothing_rounds": 0,
+    "missing": "separate",
+    "n_jobs": 1,
+    "objective": "log_loss",
+    "class_weight": null,
+    "grid_order": [
+      {
+        "max_rounds": 1000,
+        "max_leaves": 2
+      },
+      {
+        "max_rounds": 1000,
+        "max_leaves": 3
+      },
+      {
+        "max_rounds": 4000,
+        "max_leaves": 2
+      },
+      {
+        "max_rounds": 4000,
+        "max_leaves": 3
+      }
+    ],
+    "half_sample_recipe": {
+      "max_rounds": 4000,
+      "max_leaves": 3
+    },
+    "other_parameters": "record all untouched defaults from the pinned release in runtime lock before real fitting; no outcome-driven changes",
+    "preprocessing": "native missing bins, no imputation, no scaling, no missing-indicator predictors; retain signed released amplitudes"
+  },
+  "selector": {
+    "universe": "all300 unordered distinct compact25 pairs in canonical feature order",
+    "reference_additive": {
+      "max_rounds": 1000,
+      "max_leaves": 3,
+      "interactions": 0,
+      "remaining_parameters": "same frozen EBM common settings"
+    },
+    "FAST": "measure_interactions on current fitting rows with freshly fitted reference additive estimator as init_score; rank decreasing strength then lexicographic pair index",
+    "subsamples": 12,
+    "subsample_fraction": 0.8,
+    "subsampling": "without replacement separately within positive,negative,mixed full74 duplicate-group outcome strata; select max(1,floor(.8*n_groups_in_stratum)); include every member; all groups remain within permitted current fitting partition; empty strata contribute zero groups",
+    "frequency": "for requested k, count membership in each subsample top-k; rank decreasing count, increasing mean ordinal rank over all12 rankings, then lexicographic pair index; select exactly k",
+    "mean_rank": "increasing mean ordinal rank over the identical12 rankings, then lexicographic pair index; select exactly10",
+    "random": "three fixed label-independent permutations of all300 pairs using numpy.default_rng seeds1101,1102,1103; first10; same pairs across folds/repeats per control; never compare their trivially fixed set overlap as evidence of learned stability",
+    "seed": "derive uint32 from sha256 of campaign_id, repeat, sorted permitted row_index list, purpose and subsample_index; exclude arm and candidate grid so permitted exact-context caches are shared",
+    "seed_encoding": "UTF-8 canonical JSON with sorted keys and compact separators; first8 hex digits converted to integer",
+    "all_supervised_selection_inside_fit": true,
+    "no_parent_partition_rank_reuse": true,
+    "refit": "fresh EBM containing25 mains plus selected explicit pairs, without init_score at inference",
+    "cache_key": "exact row/group and label digests, feature order, source/data/config/runtime hashes, reference recipe, repeat, seed schedule; never key by only fold or arm"
+  },
+  "hgb": {
+    "native_missing": true,
+    "max_iter": 200,
+    "learning_rate": 0.05,
+    "early_stopping": false,
+    "min_samples_leaf": 20,
+    "class_weight": null,
+    "grid_order": [
+      {
+        "max_leaf_nodes": 7,
+        "l2_regularization": 1.0
+      },
+      {
+        "max_leaf_nodes": 7,
+        "l2_regularization": 10.0
+      },
+      {
+        "max_leaf_nodes": 15,
+        "l2_regularization": 1.0
+      },
+      {
+        "max_leaf_nodes": 15,
+        "l2_regularization": 10.0
+      }
+    ],
+    "half_sample_recipe": {
+      "max_leaf_nodes": 15,
+      "l2_regularization": 1.0
+    },
+    "historical_references": [
+      "C_GAM",
+      "C_HGB",
+      "F_HGB"
+    ],
+    "historical_note": "reuse frozen v1 OOF as context only; native missing and explicit logit calibration make new HGB a different pipeline"
+  },
+  "selection": {
+    "order": [
+      "mean inner-fold standardized pAUC(max_fpr=.1) descending",
+      "mean inner-fold AP descending",
+      "mean inner-fold BCE ascending",
+      "frozen grid order"
+    ],
+    "tie_absolute_tolerance": 1e-12,
+    "scores": "uncalibrated candidate probabilities; all fitting and selector operations nested",
+    "half_samples": "use grouped stratified2-fold assignment within outer training with seed derived by canonical selector seed rule purpose=half_assignment; complementary halves; no parent-tuned hyperparameters; within each half create grouped3-fold calibration with purpose=half_calibration",
+    "external_models": "all nine fixed primary arms x three repeats; select each on full derivation grouped3-fold inner CV, calibrate with separate frozen grouped3-fold indices, refit; no development gate and no winner-only export"
+  },
+  "calibration": {
+    "method": "common explicit sigmoid on clipped logit(raw probability)",
+    "folds": 3,
+    "ensemble": false,
+    "probability_clip": 1e-15,
+    "fit": "three group-safe OOF raw-probability clones of selected recipe, selector refit within each clone; fit sklearn.calibration._SigmoidCalibration on logitOOF and fitting labels using pinned sklearn release; then fresh full-partition model; export a_,b_ and formula expit(-(a_*logit(p)+b_))",
+    "api_boundary": "private sklearn calibrator is acceptable only pinned and source-hashed; verify against explicit expit formula and known synthetic calibration; never silently replace with differently regularized LogisticRegression",
+    "raw_predictions_required": true,
+    "policy": "choose lowest threshold meeting90% specificity on calibrated OOF training probabilities, ties handled with nextafter(max,+inf); apply unchanged to outer/export rows. Hyperparameters selected on parent training labels, so these are training-derived policies, not unbiased calibration-fold guarantees.",
+    "package": "scikit-learn==1.6.1",
+    "orientation": "effective slope is -a_; a_ is normally negative. Flag effective slope<=0 and any abs(effective slope)<1e-8; preserve orientation without flipping."
+  },
+  "metrics": {
+    "primary": "standardized pAUC max_fpr=.1",
+    "all": [
+      "pauc",
+      "ap",
+      "auroc",
+      "bce",
+      "brier"
+    ],
+    "primary_aggregation": "metric per outer fold, mean of five folds per repeat, mean of three repeats",
+    "raw_and_calibrated": true,
+    "random_control": "arithmetic mean of three separate model metrics, never prediction ensemble",
+    "stability": "complementary half-model pair-set Jaccard for FAST10,FREQ10,MEAN10; common outer-input probability MAE and Spearman agreement; individual half metrics and training support; no independent-fold inference by Claude",
+    "gap_ratio": "secondary only when new C_HGB_NATIVE minus C_EBM0 pAUC>.01; denominator and absolute differences always shown",
+    "support": "strata with fewer than20 positives or20 negatives: counts only; no claimed clinical subgroup conclusion",
+    "uncertainty_owner": "Codex; Claude emits prescribed deterministic development point calculations only"
+  },
+  "robustness": {
+    "models": [
+      "C_EBM0",
+      "C_FAST10",
+      "C_FREQ10",
+      "C_HGB_NATIVE"
+    ],
+    "conditions": [
+      "clean",
+      "all available st80 columns set to NaN",
+      "all tamp columns set to NaN",
+      "Age,HR,QRSd set to NaN"
+    ],
+    "scope": "all15 full-development outer cells, scoring only; retain natural missingness; synthetic measurement-unavailability stress, not realistic device shift or reduced-electrode experiment",
+    "scoring_cells": 240,
+    "no_refitting_or_retuning": true
+  },
+  "profiling": {
+    "models": "nine primary arms, each repeat, outer fold0 only",
+    "batch_sizes": [
+      1,
+      128
+    ],
+    "warmups": 10,
+    "timed_calls": 50,
+    "threads": 1,
+    "training_cost": "all screening, tuning, calibration and final fitting; cache hits and cold/warm costs separate",
+    "scope": "serialized bytes and end-to-end numeric predictor-to-risk CPU latency; not ECG extraction or clinical workflow savings"
+  },
+  "external": {
+    "enabled_after": "all mandatory development cells and outputs verified, source/runtime/config/model/analysis hashes frozen; not conditional on favorable scores",
+    "analysis_spec": "configs/smart_interactions_analysis_v1.json",
+    "reader": "explicit allowlisted predictor usecols only; no read-and-drop, no dataframe preview, no outcome column in Claude process",
+    "outcome_owner": "Codex exclusively",
+    "predictions": "27 primary arm/repeat exports, raw and calibrated risk, frozen policy; no external metrics by Claude",
+    "duplicate_audit": "after model freeze, predictor-only full74 exact hashes; private flags for within-external and cross-derivation overlap; never refit using external features"
+  },
+  "operations": {
+    "one_coordinator": true,
+    "max_parallel_jobs": 4,
+    "threads_per_job": 1,
+    "initial_parallel_jobs": 1,
+    "profile_then_scale": true,
+    "new_paid_compute": false,
+    "runtime_campaign_cap_hours": 96,
+    "cap_basis": "cumulative coordinator active execution time, exclude documented user shutdown; do not reset clock on process restart; remaining work stays incomplete if cap is reached",
+    "max_attempts_per_fit": 2,
+    "retry": "only demonstrated transient or implementation failure with same scientific recipe; preserve failed attempt and invalidation graph",
+    "memory": "do not start a worker if combined owned RSS forecast exceeds12GiB or OS pressure is critical; lower concurrency, never change recipe",
+    "no_stop_at": [
+      "implementation",
+      "tests",
+      "single cell",
+      "single repeat",
+      "favorable score",
+      "negative score",
+      "paper outline"
+    ],
+    "terminal_success": "EXECUTION_READY_FOR_CODEX only when all354 development cells, all27 final models/exports, required analyses and verification are complete",
+    "terminal_other": [
+      "PARTIAL_RESOURCE_CAP",
+      "UNRESOLVED_HARD_BLOCK"
+    ],
+    "privacy": "all individual rows, predictions, shapes tied to rows, models, caches and labels local ignored; tracked code/config/aggregate reports only"
+  },
+  "prohibited": [
+    "external evaluation by Claude",
+    "outcome-driven grid enlargement",
+    "choosing only winning seeds",
+    "reusing parent selections inside calibration",
+    "restarting historical closed branches",
+    "claiming independent patients from row indices",
+    "manuscript drafting",
+    "guaranteeing positive results"
+  ]
+}

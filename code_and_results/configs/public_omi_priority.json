@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "purpose": "scheduling_only",
+  "adopted": "2026-11-14",
+  "authority": "docs/BIBM_RESULTS_FIRST_CONTINUATION_2026-11-14.md, Priority 1",
+  "rationale": "Obtain proposed-method (M_FULL) development evidence before the remaining pair-loss baseline families, then complete every required baseline, control and condition. Only the order in which already-eligible cells are claimed changes.",
+  "invariants": [
+    "The inventory, cell IDs, dependencies, recipes, hyperparameter grids, seeds, update budgets, selection rules and training code are unchanged.",
+    "Only READY or INTERRUPTED fit cells are eligible; dependency, lock and completion checks are the ordinary queue checks.",
+    "Every inventory cell keeps a position: cells matching no tier follow in inventory order.",
+    "Within a tier, inventory order is preserved, so all tuning trials of a method are treated identically."
+  ],
+  "tiers": [
+    {"name": "M_FULL_tuning_grid", "patterns": ["E1__M_FULL__t*__s2027"]},
+    {"name": "M_FULL_selected_seeds", "patterns": ["E1__M_FULL__sel__s*"]},
+    {"name": "core_baseline_tuning_grids", "patterns": ["E1__C_*__t*__s2027"]},
+    {"name": "core_baseline_selected_seeds", "patterns": ["E1__C_*__sel__s*"]},
+    {"name": "fixed_setting_component_and_assignment_controls", "patterns": ["E2__*", "E3__*"]},
+    {"name": "E1_component_variants", "patterns": ["E1__A_*"]},
+    {"name": "label_budget_and_native_resolution", "patterns": ["E5__*", "E6__*"]}
+  ]
+}

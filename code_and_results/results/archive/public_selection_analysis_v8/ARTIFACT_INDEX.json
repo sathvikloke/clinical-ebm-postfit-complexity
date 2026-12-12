@@ -1,0 +1,125 @@
+{
+  "scope": "aggregate analysis payload; private labels/predictions/draws excluded",
+  "files": [
+    {
+      "path": "docs/results/public_selection_analysis_v8/CODEX_ANALYSIS.md",
+      "sha256": "e56c559ebc27f702c64852c4afd826cbb2e33a7fc8fd73fb55a4598f514a16a7",
+      "bytes": 22865
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/DIABETES_NUMERICAL_DIAGNOSIS.md",
+      "sha256": "dae96ab70ab5e6114860414039be25d585ca267105bc22d2a1cf2c6d42565967",
+      "bytes": 12435
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/INDEPENDENT_NUMERICAL_REVIEW.md",
+      "sha256": "5f791eee7fe6328ae8270da4784b1b1ca8655213a4c6dfb17469a2b50d789c87",
+      "bytes": 7516
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/analysis_receipt.json",
+      "sha256": "326246b680f452e2b6e0622e8b4cf67cd01de3b549aeca76975ff4d30807c5e1",
+      "bytes": 1274
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/dataset_inventory.json",
+      "sha256": "2ab91a364b79af6a21d42e022ebc4c98e8808bc7bb8f8a89f219dc649a1977cf",
+      "bytes": 1262
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/figures/figure_receipt.json",
+      "sha256": "2c5daa498e1c14bfef3e3c56c9ec6ba3e2671c0ce1d31e9245a14f228abe1cf7",
+      "bytes": 2329
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/figures/full_calibrated_relative_bce.pdf",
+      "sha256": "bc58de15ea932b9b7d7a71bbdbd03ceca61976a7cdb69a13fc750bd7275aee23",
+      "bytes": 31419
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/figures/full_calibrated_relative_bce.png",
+      "sha256": "7aa390e27b217208f451bff10787cb00dd067bd842f25fe856f8e98a00608cd8",
+      "bytes": 430528
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/figures/full_calibrated_relative_bce_inputs.csv",
+      "sha256": "8bde1f45f4628c5cebf38c40ba3f98d483a691418e6c75abdec2964b790756bc",
+      "bytes": 3685
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/independent_numerical_review.json",
+      "sha256": "c36c096daa67b985354a2023c2fbb3944b4d4f8f51122a017ab9514a011c6bfc",
+      "bytes": 6614
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/numerical_verification.json",
+      "sha256": "9759b122cc37540e3398e7a7248e72f0065a66057c0ad9be52b7f3e7a2225296",
+      "bytes": 4475
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/README.md",
+      "sha256": "297e2c52adf72a3fb9b92df7630af6bd96dbefc52e1c510c6d275f27cbb481f7",
+      "bytes": 1210
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/arm_metrics.csv",
+      "sha256": "d77a5174b83b8e6ca160f3271f3e0aa6358d8bfe62751dc1dcd42d4b1e4cb676",
+      "bytes": 90295
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/cell_metrics.csv",
+      "sha256": "5b9b3e7d7f0bc52eaf0ac7acba3ed0fd91e3e229a6629a4d65abcb9990e68043",
+      "bytes": 1591863
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/cell_policy.csv",
+      "sha256": "9ffbf5d9534cbe94c33074aa29e9da4fd1a76bdd12c0ca4c70c97136990927f8",
+      "bytes": 252876
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/contrasts.csv",
+      "sha256": "7dc05c8d6645faef6d783615170408b5e56197aa0d97990b4af2626390390d8b",
+      "bytes": 294049
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/half_agreement.csv",
+      "sha256": "a0df8363e86a0a31c90a88e1f0452f9300a9c99001c69f588d7ef99510b3d7f4",
+      "bytes": 56074
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/half_minus_full_contrasts.csv",
+      "sha256": "92c8eebefb7104409e7e33293433455aef895fcbda67ca297264243631b3b3b4",
+      "bytes": 78151
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/policy_contrasts.csv",
+      "sha256": "313fcab9cb8c5ca08f9acfe2d13496a7a5737f9eef4b39f0573ec572cbc91f90",
+      "bytes": 85038
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/policy_rates.csv",
+      "sha256": "01fda4be7529e43590028cdca23c68c15b322b7c7c889c8df2b987271a2446e2",
+      "bytes": 43541
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/primary.csv",
+      "sha256": "3c5d39516e1d8af08eef39f434623e6b6b3219a72fff4b5b7e03967f45b8c418",
+      "bytes": 1034
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/relative_bce.csv",
+      "sha256": "e0890e7bb34e89f30fddafde3561f50ccf620e065cab7c011d8f2b044c101f28",
+      "bytes": 41531
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/repeat_metrics.csv",
+      "sha256": "a6de974ecf8f9ac53edbaf85ef6af84c60aec69270395aee16725120ea7ec511",
+      "bytes": 163983
+    },
+    {
+      "path": "docs/results/public_selection_analysis_v8/tables/selector_frequency.csv",
+      "sha256": "cfe852f77a7b0832b76ab2a28bfe370f45222be323627b98cb14fcf767d25f12",
+      "bytes": 3828
+    }
+  ]
+}

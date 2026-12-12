@@ -1,0 +1,36 @@
+{
+  "tolerance": 1e-10,
+  "meaning": "Audit of exact-float sign annotations; verification tolerance is not an equivalence margin.",
+  "rows": [
+    {
+      "block": "smart_transport",
+      "nonzero_absolute_contrast_points_below_verification_tolerance": 18,
+      "primary_count": 0,
+      "max_absolute_point": 3.350652163132869e-11
+    },
+    {
+      "block": "ctg",
+      "nonzero_absolute_contrast_points_below_verification_tolerance": 40,
+      "primary_count": 0,
+      "max_absolute_point": 3.831432856168012e-11
+    },
+    {
+      "block": "arrhythmia",
+      "nonzero_absolute_contrast_points_below_verification_tolerance": 35,
+      "primary_count": 0,
+      "max_absolute_point": 9.403944289942956e-11
+    },
+    {
+      "block": "diabetes",
+      "nonzero_absolute_contrast_points_below_verification_tolerance": 67,
+      "primary_count": 0,
+      "max_absolute_point": 3.4115849034677126e-11
+    },
+    {
+      "block": "smart_development",
+      "nonzero_absolute_contrast_points_below_verification_tolerance": 32,
+      "primary_count": 0,
+      "max_absolute_point": 6.36196743434662e-11
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Methods diagram
+
+**Figure 1. Attenuation, nested selection and final evaluation.** For each context training set T, group-aware out-of-fold (OOF) scores provide five profiles, z_alpha = m + alpha i, where m is the stored intercept plus main-effect contribution, i is the stored pair-term sum, and alpha belongs to {0, 0.25, 0.5, 0.75, 1}. For every held selection fold Vj, nested score generation and alpha-specific sigmoid fitting use only T without Vj; the sigmoid is then applied to the original clone's held scores on Vj. Held-fold losses select an alpha. The frozen SMART primary uses minimum mean calibrated loss; the other task primaries use the specified paired-allowance rule, which favors the largest eligible alpha. Other evaluated selectors are controls and are retained in the result tables.
+
+The final parent is fitted once per context. Each of its five profiles has a final sigmoid fitted on the original T-wide OOF scores and a training-derived cutoff. All selection rules reuse these same final profiles, calibrators and cutoffs; selecting an alpha does not retrain a parent or create a new calibrator. Identical choices give exact prediction aliases. Separate outer-fold records or SMART geographic records are used for evaluation, without fitting or retuning on their outcomes during that run. SMART's geographic outcomes had been examined in prior development, so this separation is not a claim of previously untouched confirmation.
+
+The legacy calibrated selector excludes Vj from its sigmoid targets directly, but some upstream score producers were trained using Vj. Nesting removes that indirect ancestry and also changes inner-model training size from approximately two thirds to four ninths of T. The comparison therefore does not isolate label-ancestry removal as a causal mechanism. Correct separation remains necessary to the specified nested estimate even when additional predictive improvement is not established.
+
+Alpha 1 denotes GLOBAL; alpha 0 removes this parent's stored pair contributions and is not equivalent to fitting a separate additive model. RAW pair tables can contain lower-order effects and are not biologically pure interactions. Sigmoid calibration is profile-specific and can rescale the final main-effect contribution; it uses the implemented clipped-logit convention. The diagram describes the recorded design, not new experimental execution or clinical utility.
+
+**Export:** 7.2 × 4.0 inches; editable-text SVG, vector PDF and 300-dpi PNG (2160 × 1200 pixels). The long caption can be shortened for the four-page manuscript provided the exposure, shared-profile and ancestry qualifications remain in its methods or limitations.
+
+**Rebuild:** `python scripts/plot_paper_method.py`

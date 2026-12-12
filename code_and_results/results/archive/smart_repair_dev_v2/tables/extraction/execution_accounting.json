@@ -1,0 +1,74 @@
+{
+  "utc": "2026-11-27T07:01:19.256460+00:00",
+  "clean_run_ceiling": {
+    "base_fits": 1920,
+    "screening_fits": 2730,
+    "total": 4650
+  },
+  "fit_events": {
+    "started": 4704,
+    "duplicate_fit_ids_started": 0,
+    "completed": 4701,
+    "failed_events": 0,
+    "started_never_completed": 3,
+    "unfinished_fit_kinds": {
+      "screen": 3
+    },
+    "base_completed": 1956,
+    "screen_completed": 2745,
+    "native_bags_completed": 11829,
+    "summed_fit_seconds_completed": 1909.9648714805953,
+    "summed_fit_seconds_by_kind": {
+      "base": 996.5562767590163,
+      "screen": 913.408594721579
+    }
+  },
+  "used_fits": {
+    "base_records_in_completed_cells": 1920,
+    "screening_records_in_completed_contexts": 2730
+  },
+  "repeated_work_from_interruption": {
+    "abandoned_partial_cell_attempts": 3,
+    "completed_base_fits_in_abandoned_cell_attempts": 36,
+    "abandoned_partial_screening_attempts": 3,
+    "completed_screening_fits_in_abandoned_attempts": 15,
+    "cause": "user-directed ownership transfer: Codex stopped its coordinator mid-run (2026-11-27T06:52:32Z); Claude resumed via the runner's attempt_002 recovery path",
+    "failure_receipts": 0
+  },
+  "completed_fits_by_session": {
+    "0": {
+      "base": 1812,
+      "native_bags": 10629,
+      "seconds": 1680.743559692637,
+      "screen": 2589
+    },
+    "1": {
+      "base": 144,
+      "native_bags": 1200,
+      "seconds": 229.22131178795826,
+      "screen": 156
+    }
+  },
+  "sessions": [
+    {
+      "index": 0,
+      "start_utc": "2026-11-27T06:38:03.244395+00:00",
+      "end_utc": "2026-11-27T06:52:32.199213+00:00",
+      "seconds": 868.9548180103302,
+      "interrupted": true,
+      "reason": "User enforced Claude execution ownership; Codex stopped its coordinator and workers."
+    },
+    {
+      "index": 1,
+      "start_utc": "2026-11-27T06:57:38.129905+00:00",
+      "end_utc": "2026-11-27T07:00:14.552303+00:00",
+      "seconds": 156.42239809036255,
+      "interrupted": false,
+      "reason": null
+    }
+  ],
+  "active_hours_charged": 0.28482700447241466,
+  "wall_cap_hours": 8,
+  "timing_note": "Per-fit seconds start after REG bag construction and exclude it; session seconds are coordinator wall time including dataset loading, bag construction, screening/FAST measurement and I/O. Summed fit seconds are not end-to-end training cost.",
+  "external_access": false
+}

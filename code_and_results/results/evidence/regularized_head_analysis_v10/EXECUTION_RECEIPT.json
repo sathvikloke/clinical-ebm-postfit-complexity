@@ -1,0 +1,376 @@
+{
+  "analysis_freeze_sha256": "2dc93bd2e42aa63f63366b1acb32883a212a9d8731fa4f141d6d50028b423aa9",
+  "freeze_utc": "2026-12-06T21:45:28.252737+00:00",
+  "source_files": 6037,
+  "new_fits": 0,
+  "new_inference": 0,
+  "logical_cells": 1824,
+  "ridge_cells": 183,
+  "primary_rows": 36,
+  "prefreeze_tests": 107,
+  "receipts": {
+    "smart_transport": {
+      "block": "smart_transport",
+      "utc": "2026-12-06T21:46:02.542256+00:00",
+      "analysis_freeze_sha256": "2dc93bd2e42aa63f63366b1acb32883a212a9d8731fa4f141d6d50028b423aa9",
+      "inventory": {
+        "block": "smart_transport",
+        "rows": 3287,
+        "events": 209,
+        "groups": 3287,
+        "contexts": 3,
+        "arm_cells": 24,
+        "arms": [
+          "EXACT_A100",
+          "EXACT_NEST_CAL_MIN",
+          "FREE_MI",
+          "HIST_ADD_F",
+          "HIST_GLOBAL",
+          "HIST_HGB4_F",
+          "HIST_NEST_CAL_MIN",
+          "RIDGE_MI_NESTED"
+        ],
+        "unique_prediction_files": 54,
+        "a2_inherited_choices_match": true,
+        "a2_inherited_choice_checks": 0,
+        "new_profiles": 33,
+        "historical_arm_cells": 117,
+        "ridge_cells": 3,
+        "ridge_alias_cells": 2,
+        "ridge_new_cells": 1
+      },
+      "analysis": {
+        "dataset": "smart_transport",
+        "cells": 24,
+        "ridge_cells": 3,
+        "counts": {
+          "cell_metrics": 120,
+          "cell_policy": 24,
+          "profile_counts": 24,
+          "arm_summary": 40,
+          "contrasts": 35,
+          "relative_bce": 7,
+          "primary": 4,
+          "policy_summary": 40,
+          "policy_contrasts": 35,
+          "repeat_metrics": 240,
+          "half_minus_full": 0,
+          "eta_cell_sensitivity": 9,
+          "eta_summary": 3
+        },
+        "weight_sha256": "d580f6e8b68edd261850dddda9e141b6c6a7b58688b91bc1d638b0e1022e86af",
+        "historical_draws_reused": true,
+        "point_reference": {
+          "passed": true,
+          "cells": 24,
+          "checks": 240,
+          "max_abs_error": 3.608224830031759e-16
+        },
+        "weighted_reference": {
+          "passed": true,
+          "checks": 960,
+          "weighted_draws": 3,
+          "original_points": true,
+          "max_abs_error": 3.608224830031759e-16,
+          "reference": "sklearn metrics; direct policy counts; independent group-frequency replay; half then fold means"
+        },
+        "reference_pass": true,
+        "elapsed_seconds": 9.392964667000342,
+        "new_fits": 0,
+        "new_inference": 0
+      }
+    },
+    "ctg": {
+      "block": "ctg",
+      "utc": "2026-12-06T21:47:45.683408+00:00",
+      "analysis_freeze_sha256": "2dc93bd2e42aa63f63366b1acb32883a212a9d8731fa4f141d6d50028b423aa9",
+      "inventory": {
+        "block": "ctg",
+        "rows": 2126,
+        "events": 471,
+        "groups": 2112,
+        "contexts": 45,
+        "arm_cells": 405,
+        "arms": [
+          "EXACT_A100",
+          "EXACT_NEST_CAL_PAIRED",
+          "FREE_MI",
+          "HIST_ADD_FIXED",
+          "HIST_GLOBAL",
+          "HIST_HGB4",
+          "HIST_HGB4_BCE",
+          "HIST_NEST_CAL_PAIRED",
+          "RIDGE_MI_NESTED"
+        ],
+        "unique_prediction_files": 821,
+        "a2_inherited_choices_match": true,
+        "a2_inherited_choice_checks": 0,
+        "new_profiles": 495,
+        "historical_arm_cells": 1800,
+        "ridge_cells": 45,
+        "ridge_alias_cells": 35,
+        "ridge_new_cells": 10
+      },
+      "analysis": {
+        "dataset": "ctg",
+        "cells": 405,
+        "ridge_cells": 45,
+        "counts": {
+          "cell_metrics": 2025,
+          "cell_policy": 405,
+          "profile_counts": 405,
+          "arm_summary": 90,
+          "contrasts": 80,
+          "relative_bce": 16,
+          "primary": 8,
+          "policy_summary": 90,
+          "policy_contrasts": 80,
+          "repeat_metrics": 540,
+          "half_minus_full": 48,
+          "eta_cell_sensitivity": 135,
+          "eta_summary": 6
+        },
+        "weight_sha256": "dd51208259f46234f1f0ca0fe8eead20d9a4248850c035c6e59d3979846db57b",
+        "historical_draws_reused": true,
+        "point_reference": {
+          "passed": true,
+          "cells": 405,
+          "checks": 4050,
+          "max_abs_error": 5.551115123125783e-16
+        },
+        "weighted_reference": {
+          "passed": true,
+          "checks": 2160,
+          "weighted_draws": 3,
+          "original_points": true,
+          "max_abs_error": 3.3306690738754696e-16,
+          "reference": "sklearn metrics; direct policy counts; independent group-frequency replay; half then fold means"
+        },
+        "reference_pass": true,
+        "elapsed_seconds": 40.636512375000166,
+        "new_fits": 0,
+        "new_inference": 0
+      }
+    },
+    "arrhythmia": {
+      "block": "arrhythmia",
+      "utc": "2026-12-06T21:47:04.602242+00:00",
+      "analysis_freeze_sha256": "2dc93bd2e42aa63f63366b1acb32883a212a9d8731fa4f141d6d50028b423aa9",
+      "inventory": {
+        "block": "arrhythmia",
+        "rows": 430,
+        "events": 185,
+        "groups": 430,
+        "contexts": 45,
+        "arm_cells": 405,
+        "arms": [
+          "EXACT_A100",
+          "EXACT_NEST_CAL_PAIRED",
+          "FREE_MI",
+          "HIST_ADD_FIXED",
+          "HIST_GLOBAL",
+          "HIST_HGB4",
+          "HIST_HGB4_BCE",
+          "HIST_NEST_CAL_PAIRED",
+          "RIDGE_MI_NESTED"
+        ],
+        "unique_prediction_files": 841,
+        "a2_inherited_choices_match": true,
+        "a2_inherited_choice_checks": 0,
+        "new_profiles": 495,
+        "historical_arm_cells": 1800,
+        "ridge_cells": 45,
+        "ridge_alias_cells": 19,
+        "ridge_new_cells": 26
+      },
+      "analysis": {
+        "dataset": "arrhythmia",
+        "cells": 405,
+        "ridge_cells": 45,
+        "counts": {
+          "cell_metrics": 2025,
+          "cell_policy": 405,
+          "profile_counts": 405,
+          "arm_summary": 90,
+          "contrasts": 80,
+          "relative_bce": 16,
+          "primary": 8,
+          "policy_summary": 90,
+          "policy_contrasts": 80,
+          "repeat_metrics": 540,
+          "half_minus_full": 48,
+          "eta_cell_sensitivity": 135,
+          "eta_summary": 6
+        },
+        "weight_sha256": "6787f7139be27e9f8c003ce715370b68f9d38413eb307a38d0dc248b4c654fbd",
+        "historical_draws_reused": true,
+        "point_reference": {
+          "passed": true,
+          "cells": 405,
+          "checks": 4050,
+          "max_abs_error": 6.661338147750939e-16
+        },
+        "weighted_reference": {
+          "passed": true,
+          "checks": 2160,
+          "weighted_draws": 3,
+          "original_points": true,
+          "max_abs_error": 3.3306690738754696e-16,
+          "reference": "sklearn metrics; direct policy counts; independent group-frequency replay; half then fold means"
+        },
+        "reference_pass": true,
+        "elapsed_seconds": 35.12731024999812,
+        "new_fits": 0,
+        "new_inference": 0
+      }
+    },
+    "diabetes": {
+      "block": "diabetes",
+      "utc": "2026-12-06T21:48:05.054417+00:00",
+      "analysis_freeze_sha256": "2dc93bd2e42aa63f63366b1acb32883a212a9d8731fa4f141d6d50028b423aa9",
+      "inventory": {
+        "block": "diabetes",
+        "rows": 20000,
+        "events": 1832,
+        "groups": 20000,
+        "contexts": 45,
+        "arm_cells": 630,
+        "arms": [
+          "A2_ADD_FIXED",
+          "A2_GLOBAL",
+          "A2_HGB4",
+          "A2_HGB4_BCE",
+          "A2_NEST_CAL_PAIRED",
+          "EXACT_A100",
+          "EXACT_NEST_CAL_PAIRED",
+          "FREE_MI",
+          "HIST_ADD_FIXED",
+          "HIST_GLOBAL",
+          "HIST_HGB4",
+          "HIST_HGB4_BCE",
+          "HIST_NEST_CAL_PAIRED",
+          "RIDGE_MI_NESTED"
+        ],
+        "unique_prediction_files": 1165,
+        "a2_inherited_choices_match": true,
+        "a2_inherited_choice_checks": 630,
+        "new_profiles": 495,
+        "historical_arm_cells": 2475,
+        "ridge_cells": 45,
+        "ridge_alias_cells": 29,
+        "ridge_new_cells": 16
+      },
+      "analysis": {
+        "dataset": "diabetes",
+        "cells": 630,
+        "ridge_cells": 45,
+        "counts": {
+          "cell_metrics": 3150,
+          "cell_policy": 630,
+          "profile_counts": 630,
+          "arm_summary": 140,
+          "contrasts": 130,
+          "relative_bce": 26,
+          "primary": 8,
+          "policy_summary": 140,
+          "policy_contrasts": 130,
+          "repeat_metrics": 840,
+          "half_minus_full": 78,
+          "eta_cell_sensitivity": 135,
+          "eta_summary": 6
+        },
+        "weight_sha256": "dfa08f4d7dc8d18eb88bb68d0df9837087752fa17d4e9c36b7aa04470d696763",
+        "historical_draws_reused": true,
+        "point_reference": {
+          "passed": true,
+          "cells": 630,
+          "checks": 6300,
+          "max_abs_error": 1.7208456881689926e-15
+        },
+        "weighted_reference": {
+          "passed": true,
+          "checks": 3360,
+          "weighted_draws": 3,
+          "original_points": true,
+          "max_abs_error": 5.551115123125783e-16,
+          "reference": "sklearn metrics; direct policy counts; independent group-frequency replay; half then fold means"
+        },
+        "reference_pass": true,
+        "elapsed_seconds": 124.17715708400647,
+        "new_fits": 0,
+        "new_inference": 0
+      }
+    },
+    "smart_development": {
+      "block": "smart_development",
+      "utc": "2026-12-06T21:47:45.230174+00:00",
+      "analysis_freeze_sha256": "2dc93bd2e42aa63f63366b1acb32883a212a9d8731fa4f141d6d50028b423aa9",
+      "inventory": {
+        "block": "smart_development",
+        "rows": 4026,
+        "events": 210,
+        "groups": 4023,
+        "contexts": 45,
+        "arm_cells": 360,
+        "arms": [
+          "EXACT_A100",
+          "EXACT_NEST_CAL_MIN",
+          "FREE_MI",
+          "HIST_ADD_F",
+          "HIST_GLOBAL",
+          "HIST_HGB4_F",
+          "HIST_NEST_CAL_MIN",
+          "RIDGE_MI_NESTED"
+        ],
+        "unique_prediction_files": 630,
+        "a2_inherited_choices_match": true,
+        "a2_inherited_choice_checks": 0,
+        "new_profiles": 495,
+        "historical_arm_cells": 1755,
+        "ridge_cells": 45,
+        "ridge_alias_cells": 29,
+        "ridge_new_cells": 16
+      },
+      "analysis": {
+        "dataset": "smart_development",
+        "cells": 360,
+        "ridge_cells": 45,
+        "counts": {
+          "cell_metrics": 1800,
+          "cell_policy": 360,
+          "profile_counts": 360,
+          "arm_summary": 80,
+          "contrasts": 70,
+          "relative_bce": 14,
+          "primary": 8,
+          "policy_summary": 80,
+          "policy_contrasts": 70,
+          "repeat_metrics": 480,
+          "half_minus_full": 42,
+          "eta_cell_sensitivity": 135,
+          "eta_summary": 6
+        },
+        "weight_sha256": "5dd5dfa9efda66fde9183ab1871493d31e0761b30a8a8c3dc86aad528429044f",
+        "historical_draws_reused": true,
+        "point_reference": {
+          "passed": true,
+          "cells": 360,
+          "checks": 3600,
+          "max_abs_error": 3.3306690738754696e-16
+        },
+        "weighted_reference": {
+          "passed": true,
+          "checks": 1920,
+          "weighted_draws": 3,
+          "original_points": true,
+          "max_abs_error": 2.220446049250313e-16,
+          "reference": "sklearn metrics; direct policy counts; independent group-frequency replay; half then fold means"
+        },
+        "reference_pass": true,
+        "elapsed_seconds": 39.90701424999861,
+        "new_fits": 0,
+        "new_inference": 0
+      }
+    }
+  }
+}

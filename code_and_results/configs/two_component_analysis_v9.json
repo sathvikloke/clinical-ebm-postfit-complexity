@@ -1,0 +1,2180 @@
+{
+  "study_id": "two_component_analysis_v9",
+  "config_path": "configs/two_component_analysis_v9.json",
+  "source_commit": "1e7d039",
+  "output_root": "artifacts/two_component_analysis/v9",
+  "tracked_root": "docs/results/two_component_analysis_v9",
+  "input_manifest": "docs/results/two_component_calibration_v9/ANALYSIS_INPUTS.json",
+  "source_config": "configs/two_component_calibration_v9.json",
+  "repeats": [
+    2027,
+    2028,
+    2029
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "views": [
+    "calibrated"
+  ],
+  "metrics": [
+    "pauc",
+    "ap",
+    "auroc",
+    "bce",
+    "brier"
+  ],
+  "policy_metrics": [
+    "sensitivity",
+    "specificity",
+    "ppv",
+    "npv",
+    "flagged"
+  ],
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 20261205,
+    "chunk_size": 128,
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "quantile_method": "linear",
+    "minimum_valid_draws": 9900,
+    "redraw_invalid": false,
+    "distribution": "Unstratified group multinomial using globally sorted groups; common multiplicities across methods, folds, halves and repeats within a block. Equal repeat means; no cross-dataset pooling.",
+    "stream_scope": "Same specified seed within each separate block; no claim of independent RNG streams and no cross-block joint inference."
+  },
+  "interval_label": "Descriptive pointwise 95% group-reweighting range conditional on saved models, splits and choices; not full-training or confirmatory population uncertainty",
+  "exposure": "All evaluation outcomes previously seen. v9 outputs not evaluated before this analysis freeze. Exploratory post-analysis comparison.",
+  "blocks": {
+    "smart_transport": {
+      "dataset": "smart_transport",
+      "arms": [
+        "FREE_MI",
+        "EXACT_A000",
+        "EXACT_A025",
+        "EXACT_A050",
+        "EXACT_A075",
+        "EXACT_A100",
+        "CLIPPED_A000",
+        "CLIPPED_A025",
+        "CLIPPED_A050",
+        "CLIPPED_A075",
+        "CLIPPED_A100",
+        "HIST_ADD_F",
+        "HIST_GLOBAL",
+        "HIST_HGB4_F",
+        "HIST_LEGACY_CAL_ABS1SE",
+        "HIST_LEGACY_CAL_MIN",
+        "HIST_LEGACY_CAL_PAIRED",
+        "HIST_NEST_CAL_MIN",
+        "HIST_NEST_CAL_PAIRED",
+        "HIST_RAW_BCE_MIN",
+        "HIST_A000",
+        "HIST_A025",
+        "HIST_A050",
+        "HIST_A075",
+        "HIST_A100",
+        "EXACT_GLOBAL",
+        "EXACT_LEGACY_CAL_ABS1SE",
+        "EXACT_LEGACY_CAL_MIN",
+        "EXACT_LEGACY_CAL_PAIRED",
+        "EXACT_NEST_CAL_MIN",
+        "EXACT_NEST_CAL_PAIRED",
+        "EXACT_RAW_BCE_MIN",
+        "CLIPPED_GLOBAL",
+        "CLIPPED_LEGACY_CAL_ABS1SE",
+        "CLIPPED_LEGACY_CAL_MIN",
+        "CLIPPED_LEGACY_CAL_PAIRED",
+        "CLIPPED_NEST_CAL_MIN",
+        "CLIPPED_NEST_CAL_PAIRED",
+        "CLIPPED_RAW_BCE_MIN"
+      ],
+      "families": [
+        "full"
+      ],
+      "contexts": 3,
+      "contrasts": [
+        {
+          "id": "C01",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_NEST_CAL_MIN",
+          "role": "component_freedom_vs_inherited_primary",
+          "primary": true
+        },
+        {
+          "id": "C02",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A100",
+          "role": "component_freedom_vs_unattenuated",
+          "primary": true
+        },
+        {
+          "id": "C03",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_NEST_CAL_MIN",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C04",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C05",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C06",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_ADD_F",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C07",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_HGB4_F",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C08",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_GLOBAL",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C09",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_ABS1SE",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C10",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C11",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_PAIRED",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C12",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_NEST_CAL_PAIRED",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C13",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_RAW_BCE_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C14",
+          "candidate": "FREE_MI",
+          "comparator": "CLIPPED_NEST_CAL_MIN",
+          "role": "matched_clipped_primary",
+          "primary": false
+        },
+        {
+          "id": "C15",
+          "candidate": "EXACT_NEST_CAL_MIN",
+          "comparator": "CLIPPED_NEST_CAL_MIN",
+          "role": "representation_inherited_primary",
+          "primary": false
+        },
+        {
+          "id": "C16",
+          "candidate": "CLIPPED_NEST_CAL_MIN",
+          "comparator": "HIST_NEST_CAL_MIN",
+          "role": "solver_inherited_primary",
+          "primary": false
+        },
+        {
+          "id": "C17",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A000",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C18",
+          "candidate": "EXACT_A000",
+          "comparator": "CLIPPED_A000",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C19",
+          "candidate": "CLIPPED_A000",
+          "comparator": "HIST_A000",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C20",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A025",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C21",
+          "candidate": "EXACT_A025",
+          "comparator": "CLIPPED_A025",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C22",
+          "candidate": "CLIPPED_A025",
+          "comparator": "HIST_A025",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C23",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A050",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C24",
+          "candidate": "EXACT_A050",
+          "comparator": "CLIPPED_A050",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C25",
+          "candidate": "CLIPPED_A050",
+          "comparator": "HIST_A050",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C26",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A075",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C27",
+          "candidate": "EXACT_A075",
+          "comparator": "CLIPPED_A075",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C28",
+          "candidate": "CLIPPED_A075",
+          "comparator": "HIST_A075",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C29",
+          "candidate": "EXACT_A100",
+          "comparator": "CLIPPED_A100",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C30",
+          "candidate": "CLIPPED_A100",
+          "comparator": "HIST_A100",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C31",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C32",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_ADD_F",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C33",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_HGB4_F",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C34",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C35",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C36",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_LEGACY_CAL_PAIRED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C37",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_NEST_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C38",
+          "candidate": "HIST_LEGACY_CAL_PAIRED",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C39",
+          "candidate": "HIST_RAW_BCE_MIN",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C40",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_HGB4_F",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C41",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_ADD_F",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C42",
+          "candidate": "HIST_LEGACY_CAL_ABS1SE",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C43",
+          "candidate": "HIST_LEGACY_CAL_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C44",
+          "candidate": "HIST_LEGACY_CAL_PAIRED",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C45",
+          "candidate": "HIST_RAW_BCE_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        }
+      ],
+      "primary_arm": "NEST_CAL_MIN",
+      "earlier_arm": "LEGACY_CAL_MIN",
+      "additive_arm": "ADD_F",
+      "hgb_arm": "HGB4_F",
+      "evidence_status": "exploratory_saved_model_comparison",
+      "historical_primary": {
+        "candidate": "NEST_CAL_MIN",
+        "comparator": "GLOBAL",
+        "view": "calibrated",
+        "metric": "bce",
+        "family": "transport_full"
+      }
+    },
+    "ctg": {
+      "dataset": "ctg",
+      "arms": [
+        "FREE_MI",
+        "EXACT_A000",
+        "EXACT_A025",
+        "EXACT_A050",
+        "EXACT_A075",
+        "EXACT_A100",
+        "CLIPPED_A000",
+        "CLIPPED_A025",
+        "CLIPPED_A050",
+        "CLIPPED_A075",
+        "CLIPPED_A100",
+        "HIST_ADD_FIXED",
+        "HIST_GLOBAL",
+        "HIST_HGB4",
+        "HIST_HGB4_BCE",
+        "HIST_LEGACY_CAL_ABS1SE",
+        "HIST_LEGACY_CAL_MIN",
+        "HIST_LEGACY_CAL_PAIRED",
+        "HIST_NEST_CAL_MIN",
+        "HIST_NEST_CAL_PAIRED",
+        "HIST_RAW_BCE_MIN",
+        "HIST_A000",
+        "HIST_A025",
+        "HIST_A050",
+        "HIST_A075",
+        "HIST_A100",
+        "EXACT_GLOBAL",
+        "EXACT_LEGACY_CAL_ABS1SE",
+        "EXACT_LEGACY_CAL_MIN",
+        "EXACT_LEGACY_CAL_PAIRED",
+        "EXACT_NEST_CAL_MIN",
+        "EXACT_NEST_CAL_PAIRED",
+        "EXACT_RAW_BCE_MIN",
+        "CLIPPED_GLOBAL",
+        "CLIPPED_LEGACY_CAL_ABS1SE",
+        "CLIPPED_LEGACY_CAL_MIN",
+        "CLIPPED_LEGACY_CAL_PAIRED",
+        "CLIPPED_NEST_CAL_MIN",
+        "CLIPPED_NEST_CAL_PAIRED",
+        "CLIPPED_RAW_BCE_MIN"
+      ],
+      "families": [
+        "full",
+        "half"
+      ],
+      "contexts": 45,
+      "contrasts": [
+        {
+          "id": "C01",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_NEST_CAL_PAIRED",
+          "role": "component_freedom_vs_inherited_primary",
+          "primary": true
+        },
+        {
+          "id": "C02",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A100",
+          "role": "component_freedom_vs_unattenuated",
+          "primary": true
+        },
+        {
+          "id": "C03",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_NEST_CAL_PAIRED",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C04",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C05",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_LEGACY_CAL_PAIRED",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C06",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_ADD_FIXED",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C07",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_HGB4",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C08",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_HGB4_BCE",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C09",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_GLOBAL",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C10",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_ABS1SE",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C11",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C12",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_PAIRED",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C13",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_NEST_CAL_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C14",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_RAW_BCE_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C15",
+          "candidate": "FREE_MI",
+          "comparator": "CLIPPED_NEST_CAL_PAIRED",
+          "role": "matched_clipped_primary",
+          "primary": false
+        },
+        {
+          "id": "C16",
+          "candidate": "EXACT_NEST_CAL_PAIRED",
+          "comparator": "CLIPPED_NEST_CAL_PAIRED",
+          "role": "representation_inherited_primary",
+          "primary": false
+        },
+        {
+          "id": "C17",
+          "candidate": "CLIPPED_NEST_CAL_PAIRED",
+          "comparator": "HIST_NEST_CAL_PAIRED",
+          "role": "solver_inherited_primary",
+          "primary": false
+        },
+        {
+          "id": "C18",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A000",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C19",
+          "candidate": "EXACT_A000",
+          "comparator": "CLIPPED_A000",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C20",
+          "candidate": "CLIPPED_A000",
+          "comparator": "HIST_A000",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C21",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A025",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C22",
+          "candidate": "EXACT_A025",
+          "comparator": "CLIPPED_A025",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C23",
+          "candidate": "CLIPPED_A025",
+          "comparator": "HIST_A025",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C24",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A050",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C25",
+          "candidate": "EXACT_A050",
+          "comparator": "CLIPPED_A050",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C26",
+          "candidate": "CLIPPED_A050",
+          "comparator": "HIST_A050",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C27",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A075",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C28",
+          "candidate": "EXACT_A075",
+          "comparator": "CLIPPED_A075",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C29",
+          "candidate": "CLIPPED_A075",
+          "comparator": "HIST_A075",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C30",
+          "candidate": "EXACT_A100",
+          "comparator": "CLIPPED_A100",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C31",
+          "candidate": "CLIPPED_A100",
+          "comparator": "HIST_A100",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C32",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C33",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_ADD_FIXED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C34",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_HGB4",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C35",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_HGB4_BCE",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C36",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C37",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C38",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_LEGACY_CAL_PAIRED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C39",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_NEST_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C40",
+          "candidate": "HIST_LEGACY_CAL_PAIRED",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C41",
+          "candidate": "HIST_RAW_BCE_MIN",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C42",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_HGB4",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C43",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_ADD_FIXED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C44",
+          "candidate": "HIST_LEGACY_CAL_ABS1SE",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C45",
+          "candidate": "HIST_LEGACY_CAL_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C46",
+          "candidate": "HIST_LEGACY_CAL_PAIRED",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C47",
+          "candidate": "HIST_RAW_BCE_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C48",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_HGB4_BCE",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C49",
+          "candidate": "HIST_HGB4_BCE",
+          "comparator": "HIST_HGB4",
+          "role": "historical_reproduction",
+          "primary": false
+        }
+      ],
+      "primary_arm": "NEST_CAL_PAIRED",
+      "earlier_arm": "LEGACY_CAL_PAIRED",
+      "additive_arm": "ADD_FIXED",
+      "hgb_arm": "HGB4",
+      "evidence_status": "exploratory_saved_model_comparison",
+      "historical_primary": {
+        "candidate": "NEST_CAL_PAIRED",
+        "comparator": "GLOBAL",
+        "view": "calibrated",
+        "metric": "bce",
+        "family": "full"
+      }
+    },
+    "arrhythmia": {
+      "dataset": "arrhythmia",
+      "arms": [
+        "FREE_MI",
+        "EXACT_A000",
+        "EXACT_A025",
+        "EXACT_A050",
+        "EXACT_A075",
+        "EXACT_A100",
+        "CLIPPED_A000",
+        "CLIPPED_A025",
+        "CLIPPED_A050",
+        "CLIPPED_A075",
+        "CLIPPED_A100",
+        "HIST_ADD_FIXED",
+        "HIST_GLOBAL",
+        "HIST_HGB4",
+        "HIST_HGB4_BCE",
+        "HIST_LEGACY_CAL_ABS1SE",
+        "HIST_LEGACY_CAL_MIN",
+        "HIST_LEGACY_CAL_PAIRED",
+        "HIST_NEST_CAL_MIN",
+        "HIST_NEST_CAL_PAIRED",
+        "HIST_RAW_BCE_MIN",
+        "HIST_A000",
+        "HIST_A025",
+        "HIST_A050",
+        "HIST_A075",
+        "HIST_A100",
+        "EXACT_GLOBAL",
+        "EXACT_LEGACY_CAL_ABS1SE",
+        "EXACT_LEGACY_CAL_MIN",
+        "EXACT_LEGACY_CAL_PAIRED",
+        "EXACT_NEST_CAL_MIN",
+        "EXACT_NEST_CAL_PAIRED",
+        "EXACT_RAW_BCE_MIN",
+        "CLIPPED_GLOBAL",
+        "CLIPPED_LEGACY_CAL_ABS1SE",
+        "CLIPPED_LEGACY_CAL_MIN",
+        "CLIPPED_LEGACY_CAL_PAIRED",
+        "CLIPPED_NEST_CAL_MIN",
+        "CLIPPED_NEST_CAL_PAIRED",
+        "CLIPPED_RAW_BCE_MIN"
+      ],
+      "families": [
+        "full",
+        "half"
+      ],
+      "contexts": 45,
+      "contrasts": [
+        {
+          "id": "C01",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_NEST_CAL_PAIRED",
+          "role": "component_freedom_vs_inherited_primary",
+          "primary": true
+        },
+        {
+          "id": "C02",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A100",
+          "role": "component_freedom_vs_unattenuated",
+          "primary": true
+        },
+        {
+          "id": "C03",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_NEST_CAL_PAIRED",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C04",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C05",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_LEGACY_CAL_PAIRED",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C06",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_ADD_FIXED",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C07",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_HGB4",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C08",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_HGB4_BCE",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C09",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_GLOBAL",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C10",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_ABS1SE",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C11",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C12",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_PAIRED",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C13",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_NEST_CAL_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C14",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_RAW_BCE_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C15",
+          "candidate": "FREE_MI",
+          "comparator": "CLIPPED_NEST_CAL_PAIRED",
+          "role": "matched_clipped_primary",
+          "primary": false
+        },
+        {
+          "id": "C16",
+          "candidate": "EXACT_NEST_CAL_PAIRED",
+          "comparator": "CLIPPED_NEST_CAL_PAIRED",
+          "role": "representation_inherited_primary",
+          "primary": false
+        },
+        {
+          "id": "C17",
+          "candidate": "CLIPPED_NEST_CAL_PAIRED",
+          "comparator": "HIST_NEST_CAL_PAIRED",
+          "role": "solver_inherited_primary",
+          "primary": false
+        },
+        {
+          "id": "C18",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A000",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C19",
+          "candidate": "EXACT_A000",
+          "comparator": "CLIPPED_A000",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C20",
+          "candidate": "CLIPPED_A000",
+          "comparator": "HIST_A000",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C21",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A025",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C22",
+          "candidate": "EXACT_A025",
+          "comparator": "CLIPPED_A025",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C23",
+          "candidate": "CLIPPED_A025",
+          "comparator": "HIST_A025",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C24",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A050",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C25",
+          "candidate": "EXACT_A050",
+          "comparator": "CLIPPED_A050",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C26",
+          "candidate": "CLIPPED_A050",
+          "comparator": "HIST_A050",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C27",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A075",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C28",
+          "candidate": "EXACT_A075",
+          "comparator": "CLIPPED_A075",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C29",
+          "candidate": "CLIPPED_A075",
+          "comparator": "HIST_A075",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C30",
+          "candidate": "EXACT_A100",
+          "comparator": "CLIPPED_A100",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C31",
+          "candidate": "CLIPPED_A100",
+          "comparator": "HIST_A100",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C32",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C33",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_ADD_FIXED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C34",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_HGB4",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C35",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_HGB4_BCE",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C36",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C37",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C38",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_LEGACY_CAL_PAIRED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C39",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_NEST_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C40",
+          "candidate": "HIST_LEGACY_CAL_PAIRED",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C41",
+          "candidate": "HIST_RAW_BCE_MIN",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C42",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_HGB4",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C43",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_ADD_FIXED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C44",
+          "candidate": "HIST_LEGACY_CAL_ABS1SE",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C45",
+          "candidate": "HIST_LEGACY_CAL_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C46",
+          "candidate": "HIST_LEGACY_CAL_PAIRED",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C47",
+          "candidate": "HIST_RAW_BCE_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C48",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_HGB4_BCE",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C49",
+          "candidate": "HIST_HGB4_BCE",
+          "comparator": "HIST_HGB4",
+          "role": "historical_reproduction",
+          "primary": false
+        }
+      ],
+      "primary_arm": "NEST_CAL_PAIRED",
+      "earlier_arm": "LEGACY_CAL_PAIRED",
+      "additive_arm": "ADD_FIXED",
+      "hgb_arm": "HGB4",
+      "evidence_status": "exploratory_saved_model_comparison",
+      "historical_primary": {
+        "candidate": "NEST_CAL_PAIRED",
+        "comparator": "GLOBAL",
+        "view": "calibrated",
+        "metric": "bce",
+        "family": "full"
+      }
+    },
+    "diabetes": {
+      "dataset": "diabetes",
+      "arms": [
+        "FREE_MI",
+        "EXACT_A000",
+        "EXACT_A025",
+        "EXACT_A050",
+        "EXACT_A075",
+        "EXACT_A100",
+        "CLIPPED_A000",
+        "CLIPPED_A025",
+        "CLIPPED_A050",
+        "CLIPPED_A075",
+        "CLIPPED_A100",
+        "HIST_ADD_FIXED",
+        "HIST_GLOBAL",
+        "HIST_HGB4",
+        "HIST_HGB4_BCE",
+        "HIST_LEGACY_CAL_ABS1SE",
+        "HIST_LEGACY_CAL_MIN",
+        "HIST_LEGACY_CAL_PAIRED",
+        "HIST_NEST_CAL_MIN",
+        "HIST_NEST_CAL_PAIRED",
+        "HIST_RAW_BCE_MIN",
+        "HIST_A000",
+        "HIST_A025",
+        "HIST_A050",
+        "HIST_A075",
+        "HIST_A100",
+        "EXACT_GLOBAL",
+        "EXACT_LEGACY_CAL_ABS1SE",
+        "EXACT_LEGACY_CAL_MIN",
+        "EXACT_LEGACY_CAL_PAIRED",
+        "EXACT_NEST_CAL_MIN",
+        "EXACT_NEST_CAL_PAIRED",
+        "EXACT_RAW_BCE_MIN",
+        "CLIPPED_GLOBAL",
+        "CLIPPED_LEGACY_CAL_ABS1SE",
+        "CLIPPED_LEGACY_CAL_MIN",
+        "CLIPPED_LEGACY_CAL_PAIRED",
+        "CLIPPED_NEST_CAL_MIN",
+        "CLIPPED_NEST_CAL_PAIRED",
+        "CLIPPED_RAW_BCE_MIN",
+        "A2_ADD_FIXED",
+        "A2_GLOBAL",
+        "A2_HGB4",
+        "A2_HGB4_BCE",
+        "A2_LEGACY_CAL_ABS1SE",
+        "A2_LEGACY_CAL_MIN",
+        "A2_LEGACY_CAL_PAIRED",
+        "A2_NEST_CAL_MIN",
+        "A2_NEST_CAL_PAIRED",
+        "A2_RAW_BCE_MIN",
+        "A2_A000",
+        "A2_A025",
+        "A2_A050",
+        "A2_A075",
+        "A2_A100"
+      ],
+      "families": [
+        "full",
+        "half"
+      ],
+      "contexts": 45,
+      "contrasts": [
+        {
+          "id": "C01",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_NEST_CAL_PAIRED",
+          "role": "component_freedom_vs_inherited_primary",
+          "primary": true
+        },
+        {
+          "id": "C02",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A100",
+          "role": "component_freedom_vs_unattenuated",
+          "primary": true
+        },
+        {
+          "id": "C03",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_NEST_CAL_PAIRED",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C04",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C05",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_LEGACY_CAL_PAIRED",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C06",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_ADD_FIXED",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C07",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_HGB4",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C08",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_HGB4_BCE",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C09",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_GLOBAL",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C10",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_ABS1SE",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C11",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C12",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_PAIRED",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C13",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_NEST_CAL_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C14",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_RAW_BCE_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C15",
+          "candidate": "FREE_MI",
+          "comparator": "CLIPPED_NEST_CAL_PAIRED",
+          "role": "matched_clipped_primary",
+          "primary": false
+        },
+        {
+          "id": "C16",
+          "candidate": "EXACT_NEST_CAL_PAIRED",
+          "comparator": "CLIPPED_NEST_CAL_PAIRED",
+          "role": "representation_inherited_primary",
+          "primary": false
+        },
+        {
+          "id": "C17",
+          "candidate": "CLIPPED_NEST_CAL_PAIRED",
+          "comparator": "HIST_NEST_CAL_PAIRED",
+          "role": "solver_inherited_primary",
+          "primary": false
+        },
+        {
+          "id": "C18",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A000",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C19",
+          "candidate": "EXACT_A000",
+          "comparator": "CLIPPED_A000",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C20",
+          "candidate": "CLIPPED_A000",
+          "comparator": "HIST_A000",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C21",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A025",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C22",
+          "candidate": "EXACT_A025",
+          "comparator": "CLIPPED_A025",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C23",
+          "candidate": "CLIPPED_A025",
+          "comparator": "HIST_A025",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C24",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A050",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C25",
+          "candidate": "EXACT_A050",
+          "comparator": "CLIPPED_A050",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C26",
+          "candidate": "CLIPPED_A050",
+          "comparator": "HIST_A050",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C27",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A075",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C28",
+          "candidate": "EXACT_A075",
+          "comparator": "CLIPPED_A075",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C29",
+          "candidate": "CLIPPED_A075",
+          "comparator": "HIST_A075",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C30",
+          "candidate": "EXACT_A100",
+          "comparator": "CLIPPED_A100",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C31",
+          "candidate": "CLIPPED_A100",
+          "comparator": "HIST_A100",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C32",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C33",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_ADD_FIXED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C34",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_HGB4",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C35",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_HGB4_BCE",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C36",
+          "candidate": "FREE_MI",
+          "comparator": "A2_NEST_CAL_PAIRED",
+          "role": "A2_historical_companion",
+          "primary": false
+        },
+        {
+          "id": "C37",
+          "candidate": "FREE_MI",
+          "comparator": "A2_GLOBAL",
+          "role": "A2_historical_companion",
+          "primary": false
+        },
+        {
+          "id": "C38",
+          "candidate": "FREE_MI",
+          "comparator": "A2_ADD_FIXED",
+          "role": "A2_historical_companion",
+          "primary": false
+        },
+        {
+          "id": "C39",
+          "candidate": "FREE_MI",
+          "comparator": "A2_HGB4",
+          "role": "A2_historical_companion",
+          "primary": false
+        },
+        {
+          "id": "C40",
+          "candidate": "FREE_MI",
+          "comparator": "A2_HGB4_BCE",
+          "role": "A2_historical_companion",
+          "primary": false
+        },
+        {
+          "id": "C41",
+          "candidate": "CLIPPED_A000",
+          "comparator": "A2_A000",
+          "role": "fixed_alpha_vs_A2_solver",
+          "primary": false
+        },
+        {
+          "id": "C42",
+          "candidate": "A2_A000",
+          "comparator": "HIST_A000",
+          "role": "A2_historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C43",
+          "candidate": "CLIPPED_A025",
+          "comparator": "A2_A025",
+          "role": "fixed_alpha_vs_A2_solver",
+          "primary": false
+        },
+        {
+          "id": "C44",
+          "candidate": "A2_A025",
+          "comparator": "HIST_A025",
+          "role": "A2_historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C45",
+          "candidate": "CLIPPED_A050",
+          "comparator": "A2_A050",
+          "role": "fixed_alpha_vs_A2_solver",
+          "primary": false
+        },
+        {
+          "id": "C46",
+          "candidate": "A2_A050",
+          "comparator": "HIST_A050",
+          "role": "A2_historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C47",
+          "candidate": "CLIPPED_A075",
+          "comparator": "A2_A075",
+          "role": "fixed_alpha_vs_A2_solver",
+          "primary": false
+        },
+        {
+          "id": "C48",
+          "candidate": "A2_A075",
+          "comparator": "HIST_A075",
+          "role": "A2_historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C49",
+          "candidate": "CLIPPED_A100",
+          "comparator": "A2_A100",
+          "role": "fixed_alpha_vs_A2_solver",
+          "primary": false
+        },
+        {
+          "id": "C50",
+          "candidate": "A2_A100",
+          "comparator": "HIST_A100",
+          "role": "A2_historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C51",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C52",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C53",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_LEGACY_CAL_PAIRED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C54",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_NEST_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C55",
+          "candidate": "HIST_LEGACY_CAL_PAIRED",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C56",
+          "candidate": "HIST_RAW_BCE_MIN",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C57",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_HGB4",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C58",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_ADD_FIXED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C59",
+          "candidate": "HIST_LEGACY_CAL_ABS1SE",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C60",
+          "candidate": "HIST_LEGACY_CAL_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C61",
+          "candidate": "HIST_LEGACY_CAL_PAIRED",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C62",
+          "candidate": "HIST_RAW_BCE_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C63",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_HGB4_BCE",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C64",
+          "candidate": "HIST_HGB4_BCE",
+          "comparator": "HIST_HGB4",
+          "role": "historical_reproduction",
+          "primary": false
+        }
+      ],
+      "primary_arm": "NEST_CAL_PAIRED",
+      "earlier_arm": "LEGACY_CAL_PAIRED",
+      "additive_arm": "ADD_FIXED",
+      "hgb_arm": "HGB4",
+      "evidence_status": "retrospective_outcome_exposed; Diabetes originalfailedgate retained with A2 companion",
+      "historical_primary": {
+        "candidate": "NEST_CAL_PAIRED",
+        "comparator": "GLOBAL",
+        "view": "calibrated",
+        "metric": "bce",
+        "family": "full"
+      }
+    },
+    "smart_development": {
+      "dataset": "smart_development",
+      "arms": [
+        "FREE_MI",
+        "EXACT_A000",
+        "EXACT_A025",
+        "EXACT_A050",
+        "EXACT_A075",
+        "EXACT_A100",
+        "CLIPPED_A000",
+        "CLIPPED_A025",
+        "CLIPPED_A050",
+        "CLIPPED_A075",
+        "CLIPPED_A100",
+        "HIST_ADD_F",
+        "HIST_GLOBAL",
+        "HIST_HGB4_F",
+        "HIST_LEGACY_CAL_ABS1SE",
+        "HIST_LEGACY_CAL_MIN",
+        "HIST_LEGACY_CAL_PAIRED",
+        "HIST_NEST_CAL_MIN",
+        "HIST_NEST_CAL_PAIRED",
+        "HIST_RAW_BCE_MIN",
+        "HIST_A000",
+        "HIST_A025",
+        "HIST_A050",
+        "HIST_A075",
+        "HIST_A100",
+        "EXACT_GLOBAL",
+        "EXACT_LEGACY_CAL_ABS1SE",
+        "EXACT_LEGACY_CAL_MIN",
+        "EXACT_LEGACY_CAL_PAIRED",
+        "EXACT_NEST_CAL_MIN",
+        "EXACT_NEST_CAL_PAIRED",
+        "EXACT_RAW_BCE_MIN",
+        "CLIPPED_GLOBAL",
+        "CLIPPED_LEGACY_CAL_ABS1SE",
+        "CLIPPED_LEGACY_CAL_MIN",
+        "CLIPPED_LEGACY_CAL_PAIRED",
+        "CLIPPED_NEST_CAL_MIN",
+        "CLIPPED_NEST_CAL_PAIRED",
+        "CLIPPED_RAW_BCE_MIN"
+      ],
+      "families": [
+        "full",
+        "half"
+      ],
+      "contexts": 45,
+      "contrasts": [
+        {
+          "id": "C01",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_NEST_CAL_MIN",
+          "role": "component_freedom_vs_inherited_primary",
+          "primary": true
+        },
+        {
+          "id": "C02",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A100",
+          "role": "component_freedom_vs_unattenuated",
+          "primary": true
+        },
+        {
+          "id": "C03",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_NEST_CAL_MIN",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C04",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C05",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C06",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_ADD_F",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C07",
+          "candidate": "FREE_MI",
+          "comparator": "HIST_HGB4_F",
+          "role": "historical_procedure_or_alternative",
+          "primary": false
+        },
+        {
+          "id": "C08",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_GLOBAL",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C09",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_ABS1SE",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C10",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C11",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_LEGACY_CAL_PAIRED",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C12",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_NEST_CAL_PAIRED",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C13",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_RAW_BCE_MIN",
+          "role": "inherited_scalar_selector",
+          "primary": false
+        },
+        {
+          "id": "C14",
+          "candidate": "FREE_MI",
+          "comparator": "CLIPPED_NEST_CAL_MIN",
+          "role": "matched_clipped_primary",
+          "primary": false
+        },
+        {
+          "id": "C15",
+          "candidate": "EXACT_NEST_CAL_MIN",
+          "comparator": "CLIPPED_NEST_CAL_MIN",
+          "role": "representation_inherited_primary",
+          "primary": false
+        },
+        {
+          "id": "C16",
+          "candidate": "CLIPPED_NEST_CAL_MIN",
+          "comparator": "HIST_NEST_CAL_MIN",
+          "role": "solver_inherited_primary",
+          "primary": false
+        },
+        {
+          "id": "C17",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A000",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C18",
+          "candidate": "EXACT_A000",
+          "comparator": "CLIPPED_A000",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C19",
+          "candidate": "CLIPPED_A000",
+          "comparator": "HIST_A000",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C20",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A025",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C21",
+          "candidate": "EXACT_A025",
+          "comparator": "CLIPPED_A025",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C22",
+          "candidate": "CLIPPED_A025",
+          "comparator": "HIST_A025",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C23",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A050",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C24",
+          "candidate": "EXACT_A050",
+          "comparator": "CLIPPED_A050",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C25",
+          "candidate": "CLIPPED_A050",
+          "comparator": "HIST_A050",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C26",
+          "candidate": "FREE_MI",
+          "comparator": "EXACT_A075",
+          "role": "fixed_alpha_component_freedom",
+          "primary": false
+        },
+        {
+          "id": "C27",
+          "candidate": "EXACT_A075",
+          "comparator": "CLIPPED_A075",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C28",
+          "candidate": "CLIPPED_A075",
+          "comparator": "HIST_A075",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C29",
+          "candidate": "EXACT_A100",
+          "comparator": "CLIPPED_A100",
+          "role": "fixed_alpha_representation",
+          "primary": false
+        },
+        {
+          "id": "C30",
+          "candidate": "CLIPPED_A100",
+          "comparator": "HIST_A100",
+          "role": "fixed_alpha_solver",
+          "primary": false
+        },
+        {
+          "id": "C31",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C32",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_ADD_F",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C33",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_HGB4_F",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C34",
+          "candidate": "HIST_NEST_CAL_MIN",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C35",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C36",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_LEGACY_CAL_PAIRED",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C37",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_NEST_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C38",
+          "candidate": "HIST_LEGACY_CAL_PAIRED",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C39",
+          "candidate": "HIST_RAW_BCE_MIN",
+          "comparator": "HIST_LEGACY_CAL_MIN",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C40",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_HGB4_F",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C41",
+          "candidate": "HIST_NEST_CAL_PAIRED",
+          "comparator": "HIST_ADD_F",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C42",
+          "candidate": "HIST_LEGACY_CAL_ABS1SE",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C43",
+          "candidate": "HIST_LEGACY_CAL_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C44",
+          "candidate": "HIST_LEGACY_CAL_PAIRED",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        },
+        {
+          "id": "C45",
+          "candidate": "HIST_RAW_BCE_MIN",
+          "comparator": "HIST_GLOBAL",
+          "role": "historical_reproduction",
+          "primary": false
+        }
+      ],
+      "primary_arm": "NEST_CAL_MIN",
+      "earlier_arm": "LEGACY_CAL_MIN",
+      "additive_arm": "ADD_F",
+      "hgb_arm": "HGB4_F",
+      "evidence_status": "exploratory_saved_model_comparison",
+      "historical_primary": {
+        "candidate": "HIST_NEST_CAL_MIN",
+        "comparator": "HIST_LEGACY_CAL_MIN",
+        "metric": "bce",
+        "family": "full"
+      }
+    }
+  },
+  "verification": {
+    "point_abs_tolerance": 1e-10,
+    "weighted_abs_tolerance": 1e-10,
+    "weighted_reference_draws": 3,
+    "independent_second_pass": true
+  },
+  "eta_sensitivity": "For all11newprofiles report stable eta BCE at samefold/half/repeataggregation; compare probabilityBCE and report maximumpercell/overall discrepancy, no newhead selection. No eta available for historicalmethods.",
+  "coefficient_summary": "Perblock/trainingamount means,min,max,signcounts of raw andstandardized coefficients and source conditioning; no effectivealpha ratio oroutcome-driven subgrouping.",
+  "forbidden": [
+    "model fitting",
+    "model inference",
+    "producer code changes",
+    "source artifact changes",
+    "selector changes",
+    "outcome-based exclusions",
+    "p-values",
+    "win-probability claims",
+    "clinical benefit claims",
+    "publication acceptance probabilities"
+  ],
+  "reporting_scope": "All five blocks, both trainingamounts whereavailable, everyrequiredcontrast/metric, retainedsourcefailures andpostF1exportrepair. No pooledclinicalendpoint.",
+  "expected_logical_cells": 7947,
+  "primary_metric": "bce",
+  "aggregation": {
+    "full": "equal5fold metric/rate mean thenequal3repeat mean",
+    "half": "mean2half metrics/rates withinfold, equal5fold mean, equal3repeat mean",
+    "transport": "equal3repeat metrics/rates",
+    "missing": "NaNs propagate; no nanmean/imputation/redraw or unqualified partial aggregate"
+  }
+}

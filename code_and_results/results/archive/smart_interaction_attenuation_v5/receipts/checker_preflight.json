@@ -1,0 +1,19 @@
+{
+  "stage": "preflight",
+  "root": "<research_checkout>/artifacts/smart_interaction_attenuation/v5",
+  "seconds": 0.09951186180114746,
+  "n_checks": 173,
+  "n_failed": 0,
+  "failed": [],
+  "fitting_calls": 0,
+  "independence": "this file does not import ecg_smart_attenuation_v5 nor any producer selection/threshold/aggregation/\nidentity function. Shared primitives (documented limitation): numpy/scipy/pandas, joblib model loading, the pinned\nInterpretML native bin-index generator and decision_function/eval_terms/predict_proba of the saved models.",
+  "subset": [],
+  "started_utc": "2026-11-30T01:58:10Z",
+  "ended_utc": "2026-11-30T01:58:11Z",
+  "checker_sha256": "d0544244c747568c8a781cf7c818aa48ef7fd5903fb8bad153ee88f42c792930",
+  "invocation": "scripts/check_smart_interaction_attenuation_v5.py preflight",
+  "environment": {
+    "python": "3.13.9",
+    "cwd": "<research_checkout>"
+  }
+}

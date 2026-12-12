@@ -1,0 +1,144 @@
+{
+  "status": "PASS",
+  "created_utc": "2026-12-04T04:09:14.143445+00:00",
+  "independence": "Separate agent script; no imports from v8 producer or analysis implementation. Used pandas/NumPy and sklearn source-point references. AI review, not human audit.",
+  "analysis_freeze_sha256": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a",
+  "lanes": {
+    "smart_transport": {
+      "cells": 27,
+      "rows": 3287,
+      "events": 209,
+      "groups": 3287,
+      "unit": "released records; exact-original-vector clusters, not verified patients",
+      "evidence_status": "verified",
+      "arm_summaries": 90,
+      "contrast_summaries": 150,
+      "relative_bce_summaries": 30,
+      "completion_sha256": "6415a999a01f27f6bd66d7e0af65a2fed045dde1007f8ced9a1921a5ae7d724b",
+      "saved_draws_sha256": "33d610c7db8e051cb7ab2a9ea4e4a3a28d8b3a27535e6a16b28ffc98c8fd9f33"
+    },
+    "ctg": {
+      "cells": 450,
+      "rows": 2126,
+      "events": 471,
+      "groups": 2112,
+      "unit": "released records; exact-original-vector clusters, not verified patients",
+      "evidence_status": "verified",
+      "arm_summaries": 200,
+      "contrast_summaries": 360,
+      "relative_bce_summaries": 72,
+      "completion_sha256": "ba10d0120c3ff51972e0f0245e5fb76db2473b8aa362a8e791e8e5856ffc676e",
+      "saved_draws_sha256": "ea01234f6f9095db2820a0f1ed33be15adee26b33daa2afc8a87b9e6e8276b55"
+    },
+    "arrhythmia": {
+      "cells": 450,
+      "rows": 430,
+      "events": 185,
+      "groups": 430,
+      "unit": "released records; exact-original-vector clusters, not verified patients",
+      "evidence_status": "verified",
+      "arm_summaries": 200,
+      "contrast_summaries": 360,
+      "relative_bce_summaries": 72,
+      "completion_sha256": "83d8437a85541a5bb22eb27e8e72bd878291c45a187d96bfa33f3fbb47135af5",
+      "saved_draws_sha256": "7a0002a7ea781a77d797a0b624927334b1cb8763f4ea625f07971c3a59aa233a"
+    },
+    "diabetes": {
+      "cells": 450,
+      "rows": 20000,
+      "events": 1832,
+      "groups": 20000,
+      "unit": "one eligibility-selected encounter per patient (numeric-ID rule, not chronological)",
+      "evidence_status": "as_executed_numerical_gate_failed",
+      "arm_summaries": 200,
+      "contrast_summaries": 360,
+      "relative_bce_summaries": 72,
+      "completion_sha256": "53ce12f55284890c1b1116efdb57b2bab2f378bc1e5bbea316d059d3d84dbe5f",
+      "saved_draws_sha256": "73383a358d781e22e5f2f67903054c25c378539b3e1781bc232061825e629758"
+    }
+  },
+  "checks": {
+    "freeze_binding": 4,
+    "cell_metric_count": 4,
+    "cell_policy_count": 4,
+    "unique_metric_cells": 4,
+    "evidence_labels": 39,
+    "cell_matrix": 13905,
+    "saved_draw_shapes": 4,
+    "repeat_aggregation": 2070,
+    "arm_registry": 4,
+    "arm_aggregation": 690,
+    "band_draw_counts": 3666,
+    "band_status": 3666,
+    "band_quantiles": 3666,
+    "contrast_registry": 4,
+    "contrast_points": 1230,
+    "contrast_repeat_differences": 1230,
+    "favorable_repeat_count": 1230,
+    "relative_bce_point": 246,
+    "policy_aggregation": 345,
+    "policy_contrast": 615,
+    "policy_from_counts": 1377,
+    "policy_support": 1377,
+    "primary_registry": 4,
+    "dataset_source_support": 4,
+    "smart_group_order": 1,
+    "dataset_group_count": 4,
+    "source_prediction_hash": 16,
+    "source_label_alignment": 16,
+    "source_sklearn_points": 32,
+    "source_policy_cutoff": 16,
+    "source_policy_counts": 16,
+    "half_members": 6750,
+    "half_minus_full": 540,
+    "public_group_key_universe": 3,
+    "whole_matrix_counts": 4
+  },
+  "max_abs_errors": {
+    "repeat_aggregation": 0,
+    "arm_aggregation": 0,
+    "band_quantiles": 2.5326962749261384e-16,
+    "contrast_points": 1.8518173106052416e-16,
+    "contrast_repeat_differences": 0,
+    "relative_bce_point": 0,
+    "policy_aggregation": 0,
+    "policy_contrast": 2.220446049250313e-16,
+    "policy_from_counts": 0,
+    "source_sklearn_points": 9.992007221626409e-16,
+    "source_policy_counts": 0,
+    "half_minus_full": 0
+  },
+  "source_cells_independently_checked": 16,
+  "failures": [],
+  "scope": "All cell-to-fold-half-to-repeat aggregation, fixed contrast registry, relative-BCE ratio of means, policies, primary registry, saved-draw quantiles and first sorted context candidate/GLOBAL/additive/HGB source metrics. No new bootstrap run, fit or model inference.",
+  "limits": "Quantile checks authenticate arithmetic on saved draws, not independent regeneration of all 10000 resamples. Published clinical efficacy/novelty not assessed. Diabetes numerical-failure disposition retained.",
+  "narrative_review": {
+    "status": "PASS",
+    "table_and_identity_numeric_checks": 512,
+    "failures": [],
+    "report_sha256": "e56c559ebc27f702c64852c4afd826cbb2e33a7fc8fd73fb55a4598f514a16a7",
+    "checked": "All eight numeric Markdown tables against independently verified outputs/cost receipts; prediction-file aliases claimed in SMART, CTG and Diabetes; additional raw-BCE/additive prose values; interpretation scope reviewed. This does not independently re-audit the separate training-only Diabetes gradient diagnosis."
+  },
+  "labeling_caveat": {
+    "status": "RESOLVED_BY_TABLE_README",
+    "detail": "selector_frequency and half_agreement lack an evidence_status column; README explicitly binds every Diabetes row to the lane-wide failed numerical gate. Every performance-comparison table carries the failed status."
+  },
+  "reproduction_scripts": {
+    "exported_utc": "2026-12-04T04:15:43.295329+00:00",
+    "scripts": [
+      {
+        "path": "artifacts/public_selection_analysis/v8/verification/independent_review/numerical_review.py",
+        "sha256": "0fec27290f0607efb34b5601fed4f2f81aab5ec42d9d5e243f0be8a4d2cb09ad",
+        "bytes": 13492,
+        "provenance": "Exact final executed Python heredoc body: agent functions store v8_audit_script plus the appended newline from execution call call_fab0589980844bd0add8f600d48cd96e."
+      },
+      {
+        "path": "artifacts/public_selection_analysis/v8/verification/independent_review/narrative_review.py",
+        "sha256": "8e025fb6e3c36e371896a3c91d5ef804889a919cba660f61cfa594be840ee5b7",
+        "bytes": 6510,
+        "provenance": "Exact Python heredoc body extracted by JSON decoding cmd from recorded custom tool call call_efbf9932e31f4ecf9eaadf0b1d573b05."
+      }
+    ],
+    "execution": "Preserved only; neither script rerun during export. Both expect execution from repository root. Narrative review reads the report version hash recorded in narrative_review; both scripts write their original aggregate review outputs if deliberately rerun."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-11-27T18:33:22.953486+00:00",
+  "checks": {
+    "frozen_scientific_sources_unchanged": 18,
+    "v1_v2_files_unchanged_since_baseline": 5043,
+    "v1_prior_checked_files_unchanged": 182,
+    "pair_universes": {
+      "C": 300,
+      "F": 2701
+    },
+    "new_cells": 255,
+    "base_fit_records": 5880,
+    "max_prediction_error": 0.0,
+    "max_metric_error": 0.0,
+    "zero_pair_final_models": 0,
+    "aliases": 30,
+    "reused_and_historical_cells": 90,
+    "overall_metric_rows": 250,
+    "max_aggregate_error": 9.71445146547012e-17,
+    "contrast_rows": 540,
+    "max_contrast_error": 9.974659986866641e-17,
+    "screen_contexts": 268,
+    "screen_fit_records": 3484,
+    "probes": 8,
+    "fit_start_events": 9372,
+    "active_hours": 1.261260218222936
+  },
+  "performed": [
+    "frozen v3 source/input hashes",
+    "v1/v2 snapshot and frozen-source preservation",
+    "manifest-bound 25/74 inputs and 300/2701 pair universes",
+    "255 new cells: receipts, eval keysets, nested fit row/label identities, no outer rows",
+    "inner-only candidate selection recomputed",
+    "sigmoid refit and formula, threshold rule",
+    "saved-model raw/calibrated reproduction and policy flags",
+    "all five metrics recomputed",
+    "EBM term inventories (main, unique pairs, k, nonzero) and fitted dimensions",
+    "aligned FAST/Frequency pair lists recomputed from saved strengths",
+    "two-stage adaptive aliases recomputed independently",
+    "reused v2 and historical v1 controls reproduced",
+    "fold->repeat->overall aggregation and contrasts",
+    "probe rankings and summary values",
+    "attempt ceiling and active cap"
+  ],
+  "not_performed": [
+    "refitting any model",
+    "bag/subsample regeneration (needs the frozen v2 seed helper; done by the producer verifier)",
+    "latency re-measurement",
+    "external data",
+    "statistical inference, clinical or contribution interpretation"
+  ],
+  "external_access": false,
+  "training_performed": false,
+  "notes": []
+}

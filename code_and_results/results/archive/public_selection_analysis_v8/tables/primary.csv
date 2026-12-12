@@ -1,0 +1,5 @@
+dataset,evidence_status,family,candidate,comparator,view,metric,candidate_mean,comparator_mean,diff_r2027,diff_r2028,diff_r2029,favorable_repeats,point,band_lower,band_upper,valid_draws,invalid_draws,band_status
+smart_transport,verified,full,NEST_CAL_MIN,GLOBAL,calibrated,bce,0.15690870471436638,0.15883582987503445,-0.0013658814644857964,-0.0025779745825209033,-0.0018375194349974089,3,-0.0019271251606680362,-0.003401263287081787,-0.000484491009685424,10000,0,available
+ctg,verified,full,NEST_CAL_PAIRED,GLOBAL,calibrated,bce,0.12084223806036641,0.12084223806036641,0.0,0.0,0.0,0,0.0,0.0,0.0,10000,0,available
+arrhythmia,verified,full,NEST_CAL_PAIRED,GLOBAL,calibrated,bce,0.41172370779354767,0.4310382162613351,-0.017862316897551578,-0.022930196527229607,-0.017151011978580932,3,-0.019314508467787372,-0.03232740405258551,-0.005631898118464414,10000,0,available
+diabetes,as_executed_numerical_gate_failed,full,NEST_CAL_PAIRED,GLOBAL,calibrated,bce,0.2944325648821484,0.2944325648821484,0.0,0.0,0.0,0,0.0,0.0,0.0,10000,0,available

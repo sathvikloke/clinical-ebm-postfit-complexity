@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE",
+  "context_count": 45,
+  "profile_metric_rows": 2250,
+  "baseline_eligibility_matches": true,
+  "adaptive_calibrated_matches_prior": true,
+  "new_fits": 0,
+  "new_inference": 0,
+  "patient_rows_read": 0,
+  "new_resampling": 0,
+  "freeze_sha256": "a9cd6b787bebf8ed846a14476f54314a0ae8c0606197c6742ed5bed36eb98fd3"
+}

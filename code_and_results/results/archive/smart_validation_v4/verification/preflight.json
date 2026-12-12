@@ -1,0 +1,666 @@
+{
+  "utc": "2026-11-29T07:16:48Z",
+  "records": [
+    {
+      "check": "V01.DATA.DERIVATION",
+      "status": "PASS",
+      "observed": {
+        "rows": 4026,
+        "events": 210,
+        "sha256": "f0f0ee9906af1c5c70ef2195d1ff5f68f26ff7e302aad28a3251ef66efba0e91"
+      }
+    },
+    {
+      "check": "V01.DATA.EXTERNAL_HASH",
+      "status": "PASS",
+      "observed": "whole-file sha256 only; no rows parsed"
+    },
+    {
+      "check": "V01.DATA.GROUPS",
+      "status": "PASS",
+      "observed": {
+        "groups": 4023,
+        "multi_row_groups": 1,
+        "largest_group": 4
+      }
+    },
+    {
+      "check": "V01.DATA.MISSINGNESS",
+      "status": "PASS",
+      "observed": {
+        "rows_full_missing": 583,
+        "rows_compact_missing": 14
+      }
+    },
+    {
+      "check": "V01.FEATURES.ORDER",
+      "status": "PASS",
+      "observed": {
+        "compact_digest": "eff70750216086e0610309f606c76a674ca1eeb4ce29951de64b5090c80f2b64",
+        "full_digest": "8ec8bae20f259691b113e6ff000fe6f83a21c3cafb36ef050a5d6e87a05ec7c5",
+        "compact_to_full": [
+          0,
+          1,
+          3,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73
+        ]
+      }
+    },
+    {
+      "check": "V01.MANIFEST.FINAL.r2027",
+      "status": "PASS",
+      "observed": {
+        "rows": 4026,
+        "rows_digest": "2b05fbc228f673dba825177b8f2ea9b9cbc00f8f493e0c5a2952df51f0177b00",
+        "inner": [
+          "f51dde5ff4cc29611b66f937fd36844df071e1619e9e6e5a5df7aa4f151ce550",
+          "7cc64960d69da76082537db3838c1a614ae5e50618ecc6104d01dd7345c2eda8",
+          "9688d04b702862f13d5e18b8f90ab3dad34a45c978a407ad192e815de7b1e164"
+        ],
+        "cal": [
+          "fb005f6ff5eb3c424ca4d249db862973637c327610cec577ca272dbf1eda3a2c",
+          "a02c64fb9cb824e2c3cce8917a841b73a179bfefc1e2534abbec9156edc07fba",
+          "af334377ec3ef30de3625d2cebe9a66d8e0d9978614954d8a5904ce2ad68648d"
+        ]
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2027.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1612,
+        "events": 95,
+        "eval": 803,
+        "rows_digest": "ab0b6a27182958e868209fd202436f6c11aca512aa687cd9f6e14f8d1bdc3a79",
+        "eval_digest": "26a6a40e52b72a2b33812e8554a601f47c50bde14349c980398195de65374927"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2027.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1611,
+        "events": 73,
+        "eval": 803,
+        "rows_digest": "1e12a15b860742e413e947e2fc109843da1c87190f00834d1b185fa285a743f0",
+        "eval_digest": "26a6a40e52b72a2b33812e8554a601f47c50bde14349c980398195de65374927"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2027.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1609,
+        "events": 80,
+        "eval": 808,
+        "rows_digest": "abc4649bf431b2911ae3978d8bb903ef771d4de985384addcb31c69aacadedda",
+        "eval_digest": "df3e740e9d796f6f3e0e2874e8fc504963cdf0a8f90629ee80e8756664b1d0f9"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2027.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1609,
+        "events": 95,
+        "eval": 808,
+        "rows_digest": "2628c7b02e5a8c3424b82e1e7d1484bf938622b5e4ece4ef0ba74026ad25d759",
+        "eval_digest": "df3e740e9d796f6f3e0e2874e8fc504963cdf0a8f90629ee80e8756664b1d0f9"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2027.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1607,
+        "events": 85,
+        "eval": 805,
+        "rows_digest": "1f4e38084e0ec56b250f0d680bbf156cebd9061abb07a3d05b22fccb1302a315",
+        "eval_digest": "0e4065c051cb5abebbd66da4fea0622e2ca9a3e827b2fcbe0c819422c1eb6917"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2027.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1614,
+        "events": 80,
+        "eval": 805,
+        "rows_digest": "90828b463623f29eba30ce63af05a1473e9dfdac1f8cdf126818738a5ae7014c",
+        "eval_digest": "0e4065c051cb5abebbd66da4fea0622e2ca9a3e827b2fcbe0c819422c1eb6917"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2027.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1611,
+        "events": 76,
+        "eval": 805,
+        "rows_digest": "89a713c2fb1ece31ad765c8ff9bcdd57e9a462017192ca33d92e9e3b364cac1b",
+        "eval_digest": "989b52980dbeef0b5c676949de8db6ba0d1fe904723140e0e3ab53fb18a42591"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2027.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1610,
+        "events": 90,
+        "eval": 805,
+        "rows_digest": "81d0486a726c93611564c7851d5c100159a0f2ebdfbd28d0a89358b6c915d811",
+        "eval_digest": "989b52980dbeef0b5c676949de8db6ba0d1fe904723140e0e3ab53fb18a42591"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2027.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1608,
+        "events": 72,
+        "eval": 805,
+        "rows_digest": "4451d8360645ebbc1ec8f9a04e48a52f1bd9c8161848234e38b35db78008b7e5",
+        "eval_digest": "350408e8c40011c8a1b2d0e7b37d9fce98f6db8bc19869ff10d2cea9596e9c59"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2027.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1613,
+        "events": 94,
+        "eval": 805,
+        "rows_digest": "c9a3b91a409148f6aed9f83198a632470d61b0f18cbab9408cddb92eba8f062c",
+        "eval_digest": "350408e8c40011c8a1b2d0e7b37d9fce98f6db8bc19869ff10d2cea9596e9c59"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.FINAL.r2028",
+      "status": "PASS",
+      "observed": {
+        "rows": 4026,
+        "rows_digest": "2b05fbc228f673dba825177b8f2ea9b9cbc00f8f493e0c5a2952df51f0177b00",
+        "inner": [
+          "57f9cbb37037ef99594efe9932ee57854b68730edc328b3965af344d0d9ddc0e",
+          "2ea807fb9d7a6b2ffbf2cf7ee45bb694a814dce2fcb9576fff1f904ed0de17ad",
+          "83b5b0d7f6d0fb0a082f3a6bb641badacde23d6d9173da54a46b41ef3b325151"
+        ],
+        "cal": [
+          "ba9bd48cd3a279c0fa72bbd37eb8036a6116d92da2bd1785d46cd1591a6b4b76",
+          "79d68a9d8be321f537453734f181dc6f167afeeef9d93f28748bab3a88e2e138",
+          "ac889ec6e18e10282e972f1849c1b95195ea001ec077cfa7969f651845df8bf3"
+        ]
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2028.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1608,
+        "events": 92,
+        "eval": 803,
+        "rows_digest": "d302337b0287cbff209ef5c74c961ee4491ead83a5f7a059ca0e265e4bd2f647",
+        "eval_digest": "0e9632c6259656e4b88c0e902b4b5c865bff9a4dcf1b8788ace94215bc210aad"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2028.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1615,
+        "events": 77,
+        "eval": 803,
+        "rows_digest": "4d66d54639b47fc22b68378865cae1db8d40e52cba108c07b5ceca6473be0c2e",
+        "eval_digest": "0e9632c6259656e4b88c0e902b4b5c865bff9a4dcf1b8788ace94215bc210aad"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2028.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1609,
+        "events": 88,
+        "eval": 808,
+        "rows_digest": "b90d7bd13018ff8393f388c64a03d8b3edb8288c28130ef8a4ec78b929862c1c",
+        "eval_digest": "01efe9b6a4fa33284e1ac16813fcfb7b3e1b0696deb2c9cd5608ec9ef9357690"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2028.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1609,
+        "events": 85,
+        "eval": 808,
+        "rows_digest": "e6c7183f99b49d8b4a86673990f3a6beeee8154ffb96a9f50c1f4d99a048837b",
+        "eval_digest": "01efe9b6a4fa33284e1ac16813fcfb7b3e1b0696deb2c9cd5608ec9ef9357690"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2028.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1611,
+        "events": 89,
+        "eval": 805,
+        "rows_digest": "308dfe298966a48e1a59d8fb3a528302adbb693d493eda1f1dcd6302ec85486a",
+        "eval_digest": "34863bb6192c0dcea85abaa5def5baf8385731008e98d11cc7826bf0dae0ff2b"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2028.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1610,
+        "events": 81,
+        "eval": 805,
+        "rows_digest": "cbb263ff834709f9bb9bb4cec3f1b1836ad802b6f78e92025b754f37bd8d88ea",
+        "eval_digest": "34863bb6192c0dcea85abaa5def5baf8385731008e98d11cc7826bf0dae0ff2b"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2028.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1611,
+        "events": 71,
+        "eval": 805,
+        "rows_digest": "e8f869a40ea7737ab22304ba90f806e28e1c9f80d747d4901b6e3ad15b767760",
+        "eval_digest": "229dbe93133630a188ec35371d283497cc952586851ffeba8f8e8472fb4e36ff"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2028.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1610,
+        "events": 93,
+        "eval": 805,
+        "rows_digest": "d992eec5ca727e1da110f9b08125bbfbec7dc158c1c5d3a9154b3b4ce9be36e2",
+        "eval_digest": "229dbe93133630a188ec35371d283497cc952586851ffeba8f8e8472fb4e36ff"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2028.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1611,
+        "events": 84,
+        "eval": 805,
+        "rows_digest": "bdff06a97cc83f3dedf323d5495081a27e6c9b1f89f647393b165d11a1407fc7",
+        "eval_digest": "1ed552b9304011ebda560e6d31f61981115ec2d596b764e00b72568284d22faa"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2028.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1610,
+        "events": 80,
+        "eval": 805,
+        "rows_digest": "f98e0ce3d7016984f4323f1950788bdf39ab3088c7aad5f7b21b388618d82844",
+        "eval_digest": "1ed552b9304011ebda560e6d31f61981115ec2d596b764e00b72568284d22faa"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.FINAL.r2029",
+      "status": "PASS",
+      "observed": {
+        "rows": 4026,
+        "rows_digest": "2b05fbc228f673dba825177b8f2ea9b9cbc00f8f493e0c5a2952df51f0177b00",
+        "inner": [
+          "397d9a7a56e353a35a795f8e002e2cecb51d0c0ab35116d90131727227a5821b",
+          "385a515a8e2b955103176f7a1a5761b9e74efdfa487fcc35b58ebc7eb77796ae",
+          "37df8354d57a9501559ec120d4b66e6d13443a006df15a3a0f52a326d738f4fc"
+        ],
+        "cal": [
+          "11c0a813f0c8c2aaa7d1e7931938ca7fee3c33c015b454be628f7710185839b3",
+          "e281f4ed144fe8a12706f9671de7856f2c5e3c2384c76f72b4699b50ee778d5d",
+          "8137435eb902c3af0c85987daa58b6e2327e2d7d40ce88e4715e6f7d15a87805"
+        ]
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2029.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1609,
+        "events": 80,
+        "eval": 803,
+        "rows_digest": "886dfd97b8c69d059a73871a65597542c9a313d3dd4e044e17d2e93da189fb97",
+        "eval_digest": "668f2d3dfea26d12292583247290f3d85b3f7c207fd7ed78831bfdb033b23476"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2029.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1614,
+        "events": 84,
+        "eval": 803,
+        "rows_digest": "09996823a5932395191269e6b430c7c08cd911078887522fe044854e1f175c44",
+        "eval_digest": "668f2d3dfea26d12292583247290f3d85b3f7c207fd7ed78831bfdb033b23476"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2029.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1611,
+        "events": 80,
+        "eval": 805,
+        "rows_digest": "c0609350c1a9b4d67964d8667521e1e205f23a9626d46501ee1c24813aa6b3a7",
+        "eval_digest": "a894ddd29be303e20ae532811ab4a3a0d66f3e2b43fcba976c0195ac9c6a6617"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2029.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1610,
+        "events": 82,
+        "eval": 805,
+        "rows_digest": "194b7951e0540f612f0f5fdec224561e4a51039ebd467c80b49d193b0f9e2b87",
+        "eval_digest": "a894ddd29be303e20ae532811ab4a3a0d66f3e2b43fcba976c0195ac9c6a6617"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2029.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1609,
+        "events": 94,
+        "eval": 808,
+        "rows_digest": "070ccb429019fb20bccc23b4d18456a300f73dd9ddcf70389092f5690164612f",
+        "eval_digest": "5c54860e83cfd790f82d6213cccc49b515981fac2788a9506935674820502a67"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2029.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1609,
+        "events": 83,
+        "eval": 808,
+        "rows_digest": "4fe30fb92c0caace444a28fc967fd25206e569cc55d47c067660aecf6ab1d408",
+        "eval_digest": "5c54860e83cfd790f82d6213cccc49b515981fac2788a9506935674820502a67"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2029.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1611,
+        "events": 78,
+        "eval": 805,
+        "rows_digest": "ac5221598e1c5a393d87de2e027ac92fb82e0a6eeb2c96734333ebf8c4d52651",
+        "eval_digest": "4ff4f73ca90d671203b1ae6a7e5883874ff8e4a0346422446e101623fb127c19"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2029.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1610,
+        "events": 90,
+        "eval": 805,
+        "rows_digest": "b9746df53846782adf85771b53d29ed82eb9015ac61693d74325bc2961ce0afc",
+        "eval_digest": "4ff4f73ca90d671203b1ae6a7e5883874ff8e4a0346422446e101623fb127c19"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2029.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "rows": 1608,
+        "events": 86,
+        "eval": 805,
+        "rows_digest": "0c97fc49734a6fb2880043e3c9e7f4c84860806d6d6af7773d6b42dddf3a3cbf",
+        "eval_digest": "2d1763031dfe17374defaf03566bde3520b0e6f0b6337a629802a737e9330e84"
+      }
+    },
+    {
+      "check": "V01.MANIFEST.HALF.r2029.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "rows": 1613,
+        "events": 83,
+        "eval": 805,
+        "rows_digest": "b37b936a2e10c35ea77354b538da69e9796cd36fefbb857b6e84c4cad7295952",
+        "eval_digest": "2d1763031dfe17374defaf03566bde3520b0e6f0b6337a629802a737e9330e84"
+      }
+    },
+    {
+      "check": "V01.HGB4.HGB4_F.r2027",
+      "status": "PASS",
+      "observed": {
+        "status": "historical_reuse_verified",
+        "checks": {
+          "result_identity": true,
+          "calibration_metadata": true,
+          "calibrator_file": true,
+          "calibrator_values": true,
+          "scientific_code_unchanged": true,
+          "derivation_hash": true,
+          "feature_order": true,
+          "fit_coverage": true,
+          "fit_rows": true,
+          "fit_seeds_v1_scheme": true,
+          "recipe_four_candidates": true,
+          "selection_recomputed": true,
+          "oof_coverage": true,
+          "calibrator_refit_abs": 0.0,
+          "calibrator_refit": true,
+          "threshold_recomputed": true,
+          "model_payload_hash": true,
+          "deserialize_and_score_derivation": true
+        },
+        "error": null
+      }
+    },
+    {
+      "check": "V01.HGB4.HGB4_C.r2027",
+      "status": "PASS",
+      "observed": {
+        "status": "historical_reuse_verified",
+        "checks": {
+          "result_identity": true,
+          "calibration_metadata": true,
+          "calibrator_file": true,
+          "calibrator_values": true,
+          "scientific_code_unchanged": true,
+          "derivation_hash": true,
+          "feature_order": true,
+          "fit_coverage": true,
+          "fit_rows": true,
+          "fit_seeds_v1_scheme": true,
+          "recipe_four_candidates": true,
+          "selection_recomputed": true,
+          "oof_coverage": true,
+          "calibrator_refit_abs": 0.0,
+          "calibrator_refit": true,
+          "threshold_recomputed": true,
+          "model_payload_hash": true,
+          "deserialize_and_score_derivation": true
+        },
+        "error": null
+      }
+    },
+    {
+      "check": "V01.HGB4.HGB4_F.r2028",
+      "status": "PASS",
+      "observed": {
+        "status": "historical_reuse_verified",
+        "checks": {
+          "result_identity": true,
+          "calibration_metadata": true,
+          "calibrator_file": true,
+          "calibrator_values": true,
+          "scientific_code_unchanged": true,
+          "derivation_hash": true,
+          "feature_order": true,
+          "fit_coverage": true,
+          "fit_rows": true,
+          "fit_seeds_v1_scheme": true,
+          "recipe_four_candidates": true,
+          "selection_recomputed": true,
+          "oof_coverage": true,
+          "calibrator_refit_abs": 0.0,
+          "calibrator_refit": true,
+          "threshold_recomputed": true,
+          "model_payload_hash": true,
+          "deserialize_and_score_derivation": true
+        },
+        "error": null
+      }
+    },
+    {
+      "check": "V01.HGB4.HGB4_C.r2028",
+      "status": "PASS",
+      "observed": {
+        "status": "historical_reuse_verified",
+        "checks": {
+          "result_identity": true,
+          "calibration_metadata": true,
+          "calibrator_file": true,
+          "calibrator_values": true,
+          "scientific_code_unchanged": true,
+          "derivation_hash": true,
+          "feature_order": true,
+          "fit_coverage": true,
+          "fit_rows": true,
+          "fit_seeds_v1_scheme": true,
+          "recipe_four_candidates": true,
+          "selection_recomputed": true,
+          "oof_coverage": true,
+          "calibrator_refit_abs": 0.0,
+          "calibrator_refit": true,
+          "threshold_recomputed": true,
+          "model_payload_hash": true,
+          "deserialize_and_score_derivation": true
+        },
+        "error": null
+      }
+    },
+    {
+      "check": "V01.HGB4.HGB4_F.r2029",
+      "status": "PASS",
+      "observed": {
+        "status": "historical_reuse_verified",
+        "checks": {
+          "result_identity": true,
+          "calibration_metadata": true,
+          "calibrator_file": true,
+          "calibrator_values": true,
+          "scientific_code_unchanged": true,
+          "derivation_hash": true,
+          "feature_order": true,
+          "fit_coverage": true,
+          "fit_rows": true,
+          "fit_seeds_v1_scheme": true,
+          "recipe_four_candidates": true,
+          "selection_recomputed": true,
+          "oof_coverage": true,
+          "calibrator_refit_abs": 0.0,
+          "calibrator_refit": true,
+          "threshold_recomputed": true,
+          "model_payload_hash": true,
+          "deserialize_and_score_derivation": true
+        },
+        "error": null
+      }
+    },
+    {
+      "check": "V01.HGB4.HGB4_C.r2029",
+      "status": "PASS",
+      "observed": {
+        "status": "historical_reuse_verified",
+        "checks": {
+          "result_identity": true,
+          "calibration_metadata": true,
+          "calibrator_file": true,
+          "calibrator_values": true,
+          "scientific_code_unchanged": true,
+          "derivation_hash": true,
+          "feature_order": true,
+          "fit_coverage": true,
+          "fit_rows": true,
+          "fit_seeds_v1_scheme": true,
+          "recipe_four_candidates": true,
+          "selection_recomputed": true,
+          "oof_coverage": true,
+          "calibrator_refit_abs": 0.0,
+          "calibrator_refit": true,
+          "threshold_recomputed": true,
+          "model_payload_hash": true,
+          "deserialize_and_score_derivation": true
+        },
+        "error": null
+      }
+    },
+    {
+      "check": "V01.PRESERVATION.BASELINE",
+      "status": "PASS",
+      "observed": {
+        "n_files": 7986,
+        "roots": [
+          "artifacts/smart_interactions/v1",
+          "artifacts/smart_interactions_diagnosis/2026-11-27",
+          "artifacts/smart_capacity_alignment/v3"
+        ]
+      }
+    },
+    {
+      "check": "V01.GIT",
+      "status": "PASS",
+      "observed": {
+        "head": "70c9fd3ae28bbdb81f2590a8b6556796fb5383bd",
+        "status": [
+          "?? scripts/check_smart_validation_v4.py",
+          "?? scripts/smart_validation_v4.py",
+          "?? src/ecg_smart_validation_v4/",
+          "?? tests/test_smart_validation_v4.py"
+        ]
+      }
+    }
+  ],
+  "n_fail": 0,
+  "hgb4_bridges": {
+    "HGB4_F:r2027": "historical_reuse_verified",
+    "HGB4_C:r2027": "historical_reuse_verified",
+    "HGB4_F:r2028": "historical_reuse_verified",
+    "HGB4_C:r2028": "historical_reuse_verified",
+    "HGB4_F:r2029": "historical_reuse_verified",
+    "HGB4_C:r2029": "historical_reuse_verified"
+  },
+  "inherited": {
+    "v3_return": "docs/results/SMART_CAPACITY_ALIGNMENT_V3_RETURN_2026-11-27.md",
+    "v1_freeze_receipt": "artifacts/smart_interactions/v1/external/freeze_receipt.json"
+  },
+  "seed_schemes": {
+    "v1_hgb4": "derive_seed(repeat, rows, purpose) campaign smart_interactions_v1",
+    "v2_v3_v4": "smart_repair_dev_v2 seed(repeat, rows, purpose, index)"
+  },
+  "external_access": "file hash only"
+}

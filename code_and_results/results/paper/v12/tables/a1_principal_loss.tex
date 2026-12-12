@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\caption{Mean calibrated BCE by setting and method (lower is better). NE: not evaluated; UA: unavailable.}
+\label{tab:v12_a1_principal_loss}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Setting & GLOBAL & Hist. sel. & Exact sel. & Exact a=1 & Free & Ridge & Termwise & Additive & HGB rank & HGB BCE \\
+\midrule
+SMART geographic, full & 0.158836 & 0.156909 & 0.156909 & 0.158836 & 0.156734 & 0.156558 & 0.161723 & 0.157949 & 0.158198 & UA \\
+SMART geographic, half & NE & NE & NE & NE & NE & NE & NE & NE & NE & NE \\
+SMART development, full & 0.126942 & 0.125678 & 0.125678 & 0.126942 & 0.125578 & 0.126025 & 0.135398 & 0.127852 & 0.126102 & UA \\
+SMART development, half & 0.132775 & 0.133497 & 0.133497 & 0.132775 & 0.134358 & 0.134331 & 0.145803 & 0.133670 & 0.134054 & UA \\
+CTG, full & 0.120842 & 0.120842 & 0.120842 & 0.120842 & 0.121464 & 0.121876 & 0.128437 & 0.133468 & 0.105769 & 0.105769 \\
+CTG, half & 0.140944 & 0.141113 & 0.141113 & 0.140944 & 0.141503 & 0.141806 & 0.157744 & 0.155190 & 0.131205 & 0.133556 \\
+Arrhythmia, full & 0.431038 & 0.411724 & 0.411724 & 0.431038 & 0.416439 & 0.414030 & 0.511210 & 0.405175 & 0.415453 & 0.420865 \\
+Arrhythmia, half & 0.546165 & 0.528596 & 0.528596 & 0.546165 & 0.610080 & 0.586431 & 0.590613 & 0.512767 & 0.531012 & 0.537004 \\
+Diabetes, full & 0.294433 & 0.294433 & 0.294433 & 0.294433 & 0.294365 & 0.294390 & 0.297280 & 0.296036 & 0.299685 & 0.299525 \\
+Diabetes, half & 0.296301 & 0.296344 & 0.296344 & 0.296301 & 0.296496 & 0.296526 & 0.299999 & 0.297907 & 0.301584 & 0.301413 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\parbox{\linewidth}{\scriptsize Exact values, conditional ranges, sources and the Diabetes A2 sensitivity companions are in a1\_principal\_loss.csv. Selected scalar is NEST\_CAL\_MIN for SMART and NEST\_CAL\_PAIRED for public tasks. Diabetes values retain the original numerical-gate qualification.}
+\end{table*}

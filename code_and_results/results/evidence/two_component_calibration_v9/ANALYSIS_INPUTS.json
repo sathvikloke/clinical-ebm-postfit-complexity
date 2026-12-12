@@ -1,0 +1,243 @@
+{
+ "aliases": {
+  "kinds": {
+   "HISTORICAL_REFERENCE": "original historical arm and prediction file, unchanged",
+   "INHERITED_SELECTOR_CHOICE": "historical selected alpha mapped to the v9 EXACT/CLIPPED profile in the same context; not a new selector"
+  },
+  "primary_arms": {
+   "public": "NEST_CAL_PAIRED (public_primary_each_dataset)",
+   "smart_development": "NEST_CAL_MIN (v7 primary; A2 selector override)",
+   "smart_transport": "NEST_CAL_MIN (configs/public_selection_v8.json smart_primary)"
+  },
+  "references": {
+   "path": "artifacts/two_component_calibration/v9/exports/alias_references.csv",
+   "sha256": "0aca1edcde3ca05c73c85500b99a5b971b946047bd677b0e64c11399126ae505"
+  }
+ },
+ "analysis_plan": {
+  "bootstrap": "paired unstratified group reweightings; shared multiplicities; source frozen aggregation",
+  "bootstrap_draws": 10000,
+  "bootstrap_seed_if_new_draws_required": 20261205,
+  "dataset_pooling": false,
+  "eta_BCE": "separate sensitivity, not substitute for matched historical metric",
+  "exposure": "All evaluation outcomes previously exposed. Exploratory post-analysis comparison.",
+  "full_half": "separate; complementary half metrics aggregated using historical procedure; no new ensemble",
+  "primary": "historical frozen probability-based BCE definition",
+  "primary_contrasts": [
+   "FREE_MI minus inherited-primary EXACT alpha",
+   "FREE_MI minus EXACT_A100"
+  ],
+  "relative_difference": "100*(candidate_mean-reference_mean)/reference_mean",
+  "secondary": [
+   "Brier",
+   "AUROC",
+   "average_precision",
+   "pAUROC_FPR_le_0.10_historical_normalization",
+   "training_cutoff_policy_metrics"
+  ]
+ },
+ "assignment": "two_component_calibration_v9_2026_12_05",
+ "category": "EXECUTION_READY_FOR_CODEX",
+ "historical_bindings": {
+  "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/ACTIVE.json": {
+   "sha256": "2c7e7c4639054f7776c2e1f808212585c810aa1df653333f8972e28a2bdd2e84"
+  },
+  "artifacts/public_selection/v8/recovery_a1/closures/ctg/ACTIVE.json": {
+   "sha256": "05bedfc9844e51fb28f924e2c1fd0b21b6e568dbb746a4b83b07bda209b08d44"
+  },
+  "artifacts/public_selection/v8/recovery_a1/closures/diabetes/ACTIVE.json": {
+   "sha256": "2a02f831d3433217ed4e2f1447e46413bbd761adff4665baf5718c15605f226a"
+  },
+  "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/ACTIVE.json": {
+   "sha256": "11463f8dd2d965a30bb09781de98f737be64d34601db0826ba40418fe03689a8"
+  },
+  "artifacts/public_selection/v8_diabetes_numerical_sensitivity_a2/seal/ACTIVE.json": {
+   "sha256": "c166554c204ebb031c5ad5ad250e06f35467056d7f87a9d7300d5c99f85b272d"
+  },
+  "artifacts/public_selection_analysis/v8/ANALYSIS_FREEZE.json": {
+   "sha256": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a"
+  },
+  "artifacts/smart_nested_selection/v7/intake/registry.jsonl": {
+   "sha256": "883332ed112e206b789572b050187d513c56651543ec96dd32cceb4c83602c95"
+  },
+  "artifacts/smart_nested_selection/v7_bag_support_a2/ARTIFACT_INDEX.json": {
+   "sha256": "db66e7ad13ea8ae46492734b879f9042fada414800522a72262c47e5c8889071"
+  },
+  "artifacts/smart_nested_selection/v7_bag_support_a2/arm_references.csv": {
+   "sha256": "18f9182e5b2e1eb2309b54d3d5a91e89caac525bed11194ef7b95bef136c51e4"
+  },
+  "artifacts/smart_nested_selection/v7_bag_support_a2/completion.json": {
+   "sha256": "68f1f1ee2ab58499d322cee78144004da591d9bffe70a44100bd3542b3077ee8"
+  },
+  "artifacts/smart_nested_selection/v7_bag_support_a2/freezes/F0.json": {
+   "sha256": "35af0e069247c828575770fa12e824fb2cb9f01b4696f094db22ce6018900d03"
+  },
+  "artifacts/smart_nested_selection/v7_bag_support_a2/freezes/F2.json": {
+   "sha256": "b5b6d1b017ff9ba839459a4f2cb4257fc06ce3f8542115b905e3d3841810b776"
+  },
+  "artifacts/smart_nested_selection/v7_bag_support_a2/private/contexts/half/r2029/f0/h0/selector_freeze.json": {
+   "sha256": "2a1588a85e9691b1e72e163287e497002c3f12b3178a286499b174f680c0c362"
+  },
+  "artifacts/smart_nested_selection/v7_bag_support_a2/profile_references.csv": {
+   "sha256": "f346e3d22669a966ba0a6124f2a4a60528cb1ae23fec33b4ec08ba77b1c45af4"
+  },
+  "artifacts/smart_nested_selection/v7_bag_support_a2/selectors.csv": {
+   "sha256": "1094d8c0e6e81a0b36789ab1c51892b5c0c93c0394a6b2a026e02676a3ff998b"
+  },
+  "artifacts/smart_nested_selection/v7_bag_support_a2/training_control_losses.csv": {
+   "sha256": "a0501584f454066077dfdf1da2a5c3a6f0229e10fd14fda39859f968263b9f7b"
+  },
+  "artifacts/smart_recipe_shrinkage/v6/intake/source_manifest.jsonl": {
+   "sha256": "3cb97d388de3026c0f198c35e2fffbfee976aba53026b3d241ea05ddca93336f"
+  },
+  "configs/public_selection_v8.json": {
+   "sha256": "a175067b5ae9497e2ad3dbb7a8edc075785d2802fe73cea17c1b7c4e6b813edd"
+  },
+  "configs/public_selection_v8_diabetes_a2.json": {
+   "sha256": "f498df30ceb828c3b75874c2cc3e9afff3f5cdf436b140121c3cd41f11f0b3ef"
+  },
+  "configs/smart_nested_analysis_v7.json": {
+   "sha256": "6ed944420f5270e680f2c5b82429ffa5f63e1ed6ca841f0cf9a0aad02c4955cc"
+  },
+  "docs/results/public_selection_analysis_v8/CODEX_ANALYSIS.md": {
+   "sha256": "e56c559ebc27f702c64852c4afd826cbb2e33a7fc8fd73fb55a4598f514a16a7"
+  },
+  "docs/results/public_selection_v8_diabetes_a2_analysis/CODEX_ANALYSIS.md": {
+   "sha256": "762abc6e303d311277cd6347a8d645e3c41c2334cc89d66e0b3789322849e2ea"
+  },
+  "docs/results/public_selection_v8_recovery_a1/ANALYSIS_INPUTS.json": {
+   "sha256": "5433f7aa7708a11a43adcfa5b57fffee86cb7534bc663100b91f608535e73fc2"
+  },
+  "docs/results/smart_nested_analysis_v7/CODEX_ANALYSIS.md": {
+   "sha256": "460f430e4a3cdee00b9b9160be4fa41b8bca4aa19bed452f666b114ecbcec1f1"
+  },
+  "docs/results/smart_nested_selection_v7_a2/package_receipt.json": {
+   "sha256": "b9dee08c8da2e356bfdba06b3bec7ed24c93a9f5eec4becd50af1a9cdc8b702d"
+  },
+  "src/ecg_public_selection_v8/data.py": {
+   "sha256": "26adccde92e2cfce662cc3eb82e84e0cbd0361c7b029040a5ca7d9e2d2aee171"
+  },
+  "src/ecg_public_selection_v8/work.py": {
+   "sha256": "ccdb04f55fb744bd5db79a63751df46eb258262d61652c6a0b5973d93d6c2585"
+  },
+  "src/ecg_public_selection_v8_diabetes_a2/inputs.py": {
+   "sha256": "4af79fe32e7ab60809e82189d2d092ca805a33cc56e718f3b8d671665e386266"
+  },
+  "src/ecg_public_selection_v8_diabetes_a2/solver.py": {
+   "sha256": "83e90cba07c84d972370f1e206a7a9fd865cb4ca25b4d380a941de4a43bdb396"
+  },
+  "src/ecg_smart_interactions/estimators.py": {
+   "sha256": "c201e753215251bc4f3f313c005819d1fc49b67b751355f7da40a1f6edf450e4"
+  },
+  "src/ecg_smart_nested_v7/common.py": {
+   "sha256": "9b0a29820f47e05e9ec8ee2f908c3441b7743ea55cd7a15339db9112ccc180dd"
+  },
+  "src/ecg_smart_nested_v7/sources.py": {
+   "sha256": "e67770e16a015551e5e0b609da842d34641ce60bb2fe8fc2c87cc65b09770426"
+  },
+  "src/ecg_smart_recipe_v6/pipeline.py": {
+   "sha256": "009231b494904603570db3a46808bfa960dbea10259f9616ed2d58fcd8c60aba"
+  },
+  "src/ecg_smart_reciprocal/metrics.py": {
+   "sha256": "5fdc95e01ae0f99d69fa9cdbed60acefbe5b49eed264722ee793ffe7617976d2"
+  }
+ },
+ "kind": "v9_analysis_inputs",
+ "new_predictions": {
+  "policy": "policy_positive == (probability >= float(cutoff_repr)); cutoff from training OOF rows only",
+  "references": {
+   "path": "artifacts/two_component_calibration/v9/exports/prediction_references.csv",
+   "sha256": "6605a0ab4508035e6e47fca63ed6e01bf45b980160bbd4903e9e7a8456a02b03"
+  },
+  "resolve": "one row per identity; use prediction_path and prediction_sha256 (repository-relative); sidecar <profile>.json binds context, profile, head record and evaluation components",
+  "row_keys": {
+   "ctg|arrhythmia|diabetes": "public cohort row_key (join to evaluation labels by row_key)",
+   "smart_development": "smart_derivation:{derivation row_index}",
+   "smart_transport": "smart_external:{zero-based data-row ordinal of the release CSV}"
+  },
+  "schema": {
+   "logit": "float64",
+   "policy_positive": "bool",
+   "probability": "float64",
+   "row_key": "string"
+  }
+ },
+ "not_computed_by_claude": [
+  "evaluation BCE",
+  "Brier",
+  "AUROC",
+  "AP",
+  "pAUROC",
+  "evaluation policy metrics",
+  "bootstrap intervals",
+  "interpretation"
+ ],
+ "outcome_join_definitions": {
+  "label_sources_for_codex_only": {
+   "public": "artifacts/public_selection/v8/intake/{dataset}/private/evaluation_labels.parquet",
+   "smart_development": "v6/v5 eval_labels.parquet bound by the v6 manifest",
+   "smart_transport": "artifacts/public_readiness/acs/SMART_External_validation_dataset.csv (Outcome_Occlusion_MI)"
+  },
+  "note": "Claude did not open these label sources; paths are given for Codex's joins.",
+  "v7_analysis_config": "configs/smart_nested_analysis_v7.json",
+  "v8_analysis_freeze": "artifacts/public_selection_analysis/v8/ANALYSIS_FREEZE.json",
+  "v8_recovery_analysis_inputs": "docs/results/public_selection_v8_recovery_a1/ANALYSIS_INPUTS.json"
+ },
+ "package": {
+  "F0": {
+   "path": "artifacts/two_component_calibration/v9/freezes/F0.json",
+   "sha256": "75e647808113879d5b3e7eb8a94b93cccbd61aa16550b32ddf7652f2cf874cc8"
+  },
+  "F1": {
+   "path": "artifacts/two_component_calibration/v9/freezes/F1.json",
+   "sha256": "8b45bf526cbd5cbc9bbd3e535f3c5c74ff4ead3c43502cda3df168ef621d4f88"
+  },
+  "active": "artifacts/two_component_calibration/v9/seal/ACTIVE.json",
+  "completion_sha256": "c4520a6948cf97bea05bc3b25e20060c28d7d2758a0234e561b1fd748e21b319",
+  "generation": "artifacts/two_component_calibration/v9/seal/gen_3",
+  "head_index": {
+   "path": "artifacts/two_component_calibration/v9/freezes/HEAD_INDEX.json",
+   "sha256": "10f1676fa33bbc2fc020b020d45cb84bffee71fe3c845e7f2a026bc52a800333"
+  },
+  "index_sha256": "58b4cf9395fa2c2b86025f176943adc938fd498e76c7d305c627c7bed38211d5",
+  "verification": {
+   "path": "artifacts/two_component_calibration/v9/verification/verification.json",
+   "sha256": "71bc4bc396d0c773f370fb418165b0376c1f2b14e7eb4ab246e9567588ddda81"
+  }
+ },
+ "path_base": "repository root",
+ "tables": {
+  "alias_references.csv": {
+   "path": "artifacts/two_component_calibration/v9/aggregate/alias_references.csv",
+   "sha256": "0aca1edcde3ca05c73c85500b99a5b971b946047bd677b0e64c11399126ae505"
+  },
+  "context_summary.csv": {
+   "path": "artifacts/two_component_calibration/v9/aggregate/context_summary.csv",
+   "sha256": "82ddaa13bb4d1b4b718edc2e9b511542bb19dce375e4a7c37dccd726b6549aef"
+  },
+  "coverage.json": {
+   "path": "artifacts/two_component_calibration/v9/aggregate/coverage.json",
+   "sha256": "fe8a88c4ff6d689b7e00ad87fff9289b052d8f59f23b3f2f2cd66003cad5ae5b"
+  },
+  "failures.csv": {
+   "path": "artifacts/two_component_calibration/v9/aggregate/failures.csv",
+   "sha256": "d8291b088f6febdd8479f8947e34a8d5b56d100d276d270d5361a1ac332573db"
+  },
+  "fit_summary.csv": {
+   "path": "artifacts/two_component_calibration/v9/aggregate/fit_summary.csv",
+   "sha256": "11c873a9e53b0bc1215f46657581c28236e1138dc8b59edd2206ebfb0b897b91"
+  },
+  "prediction_references.csv": {
+   "path": "artifacts/two_component_calibration/v9/aggregate/prediction_references.csv",
+   "sha256": "6605a0ab4508035e6e47fca63ed6e01bf45b980160bbd4903e9e7a8456a02b03"
+  },
+  "runtime_cost.csv": {
+   "path": "artifacts/two_component_calibration/v9/aggregate/runtime_cost.csv",
+   "sha256": "9f8db1fda201a66cd10de4f88234c8dc1b30ca2daa28787ae9f20042ffe909f8"
+  },
+  "source_references.csv": {
+   "path": "artifacts/two_component_calibration/v9/aggregate/source_references.csv",
+   "sha256": "e9bcad1ade3a01f486db9621eff9a88bbc5d15e78b6cb7920a53c126c5d93f59"
+  }
+ }
+}

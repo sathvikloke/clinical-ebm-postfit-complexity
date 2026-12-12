@@ -1,0 +1,93 @@
+dataset,display_name,family,view,role,arm,metric,point,band_lower,band_upper,band_status,evidence_status,numerical_qualification
+smart_transport,SMART geographic,full,calibrated,Candidate,NEST_CAL_MIN,ap,0.5040976422790443,0.43411001261955445,0.5735868603070441,available,verified,
+smart_transport,SMART geographic,full,calibrated,Candidate,NEST_CAL_MIN,auroc,0.9024403261091473,0.8800023425263525,0.922197034902919,available,verified,
+smart_transport,SMART geographic,full,calibrated,Candidate,NEST_CAL_MIN,pauc,0.7624929318891832,0.7314310173280323,0.7927031731077306,available,verified,
+smart_transport,SMART geographic,full,calibrated,Candidate,NEST_CAL_MIN,brier,0.0433098597007063,0.03774311328874021,0.04903712952274257,available,verified,
+smart_transport,SMART geographic,full,calibrated,GLOBAL,GLOBAL,ap,0.4971229536912522,0.4271872159335135,0.5658820847453727,available,verified,
+smart_transport,SMART geographic,full,calibrated,GLOBAL,GLOBAL,auroc,0.8990619232232037,0.8765879595467463,0.9190274374362835,available,verified,
+smart_transport,SMART geographic,full,calibrated,GLOBAL,GLOBAL,pauc,0.7574935065012984,0.7265080126177774,0.7879031795572797,available,verified,
+smart_transport,SMART geographic,full,calibrated,GLOBAL,GLOBAL,brier,0.043765147302669304,0.03818010325937929,0.04948293172171648,available,verified,
+smart_transport,SMART geographic,full,calibrated,Legacy selector,LEGACY_CAL_MIN,ap,0.5040976422790443,0.43411001261955445,0.5735868603070441,available,verified,
+smart_transport,SMART geographic,full,calibrated,Legacy selector,LEGACY_CAL_MIN,auroc,0.9024403261091473,0.8800023425263525,0.922197034902919,available,verified,
+smart_transport,SMART geographic,full,calibrated,Legacy selector,LEGACY_CAL_MIN,pauc,0.7624929318891832,0.7314310173280323,0.7927031731077306,available,verified,
+smart_transport,SMART geographic,full,calibrated,Legacy selector,LEGACY_CAL_MIN,brier,0.0433098597007063,0.03774311328874021,0.04903712952274257,available,verified,
+smart_transport,SMART geographic,full,calibrated,Additive EBM,ADD_F,ap,0.4974096711570364,0.4276144698142703,0.569071968176471,available,verified,
+smart_transport,SMART geographic,full,calibrated,Additive EBM,ADD_F,auroc,0.8980717195552529,0.8746321913843099,0.918812476096998,available,verified,
+smart_transport,SMART geographic,full,calibrated,Additive EBM,ADD_F,pauc,0.7599223130965691,0.7285552232583804,0.7904976137344827,available,verified,
+smart_transport,SMART geographic,full,calibrated,Additive EBM,ADD_F,brier,0.04335684522004038,0.037757534027468106,0.0491826055465008,available,verified,
+smart_transport,SMART geographic,full,calibrated,HGB ranking,HGB4_F,ap,0.49471873427416796,0.42618444936048056,0.5639718424601259,available,verified,
+smart_transport,SMART geographic,full,calibrated,HGB ranking,HGB4_F,auroc,0.8982831288156005,0.8767071664817314,0.9178546978890099,available,verified,
+smart_transport,SMART geographic,full,calibrated,HGB ranking,HGB4_F,pauc,0.7595137848819143,0.7282922685838713,0.7901750589693914,available,verified,
+smart_transport,SMART geographic,full,calibrated,HGB ranking,HGB4_F,brier,0.04377604523118516,0.038353289677699014,0.04932113709494008,available,verified,
+ctg,CTG,full,calibrated,Candidate,NEST_CAL_PAIRED,ap,0.9638149720917012,0.9516538445662773,0.974161247983997,available,verified,
+ctg,CTG,full,calibrated,Candidate,NEST_CAL_PAIRED,auroc,0.9862667818482397,0.981456853754599,0.9904974278856424,available,verified,
+ctg,CTG,full,calibrated,Candidate,NEST_CAL_PAIRED,pauc,0.9522419570471845,0.9391350871676021,0.964265695944056,available,verified,
+ctg,CTG,full,calibrated,Candidate,NEST_CAL_PAIRED,brier,0.033221323801884646,0.0281116491616929,0.03864642563456619,available,verified,
+ctg,CTG,full,calibrated,GLOBAL,GLOBAL,ap,0.9638149720917012,0.9516538445662773,0.974161247983997,available,verified,
+ctg,CTG,full,calibrated,GLOBAL,GLOBAL,auroc,0.9862667818482397,0.981456853754599,0.9904974278856424,available,verified,
+ctg,CTG,full,calibrated,GLOBAL,GLOBAL,pauc,0.9522419570471845,0.9391350871676021,0.964265695944056,available,verified,
+ctg,CTG,full,calibrated,GLOBAL,GLOBAL,brier,0.033221323801884646,0.0281116491616929,0.03864642563456619,available,verified,
+ctg,CTG,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,ap,0.9638149720917012,0.9516538445662773,0.974161247983997,available,verified,
+ctg,CTG,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,auroc,0.9862667818482397,0.981456853754599,0.9904974278856424,available,verified,
+ctg,CTG,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,pauc,0.9522419570471845,0.9391350871676021,0.964265695944056,available,verified,
+ctg,CTG,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,brier,0.033221323801884646,0.0281116491616929,0.03864642563456619,available,verified,
+ctg,CTG,full,calibrated,Additive EBM,ADD_FIXED,ap,0.9554286179573389,0.9419872928154148,0.96719642316465,available,verified,
+ctg,CTG,full,calibrated,Additive EBM,ADD_FIXED,auroc,0.9836531096787136,0.9784863945056207,0.9881899126418511,available,verified,
+ctg,CTG,full,calibrated,Additive EBM,ADD_FIXED,pauc,0.9393214646102231,0.9245926766614146,0.953841076014548,available,verified,
+ctg,CTG,full,calibrated,Additive EBM,ADD_FIXED,brier,0.03756549595640474,0.032085819630633956,0.04332102310338347,available,verified,
+ctg,CTG,full,calibrated,HGB ranking,HGB4,ap,0.9701190206171186,0.9592852651832527,0.9792374998441522,available,verified,
+ctg,CTG,full,calibrated,HGB ranking,HGB4,auroc,0.9895519675085662,0.985664044316611,0.9928665004236045,available,verified,
+ctg,CTG,full,calibrated,HGB ranking,HGB4,pauc,0.9581045510362847,0.9456829105499993,0.9694622869041098,available,verified,
+ctg,CTG,full,calibrated,HGB ranking,HGB4,brier,0.029511270349931385,0.024658496154566986,0.03466356294570109,available,verified,
+ctg,CTG,full,calibrated,HGB raw BCE,HGB4_BCE,ap,0.9701190206171186,0.9592852651832527,0.9792374998441522,available,verified,
+ctg,CTG,full,calibrated,HGB raw BCE,HGB4_BCE,auroc,0.9895519675085662,0.985664044316611,0.9928665004236045,available,verified,
+ctg,CTG,full,calibrated,HGB raw BCE,HGB4_BCE,pauc,0.9581045510362847,0.9456829105499993,0.9694622869041098,available,verified,
+ctg,CTG,full,calibrated,HGB raw BCE,HGB4_BCE,brier,0.029511270349931385,0.024658496154566986,0.03466356294570109,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Candidate,NEST_CAL_PAIRED,ap,0.8728028288050229,0.8306799101571829,0.913164647716466,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Candidate,NEST_CAL_PAIRED,auroc,0.896270405654836,0.8664898097487193,0.9232584246469833,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Candidate,NEST_CAL_PAIRED,pauc,0.7569593298029761,0.7053806189228846,0.8193005912682058,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Candidate,NEST_CAL_PAIRED,brier,0.1270572201736956,0.10922488314845673,0.1462435909122711,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,GLOBAL,GLOBAL,ap,0.8621634990124504,0.8192625638596724,0.9038154472626407,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,GLOBAL,GLOBAL,auroc,0.8855521651837478,0.8552240250728348,0.913207455483449,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,GLOBAL,GLOBAL,pauc,0.7448790134117309,0.6967759847100105,0.8057774220609988,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,GLOBAL,GLOBAL,brier,0.13595323616970953,0.11846847940762532,0.1547711100650236,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,ap,0.8753247969066534,0.8333497852328161,0.9148119212067829,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,auroc,0.8981968031906868,0.8689091574086928,0.925120966604625,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,pauc,0.7585651354097219,0.7075923784442408,0.8189524393929153,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,brier,0.12797161797867523,0.1102373123471454,0.14689584675623726,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Additive EBM,ADD_FIXED,ap,0.8766243997571053,0.8343496100253479,0.9160775273326944,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Additive EBM,ADD_FIXED,auroc,0.8997741393436091,0.8703905249952978,0.9266133713619877,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Additive EBM,ADD_FIXED,pauc,0.7586325115326541,0.7054041198884853,0.8222151181097522,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,Additive EBM,ADD_FIXED,brier,0.12376538688502521,0.10580365578667375,0.1432315718707031,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,HGB ranking,HGB4,ap,0.8553939989713664,0.8096362109766253,0.9007331174150651,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,HGB ranking,HGB4,auroc,0.8919127905546089,0.8613685158209218,0.9199604375996727,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,HGB ranking,HGB4,pauc,0.7195252309107497,0.668894504330589,0.7934911103136503,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,HGB ranking,HGB4,brier,0.12965267264748861,0.11243912986708057,0.14788983048532778,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,HGB raw BCE,HGB4_BCE,ap,0.849264734682913,0.8024663181112078,0.8988855532620563,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,HGB raw BCE,HGB4_BCE,auroc,0.8915260650111362,0.8608483879813434,0.9194930225449255,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,HGB raw BCE,HGB4_BCE,pauc,0.7130516340721499,0.6624239624537273,0.7883296098295415,available,verified,
+arrhythmia,Arrhythmia,full,calibrated,HGB raw BCE,HGB4_BCE,brier,0.13167757317623024,0.11512066043419843,0.1492887261831133,available,verified,
+diabetes,Diabetes,full,calibrated,Candidate,NEST_CAL_PAIRED,ap,0.17136310921374495,0.160283081623665,0.1881455038888852,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Candidate,NEST_CAL_PAIRED,auroc,0.6439070233401695,0.6305641365708243,0.6570509505255959,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Candidate,NEST_CAL_PAIRED,pauc,0.5501276315519041,0.5428244232066258,0.5577293786557941,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Candidate,NEST_CAL_PAIRED,brier,0.08087297424964497,0.07771334733144093,0.08411629897804752,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,GLOBAL,GLOBAL,ap,0.17136310921374495,0.160283081623665,0.1881455038888852,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,GLOBAL,GLOBAL,auroc,0.6439070233401695,0.6305641365708243,0.6570509505255959,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,GLOBAL,GLOBAL,pauc,0.5501276315519041,0.5428244232066258,0.5577293786557941,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,GLOBAL,GLOBAL,brier,0.08087297424964497,0.07771334733144093,0.08411629897804752,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,ap,0.17136310921374495,0.160283081623665,0.1881455038888852,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,auroc,0.6439070233401695,0.6305641365708243,0.6570509505255959,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,pauc,0.5501276315519041,0.5428244232066258,0.5577293786557941,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Legacy selector,LEGACY_CAL_PAIRED,brier,0.08087297424964497,0.07771334733144093,0.08411629897804752,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Additive EBM,ADD_FIXED,ap,0.16237735423303232,0.15221940055725824,0.17831494002237178,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Additive EBM,ADD_FIXED,auroc,0.6345955760644794,0.6213961121997721,0.6478330989116056,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Additive EBM,ADD_FIXED,pauc,0.5441240533704099,0.5372652588549012,0.5513583098621302,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,Additive EBM,ADD_FIXED,brier,0.08124130424081727,0.0780562034556977,0.08450985896333901,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,HGB ranking,HGB4,ap,0.14503500619132478,0.13655152999921097,0.15845451119636436,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,HGB ranking,HGB4,auroc,0.6103564079485624,0.5975446390035283,0.6234497124565873,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,HGB ranking,HGB4,pauc,0.5333929201043074,0.5274355078809678,0.5397345557538746,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,HGB ranking,HGB4,brier,0.081984468332713,0.0787953784152398,0.0852453477543179,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,HGB raw BCE,HGB4_BCE,ap,0.14572026921629302,0.13726626041650117,0.15920865877768692,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,HGB raw BCE,HGB4_BCE,auroc,0.6117796126050138,0.5988599120531756,0.6250288350296945,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,HGB raw BCE,HGB4_BCE,pauc,0.533719410433652,0.5277626359926131,0.540104450705352,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable
+diabetes,Diabetes,full,calibrated,HGB raw BCE,HGB4_BCE,brier,0.0819581269528053,0.07876004785712691,0.08522137989201412,available,as_executed_numerical_gate_failed,original gate failed; A2 sensitivity stable

@@ -1,0 +1,161 @@
+candidate_question,dataset_id,classification,reason
+calibrated_probabilities,ACS_ECG,direct_task_validation,"angiography OMI on waveforms, 1,151 train positives; single site, hidden test labels"
+missing_measurement_robustness,ACS_ECG,robustness_proxy,"lead/segment masking possible, but not vendor-measurement missingness"
+feature_or_measurement_budgets,ACS_ECG,robustness_proxy,lead budgets only; not Philips-column budgets
+additive_vs_boosting,ACS_ECG,development,needs new in-house feature extraction; no vendor-equivalent columns
+label_efficiency_or_pretraining,ACS_ECG,direct_task_validation,label-budget runs on OMI already used by closed ACS program
+selective_prediction,ACS_ECG,direct_task_validation,OMI labels support abstention analysis; single site
+auxiliary_or_privileged_supervision,ACS_ECG,development,STEMI/AMI/location columns exist; tested pair-loss branch retired
+transportability_or_evaluation,ACS_ECG,ineligible,"single site, no site/date/encounter IDs, random split"
+calibrated_probabilities,SMART_DERIVATION,direct_task_validation,"210 OMI events, adjudicated reference, tabular"
+missing_measurement_robustness,SMART_DERIVATION,direct_task_validation,native missingness (583 rows any missing)
+feature_or_measurement_budgets,SMART_DERIVATION,direct_task_validation,"74 predictors; budget counts are column counts, not acquisition cost"
+additive_vs_boosting,SMART_DERIVATION,direct_task_validation,tabular features suit additive/boosting comparison
+label_efficiency_or_pretraining,SMART_DERIVATION,development,only 210 events; no unlabeled pool or pretraining use
+selective_prediction,SMART_DERIVATION,direct_task_validation,probabilistic output with outcome available
+auxiliary_or_privileged_supervision,SMART_DERIVATION,ineligible,no auxiliary labels in release
+transportability_or_evaluation,SMART_DERIVATION,development,no site/patient IDs; only internal evaluation
+calibrated_probabilities,SMART_EXTERNAL,direct_task_validation,reserved; frozen-model evaluation by Codex only
+missing_measurement_robustness,SMART_EXTERNAL,direct_task_validation,reserved; missingness patterns not examined in this workstream
+feature_or_measurement_budgets,SMART_EXTERNAL,direct_task_validation,reserved; frozen compact-model evaluation only
+additive_vs_boosting,SMART_EXTERNAL,direct_task_validation,reserved; frozen comparison only
+label_efficiency_or_pretraining,SMART_EXTERNAL,ineligible,evaluation-only; not for fitting
+selective_prediction,SMART_EXTERNAL,direct_task_validation,reserved; thresholds must be frozen first
+auxiliary_or_privileged_supervision,SMART_EXTERNAL,ineligible,no auxiliary labels
+transportability_or_evaluation,SMART_EXTERNAL,direct_task_validation,"only geographic shift available; two cohorts pooled, not separable"
+calibrated_probabilities,SMART_RAW_BINARIES,background_only,not obtained; request required
+missing_measurement_robustness,SMART_RAW_BINARIES,background_only,would enable lead/measurement masking but unavailable
+feature_or_measurement_budgets,SMART_RAW_BINARIES,background_only,not obtained; request required
+additive_vs_boosting,SMART_RAW_BINARIES,background_only,not obtained; request required
+label_efficiency_or_pretraining,SMART_RAW_BINARIES,background_only,not obtained; request required
+selective_prediction,SMART_RAW_BINARIES,background_only,not obtained
+auxiliary_or_privileged_supervision,SMART_RAW_BINARIES,background_only,not obtained
+transportability_or_evaluation,SMART_RAW_BINARIES,background_only,would only add equivalent-extraction bridge for SMART
+calibrated_probabilities,PTB_XL,background_only,MI superclass/ECG statements are not an OMI reference standard
+missing_measurement_robustness,PTB_XL,robustness_proxy,waveform lead masking on non-OMI endpoint
+feature_or_measurement_budgets,PTB_XL,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,PTB_XL,background_only,raw waveform; use PTB-XL+ for features
+label_efficiency_or_pretraining,PTB_XL,representation_pretraining,unlabeled/other-label waveforms can pretrain
+selective_prediction,PTB_XL,background_only,MI superclass/ECG statements are not an OMI reference standard
+auxiliary_or_privileged_supervision,PTB_XL,background_only,MI superclass/ECG statements are not an OMI reference standard
+transportability_or_evaluation,PTB_XL,ineligible,MI statements are not angiographic OMI; transport tests would be a different endpoint protocol
+calibrated_probabilities,PTB_XL_PLUS,background_only,inherits PTB-XL MI statements; GE/Glasgow/ECGDeli features are not Philips DXL
+missing_measurement_robustness,PTB_XL_PLUS,robustness_proxy,three-algorithm feature sets enable measurement-missingness methods on MI superclass only
+feature_or_measurement_budgets,PTB_XL_PLUS,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,PTB_XL_PLUS,development,method-only additive/boosting on MI superclass; not OMI evidence
+label_efficiency_or_pretraining,PTB_XL_PLUS,background_only,"features, not waveforms; PTB-XL waveforms serve pretraining"
+selective_prediction,PTB_XL_PLUS,background_only,inherits PTB-XL MI statements; GE/Glasgow/ECGDeli features are not Philips DXL
+auxiliary_or_privileged_supervision,PTB_XL_PLUS,background_only,inherits PTB-XL MI statements; GE/Glasgow/ECGDeli features are not Philips DXL
+transportability_or_evaluation,PTB_XL_PLUS,ineligible,inherits PTB-XL MI statements; GE/Glasgow/ECGDeli features are not Philips DXL; no OMI endpoint
+calibrated_probabilities,CODE15,background_only,no ischemia label
+missing_measurement_robustness,CODE15,robustness_proxy,waveform lead masking on non-OMI endpoint
+feature_or_measurement_budgets,CODE15,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,CODE15,background_only,no OMI endpoint; no vendor-matched columns
+label_efficiency_or_pretraining,CODE15,representation_pretraining,unlabeled/other-label waveforms can pretrain
+selective_prediction,CODE15,background_only,no ischemia label
+auxiliary_or_privileged_supervision,CODE15,background_only,no ischemia label
+transportability_or_evaluation,CODE15,ineligible,no ischemia label; no OMI endpoint
+calibrated_probabilities,CHAPMAN_SHAOXING,background_only,rhythm-focused labels
+missing_measurement_robustness,CHAPMAN_SHAOXING,robustness_proxy,"12-lead waveform masking, non-OMI endpoint"
+feature_or_measurement_budgets,CHAPMAN_SHAOXING,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,CHAPMAN_SHAOXING,background_only,no OMI endpoint; no vendor-matched columns
+label_efficiency_or_pretraining,CHAPMAN_SHAOXING,representation_pretraining,unlabeled/other-label waveforms can pretrain
+selective_prediction,CHAPMAN_SHAOXING,background_only,rhythm-focused labels
+auxiliary_or_privileged_supervision,CHAPMAN_SHAOXING,background_only,rhythm-focused labels
+transportability_or_evaluation,CHAPMAN_SHAOXING,ineligible,rhythm-focused labels; no OMI endpoint
+calibrated_probabilities,NINGBO,background_only,rhythm-focused labels
+missing_measurement_robustness,NINGBO,robustness_proxy,"12-lead waveform masking, non-OMI endpoint"
+feature_or_measurement_budgets,NINGBO,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,NINGBO,background_only,no OMI endpoint; no vendor-matched columns
+label_efficiency_or_pretraining,NINGBO,representation_pretraining,unlabeled/other-label waveforms can pretrain
+selective_prediction,NINGBO,background_only,rhythm-focused labels
+auxiliary_or_privileged_supervision,NINGBO,background_only,rhythm-focused labels
+transportability_or_evaluation,NINGBO,ineligible,rhythm-focused labels; no OMI endpoint
+calibrated_probabilities,SPH,background_only,"AHA statements, no angiography"
+missing_measurement_robustness,SPH,robustness_proxy,waveform lead masking on non-OMI endpoint
+feature_or_measurement_budgets,SPH,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,SPH,background_only,no OMI endpoint; no vendor-matched columns
+label_efficiency_or_pretraining,SPH,representation_pretraining,unlabeled/other-label waveforms can pretrain
+selective_prediction,SPH,background_only,"AHA statements, no angiography"
+auxiliary_or_privileged_supervision,SPH,background_only,"AHA statements, no angiography"
+transportability_or_evaluation,SPH,ineligible,"AHA statements, no angiography; no OMI endpoint"
+calibrated_probabilities,CPSC2018,background_only,STE/STD classes only
+missing_measurement_robustness,CPSC2018,robustness_proxy,waveform lead masking on non-OMI endpoint
+feature_or_measurement_budgets,CPSC2018,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,CPSC2018,background_only,no OMI endpoint; no vendor-matched columns
+label_efficiency_or_pretraining,CPSC2018,representation_pretraining,unlabeled/other-label waveforms can pretrain
+selective_prediction,CPSC2018,background_only,STE/STD classes only
+auxiliary_or_privileged_supervision,CPSC2018,background_only,STE/STD classes only
+transportability_or_evaluation,CPSC2018,ineligible,STE/STD classes only; no OMI endpoint
+calibrated_probabilities,GEORGIA,background_only,"SNOMED labels, no angiography"
+missing_measurement_robustness,GEORGIA,robustness_proxy,waveform lead masking on non-OMI endpoint
+feature_or_measurement_budgets,GEORGIA,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,GEORGIA,background_only,no OMI endpoint; no vendor-matched columns
+label_efficiency_or_pretraining,GEORGIA,representation_pretraining,unlabeled/other-label waveforms can pretrain
+selective_prediction,GEORGIA,background_only,"SNOMED labels, no angiography"
+auxiliary_or_privileged_supervision,GEORGIA,background_only,"SNOMED labels, no angiography"
+transportability_or_evaluation,GEORGIA,ineligible,"SNOMED labels, no angiography; no OMI endpoint"
+calibrated_probabilities,MIMIC_IV_ECG,background_only,no formal labels; MI linkage via ICD is not OMI
+missing_measurement_robustness,MIMIC_IV_ECG,robustness_proxy,waveform lead masking on non-OMI endpoint
+feature_or_measurement_budgets,MIMIC_IV_ECG,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,MIMIC_IV_ECG,background_only,no OMI endpoint; no vendor-matched columns
+label_efficiency_or_pretraining,MIMIC_IV_ECG,representation_pretraining,unlabeled/other-label waveforms can pretrain
+selective_prediction,MIMIC_IV_ECG,background_only,no formal labels; MI linkage via ICD is not OMI
+auxiliary_or_privileged_supervision,MIMIC_IV_ECG,background_only,no formal labels; MI linkage via ICD is not OMI
+transportability_or_evaluation,MIMIC_IV_ECG,ineligible,no formal labels; MI linkage via ICD is not OMI; no OMI endpoint
+calibrated_probabilities,HEEDB,background_only,ICD/12SL proxies only
+missing_measurement_robustness,HEEDB,robustness_proxy,waveform lead masking on non-OMI endpoint
+feature_or_measurement_budgets,HEEDB,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,HEEDB,background_only,no OMI endpoint; no vendor-matched columns
+label_efficiency_or_pretraining,HEEDB,representation_pretraining,unlabeled/other-label waveforms can pretrain
+selective_prediction,HEEDB,background_only,ICD/12SL proxies only
+auxiliary_or_privileged_supervision,HEEDB,background_only,ICD/12SL proxies only
+transportability_or_evaluation,HEEDB,ineligible,ICD/12SL proxies only; no OMI endpoint
+calibrated_probabilities,UKB_ECG,background_only,"community cohort, no OMI"
+missing_measurement_robustness,UKB_ECG,robustness_proxy,waveform lead masking on non-OMI endpoint
+feature_or_measurement_budgets,UKB_ECG,robustness_proxy,lead-subset test on non-OMI endpoint
+additive_vs_boosting,UKB_ECG,background_only,no OMI endpoint; no vendor-matched columns
+label_efficiency_or_pretraining,UKB_ECG,representation_pretraining,unlabeled/other-label waveforms can pretrain
+selective_prediction,UKB_ECG,background_only,"community cohort, no OMI"
+auxiliary_or_privileged_supervision,UKB_ECG,background_only,"community cohort, no OMI"
+transportability_or_evaluation,UKB_ECG,ineligible,"community cohort, no OMI; no OMI endpoint"
+calibrated_probabilities,PEERJ_NSTEMI_OCCLUSION,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+missing_measurement_robustness,PEERJ_NSTEMI_OCCLUSION,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+feature_or_measurement_budgets,PEERJ_NSTEMI_OCCLUSION,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+additive_vs_boosting,PEERJ_NSTEMI_OCCLUSION,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+label_efficiency_or_pretraining,PEERJ_NSTEMI_OCCLUSION,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+selective_prediction,PEERJ_NSTEMI_OCCLUSION,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+auxiliary_or_privileged_supervision,PEERJ_NSTEMI_OCCLUSION,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+transportability_or_evaluation,PEERJ_NSTEMI_OCCLUSION,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+calibrated_probabilities,GUSTAFSSON_OMI_COHORTS,ineligible,access/endpoint unverified; not shareable per search summary
+missing_measurement_robustness,GUSTAFSSON_OMI_COHORTS,ineligible,access/endpoint unverified; not shareable per search summary
+feature_or_measurement_budgets,GUSTAFSSON_OMI_COHORTS,ineligible,access/endpoint unverified; not shareable per search summary
+additive_vs_boosting,GUSTAFSSON_OMI_COHORTS,ineligible,access/endpoint unverified; not shareable per search summary
+label_efficiency_or_pretraining,GUSTAFSSON_OMI_COHORTS,ineligible,access/endpoint unverified; not shareable per search summary
+selective_prediction,GUSTAFSSON_OMI_COHORTS,ineligible,access/endpoint unverified; not shareable per search summary
+auxiliary_or_privileged_supervision,GUSTAFSSON_OMI_COHORTS,ineligible,access/endpoint unverified; not shareable per search summary
+transportability_or_evaluation,GUSTAFSSON_OMI_COHORTS,ineligible,access/endpoint unverified; not shareable per search summary
+calibrated_probabilities,ECG_SMART_NET_DATA,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+missing_measurement_robustness,ECG_SMART_NET_DATA,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+feature_or_measurement_budgets,ECG_SMART_NET_DATA,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+additive_vs_boosting,ECG_SMART_NET_DATA,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+label_efficiency_or_pretraining,ECG_SMART_NET_DATA,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+selective_prediction,ECG_SMART_NET_DATA,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+auxiliary_or_privileged_supervision,ECG_SMART_NET_DATA,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+transportability_or_evaluation,ECG_SMART_NET_DATA,background_only,access/endpoint unverified; cannot be used until access and endpoint are checked
+calibrated_probabilities,HFREF_ECG_PCG_ZENODO,ineligible,non-coronary endpoint
+missing_measurement_robustness,HFREF_ECG_PCG_ZENODO,ineligible,non-coronary endpoint
+feature_or_measurement_budgets,HFREF_ECG_PCG_ZENODO,ineligible,non-coronary endpoint
+additive_vs_boosting,HFREF_ECG_PCG_ZENODO,ineligible,non-coronary endpoint
+label_efficiency_or_pretraining,HFREF_ECG_PCG_ZENODO,ineligible,non-coronary endpoint
+selective_prediction,HFREF_ECG_PCG_ZENODO,ineligible,non-coronary endpoint
+auxiliary_or_privileged_supervision,HFREF_ECG_PCG_ZENODO,ineligible,non-coronary endpoint
+transportability_or_evaluation,HFREF_ECG_PCG_ZENODO,ineligible,non-coronary endpoint
+calibrated_probabilities,SHDB_AF,ineligible,non-coronary endpoint
+missing_measurement_robustness,SHDB_AF,ineligible,non-coronary endpoint
+feature_or_measurement_budgets,SHDB_AF,ineligible,non-coronary endpoint
+additive_vs_boosting,SHDB_AF,ineligible,non-coronary endpoint
+label_efficiency_or_pretraining,SHDB_AF,ineligible,non-coronary endpoint
+selective_prediction,SHDB_AF,ineligible,non-coronary endpoint
+auxiliary_or_privileged_supervision,SHDB_AF,ineligible,non-coronary endpoint
+transportability_or_evaluation,SHDB_AF,ineligible,non-coronary endpoint

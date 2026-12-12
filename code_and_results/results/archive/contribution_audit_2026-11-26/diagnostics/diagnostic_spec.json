@@ -1,0 +1,409 @@
+{
+  "D1": {
+    "clip_caps": {
+      "cap_status": "shared prefix extremes observed in derivation-only semantic intake; not source-documented limits",
+      "other_columns": "NO_DOCUMENTED_CAP",
+      "st80_": [
+        -400.0,
+        700.0
+      ],
+      "tamp_": [
+        -1000.0,
+        1000.0
+      ]
+    },
+    "expected": {
+      "events": 210,
+      "groups": 4023,
+      "rows": 4026
+    },
+    "missingness_bins": [
+      "0",
+      "1",
+      "2-4",
+      ">=5"
+    ],
+    "pattern_encoding": "string of 0/1 per column in manifest order (1 = missing)",
+    "pattern_tie_rule": "frequency descending, then lexical pattern string ascending",
+    "population": "all 4,026 derivation rows once",
+    "top_patterns": 10
+  },
+  "D2": {
+    "arms": [
+      "F_LR",
+      "F_RF",
+      "F_HGB",
+      "F_PUBLISHED_RF",
+      "C_LR",
+      "C_GAM",
+      "C_HGB",
+      "R_GAM",
+      "S_A_GAM",
+      "S_B_GAM"
+    ],
+    "bin_edges": [
+      0.0,
+      0.01,
+      0.025,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "bin_rule": "left-closed right-open; final bin includes 1.0",
+    "calibration_summary": "count-weighted mean absolute (mean predicted - observed fraction) over nonempty bins",
+    "jaccard": "|A and B| / |A or B|; null when the union is empty",
+    "pairs": [
+      [
+        "R_GAM",
+        "C_GAM"
+      ],
+      [
+        "C_HGB",
+        "F_HGB"
+      ],
+      [
+        "C_GAM",
+        "C_HGB"
+      ]
+    ],
+    "policy": "frozen policy_positive flags from OOF files; no threshold optimization",
+    "repeats": [
+      2027,
+      2028,
+      2029
+    ],
+    "strata": {
+      "age": [
+        "age_lt_65",
+        "age_ge_65",
+        "age_missing"
+      ],
+      "compact_missing": [
+        "compact_complete",
+        "compact_any_missing"
+      ],
+      "full_missing": [
+        "full_complete",
+        "full_any_missing"
+      ]
+    },
+    "stratum_min_support": {
+      "negatives": 20,
+      "positives": 20,
+      "rule": "within each repeat over pooled OOF rows; else INSUFFICIENT_SUPPORT"
+    },
+    "stratum_primary": "fold-first mean where every fold has >=1 positive and >=1 negative in the stratum; pooled-within-repeat secondary always reported when support met"
+  },
+  "D3": {
+    "arms": [
+      "F_HGB",
+      "C_HGB",
+      "C_GAM"
+    ],
+    "baseline_tolerance": 1e-12,
+    "block_index": "position in feature_groups.order (0-4)",
+    "calls": {
+      "baseline": 45,
+      "perturbed_applicable": 495,
+      "perturbed_ceiling": 675
+    },
+    "donor_rule": "within the outer-evaluation rows of (repeat, fold): sort duplicate-group ids, stratify by group size, permute groups within each size stratum with default_rng(SeedSequence).permutation; receiving group copies the donor group's first member's block vector to every member; same assignment across arms",
+    "effect": "perturbed minus original metric; mean over 3 permutations, then folds, then repeats",
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "not_applicable": "NOT_APPLICABLE_NO_INPUTS for blocks with zero arm inputs",
+    "permutations": [
+      0,
+      1,
+      2
+    ],
+    "perturbation_scope": "outer-evaluation rows only; raw array; NaNs travel",
+    "repeats": [
+      2027,
+      2028,
+      2029
+    ],
+    "seed": "numpy.random.SeedSequence([20261126, repeat, fold, block_index, permutation_index])"
+  },
+  "D4": {
+    "arms": [
+      "C_GAM",
+      "R_GAM",
+      "C_HGB",
+      "F_HGB"
+    ],
+    "batch_sizes": [
+      1,
+      128
+    ],
+    "clock": "time.perf_counter_ns",
+    "fold": 0,
+    "measure": "loaded_model_end_to_end_prediction (predict_proba of saved calibrated pipeline)",
+    "order": "rotating fixed order: repeat k uses D4_ARMS rotated left by k",
+    "repeats": [
+      2027,
+      2028,
+      2029
+    ],
+    "replacement_blocks_max": 1,
+    "rows": "first 1 or 128 outer-evaluation rows of fold 0 sorted by row_index (shared across arms)",
+    "threads": 1,
+    "timed": 30,
+    "warmup": 5
+  },
+  "D5": "reconciliation of term_diagnostics.json and prior read-only review; predictor-only transforms on saved models if needed",
+  "D6": "independent recomputation checks of new tables; synthetic helper tests; coverage matrix",
+  "aggregation": {
+    "primary": "mean of five fold metrics within each repeat, then mean of three repeat means",
+    "secondary_small_strata": "pooled OOF rows within a repeat (labeled secondary); repeats never concatenated"
+  },
+  "audit_id": "ecg_contribution_audit_2026_11_26",
+  "audit_source_identity": {
+    "digest": "c92432731e840b0408bc5562b727f3497184788574eb1b92dfc930f78b07592c",
+    "files": {
+      "cli": "8fdce19bbd22fe69cdd1e6e3af05c27fb549b73f81afc172e4d7987d2e81cfe7",
+      "common": "685ad3f7b9fafc773a6a84286bdca88a444d94ea244af705fab50f0ac7ae8699",
+      "diagnostics": "b9487111f73126c50f3a25ebdd1817aaa7d2a10def273b4c8285af7bb505f8f2",
+      "intake": "d4fa7190a4d7f0ee8d3265aad59840d5039ad2524e5d425c1eea3e570fdeb958",
+      "scripts/contribution_audit.py": "c4d5dccf8485d9fa738d1133875e0e1537b44dfa0ad6064ee59a459e2ca53125",
+      "verify": "867def511217052ea16f94eefb72453efc65900b923b51fbd00c51af850fe4cc"
+    }
+  },
+  "binding_digest": "de7d8cd2bb499326110783dc7b333e0cbd54a7bd4dfe06427d9c50070eae0aa6",
+  "created_utc": "2026-11-27T01:38:40.272830Z",
+  "exploratory_note": "Development data whose previous results are already known; freezing makes these diagnostics reproducible, not confirmatory.",
+  "feature_groups": {
+    "expected_sizes": {
+      "compact": [
+        3,
+        10,
+        12,
+        0,
+        0
+      ],
+      "full": [
+        4,
+        10,
+        12,
+        8,
+        40
+      ]
+    },
+    "membership": {
+      "compact": {
+        "basic_context": [
+          "Age",
+          "HR",
+          "QRSd"
+        ],
+        "lead_ST80": [
+          "st80_I",
+          "st80_III",
+          "st80_aVL",
+          "st80_aVF",
+          "st80_V1",
+          "st80_V2",
+          "st80_V3",
+          "st80_V4",
+          "st80_V5",
+          "st80_V6"
+        ],
+        "lead_T_amplitude": [
+          "tamp_I",
+          "tamp_II",
+          "tamp_III",
+          "tamp_aVR",
+          "tamp_aVL",
+          "tamp_aVF",
+          "tamp_V1",
+          "tamp_V2",
+          "tamp_V3",
+          "tamp_V4",
+          "tamp_V5",
+          "tamp_V6"
+        ],
+        "other_lead_morphology": [],
+        "remaining_released_features": []
+      },
+      "full": {
+        "basic_context": [
+          "Age",
+          "HR",
+          "PR",
+          "QRSd"
+        ],
+        "lead_ST80": [
+          "st80_I",
+          "st80_III",
+          "st80_aVL",
+          "st80_aVF",
+          "st80_V1",
+          "st80_V2",
+          "st80_V3",
+          "st80_V4",
+          "st80_V5",
+          "st80_V6"
+        ],
+        "lead_T_amplitude": [
+          "tamp_I",
+          "tamp_II",
+          "tamp_III",
+          "tamp_aVR",
+          "tamp_aVL",
+          "tamp_aVF",
+          "tamp_V1",
+          "tamp_V2",
+          "tamp_V3",
+          "tamp_V4",
+          "tamp_V5",
+          "tamp_V6"
+        ],
+        "other_lead_morphology": [
+          "qdur_aVF",
+          "ramp_III",
+          "ramp_aVL",
+          "ramp_V4",
+          "vat_II",
+          "vat_III",
+          "vat_V2",
+          "vat_V4"
+        ],
+        "remaining_released_features": [
+          "mfpQRSaxis",
+          "fpTaxis",
+          "txzQRSaxis",
+          "QRSTangle",
+          "mQRSTangle",
+          "TCRTangle",
+          "TCRT",
+          "TampInfl1",
+          "Tamp",
+          "TrelAmp",
+          "fpTinfl1Axis",
+          "fpTinfl1Mag",
+          "PCA1",
+          "PCA2",
+          "PCA3",
+          "spatialTaxisDev",
+          "TMD",
+          "TMDpre",
+          "TMDpost",
+          "JTc",
+          "TpTe",
+          "pctRNDPV",
+          "pctJNDPV",
+          "pctSTNDPV",
+          "pctTNDPV",
+          "QRS_PCAratio",
+          "J_PCAratio",
+          "STT_PCAratio",
+          "T_PCAratio",
+          "RNDPV",
+          "JNDPV",
+          "STNDPV",
+          "TNDPV",
+          "pcaTamp",
+          "Tasym",
+          "rmsMin",
+          "rmsVar",
+          "MIsz",
+          "latConcaveAmp",
+          "antConcaveAmp"
+        ]
+      }
+    },
+    "order": [
+      "basic_context",
+      "lead_ST80",
+      "lead_T_amplitude",
+      "other_lead_morphology",
+      "remaining_released_features"
+    ],
+    "rule": "basic_context = {Age,HR,PR,QRSd} intersect arm columns; lead_ST80 = prefix st80_; lead_T_amplitude = prefix tamp_; other_lead_morphology = prefixes qdur_/ramp_/vat_; remaining_released_features = every other original predictor, listed explicitly",
+    "sizes": {
+      "compact": [
+        3,
+        10,
+        12,
+        0,
+        0
+      ],
+      "full": [
+        4,
+        10,
+        12,
+        8,
+        40
+      ]
+    },
+    "sizes_match_master": true
+  },
+  "feature_manifest_digest": "75cba630ca57e19ba4fd3fa52386812343b77400362d969f283c5f2b30e61d51",
+  "join_rule": "explicit join on unique, verified row_index; never by file order",
+  "metrics": {
+    "ap": "sklearn average_precision_score",
+    "auroc": "sklearn roc_auc_score",
+    "bce": "mean of -[y log p + (1-y) log(1-p)] with p clipped to [1e-15, 1-1e-15]; clipped count recorded",
+    "benefit_direction": {
+      "ap": "higher",
+      "auroc": "higher",
+      "bce": "lower",
+      "brier": "lower",
+      "pauc": "higher"
+    },
+    "brier": "mean (p-y)^2",
+    "implementation": "ecg_smart_reciprocal.metrics.metric_values (same as the 150-cell package)",
+    "pauc": "sklearn roc_auc_score(y, p, max_fpr=0.1) (McClish-standardized partial AUROC)"
+  },
+  "permitted_inputs": {
+    "derivation_csv": {
+      "events": 210,
+      "path": "artifacts/public_readiness/acs/SMART_Derivation_dataset.csv",
+      "rows": 4026,
+      "sha256": "f0f0ee9906af1c5c70ef2195d1ff5f68f26ff7e302aad28a3251ef66efba0e91"
+    },
+    "groups": "artifacts/smart_reciprocal/v1/intake/private/groups.parquet",
+    "labels": "artifacts/smart_reciprocal/v1/intake/private/derivation_labels.parquet (row_index, y)",
+    "models": "completed_dir/model.joblib for each fit_inventory entry, digest checked against result.json",
+    "oof": "artifacts/smart_reciprocal/v1/private/oof/*.parquet (30 files, bound by oof_index sha256)",
+    "refused": [
+      "SMART external CSV (content)",
+      "final/external export dirs",
+      "ACS locked labels/rows",
+      "PhysioNet data"
+    ],
+    "splits": "artifacts/smart_reciprocal/v1/intake/private/splits.parquet"
+  },
+  "runtime": {
+    "implementation": "CPython",
+    "joblib": "1.4.2",
+    "machine": "arm64",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+    "pyarrow": "24.0.0",
+    "python": "3.13.9",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.15.3",
+    "threadpoolctl": "3.5.0"
+  },
+  "spec_version": 1,
+  "status": "FROZEN_BEFORE_ADDITIONAL_OUTCOME_CALCULATIONS",
+  "work_packages": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+  ]
+}

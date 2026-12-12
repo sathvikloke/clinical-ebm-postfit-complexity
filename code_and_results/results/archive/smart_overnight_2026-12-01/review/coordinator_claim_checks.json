@@ -1,0 +1,75 @@
+{
+ "reader": "coordinator Claude instance (did not write the O1 extractions); same model family as the extractor, so a separate-reader self-consistency check, not independent human review",
+ "checked_utc": "2026-12-02T04:31:07Z (file write time from date -u)",
+ "n_items": 10,
+ "items": [
+  {
+   "id": "CC01",
+   "claim": "SMART OMI positive class: culprit artery with TIMI 0-1, adjudicated by independent reviewers blinded to ECG analyses",
+   "locator": "artifacts/contribution_audit/2026-11-26/v1/literature/fulltext/P0001.txt (historical cached full text of PMC10353937); Results 'Algorithm derivation and testing' para 1",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC02",
+   "claim": "Second OMI branch: TIMI 2 with severe (>70%) narrowing and peak fourth-generation (not high-sensitivity) troponin 5-10 ng/ml",
+   "locator": "artifacts/contribution_audit/2026-11-26/v1/literature/fulltext/P0001.txt (historical cached full text of PMC10353937); same paragraph",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC03",
+   "claim": "Type 2 MI and pre-existing subacute coronary occlusion labelled negative for ACS and OMI",
+   "locator": "artifacts/contribution_audit/2026-11-26/v1/literature/fulltext/P0001.txt (historical cached full text of PMC10353937); Methods 'Clinical outcomes'",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC-kappa",
+   "claim": "Two independent reviewers; kappa 0.771",
+   "locator": "artifacts/contribution_audit/2026-11-26/v1/literature/fulltext/P0001.txt (historical cached full text of PMC10353937)",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC06",
+   "claim": "Calibration stated only as a procedure ('We calibrated our classifiers ... probabilistic output')",
+   "locator": "artifacts/contribution_audit/2026-11-26/v1/literature/fulltext/P0001.txt (historical cached full text of PMC10353937) line 68",
+   "result": "VERIFIED",
+   "note": "procedure statement; no calibration-performance result in this passage"
+  },
+  {
+   "id": "Q-Pittsburgh",
+   "claim": "Derivation cohort = City of Pittsburgh EMS pre-hospital data plus three tertiary UPMC hospitals (first-packet data_lineage row listing Pittsburgh/Orange County/Mecklenburg describes the programme, not the derivation release)",
+   "locator": "artifacts/contribution_audit/2026-11-26/v1/literature/fulltext/P0001.txt (historical cached full text of PMC10353937) Methods 'Ethics statement'",
+   "result": "VERIFIED",
+   "note": "supports O1 qualification; first packet left unmodified"
+  },
+  {
+   "id": "CC07",
+   "claim": "ISL one-SE rule: choose the smallest model whose estimated test error is within one SE of the lowest point; rationale: prefer the simplest of roughly equally good models",
+   "locator": "artifacts/smart_overnight/2026-12-01/literature/g1/ISLR7.txt (ISL Sec 6.1.3)",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC08",
+   "claim": "L02 post-hoc regularization described as ongoing/preliminary; located under PMLR Sec 7.2 'Purification Reveals Noisy Estimates'",
+   "locator": "g4/pmlr_lengerich20a.txt",
+   "result": "VERIFIED"
+  },
+  {
+   "id": "CC12",
+   "claim": "Fang et al. 2026: bootstrap EBMs achieve low RMSE but severely undercover in synthetic experiments; interactions treated as a future extension",
+   "locator": "g5/arxiv_2601.18857.txt (Figure 1 discussion; concluding extensions paragraph)",
+   "result": "VERIFIED_WITH_WORDING_CORRECTION",
+   "note": "authors write that including isolated interaction terms is 'straightforward' as an extension, with shared-feature components harder; not an explicit deferral statement"
+  },
+  {
+   "id": "CC09",
+   "claim": "L09 published version uses MAPE terminology instead of preprint 'instability index'",
+   "locator": "g4/bimj_PMC10952221.txt",
+   "result": "VERIFIED_WITH_SCOPE_LIMIT",
+   "note": "MAPE appears 33 times but 'instability index' still appears twice in the published text; 'replaced' should read 'largely replaced'"
+  }
+ ],
+ "corrections": [
+  "CC12 wording",
+  "CC09 scope (two residual 'instability index' mentions)"
+ ]
+}

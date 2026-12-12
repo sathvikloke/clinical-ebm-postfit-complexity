@@ -1,0 +1,317 @@
+{
+ "src": "<research_checkout>/artifacts/smart_prototype_repair/2026-12-01/old_src",
+ "timeout_s": 10.0,
+ "python": "3.13.9",
+ "cases": {
+  "valid_reference": {
+   "exit_code": 0,
+   "elapsed_s": 0.354,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 17,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6206873215806881
+  },
+  "step0_nan": {
+   "kind": "timeout_killed",
+   "timeout_s": 10.0,
+   "elapsed_s": 10.004
+  },
+  "step0_inf": {
+   "kind": "timeout_killed",
+   "timeout_s": 10.0,
+   "elapsed_s": 10.005
+  },
+  "step0_zero": {
+   "exit_code": 0,
+   "elapsed_s": 0.262,
+   "kind": "returned",
+   "termination": "step_underflow",
+   "converged": false,
+   "iterations": 1,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6922022746204157
+  },
+  "step0_negative": {
+   "exit_code": 0,
+   "elapsed_s": 0.221,
+   "kind": "returned",
+   "termination": "step_underflow",
+   "converged": false,
+   "iterations": 1,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6922022746204157
+  },
+  "step0_bool": {
+   "exit_code": 0,
+   "elapsed_s": 0.279,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 17,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6206873215806881
+  },
+  "b0_nan": {
+   "exit_code": 0,
+   "elapsed_s": 0.251,
+   "kind": "returned",
+   "termination": "step_underflow",
+   "converged": false,
+   "iterations": 1,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": false,
+   "objective": null
+  },
+  "b0_inf": {
+   "exit_code": 0,
+   "elapsed_s": 0.276,
+   "kind": "returned",
+   "termination": "step_underflow",
+   "converged": false,
+   "iterations": 1,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": false,
+   "objective": null
+  },
+  "w0_short_broadcast": {
+   "exit_code": 1,
+   "elapsed_s": 0.255,
+   "kind": "raised",
+   "exception": "ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 1 is different from 3)"
+  },
+  "w0_long": {
+   "exit_code": 1,
+   "elapsed_s": 0.242,
+   "kind": "raised",
+   "exception": "ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 4 is different from 3)"
+  },
+  "w0_2d": {
+   "exit_code": 1,
+   "elapsed_s": 0.26,
+   "kind": "raised",
+   "exception": "ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 1 is different from 3)"
+  },
+  "w0_nan": {
+   "exit_code": 0,
+   "elapsed_s": 0.297,
+   "kind": "returned",
+   "termination": "step_underflow",
+   "converged": false,
+   "iterations": 1,
+   "w_len": 3,
+   "w_finite": false,
+   "b_finite": true,
+   "objective": null
+  },
+  "w0_bool": {
+   "exit_code": 0,
+   "elapsed_s": 0.297,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 14,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6206873215807155
+  },
+  "w0_string": {
+   "exit_code": 0,
+   "elapsed_s": 0.288,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 14,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6206873215807155
+  },
+  "w0_negative_finite": {
+   "exit_code": 0,
+   "elapsed_s": 0.218,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 18,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6206873215807065
+  },
+  "tol_nan": {
+   "exit_code": 0,
+   "elapsed_s": 0.227,
+   "kind": "returned",
+   "termination": "max_iter_nonconverged",
+   "converged": false,
+   "iterations": 50,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6206873215806809
+  },
+  "tol_zero": {
+   "exit_code": 0,
+   "elapsed_s": 0.214,
+   "kind": "returned",
+   "termination": "max_iter_nonconverged",
+   "converged": false,
+   "iterations": 50,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6206873215806809
+  },
+  "tol_negative": {
+   "exit_code": 0,
+   "elapsed_s": 0.276,
+   "kind": "returned",
+   "termination": "max_iter_nonconverged",
+   "converged": false,
+   "iterations": 50,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6206873215806809
+  },
+  "max_iter_bool": {
+   "exit_code": 0,
+   "elapsed_s": 0.274,
+   "kind": "returned",
+   "termination": "max_iter_nonconverged",
+   "converged": false,
+   "iterations": 1,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6583813929620866
+  },
+  "max_iter_float": {
+   "exit_code": 1,
+   "elapsed_s": 0.273,
+   "kind": "raised",
+   "exception": "TypeError: 'float' object cannot be interpreted as an integer"
+  },
+  "max_iter_zero": {
+   "exit_code": 0,
+   "elapsed_s": 0.323,
+   "kind": "returned",
+   "termination": "max_iter_nonconverged",
+   "converged": false,
+   "iterations": 0,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6922022746204157
+  },
+  "max_iter_negative": {
+   "exit_code": 0,
+   "elapsed_s": 0.255,
+   "kind": "returned",
+   "termination": "max_iter_nonconverged",
+   "converged": false,
+   "iterations": -3,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6922022746204157
+  },
+  "lp_stub_status1_iteration_limit": {
+   "exit_code": 0,
+   "elapsed_s": 0.371,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 17,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6094426363928034
+  },
+  "lp_stub_status2_infeasible": {
+   "exit_code": 0,
+   "elapsed_s": 0.342,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 17,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6094426363928034
+  },
+  "lp_stub_status3_unbounded": {
+   "exit_code": 0,
+   "elapsed_s": 0.343,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 17,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6094426363928034
+  },
+  "lp_stub_status4_numerical": {
+   "exit_code": 0,
+   "elapsed_s": 0.353,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 17,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6094426363928034
+  },
+  "lp_stub_status0_zero_optimum": {
+   "exit_code": 0,
+   "elapsed_s": 0.346,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 17,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6094426363928034
+  },
+  "lp_real_overlapping_lambda0": {
+   "exit_code": 0,
+   "elapsed_s": 0.338,
+   "kind": "returned",
+   "termination": "kkt_tolerance",
+   "converged": true,
+   "iterations": 17,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": 0.6094426363928034
+  },
+  "lp_real_separable_lambda0": {
+   "exit_code": 0,
+   "elapsed_s": 0.33,
+   "kind": "returned",
+   "termination": "separable_no_finite_optimum",
+   "converged": false,
+   "iterations": 0,
+   "w_len": 3,
+   "w_finite": true,
+   "b_finite": true,
+   "objective": null
+  }
+ }
+}

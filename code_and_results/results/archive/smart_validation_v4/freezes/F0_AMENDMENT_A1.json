@@ -1,0 +1,38 @@
+{
+ "id": "A1",
+ "utc": "2026-11-29T07:38:32Z",
+ "f0_identity_digest": "cd42b8bde588fc75d8525d82e0b61391eecf7d9cab372f2d65fc4afe62a92a45",
+ "f0_sha256": "c6bd6c60df9fe19c55d9feeceacf19f73f06cbb06a0a78dcf2a284790d35f616",
+ "changed_sources": {
+  "scripts/check_smart_validation_v4.py": {
+   "from": "c0460481eff4fd459bc04273387fb73134083276023f1dc3aa0eaff5b1c8ae1d",
+   "to": "755c48b50194a10d9a84f46bb4e4b64c95f420b7f8036c549041b90ef393b51a"
+  },
+  "scripts/smart_validation_v4.py": {
+   "from": "17fc323b2bf1dca2e1d1081422872b5aa83afb97dc25480cf1de8d68a4f03416",
+   "to": "918c3daa109926851f1865f6160bb09e60da1fc6506a0bfcf8b4439b0eb7bd66"
+  }
+ },
+ "trigger": "Case K: independent pre-export check attempt 1 FAILED 7/215 records; all trace to its sigmoid refit equality (tol 1e-10)",
+ "diagnosis": "Checker's independently written logit differs from scipy.special.logit by <=2.2e-16; the pinned L-BFGS-B Platt fit then terminates at coefficients up to 1.5e-8 apart. Producer coefficients reproduce bitwise with scipy logit (diff 0.0) for every inspected entry; producer verification passed with refit tol 1e-12.",
+ "correction": "Checker replaces refit-equality with an optimizer-independent optimality test: independently evaluated pinned Platt objective gradient inf-norm <=1e-5 at saved coefficients AND saved loss no worse than the checker's own refit (1e-9 relative); coefficient gap reported. Exact checks retained: formula reconstruction, threshold reconstruction, policy flags. Perturbations of a_ by 1e-5 are rejected (verified on real failing entries and synthetic tests).",
+ "coordinator_change": "ensure_f0 overlays recorded amendments that chain from the frozen hashes (F0.json never rewritten; cell identities keep the original F0 digest); F1 records amendment hashes. The independent checker's F0 source check applies the same overlay.",
+ "scope_affected": "verification code only; no fit, model, selection, calibration, threshold, inner score, stability result or table produced by the frozen scientific modules is affected. No refit or retraining.",
+ "unaffected_descendants": "all 1,448 accepted fits, 24 final entries, 120 stability cells",
+ "preserved_failed_receipts": [
+  "independent_check/preexport_attempt1_FAIL.json",
+  "verification/independent_preexport_exit_attempt1.json",
+  "verification/f1_gate_attempt1.json"
+ ],
+ "failed_records": [
+  "V09.FINAL.HGB4_F.r2027",
+  "V09.FINAL.HGB24_F.r2029",
+  "V09.FINAL.HGB4_F.r2029",
+  "V09.FINAL.HGB4_C.r2029",
+  "V09.STAB.STAB_ADD_F.r2029.f2.h0",
+  "V09.STABPAIR.STAB_ADD_F.r2029.f2",
+  "V09.STAB.COVERAGE"
+ ],
+ "tests": "verification/synthetic_tests_A1.json (19/19 pass); original verification/synthetic_tests.json unchanged",
+ "external_access": "none; amendment made before F1"
+}

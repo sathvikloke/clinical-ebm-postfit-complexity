@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "checks": 6300,
+  "max_abs_error": 0.0,
+  "reference": "Every mapped arm/profile recalculated using sklearn and compared with authenticated historical per-profile/control point metrics; no pooling of folds."
+}

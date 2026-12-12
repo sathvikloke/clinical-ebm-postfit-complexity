@@ -1,0 +1,50 @@
+{
+ "a1_closure_module_sha256": "aa95f1086cec4d3cf7adc8671784267856702d06b114461d05a6614c16e25888",
+ "arm_cells": 450,
+ "arm_cells_complete": 450,
+ "attempts": {
+  "administrative_reconciliations": 4,
+  "completes": 3250,
+  "failed_events": 4,
+  "second_attempts": 4,
+  "starts": 3254,
+  "unique_accepted_identities": 3250
+ },
+ "contexts": 45,
+ "contexts_complete": 45,
+ "cost": {
+  "ebm": {
+   "accepted": 765,
+   "failed_events": 3,
+   "fit_wall_seconds": 4533.547274791985,
+   "required_known": 765,
+   "starts": 768
+  },
+  "hgb": {
+   "accepted": 800,
+   "failed_events": 1,
+   "fit_wall_seconds": 418.034824811155,
+   "required_known": 800,
+   "starts": 801
+  },
+  "sigmoid": {
+   "accepted": 1685,
+   "failed_events": 0,
+   "fit_wall_seconds": 3.029594607767649,
+   "required_known": 1685,
+   "starts": 1685
+  }
+ },
+ "coverage_states": {
+  "accepted": 3250,
+  "not_required_alias_branch": 575
+ },
+ "export_module_sha256": "8a04be38ee114c7e9a2d785554fe6a674f159b4ae9dfeabe4f63e8f02281badf",
+ "hgb_selector_records": 90,
+ "lane": "diabetes",
+ "location": "artifacts/public_selection/v8/recovery_a1/lanes/diabetes/exports",
+ "loss_values": 2025,
+ "profiles": 335,
+ "selector_records": 270,
+ "utc": "2026-12-04T00:02:57Z"
+}

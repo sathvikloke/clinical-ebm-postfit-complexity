@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\caption{Data and evaluation cohorts. Counts do not multiply across folds or repeats.}
+\label{tab:datasets}
+\small
+\begin{tabular}{p{2.0cm}p{4.0cm}rrrp{5.1cm}}
+\toprule
+Dataset / role & Positive endpoint & $N$ & Events & Groups & Evaluation \\
+\midrule
+SMART development & Adjudicated occlusion myocardial infarction (OMI) & 4,026 & 210 & 4,023 & 3 repeats x 5 outer folds; full and complementary-half training (v7) \\
+SMART geographic & Adjudicated OMI & 3,287 & 209 & 3,287 & 3 training repeats scored on the same geographic cohort (v8); no half-training lane \\
+CTG & Non-normal fetal monitoring class: NSP 2/3 versus 1 & 2,126 & 471 & 2,112 & 3 repeats x 5 outer folds; full and complementary-half training (v8) \\
+Arrhythmia & ECG classes 2-15 versus normal class 1; class 16 excluded & 430 & 185 & 430 & 3 repeats x 5 outer folds; full and complementary-half training (v8) \\
+Diabetes & Recorded readmission \textless{}30 days versus NO/\textgreater{}30 days & 20,000 & 1,832 & 20,000 & 3 repeats x 5 outer folds; full and complementary-half training (v8) \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\textwidth}\footnotesize
+N and events count included rows, not repeated fold/seed appearances. SMART, CTG and Arrhythmia contain released records; exact-vector groups are not verified patient identities. Diabetes contains one eligible numeric-ID-selected encounter per patient (not verified chronology), with a label-blind cap. SMART development was previously inspected and geographic outcomes were already opened. The other tasks do not independently validate OMI. Diabetes's original numerical gate failed; converged A2 sensitivity left the conclusions unchanged.
+\end{minipage}
+\end{table*}

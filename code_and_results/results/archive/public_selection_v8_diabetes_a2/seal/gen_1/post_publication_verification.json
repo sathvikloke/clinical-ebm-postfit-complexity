@@ -1,0 +1,12 @@
+{
+ "chain": {
+  "analysis_inputs_bind_completion": true,
+  "completion_binds_index": true,
+  "completion_binds_verification": true,
+  "index_not_self_listed": true,
+  "verification_binds_index": true
+ },
+ "mismatched": [],
+ "n_checked": 4149,
+ "pass": true
+}

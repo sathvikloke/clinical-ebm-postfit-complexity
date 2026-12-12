@@ -1,0 +1,294 @@
+{
+  "schema_version": "0.1",
+  "study_id": "ecg_as_phenotype_conditioned",
+  "status": "awaiting_data_feasibility",
+  "preregistered": false,
+  "execution_owner": "codex_and_claude",
+  "results_available": false,
+  "data": {
+    "development_dataset": "echonext",
+    "development_version": "1.1.1",
+    "external_datasets": [
+      "mimic_iv_ecg",
+      "mimic_iv_echo"
+    ],
+    "external_ready": false,
+    "external_cohort_id": "mimic_ecg_echo",
+    "external_pairing_window_days": null,
+    "external_as_rule_version": null,
+    "split_policy": "official_patient_partitions",
+    "training_record_policy": "one_uniform_record_per_patient_per_epoch",
+    "evaluation_record_policy": "one_per_patient_as_defined_in_docs_DATA",
+    "unknown_as_policy": "exclude_from_AS_supervision_and_primary_evaluation",
+    "missing_conditioning_policy": "retain_for_BCE_and_evaluation_skip_conditional_pair_loss",
+    "conditioning_columns": [
+      "lvef_pct",
+      "ivs_mm",
+      "lvpw_mm",
+      "lv_wall_max_mm"
+    ],
+    "wall_requires_both_measurements": true,
+    "conditioning_units": {
+      "lvef_pct": "percent",
+      "ivs_mm": "mm",
+      "lvpw_mm": "mm",
+      "lv_wall_max_mm": "mm"
+    }
+  },
+  "endpoint": {
+    "label": "as_moderate_or_greater",
+    "primary_metric": "sensitivity_at_referral_fraction",
+    "referral_fraction": 0.2,
+    "ranking_score": "AS_probability",
+    "ranking_population": "all_eligible_AS_label_known_patients",
+    "selection_count": "floor(fraction*N)",
+    "minimum_selection_count": 1,
+    "tie_breaker": "stable_hash(dataset_id,subject_id,record_id)",
+    "primary_comparator": "validation_selected_strongest_prespecified_AS_baseline",
+    "secondary_referral_fractions": [
+      0.1,
+      0.3
+    ],
+    "preserved_ef_threshold_pct": 50,
+    "preserved_ef_comparison": "gte",
+    "severe_as_label": "as_severe",
+    "low_ef_threshold_pct": 35,
+    "low_ef_comparison": "lte",
+    "subgroup_selection": "reuse_all_patient_top_K_no_subgroup_reranking",
+    "low_ef_capture_drop_flag_absolute": 0.05
+  },
+  "feasibility": {
+    "minimum_validation_AS_positive_patients": 100,
+    "minimum_test_AS_positive_patients": 100,
+    "minimum_preserved_EF_AS_test_patients_for_quantitative_subgroup_claim": 50,
+    "minimum_severe_AS_test_patients_for_nondescriptive_reporting": 30,
+    "minimum_complete_AS_positive_anchor_negative_coverage": 0.5,
+    "floors_are_power_guarantees": false,
+    "precision_scenario_review_required": true,
+    "checkpoint_and_preprocessing_review_required": true,
+    "freeze_approved": false
+  },
+  "model": {
+    "backbone": "echonext_mini",
+    "checkpoint_path": null,
+    "checkpoint_sha256": null,
+    "feature_layer": null,
+    "preprocessing_compatibility_confirmed": false,
+    "release_array_units": "normalized_release",
+    "freeze_backbone": true,
+    "freeze_normalization_statistics": true,
+    "base_AS_head": "linear_BCE",
+    "freeze_base_AS_logit_for_residual_comparisons": true,
+    "projection_hidden_dim": 128,
+    "projection_dim": 64,
+    "projection_dropout": 0.1,
+    "projection_normalization": "L2",
+    "residual_final_layer_init": "zeros",
+    "inference_input_policy": "checkpoint_documented_ECG_and_tabular_only_no_echo"
+  },
+  "sampler": {
+    "require_distinct_patients": true,
+    "candidate_partition": "train_only",
+    "require_known_AS_EF_both_walls": true,
+    "negative_label_rule": "opposite_AS",
+    "ef_caliper_percentage_points": 10,
+    "wall_caliper_mm": 3,
+    "negative_distance": "(delta_ef/10)^2+(delta_wall_mm/3)^2",
+    "nearest_candidate_pool": 32,
+    "negatives_per_anchor": 4,
+    "positive_label_rule": "same_AS",
+    "positive_preference": "opposite_EF_50_stratum",
+    "positive_fallback": "uniform_same_AS_complete_conditioning",
+    "invalid_anchor": "BCE_only",
+    "age_matching": false
+  },
+  "optimization": {
+    "optimizer": "AdamW",
+    "learning_rate_candidates": [
+      0.0003,
+      0.001
+    ],
+    "default_weight_decay": 0.0001,
+    "anchor_batch_size": 256,
+    "max_epochs": 30,
+    "early_stopping_patience": 5,
+    "selection_metric": "validation_sensitivity_at_0.20",
+    "selection_tie_breaker": "validation_BCE",
+    "temperature": 0.1,
+    "pair_loss_weight_candidates": [
+      0.05,
+      0.1
+    ],
+    "BCE_on": "uniform_patient_anchor_rows_only_except_B3_matched_sampling",
+    "pair_rows_BCE": false,
+    "tuning_seed": 2027,
+    "core_seeds": [
+      2027,
+      2028,
+      2029
+    ],
+    "tuning_trials_per_trainable_method": 4,
+    "tuning_grid_policy": "cartesian_product_per_method",
+    "method_tuning_grids": {
+      "B0_linear_AS": {
+        "learning_rate": [
+          0.0003,
+          0.001
+        ],
+        "weight_decay": [
+          0.0,
+          0.0001
+        ]
+      },
+      "B1_residual_BCE": {
+        "learning_rate": [
+          0.0003,
+          0.001
+        ],
+        "weight_decay": [
+          0.0,
+          0.0001
+        ]
+      },
+      "B2_class_weighted": {
+        "learning_rate": [
+          0.0003,
+          0.001
+        ],
+        "positive_weight_multiplier": [
+          0.5,
+          1.0
+        ]
+      },
+      "B3_matched_control_BCE": {
+        "learning_rate": [
+          0.0003,
+          0.001
+        ],
+        "matched_fraction": [
+          0.25,
+          0.5
+        ]
+      },
+      "B4_random_supervised_contrastive": {
+        "learning_rate": [
+          0.0003,
+          0.001
+        ],
+        "pair_loss_weight": [
+          0.05,
+          0.1
+        ]
+      },
+      "B5_phenotype_soft_similarity": {
+        "learning_rate": [
+          0.0003,
+          0.001
+        ],
+        "pair_loss_weight": [
+          0.05,
+          0.1
+        ]
+      },
+      "M_conditional_pair_residual": {
+        "learning_rate": [
+          0.0003,
+          0.001
+        ],
+        "pair_loss_weight": [
+          0.05,
+          0.1
+        ]
+      },
+      "A1_matched_negatives_random_positives": {
+        "learning_rate": [
+          0.0003,
+          0.001
+        ],
+        "pair_loss_weight": [
+          0.05,
+          0.1
+        ]
+      }
+    },
+    "shared_B0_training_cost_reported_separately": true
+  },
+  "baselines": {
+    "context": [
+      "R_released_composite",
+      "R_released_AS_if_available"
+    ],
+    "eligible_primary_comparators": [
+      "B0_linear_AS",
+      "B1_residual_BCE",
+      "B2_class_weighted",
+      "B3_matched_control_BCE",
+      "B4_random_supervised_contrastive",
+      "B5_phenotype_soft_similarity"
+    ],
+    "proposed": "M_conditional_pair_residual",
+    "ablations": [
+      "A1_matched_negatives_random_positives"
+    ],
+    "comparator_tie_tolerance": 0.001,
+    "comparator_tie_policy": "simpler_then_lower_validation_BCE",
+    "optional_not_required_core": [
+      "CLEF_style_weighted_negatives",
+      "group_robust_training",
+      "EchoBridge_style_comparison"
+    ],
+    "claim_limits": "No superiority over optional mechanisms without fair comparison"
+  },
+  "phenotype_similarity_baseline": {
+    "continuous_features": [
+      "lvef_pct",
+      "lv_wall_max_mm"
+    ],
+    "standardization": "train_only",
+    "continuous_kernel": "exp(-mean_squared_standardized_distance/(2*sigma_squared))",
+    "sigma_squared": "median_positive_offdiagonal_squared_distance_in_batch",
+    "sigma_squared_degenerate_fallback": 1,
+    "categorical_feature": "as_moderate_or_greater",
+    "categorical_mismatch_beta": 2,
+    "continuous_weight": 0.5,
+    "top_k_neighbors": 8,
+    "exclude_same_patient_and_diagonal": true,
+    "missing_phenotype_rows": "BCE_only",
+    "status": "adaptation_not_exact_PhenoSupCon_reproduction"
+  },
+  "evaluation": {
+    "bootstrap_unit": "patient",
+    "paired_bootstrap": true,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 2030,
+    "recompute_top_K_per_bootstrap": true,
+    "duplicate_tie_append": "bootstrap_draw_index",
+    "confidence_interval": "percentile_95",
+    "primary_seed_aggregation": "mean_of_metrics_across_three_seeds",
+    "report_seed_range": true,
+    "secondary_inference": "descriptive",
+    "test_comparisons_before_freeze": false
+  },
+  "compute": {
+    "planning_gpu_vram_gb": 24,
+    "frozen_feature_cache": true,
+    "runtime_benchmarked": false,
+    "larger_gpu_required": false,
+    "optional_finetuning_enabled": false,
+    "optional_finetuning_rule": "same_final_block_for_B1_and_M_matched_budget_before_test_freeze"
+  },
+  "freeze": {
+    "manifest_hash": null,
+    "source_revision": null,
+    "selected_main_comparator": null,
+    "selected_hyperparameters": null,
+    "frozen_at": null
+  },
+  "public_phase": {
+    "status": "exploratory_runs_complete",
+    "main_study_results_available": false,
+    "main_protocol_unchanged": true,
+    "results_document": "docs/PRELIMINARY_RESULTS.md",
+    "positive_contribution_established": false
+  }
+}

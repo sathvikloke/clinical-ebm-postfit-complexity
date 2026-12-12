@@ -1,0 +1,29 @@
+{
+  "utc": "2026-12-04T04:07:59.603615+00:00",
+  "status": "ALL_FOUR_NUMERICAL_MATRICES_COMPLETE_INTERPRETATION_PENDING",
+  "config_sha256": "a7074ec430ff357956621cf0ff78ef402ebb008b03e1144e8737c54bbde88cee",
+  "analysis_freeze_sha256": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a",
+  "outcome_opening": {
+    "utc": "2026-12-04T03:58:59.025949+00:00",
+    "evaluation_authorized": true,
+    "config_sha256": "a7074ec430ff357956621cf0ff78ef402ebb008b03e1144e8737c54bbde88cee",
+    "analysis_freeze_sha256": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a",
+    "lanes": [
+      "smart_transport",
+      "ctg",
+      "arrhythmia",
+      "diabetes"
+    ],
+    "description": "First evaluation join in this v8 analysis, not first historical public exposure"
+  },
+  "counts": {
+    "cells": 1377,
+    "cell_metric_values": 13770,
+    "arm_metric_summaries": 690,
+    "contrast_metric_summaries": 1230,
+    "relative_bce_summaries": 246
+  },
+  "diabetes_disposition": "Analyze all original cells as separately flagged as-executed sensitivity. Frozen numericalgate remains failed; no dropping affected cells, replacing scores or relaxing threshold. No validated cross-dataset claim from this lane.",
+  "new_fits": 0,
+  "new_inference": 0
+}

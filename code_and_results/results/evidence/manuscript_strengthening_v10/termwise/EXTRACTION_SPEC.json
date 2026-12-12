@@ -1,0 +1,185 @@
+{
+  "code_sha256": {
+    "scripts/v10_termwise.py": "d81588ed283debf0ff8fd8b1dc1265a18f37fdf505699a0113742620a7862e36",
+    "src/ecg_public_selection_v8/common.py": "6f175f4ed99ea1afa9a16f0fab68eb07001b5ff11bfe108e6f22bef73ad03f74",
+    "src/ecg_public_selection_v8/data.py": "26adccde92e2cfce662cc3eb82e84e0cbd0361c7b029040a5ca7d9e2d2aee171",
+    "src/ecg_smart_reciprocal/common.py": "6f1bf09261f3cd333f4c4f6f2feb0cfab2d48d7293b4e7968ab31b6c892be544",
+    "src/ecg_smart_reciprocal/data.py": "c710ec6c41b5b56ec582a74c3b5b10b46a72d8affc7fd38bc0050c1015e0d95e",
+    "src/ecg_v10_termwise/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/ecg_v10_termwise/common.py": "c3ae880764cbf1912e23a709c344bbc8cf22f256ea5c2cb4825696665910e6d3",
+    "src/ecg_v10_termwise/extract.py": "d6fec662d5ce9716bd7220d38fa5f2bda6ad6f71f2027e60b81d1d3feb323bda",
+    "src/ecg_v10_termwise/inventory.py": "7ba539e250ebc4675a8e6f02e31473d5842eab488aff76f0ceb0ad2449eff4c3"
+  },
+  "frozen_utc": "2026-12-06T07:47:30Z",
+  "kind": "v10_termwise_extraction_spec",
+  "lane_start": {
+    "closure_reserve_minutes": 10,
+    "lane": "T1_termwise_feasibility",
+    "max_elapsed_minutes": 90,
+    "sprint_ack_utc": "2026-12-06T07:38:08Z",
+    "sprint_hard_deadline_utc": "2026-12-06T16:38:08Z",
+    "start_utc": "2026-12-06T07:39:18Z"
+  },
+  "profile_order": [
+    "arrhythmia/full/r2027/f0",
+    "ctg/full/r2027/f0",
+    "diabetes/full/r2027/f0",
+    "smart_development/full/r2027/f0",
+    "smart_transport/full/r2027"
+  ],
+  "profiles": [
+    {
+      "block": "arrhythmia",
+      "context_id": "arrhythmia/full/r2027/f0",
+      "data_columns_read": "row_key and x0..x{p-1} predictor columns (y, group, patient excluded)",
+      "data_source": "artifacts/public_selection/v8/intake/arrhythmia/private/cohort.parquet",
+      "data_source_sha256": "1aea25100c375fe5e76a921f861e0184aaab34ab3dc2323bd285047cead72498",
+      "encoder_path": "artifacts/public_selection/v8/private/arrhythmia/contexts/full/r2027/f0/fits/ebm__main__parent/attempt_1/encoder.json",
+      "encoder_sha256": "876dd5fa4c8ea55c3d81ff06166196b04c61ed482dd5b5e6b1988b0c5e1d298f",
+      "expected_matrix_digest": "77e2e8e8c6f1c249b6d83e7fbb3f25b2245ce12e87e9ab5434f346169d9b80db",
+      "expected_n_fit": 344,
+      "matrix_digest_rule": "ecg_public_selection_v8.common.matrix_digest(X, nominal, features, enc)",
+      "n_train_registry": 344,
+      "parent_model_path": "artifacts/public_selection/v8/private/arrhythmia/contexts/full/r2027/f0/fits/ebm__main__parent/attempt_1/model.joblib",
+      "parent_model_sha256": "d5f9ba31eec2edbb226c4d19782afbf18731163ea3de4eed94a446d54665beaa",
+      "parent_trace_sha256": "71f1025e9d042f06def1375cddc6a8e3962d7b7af8fcad16f9e4086b447d4385",
+      "train_inputs_columns_read": [
+        "row"
+      ],
+      "train_inputs_path": "artifacts/two_component_calibration/v9/private/contexts/arrhythmia__full__r2027__f0/train_inputs.parquet",
+      "train_inputs_sha256": "ad8555d3d658d47ce6d096f9ed0dcd8bc754ebfde6d8fdd61742c539a9d9fcf5",
+      "train_rows_digest": "6410bbe88cc1d36096d77be37fd80b9db79013a64d3670fd992cf5be0b703f95"
+    },
+    {
+      "block": "ctg",
+      "context_id": "ctg/full/r2027/f0",
+      "data_columns_read": "row_key and x0..x{p-1} predictor columns (y, group, patient excluded)",
+      "data_source": "artifacts/public_selection/v8/intake/ctg/private/cohort.parquet",
+      "data_source_sha256": "08016815170978b66e73d30c4d52863c73b0b2ba6267a6ceb561f67bfc2f37a8",
+      "encoder_path": "artifacts/public_selection/v8/private/ctg/contexts/full/r2027/f0/fits/ebm__main__parent/attempt_1/encoder.json",
+      "encoder_sha256": "fb8ac1570680eed5e381de8e6608518f8d755dce8fb84a5c8ff74204cf0cc521",
+      "expected_matrix_digest": "5fc8a450bb312d6b8f0a47af14ffc77834ef759f8eda714d0625c0ec8fa09628",
+      "expected_n_fit": 1702,
+      "matrix_digest_rule": "ecg_public_selection_v8.common.matrix_digest(X, nominal, features, enc)",
+      "n_train_registry": 1702,
+      "parent_model_path": "artifacts/public_selection/v8/private/ctg/contexts/full/r2027/f0/fits/ebm__main__parent/attempt_1/model.joblib",
+      "parent_model_sha256": "614e22193e1e520079c7694e54ee55d13e94954198b9f05855c973cd52407031",
+      "parent_trace_sha256": "6204b311fafb114e5f7c3da45ad0c82b4438717a14525878e3a2d07d9ac5f38d",
+      "train_inputs_columns_read": [
+        "row"
+      ],
+      "train_inputs_path": "artifacts/two_component_calibration/v9/private/contexts/ctg__full__r2027__f0/train_inputs.parquet",
+      "train_inputs_sha256": "6150b30bf1889c1bedd9c57d64d846eeedc07eee5390ea130a6333bbf658c01f",
+      "train_rows_digest": "40d96e5e5a59dd437e574f39e2793bedc7376b3c1c5cf7f99992c53b7827e613"
+    },
+    {
+      "block": "diabetes",
+      "context_id": "diabetes/full/r2027/f0",
+      "data_columns_read": "row_key and x0..x{p-1} predictor columns (y, group, patient excluded)",
+      "data_source": "artifacts/public_selection/v8/intake/diabetes/private/cohort.parquet",
+      "data_source_sha256": "9a5e69ac414e4db6cbbba4fbb0efbe9ec39daab3eaeebf389f424267ddee64dc",
+      "encoder_path": "artifacts/public_selection/v8/private/diabetes/contexts/full/r2027/f0/fits/ebm__main__parent/attempt_1/encoder.json",
+      "encoder_sha256": "aefb033b08d6fc31d3422916ded5b47cb7726b7bc839d55310c6b428f87c43f5",
+      "expected_matrix_digest": "87a75a42636f7e2f1347244e4c81c25e2b1350fe6541b6ae71787f94614e8626",
+      "expected_n_fit": 16000,
+      "matrix_digest_rule": "ecg_public_selection_v8.common.matrix_digest(X, nominal, features, enc)",
+      "n_train_registry": 16000,
+      "parent_model_path": "artifacts/public_selection/v8/private/diabetes/contexts/full/r2027/f0/fits/ebm__main__parent/attempt_1/model.joblib",
+      "parent_model_sha256": "16f9a30a5c122c680fdfa478725c806c1f7f2fd2fb0810698a5788916ee08124",
+      "parent_trace_sha256": "7b6ceedc0ed61c2294417f6048f57a792ad64cc9cb7220b156a8747eafab71a3",
+      "train_inputs_columns_read": [
+        "row"
+      ],
+      "train_inputs_path": "artifacts/two_component_calibration/v9/private/contexts/diabetes__full__r2027__f0/train_inputs.parquet",
+      "train_inputs_sha256": "0f25748b150168d7294fa9314a15751f517ab488970c1dcfdaa898bc57912f8e",
+      "train_rows_digest": "8208ea36763b5835bb36b669d30f27d04266fb7baf37ce30a2bcf905b6bde122"
+    },
+    {
+      "block": "smart_development",
+      "context_id": "smart_development/full/r2027/f0",
+      "data_columns_read": "74 full predictors by name (outcome column excluded via usecols)",
+      "data_source": "artifacts/public_readiness/acs/SMART_Derivation_dataset.csv",
+      "data_source_sha256": "f0f0ee9906af1c5c70ef2195d1ff5f68f26ff7e302aad28a3251ef66efba0e91",
+      "encoder_path": null,
+      "encoder_sha256": null,
+      "expected_matrix_digest": "56e9b780f2c6f3ee126763b8e5b98d011a3f174eb4a850ef8c71b22086b6c75d",
+      "matrix_digest_rule": "ecg_smart_interactions.core.array_digest(float64 X[sorted T, full74])",
+      "n_train_registry": 3223,
+      "parent_model_path": "artifacts/smart_recipe_shrinkage/v6/private/parents/full/r2027/f0/parent/attempt_001/model.joblib",
+      "parent_model_sha256": "5c0eccca2d6994be782445ad536acb7f61c8db47ecd76943b765d1774041272e",
+      "train_inputs_columns_read": [
+        "row"
+      ],
+      "train_inputs_path": "artifacts/two_component_calibration/v9/private/contexts/smart_development__full__r2027__f0/train_inputs.parquet",
+      "train_inputs_sha256": "74742e45c647fc2576db683f75d8e0648652b64b4c9ff410d1e47dc349b20046",
+      "train_rows_digest": "29eaeb83dc75e01c50605a945fa780d2527f8f91236cee64b676f66bded11511"
+    },
+    {
+      "block": "smart_transport",
+      "context_id": "smart_transport/full/r2027",
+      "data_columns_read": "74 full predictors by name (outcome column excluded via usecols)",
+      "data_source": "artifacts/public_readiness/acs/SMART_Derivation_dataset.csv",
+      "data_source_sha256": "f0f0ee9906af1c5c70ef2195d1ff5f68f26ff7e302aad28a3251ef66efba0e91",
+      "encoder_path": null,
+      "encoder_sha256": null,
+      "expected_matrix_digest": "c6f1c0dcfa630b3dd6fd7084107246c6309af87a7e4d20b0217bc975321e3c45",
+      "expected_n_fit": 4026,
+      "matrix_digest_rule": "ecg_public_selection_v8.common.matrix_digest(X, nominal, features, enc)",
+      "n_train_registry": 4026,
+      "parent_model_path": "artifacts/public_selection/v8/private/smart_transport/contexts/full/r2027/fits/ebm__main__parent/attempt_1/model.joblib",
+      "parent_model_sha256": "1bf90239a672373eecea953ea60c846198af4b6dfceede194216f942ed2d57f9",
+      "parent_trace_sha256": "21a9d90c0a58b87e9c875f37b4a45d74c04277f2c18edb6cd397ebcd61e85bfd",
+      "train_inputs_columns_read": [
+        "row"
+      ],
+      "train_inputs_path": "artifacts/two_component_calibration/v9/private/contexts/smart_transport__full__r2027/train_inputs.parquet",
+      "train_inputs_sha256": "00cfdb7b5e1da69aba0fe834ab3224cd5d33e989489740991a4ab68514b81984",
+      "train_rows_digest": "95f6cc4e84d671fe09ab164da62c74f46234331b2788f8fdd4339c6fa70ffc7d"
+    }
+  ],
+  "prohibited": [
+    "evaluation/outer/opposite-half/external rows",
+    "label reads",
+    "termwise optimizer fits",
+    "parent or clone fits",
+    "predict_proba or other convenience prediction calls"
+  ],
+  "resource_limits": {
+    "chunk_rows_max": 2048,
+    "concurrency": 1,
+    "decision_function_traversals": 1,
+    "eval_terms_traversals": 1,
+    "gpu": false,
+    "max_profile_starts": 5,
+    "retries": 0,
+    "threads": 1,
+    "wall_seconds_per_profile": 300
+  },
+  "runtime": {
+    "executable": ".venv/bin/python",
+    "interpret": "0.7.8",
+    "joblib": "1.4.2",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "python": "3.13.9",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "schema_output_rules": {
+    "per_profile_private": [
+      "Z.npy float64 rows x terms in model.term_features_ order",
+      "row_keys.npy",
+      "schema.json (feature/term names, term_features, bins digest)"
+    ],
+    "per_profile_public": "aggregate receipt only: counts, timings, memory, hashes, reconstruction error",
+    "reconstruction": "max_abs(intercept_ + row_sum(eval_terms) - decision_function) <= 1e-9",
+    "reject": [
+      "nonfinite contributions",
+      "unexpected output dimensions",
+      "reconstruction above tolerance",
+      "training matrix digest mismatch",
+      "model/encoder/source hash mismatch"
+    ],
+    "row_order": "ascending authenticated training row index T"
+  }
+}

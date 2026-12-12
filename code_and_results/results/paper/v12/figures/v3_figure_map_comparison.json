@@ -1,0 +1,695 @@
+{
+  "records": [
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "HIST_NEST_CAL_MIN",
+        "dataset": "smart_transport",
+        "family": "full",
+        "reference": "HIST_GLOBAL"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "HIST_NEST_CAL_MIN",
+        "dataset": "smart_development",
+        "family": "full",
+        "reference": "HIST_GLOBAL"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "HIST_NEST_CAL_MIN",
+        "dataset": "smart_development",
+        "family": "half",
+        "reference": "HIST_GLOBAL"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "HIST_NEST_CAL_PAIRED",
+        "dataset": "ctg",
+        "family": "full",
+        "reference": "HIST_GLOBAL"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "HIST_NEST_CAL_PAIRED",
+        "dataset": "ctg",
+        "family": "half",
+        "reference": "HIST_GLOBAL"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "HIST_NEST_CAL_PAIRED",
+        "dataset": "arrhythmia",
+        "family": "full",
+        "reference": "HIST_GLOBAL"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "HIST_NEST_CAL_PAIRED",
+        "dataset": "arrhythmia",
+        "family": "half",
+        "reference": "HIST_GLOBAL"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "HIST_NEST_CAL_PAIRED",
+        "dataset": "diabetes",
+        "family": "full",
+        "reference": "HIST_GLOBAL"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "HIST_NEST_CAL_PAIRED",
+        "dataset": "diabetes",
+        "family": "half",
+        "reference": "HIST_GLOBAL"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "FREE_MI",
+        "dataset": "smart_transport",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_MIN"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "FREE_MI",
+        "dataset": "smart_development",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_MIN"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "FREE_MI",
+        "dataset": "smart_development",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_MIN"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "FREE_MI",
+        "dataset": "ctg",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "FREE_MI",
+        "dataset": "ctg",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "FREE_MI",
+        "dataset": "arrhythmia",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "FREE_MI",
+        "dataset": "arrhythmia",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "FREE_MI",
+        "dataset": "diabetes",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "FREE_MI",
+        "dataset": "diabetes",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "RIDGE_MI_NESTED",
+        "dataset": "smart_transport",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_MIN"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "RIDGE_MI_NESTED",
+        "dataset": "smart_development",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_MIN"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "RIDGE_MI_NESTED",
+        "dataset": "smart_development",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_MIN"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "RIDGE_MI_NESTED",
+        "dataset": "ctg",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "RIDGE_MI_NESTED",
+        "dataset": "ctg",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "RIDGE_MI_NESTED",
+        "dataset": "arrhythmia",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "RIDGE_MI_NESTED",
+        "dataset": "arrhythmia",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "RIDGE_MI_NESTED",
+        "dataset": "diabetes",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "RIDGE_MI_NESTED",
+        "dataset": "diabetes",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "TERMWISE_NNL1_LOCAL",
+        "dataset": "smart_transport",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_MIN"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "TERMWISE_NNL1_LOCAL",
+        "dataset": "smart_development",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_MIN"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "TERMWISE_NNL1_LOCAL",
+        "dataset": "smart_development",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_MIN"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "TERMWISE_NNL1_LOCAL",
+        "dataset": "ctg",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "TERMWISE_NNL1_LOCAL",
+        "dataset": "ctg",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "TERMWISE_NNL1_LOCAL",
+        "dataset": "arrhythmia",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "TERMWISE_NNL1_LOCAL",
+        "dataset": "arrhythmia",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "TERMWISE_NNL1_LOCAL",
+        "dataset": "diabetes",
+        "family": "full",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 31,
+      "figure": "comparison_print",
+      "selection": {
+        "candidate": "TERMWISE_NNL1_LOCAL",
+        "dataset": "diabetes",
+        "family": "half",
+        "reference": "EXACT_NEST_CAL_PAIRED"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "HIST_GLOBAL",
+        "dataset": "arrhythmia",
+        "family": "full",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "EXACT_NEST_CAL_PAIRED",
+        "dataset": "arrhythmia",
+        "family": "full",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "FREE_MI",
+        "dataset": "arrhythmia",
+        "family": "full",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "RIDGE_MI_NESTED",
+        "dataset": "arrhythmia",
+        "family": "full",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "TERMWISE_NNL1_LOCAL",
+        "dataset": "arrhythmia",
+        "family": "full",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "HIST_ADD_FIXED",
+        "dataset": "arrhythmia",
+        "family": "full",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "HIST_GLOBAL",
+        "dataset": "arrhythmia",
+        "family": "half",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "EXACT_NEST_CAL_PAIRED",
+        "dataset": "arrhythmia",
+        "family": "half",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "FREE_MI",
+        "dataset": "arrhythmia",
+        "family": "half",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "RIDGE_MI_NESTED",
+        "dataset": "arrhythmia",
+        "family": "half",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "TERMWISE_NNL1_LOCAL",
+        "dataset": "arrhythmia",
+        "family": "half",
+        "metric": "bce"
+      }
+    },
+    {
+      "all_match": true,
+      "fields_compared": 21,
+      "figure": "arrhythmia_print",
+      "selection": {
+        "arm": "HIST_ADD_FIXED",
+        "dataset": "arrhythmia",
+        "family": "half",
+        "metric": "bce"
+      }
+    }
+  ],
+  "summary": {
+    "max_abs_discrepancy_all_numeric_fields": 8.881784197001252e-16,
+    "max_abs_discrepancy_plotted": 8.881784197001252e-16,
+    "mismatches": [],
+    "numeric_fields_compared": 408,
+    "numeric_fields_python_round15_equal": 399,
+    "numeric_fields_python_round15_unequal_but_within_one_unit": [
+      {
+        "abs_discrepancy": 4.996003610813204e-16,
+        "field": "ci_upper",
+        "identity": [
+          "comparison_print",
+          "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}"
+        ],
+        "release": "-0.2049803673543035",
+        "v3": -0.204980367354304
+      },
+      {
+        "abs_discrepancy": 5.0133508455729725e-16,
+        "field": "point",
+        "identity": [
+          "comparison_print",
+          "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}"
+        ],
+        "release": "0.0146609364244325",
+        "v3": 0.014660936424432
+      },
+      {
+        "abs_discrepancy": 5.000340419503146e-16,
+        "field": "ci_lower",
+        "identity": [
+          "comparison_print",
+          "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}"
+        ],
+        "release": "0.0034947169408205",
+        "v3": 0.00349471694082
+      },
+      {
+        "abs_discrepancy": 5.551115123125783e-16,
+        "field": "candidate_mean",
+        "identity": [
+          "comparison_print",
+          "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}"
+        ],
+        "release": "0.5864306801865286",
+        "v3": 0.586430680186528
+      },
+      {
+        "abs_discrepancy": 4.996003610813204e-16,
+        "field": "ci_upper",
+        "identity": [
+          "arrhythmia_print",
+          "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}"
+        ],
+        "release": "0.4696865739803355",
+        "v3": 0.469686573980336
+      },
+      {
+        "abs_discrepancy": 4.996003610813204e-16,
+        "field": "ci_upper",
+        "identity": [
+          "arrhythmia_print",
+          "{\"arm\": \"HIST_ADD_FIXED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}"
+        ],
+        "release": "0.4637343376720705",
+        "v3": 0.46373433767207
+      },
+      {
+        "abs_discrepancy": 5.551115123125783e-16,
+        "field": "ci_upper",
+        "identity": [
+          "arrhythmia_print",
+          "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}"
+        ],
+        "release": "0.5958409764694095",
+        "v3": 0.59584097646941
+      },
+      {
+        "abs_discrepancy": 5.551115123125783e-16,
+        "field": "ci_upper",
+        "identity": [
+          "arrhythmia_print",
+          "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}"
+        ],
+        "release": "0.5815739484443245",
+        "v3": 0.581573948444324
+      },
+      {
+        "abs_discrepancy": 5.551115123125783e-16,
+        "field": "point",
+        "identity": [
+          "arrhythmia_print",
+          "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}"
+        ],
+        "release": "0.5864306801865286",
+        "v3": 0.586430680186528
+      }
+    ],
+    "plotted_values_compared": 144,
+    "records_all_fields_match": 48,
+    "rendered_record_counts": {
+      "arrhythmia_print": 12,
+      "comparison_print": 36
+    },
+    "rendered_records": 48,
+    "rule": "release CSV value parsed with float(); v3 map stores pandas to_json(double_precision=15) values; a numeric field matches when the absolute difference is at most 1e-15 (one unit in the stored 15th decimal); strings and identifiers must be identical",
+    "source_hash_checks": [
+      {
+        "expected_sha256": "fcc93e389aaa9092dcb91556775a1283a1c6b3557f34779b403cc1f3cf8c4644",
+        "observed_sha256": "12b5f9d0517ad69b271b648d8a3c45ca414c15c99996e2772d8d49c45df2c865",
+        "release_path": "configs/regularized_head_v10.json",
+        "status": "MISMATCH",
+        "v3_path": "configs/regularized_head_v10.json"
+      },
+      {
+        "expected_sha256": "0ff88a4ddeb8b74f8cee5093c49f368674cf3988dc6a8e2ba045d4d1f80dc42a",
+        "observed_sha256": "0ff88a4ddeb8b74f8cee5093c49f368674cf3988dc6a8e2ba045d4d1f80dc42a",
+        "release_path": "configs/termwise_v11.json",
+        "status": "MATCH",
+        "v3_path": "configs/termwise_v11.json"
+      },
+      {
+        "expected_sha256": "17ac0d807b25c4e39e12e0116026bce84d68562fa97d44377d7cdaf71dfbf07e",
+        "observed_sha256": "17ac0d807b25c4e39e12e0116026bce84d68562fa97d44377d7cdaf71dfbf07e",
+        "release_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+        "status": "MATCH",
+        "v3_path": "docs/results/regularized_head_analysis_v10/tables/relative_bce.csv"
+      },
+      {
+        "expected_sha256": "5cc5619294e3cd405247f1f9693cba0738d5a3797627ebb7793fee004058990b",
+        "observed_sha256": "5cc5619294e3cd405247f1f9693cba0738d5a3797627ebb7793fee004058990b",
+        "release_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+        "status": "MATCH",
+        "v3_path": "docs/results/termwise_analysis_v11/tables/arm_summary.csv"
+      },
+      {
+        "expected_sha256": "03052b01b4afb0f1c03c2009a71fdd9de3855b0f1e1ef418c49777beab3fcd71",
+        "observed_sha256": "03052b01b4afb0f1c03c2009a71fdd9de3855b0f1e1ef418c49777beab3fcd71",
+        "release_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+        "status": "MATCH",
+        "v3_path": "docs/results/termwise_analysis_v11/tables/relative_bce.csv"
+      },
+      {
+        "expected_sha256": "3cebe3617442e892ba208c3a8414e82f522fc6eb4c84fc26053985dc1b40a4ca",
+        "observed_sha256": "3cebe3617442e892ba208c3a8414e82f522fc6eb4c84fc26053985dc1b40a4ca",
+        "release_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+        "status": "MATCH",
+        "v3_path": "docs/results/two_component_analysis_v9/tables/relative_bce.csv"
+      },
+      {
+        "expected_sha256": "b81a608dec5857ef0bbd4ff6052f3971a98ab85d7a8c02e99b8f24250de80afc",
+        "observed_sha256": null,
+        "release_path": null,
+        "status": "UNAVAILABLE_IN_RELEASE",
+        "v3_path": "docs/superpowers/plans/2026-12-06-claude-termwise-v11.md"
+      }
+    ],
+    "v3_record_counts": {
+      "arrhythmia_print": 12,
+      "comparison_print": 36
+    },
+    "v3_records": 48
+  }
+}

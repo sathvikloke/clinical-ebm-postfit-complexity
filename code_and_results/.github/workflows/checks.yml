@@ -1,0 +1,24 @@
+name: Code and aggregate results
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: pip install -r requirements-presentation.txt scipy==1.15.3 scikit-learn==1.6.1 pytest==9.0.2
+      - run: python -m compileall -q src scripts tests
+      - run: python scripts/check_release.py
+      - run: python -m pytest -q tests/test_public_selection_analysis_v8_statistics.py tests/test_smart_attenuation_analysis_v5_statistics.py tests/test_smart_analysis_v4_metrics.py
+      - run: python scripts/build_paper_tables.py
+      - run: python scripts/plot_paper_method.py
+      - run: python scripts/plot_paper_results.py
+      - run: python scripts/build_paper_overview.py
+      - run: python scripts/check_release.py

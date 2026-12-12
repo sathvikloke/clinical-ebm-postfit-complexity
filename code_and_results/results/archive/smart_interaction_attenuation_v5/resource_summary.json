@@ -1,0 +1,97 @@
+{
+  "calls": {
+    "ebm": {
+      "requested_identities": 135,
+      "started": 135,
+      "completed": 135,
+      "failed": 0,
+      "unique_completed": 135,
+      "wall_seconds_sum": 294.1964689263841,
+      "cpu_seconds_sum": 292.594897,
+      "internal_bag_instances_completed": 540
+    },
+    "sigmoid": {
+      "requested_identities": 1620,
+      "started": 1620,
+      "completed": 1620,
+      "failed": 0,
+      "unique_completed": 1620,
+      "wall_seconds_sum": 1.0080449406523257,
+      "cpu_seconds_sum": 0.0
+    }
+  },
+  "reused_parent_models": 45,
+  "reused_control_cells": 105,
+  "logical_arm_aliases": 330,
+  "new_parent_fits": 0,
+  "new_baseline_fits": 0,
+  "verifier_fitting_calls": 0,
+  "active_wall_seconds_total": 102.61555194854736,
+  "sessions": [
+    {
+      "session": "edcf9570-311a-4799-b278-f9e70951416f",
+      "pid": 3457,
+      "host": "Sathviks-MacBook-Pro-2.local",
+      "start_utc": "2026-11-30T01:58:21Z",
+      "start_t": 1796003901.839655,
+      "cwd": "<research_checkout>",
+      "active_seconds": 0.034230947494506836,
+      "heartbeat_utc": "2026-11-30T01:58:21Z",
+      "end_utc": "2026-11-30T01:58:21Z",
+      "end_reason": "complete"
+    },
+    {
+      "session": "0b7e4caa-a9e9-4bd1-b7e9-e6993f6a02db",
+      "pid": 3519,
+      "host": "Sathviks-MacBook-Pro-2.local",
+      "start_utc": "2026-11-30T01:58:30Z",
+      "start_t": 1796003910.130089,
+      "cwd": "<research_checkout>",
+      "active_seconds": 0.00853586196899414,
+      "heartbeat_utc": "2026-11-30T01:58:30Z",
+      "end_utc": "2026-11-30T01:58:30Z",
+      "end_reason": "complete"
+    },
+    {
+      "session": "13bd54e5-1e8e-4ee8-8395-f81e7c912000",
+      "pid": 3565,
+      "host": "Sathviks-MacBook-Pro-2.local",
+      "start_utc": "2026-11-30T01:58:43Z",
+      "start_t": 1796003923.293371,
+      "cwd": "<research_checkout>",
+      "active_seconds": 4.507627010345459,
+      "heartbeat_utc": "2026-11-30T01:58:47Z",
+      "end_utc": "2026-11-30T01:58:47Z",
+      "end_reason": "complete"
+    },
+    {
+      "session": "4e09ed84-7568-4895-8fa1-c9d33bdda69f",
+      "pid": 3609,
+      "host": "Sathviks-MacBook-Pro-2.local",
+      "start_utc": "2026-11-30T01:58:58Z",
+      "start_t": 1796003938.099037,
+      "cwd": "<research_checkout>",
+      "active_seconds": 98.0651581287384,
+      "heartbeat_utc": "2026-11-30T02:00:36Z",
+      "end_utc": "2026-11-30T02:00:36Z",
+      "end_reason": "complete"
+    }
+  ],
+  "peak_worker_maxrss_bytes": 394428416,
+  "phase_seconds": {
+    "clone_fit_sum": 363.27201541583054,
+    "clone_sidecar_sum": 0.7888979631243274,
+    "clone_components_sum": 0.7075022499775514,
+    "parent_sigmoids_and_selection_sum": 3.416121877031401,
+    "parent_outer_scoring_sum": 0.5994059178046882,
+    "parent_wall_sum": 6.609735498670489
+  },
+  "storage_bytes_private_root": 306828495,
+  "threads_per_fit": 1,
+  "load_average_at_extraction": [
+    3.1044921875,
+    3.56494140625,
+    3.5947265625
+  ],
+  "caveat": "latency measured on a shared machine; wrapped path is the canonical auditable adapter (no optimized zero-alpha scorer implemented)"
+}

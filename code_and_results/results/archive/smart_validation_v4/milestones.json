@@ -1,0 +1,7 @@
+{
+  "assignment_delivered_utc_note": "pasted user message 2026-11-29; receipt hashes verified",
+  "full_read_acknowledged_utc": "2026-11-29 (master 20,221 words, both configs, start note, decision memo read before implementation)",
+  "implementation_started_utc": "2026-11-29 (src/ecg_smart_validation_v4 created after packet verification)",
+  "implementation_tests_passed_utc": "2026-11-29T07:17:26Z",
+  "first_real_fit_submitted_utc": "2026-11-29T07:17:26Z"
+}

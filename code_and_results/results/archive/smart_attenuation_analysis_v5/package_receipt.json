@@ -1,0 +1,11 @@
+{
+  "source_root": "artifacts/smart_attenuation_analysis/v5",
+  "index_sha256": "f9c98e4f120c690a986cf372264d5fb785f0cca7d51786b39fc826e6963f7cb7",
+  "index_files": 33,
+  "interpretation_sha256": "b52d015ca4b548192e1985514a370accc35aec5c4194543c9f3f8af792d4166b",
+  "analysis_complete": true,
+  "copied_only_aggregates": true,
+  "patient_level_artifacts_kept_local": true,
+  "packaging_attempts": 2,
+  "first_failure": "system python3 lacked pandas; no numerical computation repeated"
+}

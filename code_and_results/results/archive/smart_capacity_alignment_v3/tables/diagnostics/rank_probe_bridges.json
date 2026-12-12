@@ -1,0 +1,37 @@
+[
+  {
+    "probe": "inner0_train_C_bins128_lam1",
+    "v2_reference_bridge": null
+  },
+  {
+    "probe": "inner0_train_C_bins64_lam1",
+    "v2_reference_bridge": null
+  },
+  {
+    "probe": "inner0_train_F_bins128_lam1",
+    "v2_reference_bridge": null
+  },
+  {
+    "probe": "inner0_train_F_bins64_lam1",
+    "v2_reference_bridge": null
+  },
+  {
+    "probe": "outer_train_C_bins128_lam1",
+    "v2_reference_bridge": {
+      "max_abs_lambda0_vs_v2_saved": 0.0,
+      "identical_order": true
+    }
+  },
+  {
+    "probe": "outer_train_C_bins64_lam1",
+    "v2_reference_bridge": null
+  },
+  {
+    "probe": "outer_train_F_bins128_lam1",
+    "v2_reference_bridge": null
+  },
+  {
+    "probe": "outer_train_F_bins64_lam1",
+    "v2_reference_bridge": null
+  }
+]

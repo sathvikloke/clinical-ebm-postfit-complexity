@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-01T05:41:39.928608+00:00",
+  "command": "PYTHONPATH=src python -m pytest -q tests/test_smart_recipe_analysis_v6.py tests/test_smart_attenuation_analysis_v5_statistics.py tests/test_smart_attenuation_analysis_v5_pipeline.py",
+  "exit_code": 0,
+  "passed": 46,
+  "failed": 0,
+  "elapsed_seconds_reported_by_pytest": 2.31,
+  "stdout": "46 passed in 2.31s",
+  "synthetic_only": true,
+  "runtime": {
+    "python": "3.13.9",
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "pyarrow": "24.0.0"
+  },
+  "test_source_sha256": {
+    "tests/test_smart_recipe_analysis_v6.py": "9d174781b4e98bd7a72f886ce7983fa686257969b51215db7f5f0bdca640e2b1",
+    "tests/test_smart_attenuation_analysis_v5_statistics.py": "69aef71323c1d831f22cf18d35c99d14856cb17492117c0641248a08415b5526",
+    "tests/test_smart_attenuation_analysis_v5_pipeline.py": "5d94e311efec1b9473668c25714bfcaada067819f58b70b7d90cb5400588c3fc"
+  },
+  "new_adapter_source_sha256": {
+    "src/ecg_smart_recipe_analysis_v6/__init__.py": "e5967fb6e5d6d9d83cc7e811eb9af22e8ecd7cbe3308cc77677f0c95e9fcc518",
+    "src/ecg_smart_recipe_analysis_v6/pipeline.py": "1ac631400b2c4a04af7fe09582e7668e43786c122be41c6ec46f3c051a4332e3"
+  },
+  "real_analysis_run": false
+}

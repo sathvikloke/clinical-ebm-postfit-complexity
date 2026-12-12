@@ -1,0 +1,40 @@
+{
+ "a2_arm_references": {
+  "path": "artifacts/public_selection/v8_diabetes_numerical_sensitivity_a2/exports/arm_references.csv",
+  "rows": 450,
+  "sha256": "ec6309f400bacbebc30308ba4ebc00399e1c585e34686fb3f5ff2e14505a3037",
+  "use": "resolve predictions through prediction_path / prediction_sha256 rows, not folder listings"
+ },
+ "a2_profile_references": {
+  "path": "artifacts/public_selection/v8_diabetes_numerical_sensitivity_a2/exports/profile_references.csv",
+  "rows": 335,
+  "sha256": "2e22d9e7fb1d1241deb1a416ad482fa2e2e93455f804572b3b02b82b3615a175"
+ },
+ "artifact_index": {
+  "path": "artifacts/public_selection/v8_diabetes_numerical_sensitivity_a2/seal/gen_1/ARTIFACT_INDEX.json",
+  "sha256": "e7949be1267b41c0c982f87fbefdb51c9a023e4be221423292a76de9f2490671"
+ },
+ "category": "COMPLETE_AT_NUMERICAL_TARGET",
+ "completion_sha256": "cac78c222c5335a6f11dcddb1436f9561529875de90be86e1749ca50794329f8",
+ "evaluation_labels_for_codex_only": {
+  "note": "never opened by A2; Codex-only",
+  "path": "artifacts/public_selection/v8/intake/diabetes/private/evaluation_labels.parquet"
+ },
+ "kind": "v8_diabetes_a2_analysis_inputs",
+ "original_arm_references": {
+  "path": "artifacts/public_selection/v8/recovery_a1/lanes/diabetes/exports/arm_references.csv",
+  "sha256": "fc41e01a21a18088900b60fd0ac2aa626a1e89c17de352babac4e42ff56221f6"
+ },
+ "prediction_schema": {
+  "calibrated": "float64",
+  "policy": "calibrated >= float(cutoff)",
+  "policy_positive": "bool",
+  "raw": "float64",
+  "row_key": "string"
+ },
+ "training_freeze": {
+  "path": "artifacts/public_selection/v8_diabetes_numerical_sensitivity_a2/training_freeze.json",
+  "sha256": "89be635dddbcc59880e1d1b702a90926ba9c0975e556000b9e01e893fa906a14"
+ },
+ "utc": "2026-12-04T04:29:06Z"
+}

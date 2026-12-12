@@ -1,0 +1,3802 @@
+[
+ {
+  "displayed_value": "0.4310382162613351",
+  "item": "HIST_GLOBAL_full_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4310382162613351",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.3808183868151308",
+  "item": "HIST_GLOBAL_full_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.3808183868151308",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4833042341576244",
+  "item": "HIST_GLOBAL_full_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4833042341576244",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4117237078016367",
+  "item": "EXACT_NEST_CAL_PAIRED_full_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4117237078016367",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.3563980126698788",
+  "item": "EXACT_NEST_CAL_PAIRED_full_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.3563980126698788",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4696865739803355",
+  "item": "EXACT_NEST_CAL_PAIRED_full_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4696865739803355",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4164388353450491",
+  "item": "FREE_MI_full_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4164388353450491",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.3598756804628879",
+  "item": "FREE_MI_full_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.3598756804628879",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4756834420316129",
+  "item": "FREE_MI_full_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4756834420316129",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4140304038123852",
+  "item": "RIDGE_MI_NESTED_full_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4140304038123852",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.3601748593936127",
+  "item": "RIDGE_MI_NESTED_full_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.3601748593936127",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4706581813188812",
+  "item": "RIDGE_MI_NESTED_full_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4706581813188812",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5112098562727482",
+  "item": "TERMWISE_NNL1_LOCAL_full_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5112098562727482",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4723056109108773",
+  "item": "TERMWISE_NNL1_LOCAL_full_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4723056109108773",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5510604654856606",
+  "item": "TERMWISE_NNL1_LOCAL_full_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5510604654856606",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4051753500841952",
+  "item": "HIST_ADD_FIXED_full_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_ADD_FIXED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4051753500841952",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.3496621047686851",
+  "item": "HIST_ADD_FIXED_full_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"HIST_ADD_FIXED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.3496621047686851",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4637343376720705",
+  "item": "HIST_ADD_FIXED_full_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"HIST_ADD_FIXED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4637343376720705",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5461645067775467",
+  "item": "HIST_GLOBAL_half_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5461645067775467",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4980995999915416",
+  "item": "HIST_GLOBAL_half_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4980995999915416",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5958409764694095",
+  "item": "HIST_GLOBAL_half_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5958409764694095",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.528595572431891",
+  "item": "EXACT_NEST_CAL_PAIRED_half_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.528595572431891",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4778251255371746",
+  "item": "EXACT_NEST_CAL_PAIRED_half_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4778251255371746",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5815739484443245",
+  "item": "EXACT_NEST_CAL_PAIRED_half_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5815739484443245",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.6100798351282058",
+  "item": "FREE_MI_half_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.6100798351282058",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5462817456680494",
+  "item": "FREE_MI_half_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5462817456680494",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.6767582608267582",
+  "item": "FREE_MI_half_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.6767582608267582",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5864306801865286",
+  "item": "RIDGE_MI_NESTED_half_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5864306801865286",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.533493181078362",
+  "item": "RIDGE_MI_NESTED_half_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.533493181078362",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.6413230130238868",
+  "item": "RIDGE_MI_NESTED_half_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.6413230130238868",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5906133526818512",
+  "item": "TERMWISE_NNL1_LOCAL_half_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5906133526818512",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5581075686090656",
+  "item": "TERMWISE_NNL1_LOCAL_half_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5581075686090656",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.6233867993077596",
+  "item": "TERMWISE_NNL1_LOCAL_half_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.6233867993077596",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5127669823728264",
+  "item": "HIST_ADD_FIXED_half_point",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_ADD_FIXED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5127669823728264",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4603468570786574",
+  "item": "HIST_ADD_FIXED_half_ci_lower",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"arm\": \"HIST_ADD_FIXED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4603468570786574",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5670843535015732",
+  "item": "HIST_ADD_FIXED_half_ci_upper",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"arm\": \"HIST_ADD_FIXED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5670843535015732",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "Context-level free-head contributions (half): Supplementary Fig. S1",
+  "item": "callout_s1",
+  "output": "figures/arrhythmia_points.csv",
+  "source_column": "text",
+  "source_key": "{\"block\": \"arrhythmia\", \"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"family\": \"half\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "TEXT_POINTER",
+  "transformation": "cross-reference only, no value"
+ },
+ {
+  "displayed_value": "-1.2132811357388615",
+  "item": "a_smart_transport_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-1.2132811357388615",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-2.1966709133782976",
+  "item": "a_smart_transport_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-2.1966709133782976",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.2891567354770261",
+  "item": "a_smart_transport_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.2891567354770261",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.9959795120742836",
+  "item": "a_smart_development_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.9959795120742836",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-1.7963689912697296",
+  "item": "a_smart_development_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-1.7963689912697296",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.2049803673543035",
+  "item": "a_smart_development_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.2049803673543035",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5434926676829843",
+  "item": "a_smart_development_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.5434926676829843",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0751622620766822",
+  "item": "a_smart_development_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.0751622620766822",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.0457825545715276",
+  "item": "a_smart_development_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "1.0457825545715276",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "a_ctg_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.0",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "a_ctg_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.0",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "a_ctg_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.0",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.1193789444330637",
+  "item": "a_ctg_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.1193789444330637",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.0355957510867949",
+  "item": "a_ctg_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.0355957510867949",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.2759652090376717",
+  "item": "a_ctg_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.2759652090376717",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-4.480927151962134",
+  "item": "a_arrhythmia_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-4.480927151962134",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-7.936738503423171",
+  "item": "a_arrhythmia_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-7.936738503423171",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-1.1952589549340704",
+  "item": "a_arrhythmia_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-1.1952589549340704",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-3.21678429413458",
+  "item": "a_arrhythmia_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-3.21678429413458",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-4.880895788869729",
+  "item": "a_arrhythmia_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-4.880895788869729",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-1.594192945025554",
+  "item": "a_arrhythmia_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-1.594192945025554",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "a_diabetes_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.0",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "a_diabetes_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.0",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "a_diabetes_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.0",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0146609364244325",
+  "item": "a_diabetes_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.0146609364244325",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0034947169408205",
+  "item": "a_diabetes_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.0034947169408205",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0259389512442696",
+  "item": "a_diabetes_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.0259389512442696",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.1115389651658302",
+  "item": "b_smart_transport_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.1115389651658302",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.2067706839578131",
+  "item": "b_smart_transport_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.2067706839578131",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.0225668294227151",
+  "item": "b_smart_transport_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.0225668294227151",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "\u22120.112%",
+  "item": "b_smart_transport_full_point_annotation",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.1115389651658302",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "[\u22120.207, \u22120.023]",
+  "item": "b_smart_transport_full_ci_lower_annotation",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.2067706839578131",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "[\u22120.207, \u22120.023]",
+  "item": "b_smart_transport_full_ci_upper_annotation",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.0225668294227151",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "-0.0795396090185872",
+  "item": "b_smart_development_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.0795396090185872",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.3286697808254837",
+  "item": "b_smart_development_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.3286697808254837",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.1774315767214952",
+  "item": "b_smart_development_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.1774315767214952",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.6450245621307082",
+  "item": "b_smart_development_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.6450245621307082",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.3621604381092947",
+  "item": "b_smart_development_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.3621604381092947",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.9503044012020028",
+  "item": "b_smart_development_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.9503044012020028",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5144499348104682",
+  "item": "b_ctg_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.5144499348104682",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.4480402512304948",
+  "item": "b_ctg_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.4480402512304948",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.542498884039058",
+  "item": "b_ctg_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "1.542498884039058",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.2769273334939367",
+  "item": "b_ctg_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.2769273334939367",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.4898102523445848",
+  "item": "b_ctg_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.4898102523445848",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.0386439920125372",
+  "item": "b_ctg_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "1.0386439920125372",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.1452164288980309",
+  "item": "b_arrhythmia_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "1.1452164288980309",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-1.6982377376733917",
+  "item": "b_arrhythmia_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-1.6982377376733917",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "4.143467986827806",
+  "item": "b_arrhythmia_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "4.143467986827806",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "15.415237460547209",
+  "item": "b_arrhythmia_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "15.415237460547209",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "9.03449293393736",
+  "item": "b_arrhythmia_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "9.03449293393736",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "22.123412834451855",
+  "item": "b_arrhythmia_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "22.123412834451855",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.0230534532621656",
+  "item": "b_diabetes_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.0230534532621656",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.0775073102131067",
+  "item": "b_diabetes_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.0775073102131067",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.03095172291063",
+  "item": "b_diabetes_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.03095172291063",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.051194806609567",
+  "item": "b_diabetes_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.051194806609567",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.0188859573292422",
+  "item": "b_diabetes_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.0188859573292422",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.121100532266432",
+  "item": "b_diabetes_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.121100532266432",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.2234412533200554",
+  "item": "c_smart_transport_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.2234412533200554",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.329974659959337",
+  "item": "c_smart_transport_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.329974659959337",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.1146710729822479",
+  "item": "c_smart_transport_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.1146710729822479",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "\u22120.223%",
+  "item": "c_smart_transport_full_point_annotation",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.2234412533200554",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "[\u22120.330, \u22120.115]",
+  "item": "c_smart_transport_full_ci_lower_annotation",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.329974659959337",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "[\u22120.330, \u22120.115]",
+  "item": "c_smart_transport_full_ci_upper_annotation",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.1146710729822479",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "0.2759084373861023",
+  "item": "c_smart_development_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.2759084373861023",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.1092674565703496",
+  "item": "c_smart_development_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.1092674565703496",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.6894407783836471",
+  "item": "c_smart_development_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.6894407783836471",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.6253866189575853",
+  "item": "c_smart_development_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.6253866189575853",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.1687522160935608",
+  "item": "c_smart_development_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.1687522160935608",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.124733410028594",
+  "item": "c_smart_development_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "1.124733410028594",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.8557365945054953",
+  "item": "c_ctg_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.8557365945054953",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.0919908744276297",
+  "item": "c_ctg_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.0919908744276297",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.895053515956887",
+  "item": "c_ctg_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "1.895053515956887",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.4915221726785688",
+  "item": "c_ctg_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.4915221726785688",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.2825752763855066",
+  "item": "c_ctg_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.2825752763855066",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.2655928843653603",
+  "item": "c_ctg_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "1.2655928843653603",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.5602533852288747",
+  "item": "c_arrhythmia_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.5602533852288747",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-1.80288616032843",
+  "item": "c_arrhythmia_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-1.80288616032843",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "3.095997751441713",
+  "item": "c_arrhythmia_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "3.095997751441713",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "10.94127737176412",
+  "item": "c_arrhythmia_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "10.94127737176412",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "5.893054204123287",
+  "item": "c_arrhythmia_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "5.893054204123287",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "16.371711156443396",
+  "item": "c_arrhythmia_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "16.371711156443396",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.0144180948788458",
+  "item": "c_diabetes_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.0144180948788458",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.0704176743920842",
+  "item": "c_diabetes_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.0704176743920842",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0418779469570117",
+  "item": "c_diabetes_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.0418779469570117",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.0615062437120974",
+  "item": "c_diabetes_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.0615062437120974",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "-0.0077745449354161",
+  "item": "c_diabetes_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.0077745449354161",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.1303792732939777",
+  "item": "c_diabetes_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.1303792732939777",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "3.0684442774076772",
+  "item": "d_smart_transport_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "3.0684442774076772",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.391454957489955",
+  "item": "d_smart_transport_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.391454957489955",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "5.991167301401034",
+  "item": "d_smart_transport_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "5.991167301401034",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "7.73429945339124",
+  "item": "d_smart_development_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "7.73429945339124",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "4.627117781354288",
+  "item": "d_smart_development_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "4.627117781354288",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "11.064060599571745",
+  "item": "d_smart_development_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.064060599571745",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "9.218687261456605",
+  "item": "d_smart_development_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "9.218687261456605",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "6.046706020823195",
+  "item": "d_smart_development_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "6.046706020823195",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "12.448651270438008",
+  "item": "d_smart_development_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "12.448651270438008",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "6.284612178865559",
+  "item": "d_ctg_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "6.284612178865559",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.4841980855600867",
+  "item": "d_ctg_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.4841980855600867",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "11.255580646881",
+  "item": "d_ctg_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.255580646881",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "11.785960279754644",
+  "item": "d_ctg_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.785960279754644",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "8.072424654834837",
+  "item": "d_ctg_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "8.072424654834837",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "15.676851952859602",
+  "item": "d_ctg_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "15.676851952859602",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "24.16332763597929",
+  "item": "d_arrhythmia_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "24.16332763597929",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "13.376178818737474",
+  "item": "d_arrhythmia_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "13.376178818737474",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "37.39110848302038",
+  "item": "d_arrhythmia_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "37.39110848302038",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "11.732557646034977",
+  "item": "d_arrhythmia_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.732557646034977",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "5.2377081739890405",
+  "item": "d_arrhythmia_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "5.2377081739890405",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "19.194156208385245",
+  "item": "d_arrhythmia_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "19.194156208385245",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.9670291716854744",
+  "item": "d_diabetes_full_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.9670291716854744",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.6290120491940744",
+  "item": "d_diabetes_full_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.6290120491940744",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.3143711813914305",
+  "item": "d_diabetes_full_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.3143711813914305",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.2333198158279823",
+  "item": "d_diabetes_half_point",
+  "output": "figures/comparison_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.2333198158279823",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.9419045705661304",
+  "item": "d_diabetes_half_ci_lower",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.9419045705661304",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.5285202837402865",
+  "item": "d_diabetes_half_ci_upper",
+  "output": "figures/comparison_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.5285202837402865",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "Scalar attenuation",
+  "item": "column1_head",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Components and heads (v9); Historical selectors (v7/v8)\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "definition label"
+ },
+ {
+  "displayed_value": "$q=\\sigma\\{c+t\\,(M+\\alpha I)\\}$",
+  "item": "column1_formula",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Components and heads (v9); Historical selectors (v7/v8)\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "head equation"
+ },
+ {
+  "displayed_value": "Parent out-of-fold (OOF) components M and I",
+  "item": "column1_fitting_data",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Components and heads (v9); Historical selectors (v7/v8)\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "Class-count-smoothed labels",
+  "item": "column1_target",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Components and heads (v9); Historical selectors (v7/v8)\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "c and t fitted; \u03b1 fixed at 0, .25, .5, .75 or 1",
+  "item": "column1_fitted_weights",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Components and heads (v9); Historical selectors (v7/v8)\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "\u03b1 chosen from training folds only",
+  "item": "column1_selection",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Components and heads (v9); Historical selectors (v7/v8)\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "Free and ridge heads",
+  "item": "column2_head",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Standardization; Targets; Objective; lambda selection\"}",
+  "source_path": "results/evidence/regularized_head_v10/METHOD_AND_REPRODUCTION.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "definition label"
+ },
+ {
+  "displayed_value": "$q=\\sigma(b+\\beta_M M+\\beta_I I)$",
+  "item": "column2_formula",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Standardization; Targets; Objective; lambda selection\"}",
+  "source_path": "results/evidence/regularized_head_v10/METHOD_AND_REPRODUCTION.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "head equation"
+ },
+ {
+  "displayed_value": "Parent OOF components M and I; ridge \u03bb chosen on nested OOF panels",
+  "item": "column2_fitting_data",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Standardization; Targets; Objective; lambda selection\"}",
+  "source_path": "results/evidence/regularized_head_v10/METHOD_AND_REPRODUCTION.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "Class-count-smoothed labels",
+  "item": "column2_target",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Standardization; Targets; Objective; lambda selection\"}",
+  "source_path": "results/evidence/regularized_head_v10/METHOD_AND_REPRODUCTION.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "Two unrestricted slopes; ridge adds (\u03bb/2)\u00b7(standardized slopes)\u00b2, intercept unpenalized",
+  "item": "column2_fitted_weights",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Standardization; Targets; Objective; lambda selection\"}",
+  "source_path": "results/evidence/regularized_head_v10/METHOD_AND_REPRODUCTION.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "Free: none; ridge: \u03bb from nested panels, final head on OOF M, I",
+  "item": "column2_selection",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Standardization; Targets; Objective; lambda selection\"}",
+  "source_path": "results/evidence/regularized_head_v10/METHOD_AND_REPRODUCTION.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "Termwise nonnegative L1",
+  "item": "column3_head",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Differences from v9 and ridge heads\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/termwise/SOURCE_COMPARISON.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "definition label"
+ },
+ {
+  "displayed_value": "$q=\\sigma\\{b+\\sum_j w_j f_j\\},\\ w_j\\geq 0$",
+  "item": "column3_formula",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Differences from v9 and ridge heads\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/termwise/SOURCE_COMPARISON.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "head equation"
+ },
+ {
+  "displayed_value": "Each parent's own in-sample native term contributions f\u2c7c",
+  "item": "column3_fitting_data",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Differences from v9 and ridge heads\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/termwise/SOURCE_COMPARISON.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "Hard 0/1 labels, no smoothing",
+  "item": "column3_target",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Differences from v9 and ridge heads\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/termwise/SOURCE_COMPARISON.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "Nonnegative, unstandardized term weights; fresh intercept",
+  "item": "column3_fitted_weights",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Differences from v9 and ridge heads\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/termwise/SOURCE_COMPARISON.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "Penalty-ratio index chosen across clones, refit locally",
+  "item": "column3_selection",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Differences from v9 and ridge heads\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/termwise/SOURCE_COMPARISON.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "paraphrased executed definition, no numeric value"
+ },
+ {
+  "displayed_value": "\u03b1 = 0 removes the fitted parent's pair component I. That differs from the additive EBM control, which is a separately trained model.",
+  "item": "note_additive",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Components and heads (v9)\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "definition note"
+ },
+ {
+  "displayed_value": "M: main component including the parent intercept. I: pair-interaction component. f\u2c7c: native term contribution. \u03c3: logistic link.",
+  "item": "note_symbols",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"Components and heads (v9)\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "definition note"
+ },
+ {
+  "displayed_value": "In-sample contributions and hard labels for termwise; OOF components and smoothed targets for aggregate heads",
+  "item": "termwise_ancestry",
+  "output": "figures/operation_points.csv",
+  "source_column": "text",
+  "source_key": "{\"section\": \"termwise fitting ancestry paragraph\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/CODEX_ANALYSIS.md",
+  "source_value": "TEXT_DEFINITION",
+  "transformation": "definition cross-check"
+ },
+ {
+  "displayed_value": "0.0008290383488915431",
+  "item": "arrhythmia/half/r2027/f0/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.024871150466746293",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.0249",
+  "item": "arrhythmia/half/r2027/f0/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.024871150466746293",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2027/f0/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00083",
+  "item": "arrhythmia/half/r2027/f0/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.024871150466746293",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2027/f0/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2027/f0/h0\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.002402145125594177",
+  "item": "arrhythmia/half/r2027/f0/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.07206435376782531",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0721",
+  "item": "arrhythmia/half/r2027/f0/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.07206435376782531",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2027/f0/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00240",
+  "item": "arrhythmia/half/r2027/f0/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.07206435376782531",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2027/f0/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2027/f0/h1\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.00015359247202336845",
+  "item": "arrhythmia/half/r2027/f1/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.004607774160701053",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.0046",
+  "item": "arrhythmia/half/r2027/f1/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.004607774160701053",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2027/f1/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00015",
+  "item": "arrhythmia/half/r2027/f1/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.004607774160701053",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2027/f1/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2027/f1/h0\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-2.3687856662309126e-05",
+  "item": "arrhythmia/half/r2027/f1/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.0007106356998692738",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0007",
+  "item": "arrhythmia/half/r2027/f1/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.0007106356998692738",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2027/f1/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00002",
+  "item": "arrhythmia/half/r2027/f1/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.0007106356998692738",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2027/f1/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2027/f1/h1\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.0005329116547383985",
+  "item": "arrhythmia/half/r2027/f2/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.015987349642151958",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0160",
+  "item": "arrhythmia/half/r2027/f2/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.015987349642151958",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2027/f2/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00053",
+  "item": "arrhythmia/half/r2027/f2/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.015987349642151958",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.5",
+  "item": "arrhythmia/half/r2027/f2/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2027/f2/h0\", \"v9_profile\": \"EXACT_A050\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.5",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.000963122535794545",
+  "item": "arrhythmia/half/r2027/f2/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.02889367607383635",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0289",
+  "item": "arrhythmia/half/r2027/f2/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.02889367607383635",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2027/f2/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00096",
+  "item": "arrhythmia/half/r2027/f2/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.02889367607383635",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2027/f2/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2027/f2/h1\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-3.177497375318021e-06",
+  "item": "arrhythmia/half/r2027/f3/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-9.532492125954063e-05",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0001",
+  "item": "arrhythmia/half/r2027/f3/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-9.532492125954063e-05",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2027/f3/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00000",
+  "item": "arrhythmia/half/r2027/f3/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-9.532492125954063e-05",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.5",
+  "item": "arrhythmia/half/r2027/f3/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2027/f3/h0\", \"v9_profile\": \"EXACT_A050\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.5",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.0007212952677703619",
+  "item": "arrhythmia/half/r2027/f3/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.021638858033110858",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.0216",
+  "item": "arrhythmia/half/r2027/f3/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.021638858033110858",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2027/f3/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00072",
+  "item": "arrhythmia/half/r2027/f3/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.021638858033110858",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2027/f3/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2027/f3/h1\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.0008907764628766672",
+  "item": "arrhythmia/half/r2027/f4/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.026723293886300018",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0267",
+  "item": "arrhythmia/half/r2027/f4/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.026723293886300018",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2027/f4/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00089",
+  "item": "arrhythmia/half/r2027/f4/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.026723293886300018",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2027/f4/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2027/f4/h0\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "2.2965431211777744e-06",
+  "item": "arrhythmia/half/r2027/f4/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*6.889629363533324e-05",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.0001",
+  "item": "arrhythmia/half/r2027/f4/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "6.889629363533324e-05",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2027/f4/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00000",
+  "item": "arrhythmia/half/r2027/f4/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2027/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*6.889629363533324e-05",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2027/f4/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2027/f4/h1\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.0009068545458413066",
+  "item": "arrhythmia/half/r2028/f0/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.0272056363752392",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0272",
+  "item": "arrhythmia/half/r2028/f0/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.0272056363752392",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2028/f0/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00091",
+  "item": "arrhythmia/half/r2028/f0/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.0272056363752392",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2028/f0/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2028/f0/h0\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.0002111765907754186",
+  "item": "arrhythmia/half/r2028/f0/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.006335297723262558",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0063",
+  "item": "arrhythmia/half/r2028/f0/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.006335297723262558",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2028/f0/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00021",
+  "item": "arrhythmia/half/r2028/f0/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.006335297723262558",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2028/f0/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2028/f0/h1\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.0010339202543824305",
+  "item": "arrhythmia/half/r2028/f1/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.031017607631472915",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0310",
+  "item": "arrhythmia/half/r2028/f1/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.031017607631472915",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2028/f1/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00103",
+  "item": "arrhythmia/half/r2028/f1/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.031017607631472915",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2028/f1/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2028/f1/h0\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.0017211282030898144",
+  "item": "arrhythmia/half/r2028/f1/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.05163384609269443",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.0516",
+  "item": "arrhythmia/half/r2028/f1/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.05163384609269443",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2028/f1/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00172",
+  "item": "arrhythmia/half/r2028/f1/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.05163384609269443",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2028/f1/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2028/f1/h1\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.0040424203274337135",
+  "item": "arrhythmia/half/r2028/f2/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.12127260982301141",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.1213",
+  "item": "arrhythmia/half/r2028/f2/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.12127260982301141",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2028/f2/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00404",
+  "item": "arrhythmia/half/r2028/f2/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.12127260982301141",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.75",
+  "item": "arrhythmia/half/r2028/f2/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2028/f2/h0\", \"v9_profile\": \"EXACT_A075\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.75",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.000209497095927829",
+  "item": "arrhythmia/half/r2028/f2/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.00628491287783487",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.0063",
+  "item": "arrhythmia/half/r2028/f2/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.00628491287783487",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2028/f2/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00021",
+  "item": "arrhythmia/half/r2028/f2/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.00628491287783487",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.5",
+  "item": "arrhythmia/half/r2028/f2/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2028/f2/h1\", \"v9_profile\": \"EXACT_A050\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.5",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.004150256293093484",
+  "item": "arrhythmia/half/r2028/f3/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.12450768879280454",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.1245",
+  "item": "arrhythmia/half/r2028/f3/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.12450768879280454",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2028/f3/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00415",
+  "item": "arrhythmia/half/r2028/f3/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.12450768879280454",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2028/f3/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2028/f3/h0\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.06360423189693312",
+  "item": "arrhythmia/half/r2028/f3/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*1.9081269569079935",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+1.9081",
+  "item": "arrhythmia/half/r2028/f3/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "1.9081269569079935",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2028/f3/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.06360",
+  "item": "arrhythmia/half/r2028/f3/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*1.9081269569079935",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2028/f3/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2028/f3/h1\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.00044960964144187494",
+  "item": "arrhythmia/half/r2028/f4/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.013488289243256249",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.0135",
+  "item": "arrhythmia/half/r2028/f4/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.013488289243256249",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2028/f4/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00045",
+  "item": "arrhythmia/half/r2028/f4/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.013488289243256249",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2028/f4/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2028/f4/h0\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.0002602885095033046",
+  "item": "arrhythmia/half/r2028/f4/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.007808655285099137",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0078",
+  "item": "arrhythmia/half/r2028/f4/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.007808655285099137",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2028/f4/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00026",
+  "item": "arrhythmia/half/r2028/f4/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.007808655285099137",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2028/f4/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2028/f4/h1\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "6.899370644353077e-05",
+  "item": "arrhythmia/half/r2029/f0/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.0020698111933059233",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.0021",
+  "item": "arrhythmia/half/r2029/f0/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.0020698111933059233",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2029/f0/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00007",
+  "item": "arrhythmia/half/r2029/f0/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f0/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.0020698111933059233",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.5",
+  "item": "arrhythmia/half/r2029/f0/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2029/f0/h0\", \"v9_profile\": \"EXACT_A050\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.5",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.0010918045324747228",
+  "item": "arrhythmia/half/r2029/f0/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.032754135974241684",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.0328",
+  "item": "arrhythmia/half/r2029/f0/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.032754135974241684",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2029/f0/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00109",
+  "item": "arrhythmia/half/r2029/f0/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f0/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.032754135974241684",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.75",
+  "item": "arrhythmia/half/r2029/f0/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2029/f0/h1\", \"v9_profile\": \"EXACT_A075\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.75",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.004740944912864596",
+  "item": "arrhythmia/half/r2029/f1/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.14222834738593787",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.1422",
+  "item": "arrhythmia/half/r2029/f1/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.14222834738593787",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2029/f1/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00474",
+  "item": "arrhythmia/half/r2029/f1/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f1/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.14222834738593787",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2029/f1/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2029/f1/h0\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.0008836573255921849",
+  "item": "arrhythmia/half/r2029/f1/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.026509719767765547",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.0265",
+  "item": "arrhythmia/half/r2029/f1/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.026509719767765547",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2029/f1/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00088",
+  "item": "arrhythmia/half/r2029/f1/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f1/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.026509719767765547",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2029/f1/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2029/f1/h1\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.011256176822637059",
+  "item": "arrhythmia/half/r2029/f2/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.3376853046791118",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.3377",
+  "item": "arrhythmia/half/r2029/f2/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.3376853046791118",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2029/f2/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.01126",
+  "item": "arrhythmia/half/r2029/f2/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f2/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.3376853046791118",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2029/f2/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2029/f2/h0\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "0.004579716464235213",
+  "item": "arrhythmia/half/r2029/f2/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.13739149392705638",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "+0.1374",
+  "item": "arrhythmia/half/r2029/f2/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.13739149392705638",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2029/f2/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "+0.00458",
+  "item": "arrhythmia/half/r2029/f2/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f2/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*0.13739149392705638",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2029/f2/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2029/f2/h1\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.0006297691380346705",
+  "item": "arrhythmia/half/r2029/f3/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.018893074141040113",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0189",
+  "item": "arrhythmia/half/r2029/f3/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.018893074141040113",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2029/f3/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00063",
+  "item": "arrhythmia/half/r2029/f3/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f3/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.018893074141040113",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2029/f3/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2029/f3/h0\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.00032896461645612644",
+  "item": "arrhythmia/half/r2029/f3/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.009868938493683792",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0099",
+  "item": "arrhythmia/half/r2029/f3/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.009868938493683792",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2029/f3/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00033",
+  "item": "arrhythmia/half/r2029/f3/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.009868938493683792",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "1.0",
+  "item": "arrhythmia/half/r2029/f3/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2029/f3/h1\", \"v9_profile\": \"EXACT_A100\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "1.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.00020920735571381297",
+  "item": "arrhythmia/half/r2029/f4/h0_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.006276220671414389",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0063",
+  "item": "arrhythmia/half/r2029/f4/h0_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.006276220671414389",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2029/f4/h0_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00021",
+  "item": "arrhythmia/half/r2029/f4/h0_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f4/h0\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.006276220671414389",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2029/f4/h0_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2029/f4/h0\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "-0.0005395543590428465",
+  "item": "arrhythmia/half/r2029/f4/h1_contribution_bar",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.016186630771285394",
+  "transformation": "product of two source floats, plotted as bar"
+ },
+ {
+  "displayed_value": "\u22120.0162",
+  "item": "arrhythmia/half/r2029/f4/h1_d_mean",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "-0.016186630771285394",
+  "transformation": "rounded to 4 decimals"
+ },
+ {
+  "displayed_value": "0.0333",
+  "item": "arrhythmia/half/r2029/f4/h1_weight",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333",
+  "transformation": "truncated display of source string"
+ },
+ {
+  "displayed_value": "\u22120.00054",
+  "item": "arrhythmia/half/r2029/f4/h1_contribution_text",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2029/f4/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.03333333333333333*-0.016186630771285394",
+  "transformation": "product rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "0.0",
+  "item": "arrhythmia/half/r2029/f4/h1_inherited_alpha",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "historical_alpha",
+  "source_key": "{\"alias_kind\": \"INHERITED_SELECTOR_CHOICE\", \"arm\": \"NEST_CAL_PAIRED\", \"context_id\": \"arrhythmia/half/r2029/f4/h1\", \"v9_profile\": \"EXACT_A000\"}",
+  "source_path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+  "source_value": "0.0",
+  "transformation": "copied"
+ },
+ {
+  "displayed_value": "+0.06360",
+  "item": "highlight_label_contribution",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "pooled_context_weight*d_mean",
+  "source_key": "{\"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"context\": \"arrhythmia/half/r2028/f3/h1\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.06360423189693312",
+  "transformation": "approved fact, verified against source arithmetic, rounded to 5 decimals"
+ },
+ {
+  "displayed_value": "78.057%",
+  "item": "highlight_label_share",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "100*contribution/sum(pooled_context_weight*d_mean)",
+  "source_key": "{\"block\": \"arrhythmia\", \"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"family\": \"half\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "78.05707481698752",
+  "transformation": "approved fact, verified against source arithmetic, rounded to 3 decimals"
+ },
+ {
+  "displayed_value": "0.081484",
+  "item": "footer_net",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "sum(pooled_context_weight*d_mean)",
+  "source_key": "{\"block\": \"arrhythmia\", \"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"family\": \"half\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "0.08148426269631484",
+  "transformation": "sum over 30 contexts in context-id order, rounded to 6 decimals"
+ },
+ {
+  "displayed_value": "15/15/0",
+  "item": "footer_counts",
+  "output": "figures/s1_context_contributions_points.csv",
+  "source_column": "sign(d_mean)",
+  "source_key": "{\"block\": \"arrhythmia\", \"comparison\": \"FREE_MI_minus_EXACT_NEST_CAL_PAIRED\", \"family\": \"half\"}",
+  "source_path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+  "source_value": "negative=15;positive=15;zero=0",
+  "transformation": "count of source signs"
+ },
+ {
+  "displayed_value": "47.0",
+  "item": "smart_transport_full_median_active",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "n_active",
+  "source_key": "{\"block\": \"smart_transport\", \"family\": \"full\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "smart_transport/full/r2027=45;smart_transport/full/r2028=47;smart_transport/full/r2029=53",
+  "transformation": "median over 3 final heads"
+ },
+ {
+  "displayed_value": "47/124",
+  "item": "smart_transport_full_available_terms",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "terms",
+  "source_key": "{\"block\": \"smart_transport\", \"family\": \"full\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "124",
+  "transformation": "constant across contexts in setting, copied"
+ },
+ {
+  "displayed_value": "3.0684442774076772",
+  "item": "smart_transport_full_point",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "3.0684442774076772",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.391454957489955",
+  "item": "smart_transport_full_ci_lower",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.391454957489955",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "5.991167301401034",
+  "item": "smart_transport_full_ci_upper",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "5.991167301401034",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "+3.068%",
+  "item": "smart_transport_full_point_text",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "3.0684442774076772",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "40.0",
+  "item": "smart_development_full_median_active",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "n_active",
+  "source_key": "{\"block\": \"smart_development\", \"family\": \"full\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "smart_development/full/r2027/f0=27;smart_development/full/r2027/f1=41;smart_development/full/r2027/f2=36;smart_development/full/r2027/f3=33;smart_development/full/r2027/f4=49;smart_development/full/r2028/f0=33;smart_development/full/r2028/f1=30;smart_development/full/r2028/f2=21;smart_development/full/r2028/f3=41;smart_development/full/r2028/f4=47;smart_development/full/r2029/f0=34;smart_development/full/r2029/f1=40;smart_development/full/r2029/f2=47;smart_development/full/r2029/f3=47;smart_development/full/r2029/f4=40",
+  "transformation": "median over 15 final heads"
+ },
+ {
+  "displayed_value": "40/124",
+  "item": "smart_development_full_available_terms",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "terms",
+  "source_key": "{\"block\": \"smart_development\", \"family\": \"full\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "124",
+  "transformation": "constant across contexts in setting, copied"
+ },
+ {
+  "displayed_value": "7.73429945339124",
+  "item": "smart_development_full_point",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "7.73429945339124",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "4.627117781354288",
+  "item": "smart_development_full_ci_lower",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "4.627117781354288",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "11.064060599571745",
+  "item": "smart_development_full_ci_upper",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.064060599571745",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "+7.734%",
+  "item": "smart_development_full_point_text",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "7.73429945339124",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "20.5",
+  "item": "smart_development_half_median_active",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "n_active",
+  "source_key": "{\"block\": \"smart_development\", \"family\": \"half\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "smart_development/half/r2027/f0/h0=26;smart_development/half/r2027/f0/h1=13;smart_development/half/r2027/f1/h0=34;smart_development/half/r2027/f1/h1=18;smart_development/half/r2027/f2/h0=29;smart_development/half/r2027/f2/h1=24;smart_development/half/r2027/f3/h0=39;smart_development/half/r2027/f3/h1=22;smart_development/half/r2027/f4/h0=24;smart_development/half/r2027/f4/h1=16;smart_development/half/r2028/f0/h0=24;smart_development/half/r2028/f0/h1=14;smart_development/half/r2028/f1/h0=8;smart_development/half/r2028/f1/h1=29;smart_development/half/r2028/f2/h0=26;smart_development/half/r2028/f2/h1=14;smart_development/half/r2028/f3/h0=15;smart_development/half/r2028/f3/h1=10;smart_development/half/r2028/f4/h0=21;smart_development/half/r2028/f4/h1=35;smart_development/half/r2029/f0/h0=18;smart_development/half/r2029/f0/h1=32;smart_development/half/r2029/f1/h0=5;smart_development/half/r2029/f1/h1=20;smart_development/half/r2029/f2/h0=14;smart_development/half/r2029/f2/h1=20;smart_development/half/r2029/f3/h0=11;smart_development/half/r2029/f3/h1=23;smart_development/half/r2029/f4/h0=9;smart_development/half/r2029/f4/h1=30",
+  "transformation": "median over 30 final heads"
+ },
+ {
+  "displayed_value": "20.5/124",
+  "item": "smart_development_half_available_terms",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "terms",
+  "source_key": "{\"block\": \"smart_development\", \"family\": \"half\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "124",
+  "transformation": "constant across contexts in setting, copied"
+ },
+ {
+  "displayed_value": "9.218687261456605",
+  "item": "smart_development_half_point",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "9.218687261456605",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "6.046706020823195",
+  "item": "smart_development_half_ci_lower",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "6.046706020823195",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "12.448651270438008",
+  "item": "smart_development_half_ci_upper",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "12.448651270438008",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "+9.219%",
+  "item": "smart_development_half_point_text",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "9.218687261456605",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "20.0",
+  "item": "ctg_full_median_active",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "n_active",
+  "source_key": "{\"block\": \"ctg\", \"family\": \"full\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "ctg/full/r2027/f0=20;ctg/full/r2027/f1=25;ctg/full/r2027/f2=20;ctg/full/r2027/f3=22;ctg/full/r2027/f4=21;ctg/full/r2028/f0=20;ctg/full/r2028/f1=19;ctg/full/r2028/f2=18;ctg/full/r2028/f3=22;ctg/full/r2028/f4=19;ctg/full/r2029/f0=19;ctg/full/r2029/f1=19;ctg/full/r2029/f2=19;ctg/full/r2029/f3=18;ctg/full/r2029/f4=20",
+  "transformation": "median over 15 final heads"
+ },
+ {
+  "displayed_value": "20/71",
+  "item": "ctg_full_available_terms",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "terms",
+  "source_key": "{\"block\": \"ctg\", \"family\": \"full\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "71",
+  "transformation": "constant across contexts in setting, copied"
+ },
+ {
+  "displayed_value": "6.284612178865559",
+  "item": "ctg_full_point",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "6.284612178865559",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.4841980855600867",
+  "item": "ctg_full_ci_lower",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.4841980855600867",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "11.255580646881",
+  "item": "ctg_full_ci_upper",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.255580646881",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "+6.285%",
+  "item": "ctg_full_point_text",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "6.284612178865559",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "15.0",
+  "item": "ctg_half_median_active",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "n_active",
+  "source_key": "{\"block\": \"ctg\", \"family\": \"half\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "ctg/half/r2027/f0/h0=23;ctg/half/r2027/f0/h1=13;ctg/half/r2027/f1/h0=17;ctg/half/r2027/f1/h1=16;ctg/half/r2027/f2/h0=18;ctg/half/r2027/f2/h1=19;ctg/half/r2027/f3/h0=15;ctg/half/r2027/f3/h1=13;ctg/half/r2027/f4/h0=14;ctg/half/r2027/f4/h1=22;ctg/half/r2028/f0/h0=12;ctg/half/r2028/f0/h1=26;ctg/half/r2028/f1/h0=10;ctg/half/r2028/f1/h1=16;ctg/half/r2028/f2/h0=17;ctg/half/r2028/f2/h1=19;ctg/half/r2028/f3/h0=12;ctg/half/r2028/f3/h1=13;ctg/half/r2028/f4/h0=20;ctg/half/r2028/f4/h1=13;ctg/half/r2029/f0/h0=15;ctg/half/r2029/f0/h1=16;ctg/half/r2029/f1/h0=14;ctg/half/r2029/f1/h1=14;ctg/half/r2029/f2/h0=18;ctg/half/r2029/f2/h1=11;ctg/half/r2029/f3/h0=14;ctg/half/r2029/f3/h1=12;ctg/half/r2029/f4/h0=21;ctg/half/r2029/f4/h1=14",
+  "transformation": "median over 30 final heads"
+ },
+ {
+  "displayed_value": "15/71",
+  "item": "ctg_half_available_terms",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "terms",
+  "source_key": "{\"block\": \"ctg\", \"family\": \"half\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "71",
+  "transformation": "constant across contexts in setting, copied"
+ },
+ {
+  "displayed_value": "11.785960279754644",
+  "item": "ctg_half_point",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.785960279754644",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "8.072424654834837",
+  "item": "ctg_half_ci_lower",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "8.072424654834837",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "15.676851952859602",
+  "item": "ctg_half_ci_upper",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "15.676851952859602",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "+11.786%",
+  "item": "ctg_half_point_text",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.785960279754644",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "10.0",
+  "item": "arrhythmia_full_median_active",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "n_active",
+  "source_key": "{\"block\": \"arrhythmia\", \"family\": \"full\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "arrhythmia/full/r2027/f0=16;arrhythmia/full/r2027/f1=10;arrhythmia/full/r2027/f2=7;arrhythmia/full/r2027/f3=14;arrhythmia/full/r2027/f4=12;arrhythmia/full/r2028/f0=8;arrhythmia/full/r2028/f1=9;arrhythmia/full/r2028/f2=9;arrhythmia/full/r2028/f3=15;arrhythmia/full/r2028/f4=20;arrhythmia/full/r2029/f0=8;arrhythmia/full/r2029/f1=20;arrhythmia/full/r2029/f2=17;arrhythmia/full/r2029/f3=10;arrhythmia/full/r2029/f4=4",
+  "transformation": "median over 15 final heads"
+ },
+ {
+  "displayed_value": "10/329",
+  "item": "arrhythmia_full_available_terms",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "terms",
+  "source_key": "{\"block\": \"arrhythmia\", \"family\": \"full\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "329",
+  "transformation": "constant across contexts in setting, copied"
+ },
+ {
+  "displayed_value": "24.16332763597929",
+  "item": "arrhythmia_full_point",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "24.16332763597929",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "13.376178818737474",
+  "item": "arrhythmia_full_ci_lower",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "13.376178818737474",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "37.39110848302038",
+  "item": "arrhythmia_full_ci_upper",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "37.39110848302038",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "+24.163%",
+  "item": "arrhythmia_full_point_text",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "24.16332763597929",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "12.0",
+  "item": "arrhythmia_half_median_active",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "n_active",
+  "source_key": "{\"block\": \"arrhythmia\", \"family\": \"half\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "arrhythmia/half/r2027/f0/h0=3;arrhythmia/half/r2027/f0/h1=6;arrhythmia/half/r2027/f1/h0=4;arrhythmia/half/r2027/f1/h1=10;arrhythmia/half/r2027/f2/h0=8;arrhythmia/half/r2027/f2/h1=14;arrhythmia/half/r2027/f3/h0=10;arrhythmia/half/r2027/f3/h1=8;arrhythmia/half/r2027/f4/h0=15;arrhythmia/half/r2027/f4/h1=9;arrhythmia/half/r2028/f0/h0=21;arrhythmia/half/r2028/f0/h1=6;arrhythmia/half/r2028/f1/h0=28;arrhythmia/half/r2028/f1/h1=21;arrhythmia/half/r2028/f2/h0=1;arrhythmia/half/r2028/f2/h1=12;arrhythmia/half/r2028/f3/h0=22;arrhythmia/half/r2028/f3/h1=19;arrhythmia/half/r2028/f4/h0=7;arrhythmia/half/r2028/f4/h1=16;arrhythmia/half/r2029/f0/h0=1;arrhythmia/half/r2029/f0/h1=21;arrhythmia/half/r2029/f1/h0=16;arrhythmia/half/r2029/f1/h1=12;arrhythmia/half/r2029/f2/h0=13;arrhythmia/half/r2029/f2/h1=12;arrhythmia/half/r2029/f3/h0=14;arrhythmia/half/r2029/f3/h1=12;arrhythmia/half/r2029/f4/h0=14;arrhythmia/half/r2029/f4/h1=3",
+  "transformation": "median over 30 final heads"
+ },
+ {
+  "displayed_value": "12/329",
+  "item": "arrhythmia_half_available_terms",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "terms",
+  "source_key": "{\"block\": \"arrhythmia\", \"family\": \"half\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "329",
+  "transformation": "constant across contexts in setting, copied"
+ },
+ {
+  "displayed_value": "11.732557646034977",
+  "item": "arrhythmia_half_point",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.732557646034977",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "5.2377081739890405",
+  "item": "arrhythmia_half_ci_lower",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "5.2377081739890405",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "19.194156208385245",
+  "item": "arrhythmia_half_ci_upper",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "19.194156208385245",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "+11.733%",
+  "item": "arrhythmia_half_point_text",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.732557646034977",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "5.0",
+  "item": "diabetes_full_median_active",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "n_active",
+  "source_key": "{\"block\": \"diabetes\", \"family\": \"full\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "diabetes/full/r2027/f0=5;diabetes/full/r2027/f1=5;diabetes/full/r2027/f2=6;diabetes/full/r2027/f3=5;diabetes/full/r2027/f4=5;diabetes/full/r2028/f0=5;diabetes/full/r2028/f1=5;diabetes/full/r2028/f2=5;diabetes/full/r2028/f3=5;diabetes/full/r2028/f4=5;diabetes/full/r2029/f0=5;diabetes/full/r2029/f1=5;diabetes/full/r2029/f2=5;diabetes/full/r2029/f3=5;diabetes/full/r2029/f4=4",
+  "transformation": "median over 15 final heads"
+ },
+ {
+  "displayed_value": "5/97",
+  "item": "diabetes_full_available_terms",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "terms",
+  "source_key": "{\"block\": \"diabetes\", \"family\": \"full\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "97",
+  "transformation": "constant across contexts in setting, copied"
+ },
+ {
+  "displayed_value": "0.9670291716854744",
+  "item": "diabetes_full_point",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.9670291716854744",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.6290120491940744",
+  "item": "diabetes_full_ci_lower",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.6290120491940744",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.3143711813914305",
+  "item": "diabetes_full_ci_upper",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.3143711813914305",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "+0.967%",
+  "item": "diabetes_full_point_text",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.9670291716854744",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ },
+ {
+  "displayed_value": "5.0",
+  "item": "diabetes_half_median_active",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "n_active",
+  "source_key": "{\"block\": \"diabetes\", \"family\": \"half\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "diabetes/half/r2027/f0/h0=5;diabetes/half/r2027/f0/h1=3;diabetes/half/r2027/f1/h0=5;diabetes/half/r2027/f1/h1=5;diabetes/half/r2027/f2/h0=5;diabetes/half/r2027/f2/h1=1;diabetes/half/r2027/f3/h0=7;diabetes/half/r2027/f3/h1=5;diabetes/half/r2027/f4/h0=5;diabetes/half/r2027/f4/h1=5;diabetes/half/r2028/f0/h0=6;diabetes/half/r2028/f0/h1=3;diabetes/half/r2028/f1/h0=4;diabetes/half/r2028/f1/h1=5;diabetes/half/r2028/f2/h0=3;diabetes/half/r2028/f2/h1=5;diabetes/half/r2028/f3/h0=3;diabetes/half/r2028/f3/h1=1;diabetes/half/r2028/f4/h0=6;diabetes/half/r2028/f4/h1=5;diabetes/half/r2029/f0/h0=7;diabetes/half/r2029/f0/h1=3;diabetes/half/r2029/f1/h0=5;diabetes/half/r2029/f1/h1=3;diabetes/half/r2029/f2/h0=4;diabetes/half/r2029/f2/h1=5;diabetes/half/r2029/f3/h0=4;diabetes/half/r2029/f3/h1=4;diabetes/half/r2029/f4/h0=3;diabetes/half/r2029/f4/h1=6",
+  "transformation": "median over 30 final heads"
+ },
+ {
+  "displayed_value": "5/97",
+  "item": "diabetes_half_available_terms",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "terms",
+  "source_key": "{\"block\": \"diabetes\", \"family\": \"half\", \"kind\": \"NEW_FIT\", \"role\": \"final\", \"status\": \"ACCEPTED\"}",
+  "source_path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+  "source_value": "97",
+  "transformation": "constant across contexts in setting, copied"
+ },
+ {
+  "displayed_value": "1.2333198158279823",
+  "item": "diabetes_half_point",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.2333198158279823",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "0.9419045705661304",
+  "item": "diabetes_half_ci_lower",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.9419045705661304",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "1.5285202837402865",
+  "item": "diabetes_half_ci_upper",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.5285202837402865",
+  "transformation": "float(source) plotted on linear x axis"
+ },
+ {
+  "displayed_value": "+1.233%",
+  "item": "diabetes_half_point_text",
+  "output": "figures/s2_sparsity_loss_points.csv",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.2333198158279823",
+  "transformation": "printed value rounded to 3 decimals, percent"
+ }
+]

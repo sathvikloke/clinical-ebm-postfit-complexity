@@ -1,0 +1,26 @@
+{
+  "reused_parent_models": 45,
+  "new_full_parent_fits": 0,
+  "parent_recovery_fits": 0,
+  "reused_control_cells": 105,
+  "new_baseline_fits": 0,
+  "new_component_clones_planned": 135,
+  "new_sigmoid_fits_planned": 1620,
+  "logical_arm_aliases": 330,
+  "profiles_planned": 405,
+  "aliases": {
+    "GLOBAL": "common alpha-one v5 profile + its v5 calibration chain (historical parent calibrator retained as a separate receipt)",
+    "RAW_ZERO/PURE_ZERO": "fixed-grid alpha 0 profiles",
+    "RAW_ADAPT/PURE_ADAPT": "training-selected profile in its basis",
+    "NATIVE_RAW": "raw view of GLOBAL (no arm)",
+    "ADD_F/HGB24_F/HGB4_F": "historical authenticated predictions, calibrators and policies"
+  },
+  "differences": [
+    "v5 clones are new fits in the v5 root (source-compatible identities)",
+    "v5 GLOBAL calibrator is refit on reconstructed OOF; historical calibrator unchanged",
+    "HGB4_F full maps to producer arm F_HGB_NATIVE via the v3 bridge + v1 state",
+    "half controls map ADD_F->STAB_ADD_F and HGB4_F->STAB_HGB4_F"
+  ],
+  "blocked_parents": [],
+  "blocked_controls": []
+}

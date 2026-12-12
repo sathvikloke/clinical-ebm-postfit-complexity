@@ -1,0 +1,20 @@
+{
+  "kind": "v6_completion",
+  "utc": "2026-11-30T04:38:31Z",
+  "f2_sha256": "37ae657661dafefd4e25aa90c4994612dc77e5db55f8f844b21d779df40f1469",
+  "disposition": "EXECUTION_READY_FOR_CODEX",
+  "post_closure_receipts": {
+    "independent_check/corruption_postclosure.json": "94316af7391889dac116cd689de1de87a9b63b4f913ba314ea00a4776756da82",
+    "independent_check/package.json": "fc16a0898d1d1c164893bd12a72630fe174d4a35bc9fa5be0431de6a71e48747"
+  },
+  "return_sha256": "e0aef7eb3d972ef86752aa488658c119493b87680307c60809ba654ff99b6c48",
+  "counts": {
+    "ebm_completed": 51,
+    "sigmoid_completed": 260,
+    "contexts_accepted": 45,
+    "profiles": 225,
+    "cells": 270,
+    "controls": 90,
+    "selectors": 45
+  }
+}

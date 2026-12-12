@@ -1,0 +1,1063 @@
+{
+ "interface": "render_release_v12",
+ "manifest": "release_manifest_v12.json",
+ "manifest_sha256": "b9377944fd84e38e6133955f5268d286b499672478adfa287f70c01afe29ce1f",
+ "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 17.0.0 (clang-1700.6.3.2)]",
+ "executable": "<python_prefix>/bin/python",
+ "prefix": "<python_prefix>",
+ "isolated_flag": 1,
+ "no_user_site": 1,
+ "sys_path": [
+  "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python311.zip",
+  "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11",
+  "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11/lib/python3.11/lib-dynload",
+  "<python_prefix>/lib/python3.11/site-packages"
+ ],
+ "platform": "macOS-27.0-arm64-arm-64bit",
+ "package_versions": {
+  "numpy": "2.1.3",
+  "matplotlib": "3.10.0",
+  "PIL": "13.0.0"
+ },
+ "modules": {
+  "tables": {
+   "module": "scripts/release_v12/tables.py",
+   "module_sha256": "1f230d2f6eb9c1d6f1c919ab6f201478499e7d6a3cfa8c295ca0f27f4575a4c2",
+   "inputs": [
+    {
+     "path": "configs/public_selection_v8.json",
+     "sha256": "a175067b5ae9497e2ad3dbb7a8edc075785d2802fe73cea17c1b7c4e6b813edd"
+    },
+    {
+     "path": "configs/public_selection_v8_diabetes_a2.json",
+     "sha256": "f498df30ceb828c3b75874c2cc3e9afff3f5cdf436b140121c3cd41f11f0b3ef"
+    },
+    {
+     "path": "configs/smart_validation_v4.json",
+     "sha256": "61f937798e9371239e3b258ad00a748a6631c901df8463ce7f10916dea2b533f"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/CHRONOLOGY_AND_PROVENANCE.md",
+     "sha256": "e2bcd881e4fbfb09309b9bb84a59e000852988a8037d13a9273331a4202bd3cc"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+     "sha256": "1d0b12456a54a1c21d30890e140d13d035ccfd3e875537d37a4e5bd9af194019"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/component_transfer.csv",
+     "sha256": "281650d3b3d0e596b14a1385ac8f42fbc06e41f30e953e96514d69207f41fdbb"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/confident_errors.csv",
+     "sha256": "00921dd45609c51851b52485377436ae57c8b493ea723d0bbe9124be4bd6e36d"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/arm_catalog.csv",
+     "sha256": "b9b5d995a9ee194e8755eea3d9520a892206e511e341525af4155a9475374c7d"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/coefficient_summary.csv",
+     "sha256": "3fda5e2f740338405891bdee77e7ad33c746d3f804d81165620156cd26a2c12c"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/comparator_matrix.csv",
+     "sha256": "7cee1596a28848eee7d5564e64ca80bf4c1c8fd4b66fc1de1260ad2618f83d64"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/dataset_inventory.csv",
+     "sha256": "67fae1dd98e60d4d5d7b2c7b8452a7f2e984f6c53dff9d464e3d208846b0f921"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_bce_full_half.csv",
+     "sha256": "96ce0ec449798f962a64584ddd652095603313b4e9257c3e561714ffbdb1b17d"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_contrasts.csv",
+     "sha256": "217982f0f108fc3a10d797e48adb518a80424f8a265bd9bbbfe18e37bdc25981"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_half_minus_full.csv",
+     "sha256": "18228b02a6591620a260414389f3d39369d59a173b5b3405e41807a58a6f6b56"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_policy_contrasts.csv",
+     "sha256": "a86504b26d3ba29d9cf4e63d2c8ca8255db8349ead7a103404bc89c312d018a1"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_policy_metrics.csv",
+     "sha256": "bb5483eab0d0e20799829afe6bcd80aefda333fa5c04b76679844078f6a7a5f0"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_primary.csv",
+     "sha256": "57d6033a409178b0e185bfadba936b5ce6c1550c48569b2fc1898dfbb71eac82"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_relative_bce.csv",
+     "sha256": "d8c457fd009601c27b1034a7427ebe0c4aeaab51e6f512d3f967f594f4045c46"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_secondary_metrics.csv",
+     "sha256": "43364180612d699a47c4e765a3404cc92804d008b891f86bdee869173306f40c"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/existing/selected_alpha_frequency.csv",
+     "sha256": "6561346eced1007169ea13c2edd70f17f66eeb781245adffb5b832fe5741e8a6"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_concentration.csv",
+     "sha256": "871b93e496d906bf5b36e362fc272aed5ed7edd8efe51b09234d36fff19b3b21"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+     "sha256": "9e6dbc9fd1106588ae2f03f0d036d638403b262d44e7ff1ccb6c3fb259843ced"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_family.csv",
+     "sha256": "d43cebe27346000cb19032ca4831e95f13a41b6d49f7987b4d756fa51a02f02b"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/ANALYSIS_SPECIFICATION.md",
+     "sha256": "b50943c713c2985b22ef556eabd2f0590197ac95068c44420099039b47eeccad"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/eta_alias_supplement/eta_summary_complete.csv",
+     "sha256": "e8be8a472e45419502399e398932ec41b06b1f7d7cf8065692bcff25cbc4f394"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/tables/arm_summary.csv",
+     "sha256": "e135edd5a8861c8bbfdcc172b2cc73cc7aaa929c65eba084b9e30d96b41ffd45"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/tables/contrasts.csv",
+     "sha256": "27ab79de0c33ba249a693c5d18732a11091aeeda0d0bb5fbfc1276ac7fc7d843"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/tables/half_minus_full.csv",
+     "sha256": "5b1d52873acd95897e9e5bb04917d2db6c2d0d16839afd094f96b256c8c827dc"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/tables/policy_contrasts.csv",
+     "sha256": "c2f8292427b2a19a7f0024386358b38d46f2898c2deea3b472495c842726f8cb"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/tables/policy_summary.csv",
+     "sha256": "e9e1016c3fdfc42c9df51de9e52d9779df5c0ac19701b02011f030574db66476"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/tables/primary.csv",
+     "sha256": "77fe08fe5232d1b2e8a60e4058add4f57d87abddb0483501c4d18ddb324a8d93"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+     "sha256": "17ac0d807b25c4e39e12e0116026bce84d68562fa97d44377d7cdaf71dfbf07e"
+    },
+    {
+     "path": "results/evidence/regularized_head_v10/METHOD_AND_REPRODUCTION.md",
+     "sha256": "a6a3355e3eddd880388c637c4f483f0c4b554f2d96795dab854479282fd12603"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/ANALYSIS_SPECIFICATION.md",
+     "sha256": "b73098fab5d5e114f8c22410d35fd005088d7999109854dfffea630aa517ad06"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/CODEX_ANALYSIS.md",
+     "sha256": "5031f03538bb5e71033d7873c97d09e7c5d26954c96668ed1706f1908f769557"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+     "sha256": "5cc5619294e3cd405247f1f9693cba0738d5a3797627ebb7793fee004058990b"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/tables/contrasts.csv",
+     "sha256": "6e9708b191bcb0fc629fb85eec50521a7ae58f1c65a147a457d5bdfe620f367a"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/tables/eta_summary.csv",
+     "sha256": "0c59edd91c0bc20cde2b53c98bba208bf62c056ac1ee33ccbcb40b94cd83dc84"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/tables/half_minus_full.csv",
+     "sha256": "9bffeb18aaed879f9e3605017ce5aac8bd9524b9abaf1a75b951236d17c9ea45"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/tables/primary.csv",
+     "sha256": "0f56067cd5925762d7d072de6ed887eb2c4e35a5766bf0ae4d97fa4e57d50b6c"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+     "sha256": "03052b01b4afb0f1c03c2009a71fdd9de3855b0f1e1ef418c49777beab3fcd71"
+    },
+    {
+     "path": "results/evidence/termwise_comparison_v11/context_coverage.csv",
+     "sha256": "6a5fa693d2f9d87b037bee9b697ca23734fd9f56841aea94937f4b8af4952cb5"
+    },
+    {
+     "path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+     "sha256": "4e67de90571f3de40cfec30026afcfc0287cec3b81ceee426bd3e053888a83b4"
+    },
+    {
+     "path": "results/evidence/termwise_comparison_v11_r1/amendment_exports.csv",
+     "sha256": "c9d6c25fbb794d8856c19bea1c81b5a3586bdf582590ae01f320893def8e592c"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/CODEX_ANALYSIS.md",
+     "sha256": "d87d11ab562e9a5f34ae09205854e9d35df4648b1b9afc9b22458b4f3545e912"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/INDEPENDENT_METHODS_REVIEW.md",
+     "sha256": "5ccdfa1c25b2ea5f9df6023f8d964051d005b9176b00106ef97ff4d047a19316"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/tables/arm_summary.csv",
+     "sha256": "c4070ce787074facfe00b68ca316cd75315614a35a1b179e80f1fca4b4688efb"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/tables/contrasts.csv",
+     "sha256": "640c89a0a5145b6f24a9836500956d1827a90736e33b103f2b34df8815372241"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/tables/eta_summary.csv",
+     "sha256": "c9ad23b23c4a30033618a86b87412ad2d5d1ed4f5a8cb0a9b96cf88643b3eb25"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/tables/half_minus_full.csv",
+     "sha256": "7c43f40bf9316cd72a06b8ebd96f454811b95d0342c852c9f3ae9224dc329fbb"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/tables/policy_contrasts.csv",
+     "sha256": "436bc56188d8d79fbf379aa0e0569378ee583b4d6299182906d9dabf5b62cab9"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/tables/policy_summary.csv",
+     "sha256": "23707dae0cde845b9b93bdb691276f0ef7de01f4ce2e7a6021f56f443332ad84"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/tables/primary.csv",
+     "sha256": "714dee486873b1706ac93f695b35aa73603ee6092d3ae174dfa041d29061fbce"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+     "sha256": "3cebe3617442e892ba208c3a8414e82f522fc6eb4c84fc26053985dc1b40a4ca"
+    },
+    {
+     "path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+     "sha256": "0aca1edcde3ca05c73c85500b99a5b971b946047bd677b0e64c11399126ae505"
+    },
+    {
+     "path": "results/evidence/two_component_calibration_v9/context_summary.csv",
+     "sha256": "82ddaa13bb4d1b4b718edc2e9b511542bb19dce375e4a7c37dccd726b6549aef"
+    }
+   ],
+   "outputs": [
+    "tables/TABLES_NOTES.md",
+    "tables/a1_principal_loss.csv",
+    "tables/a1_principal_loss.md",
+    "tables/a1_principal_loss.tex",
+    "tables/a2_paired_contextual.csv",
+    "tables/a2_paired_contextual.md",
+    "tables/a2_paired_primary.csv",
+    "tables/a2_paired_primary.md",
+    "tables/a2_paired_primary.tex",
+    "tables/a3_half_minus_full.csv",
+    "tables/a3_half_minus_full.md",
+    "tables/a3_half_minus_full.tex",
+    "tables/a4_alpha_frequency.csv",
+    "tables/a4_alpha_frequency.md",
+    "tables/a4_alpha_frequency.tex",
+    "tables/a5_hgb_controls.csv",
+    "tables/a5_hgb_controls.md",
+    "tables/a5_hgb_recipe_facts.csv",
+    "tables/a6_policy_contrasts.csv",
+    "tables/a6_policy_metrics.csv",
+    "tables/a6_policy_metrics.md",
+    "tables/a6_policy_provenance.csv",
+    "tables/a6_policy_provenance.md",
+    "tables/a6_secondary_contrasts.csv",
+    "tables/a6_secondary_contrasts.md",
+    "tables/a6_secondary_metrics.csv",
+    "tables/a6_secondary_metrics.md",
+    "tables/a7_datasets.csv",
+    "tables/a7_datasets.md",
+    "tables/a8_coverage.csv",
+    "tables/a8_coverage.md",
+    "tables/availability_issues.csv",
+    "tables/b1_arrhythmia_half_contexts.csv",
+    "tables/b1_arrhythmia_half_contexts.md",
+    "tables/b1_loss_concentration.csv",
+    "tables/b1_summary.csv",
+    "tables/b2_coefficient_summary.csv",
+    "tables/b2_coefficient_summary.md",
+    "tables/b2_component_transfer.csv",
+    "tables/b2_component_transfer.md",
+    "tables/b2_confident_errors.csv",
+    "tables/b2_confident_errors.md",
+    "tables/b2_definitions.csv",
+    "tables/b2_definitions.md",
+    "tables/b3_sparsity_contexts.csv",
+    "tables/b3_sparsity_contexts.md",
+    "tables/b3_sparsity_settings.csv",
+    "tables/b3_sparsity_settings.md",
+    "tables/b3_sparsity_settings.tex",
+    "tables/checks.csv",
+    "tables/evidence_long.csv",
+    "tables/table_coverage.json",
+    "tables/table_source_map.csv"
+   ],
+   "source_map_rows": 6607,
+   "notes": [
+    "SOURCE_INCONSISTENCY cross_check: 0 missing keys and 46 cells whose binary64 value differs from results/evidence/two_component_analysis_v9/tables/relative_bce.csv (max abs 1.3234889800848443e-23, last-place serialization differences in the derivative copy; v9 originals used for all displays)",
+    "SOURCE_INCONSISTENCY cross_check: 0 missing keys and 25 cells whose binary64 value differs from results/evidence/two_component_analysis_v9/tables/contrasts.csv (max abs 1.0339757656912846e-25, last-place serialization differences in the derivative copy; v9 originals used for all displays)",
+    "SOURCE_INCONSISTENCY cross_check: 0 missing keys and 66 cells whose binary64 value differs from results/evidence/two_component_analysis_v9/tables/half_minus_full.csv (max abs 1.3234889800848443e-23, last-place serialization differences in the derivative copy; v9 originals used for all displays)",
+    "UNAVAILABLE a7: source-file event count before eligibility not recorded in packaged inputs"
+   ],
+   "seconds": 0.516
+  },
+  "figures": {
+   "module": "scripts/release_v12/figures.py",
+   "module_sha256": "0b4efc95d35c442be7434fe2e5a030a8e3f5f103bbd395e9def72c6c6210bb58",
+   "inputs": [
+    {
+     "path": "configs/regularized_head_v10.json",
+     "sha256": "12b5f9d0517ad69b271b648d8a3c45ca414c15c99996e2772d8d49c45df2c865"
+    },
+    {
+     "path": "configs/termwise_v11.json",
+     "sha256": "0ff88a4ddeb8b74f8cee5093c49f368674cf3988dc6a8e2ba045d4d1f80dc42a"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+     "sha256": "1d0b12456a54a1c21d30890e140d13d035ccfd3e875537d37a4e5bd9af194019"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+     "sha256": "9e6dbc9fd1106588ae2f03f0d036d638403b262d44e7ff1ccb6c3fb259843ced"
+    },
+    {
+     "path": "results/evidence/manuscript_strengthening_v10/termwise/SOURCE_COMPARISON.md",
+     "sha256": "6e26cb82fbad1be398ada49c24db25176b1ccf27d876c7b076ca93ccb45848ed"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+     "sha256": "17ac0d807b25c4e39e12e0116026bce84d68562fa97d44377d7cdaf71dfbf07e"
+    },
+    {
+     "path": "results/evidence/regularized_head_v10/METHOD_AND_REPRODUCTION.md",
+     "sha256": "a6a3355e3eddd880388c637c4f483f0c4b554f2d96795dab854479282fd12603"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/CODEX_ANALYSIS.md",
+     "sha256": "5031f03538bb5e71033d7873c97d09e7c5d26954c96668ed1706f1908f769557"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+     "sha256": "5cc5619294e3cd405247f1f9693cba0738d5a3797627ebb7793fee004058990b"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+     "sha256": "03052b01b4afb0f1c03c2009a71fdd9de3855b0f1e1ef418c49777beab3fcd71"
+    },
+    {
+     "path": "results/evidence/termwise_comparison_v11/fit_summary.csv",
+     "sha256": "4e67de90571f3de40cfec30026afcfc0287cec3b81ceee426bd3e053888a83b4"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+     "sha256": "3cebe3617442e892ba208c3a8414e82f522fc6eb4c84fc26053985dc1b40a4ca"
+    },
+    {
+     "path": "results/evidence/two_component_calibration_v9/alias_references.csv",
+     "sha256": "0aca1edcde3ca05c73c85500b99a5b971b946047bd677b0e64c11399126ae505"
+    },
+    {
+     "path": "results/paper/manuscript_v3_snapshot/FIGURE_SOURCE_MAP.json",
+     "sha256": "1136180266f066281e285176ec6d6cb671e5d255952c225b4243e3c9cd680cfd"
+    }
+   ],
+   "outputs": [
+    "figures/arrhythmia.pdf",
+    "figures/arrhythmia.png",
+    "figures/arrhythmia.svg",
+    "figures/arrhythmia_points.csv",
+    "figures/captions.md",
+    "figures/comparison.pdf",
+    "figures/comparison.png",
+    "figures/comparison.svg",
+    "figures/comparison_points.csv",
+    "figures/figures_receipt.json",
+    "figures/operation.pdf",
+    "figures/operation.png",
+    "figures/operation.svg",
+    "figures/operation_points.csv",
+    "figures/s1_context_contributions.pdf",
+    "figures/s1_context_contributions.png",
+    "figures/s1_context_contributions.svg",
+    "figures/s1_context_contributions_points.csv",
+    "figures/s2_sparsity_loss.pdf",
+    "figures/s2_sparsity_loss.png",
+    "figures/s2_sparsity_loss.svg",
+    "figures/s2_sparsity_loss_points.csv",
+    "figures/v3_figure_map_comparison.json"
+   ],
+   "source_map_rows": 380,
+   "notes": [
+    "S1 highlight contribution: observed 0.06360423189693312, expected 0.06360423189693312, abs discrepancy 0.0, tolerance 1e-12 relative, PASS",
+    "S1 net weighted difference: observed 0.08148426269631485, expected 0.08148426269631484, abs discrepancy 1.3877787807814457e-17, tolerance 1e-12 relative, PASS",
+    "S1 highlight share percent: observed 78.05707481698751, expected 78.05707481698752, abs discrepancy 1.4210854715202004e-14, tolerance 1e-12 relative, PASS",
+    "S1 context signs: 15 favor FREE_MI (d_mean<0), 15 favor selected scalar (d_mean>0), 0 ties",
+    "S1 highlighted context inherited scalar alpha: 1.0 (EXACT_A100)",
+    "S2 smart_transport/full: median 47/124 over 3 final heads, expected 47/124, PASS",
+    "S2 smart_development/full: median 40/124 over 15 final heads, expected 40/124, PASS",
+    "S2 smart_development/half: median 20.5/124 over 30 final heads (range 5-39, not plotted)",
+    "S2 ctg/full: median 20/71 over 15 final heads, expected 20/71, PASS",
+    "S2 ctg/half: median 15/71 over 30 final heads (range 10-26, not plotted)",
+    "S2 arrhythmia/full: median 10/329 over 15 final heads, expected 10/329, PASS",
+    "S2 arrhythmia/half: median 12/329 over 30 final heads (range 1-28, not plotted)",
+    "S2 diabetes/full: median 5/97 over 15 final heads, expected 5/97, PASS",
+    "S2 diabetes/half: median 5/97 over 30 final heads (range 1-7, not plotted)",
+    "v3 FIGURE_SOURCE_MAP comparison: 48/48 records fully match, 144 plotted values, max plotted discrepancy 8.881784197001252e-16, max numeric-field discrepancy 8.881784197001252e-16, mismatches 0"
+   ],
+   "seconds": 1.215
+  },
+  "manuscript_build": {
+   "module": "scripts/release_v12/manuscript_build.py",
+   "module_sha256": "fd1ad3bc1d62f9e0d448e4fe2de85d90ab76174a6f6f00a69c1baa598fba4dd6",
+   "inputs": [
+    {
+     "path": "configs/regularized_head_v10.json",
+     "sha256": "12b5f9d0517ad69b271b648d8a3c45ca414c15c99996e2772d8d49c45df2c865"
+    },
+    {
+     "path": "configs/termwise_v11.json",
+     "sha256": "0ff88a4ddeb8b74f8cee5093c49f368674cf3988dc6a8e2ba045d4d1f80dc42a"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/DIAGNOSTIC_INTERPRETATION.md",
+     "sha256": "f55a7fc1e172c895d108daf212e650d39e286f4541810d0d944780829c42eb2c"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/INDEPENDENT_NUMERICAL_REVIEW.md",
+     "sha256": "d2fee67431251c59c7cb07d5543ffd036b29188ab7ba8277f217dd547f55929c"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/tables/contrasts.csv",
+     "sha256": "27ab79de0c33ba249a693c5d18732a11091aeeda0d0bb5fbfc1276ac7fc7d843"
+    },
+    {
+     "path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+     "sha256": "17ac0d807b25c4e39e12e0116026bce84d68562fa97d44377d7cdaf71dfbf07e"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/ANALYSIS_RECEIPT.json",
+     "sha256": "3390ef0e030d9ea6ad02658ca6e1eeb653f15466ecf4889222032525e920068a"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/CODEX_ANALYSIS.md",
+     "sha256": "5031f03538bb5e71033d7873c97d09e7c5d26954c96668ed1706f1908f769557"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/INDEPENDENT_NUMERICAL_REVIEW.md",
+     "sha256": "20ca0ec9325efd8d88d3eda3b6cdb8e036b594c04e43ae56b53fd02b52e1166e"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+     "sha256": "5cc5619294e3cd405247f1f9693cba0738d5a3797627ebb7793fee004058990b"
+    },
+    {
+     "path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+     "sha256": "03052b01b4afb0f1c03c2009a71fdd9de3855b0f1e1ef418c49777beab3fcd71"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/INDEPENDENT_NUMERICAL_REVIEW.md",
+     "sha256": "5c01d1135ba7be3375356b92fcc026189069812235fca3d121a38278e2e8c6d5"
+    },
+    {
+     "path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+     "sha256": "3cebe3617442e892ba208c3a8414e82f522fc6eb4c84fc26053985dc1b40a4ca"
+    },
+    {
+     "path": "results/paper/manuscript_v3_snapshot/FIGURE_SOURCE_MAP.json",
+     "sha256": "1136180266f066281e285176ec6d6cb671e5d255952c225b4243e3c9cd680cfd"
+    },
+    {
+     "path": "results/paper/manuscript_v3_snapshot/SOURCE_MAP.json",
+     "sha256": "4d6416e6b3813fe789dee10d1f09218c10fa0cedb5fc72af3236312841bf9539"
+    },
+    {
+     "path": "results/paper/manuscript_v3_snapshot/assets/arrhythmia_print.pdf",
+     "sha256": "075c68050fabbf8d988589aad11c67039f54e099529b7645a287da407e73cc61"
+    },
+    {
+     "path": "results/paper/manuscript_v3_snapshot/assets/comparison_print.pdf",
+     "sha256": "298358b62e8198e871243c4c6261299f5c7f1188ead3ced205bc5f7d3476e7df"
+    },
+    {
+     "path": "results/paper/manuscript_v3_snapshot/assets/operation_print.pdf",
+     "sha256": "d8bb7d7456607d3d5746135fbdd09d4c9c9e918df970d16d864f39ccdfad1a9f"
+    },
+    {
+     "path": "results/paper/manuscript_v3_snapshot/manuscript.template.tex",
+     "sha256": "3cff0af354926a5755d173a9338efc2153f95d0e2358b7863f55cb9ae87b5109"
+    },
+    {
+     "path": "results/paper/manuscript_v3_snapshot/manuscript.tex",
+     "sha256": "b33578a835f9c95ca499133a6a1834ff6395ad6b14d8dc29b62bc0374f6fed64"
+    },
+    {
+     "path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+     "sha256": "42248eb5ad3467d02603b979b51f5f413aaa1ae7110b220f78622544d1f6a5cf"
+    }
+   ],
+   "outputs": [
+    "manuscript_build/SOURCE_MAP.json",
+    "manuscript_build/manuscript.tex",
+    "manuscript_build/v3_comparison.json"
+   ],
+   "source_map_rows": 109,
+   "notes": [
+    "TeX byte-identical to v3 snapshot: True (regenerated sha256 b33578a835f9c95ca499133a6a1834ff6395ad6b14d8dc29b62bc0374f6fed64)",
+    "Substitutions identical: True (30 placeholders)",
+    "Source rows: 58 regenerated vs 58 v3, 1431 fields, max numeric discrepancy 4.985611923302713e-11, mismatches 0",
+    "Principal table: 35/35 cells float-identical, max discrepancy 0.0",
+    "Provenance hash results/paper/manuscript_v3_snapshot/manuscript.template.tex: MATCH",
+    "Provenance hash results/paper/manuscript_v3_snapshot/FIGURE_SOURCE_MAP.json: MATCH",
+    "Provenance hash configs/regularized_head_v10.json: MISMATCH",
+    "Provenance hash configs/termwise_v11.json: MATCH",
+    "Provenance hash results/evidence/regularized_head_analysis_v10/DIAGNOSTIC_INTERPRETATION.md: MATCH",
+    "Provenance hash results/evidence/termwise_analysis_v11/ANALYSIS_RECEIPT.json: MATCH",
+    "Provenance hash results/evidence/termwise_analysis_v11/CODEX_ANALYSIS.md: MATCH",
+    "Provenance hash results/paper/v12/inputs/bibliography_v2_block.tex: NOT_COMPARABLE_EXTRACTED_BLOCK"
+   ],
+   "seconds": 0.021
+  }
+ },
+ "produced_files": [
+  {
+   "path": "figures/arrhythmia.pdf",
+   "sha256": "39669f2cc126c07cb8efd5c6296f7fb5913a10f2d7d1cf8eb910dacf6cacb115"
+  },
+  {
+   "path": "figures/arrhythmia.png",
+   "sha256": "af193c0ab2a86c72752c00600cf32cf0a4e023b9653c649377b3ed09acca816e"
+  },
+  {
+   "path": "figures/arrhythmia.svg",
+   "sha256": "de38627b1edddda53c583dcdb32557ed296b6fa91c4b29614f5a948473428747"
+  },
+  {
+   "path": "figures/arrhythmia_points.csv",
+   "sha256": "9d0033bf9d2e7b27f126883b0c7e3d5c75da6e4e3938e44cb13a3df39715e88b"
+  },
+  {
+   "path": "figures/captions.md",
+   "sha256": "430c3480f9cf78b9451f39a8f740e295349869772aaefa92b835b7678dda1684"
+  },
+  {
+   "path": "figures/comparison.pdf",
+   "sha256": "6a6cfb7eabc6eda5511bc3e1019151f0eff3bd45d07222048d2f30cc1ed4089c"
+  },
+  {
+   "path": "figures/comparison.png",
+   "sha256": "dac929793ea71a1df0d3fd7408a8c96b651ba6c7d44932f9e1517b2ec1756e5e"
+  },
+  {
+   "path": "figures/comparison.svg",
+   "sha256": "5fb34f26d8ea9e884473cb63a3855fb58aa98fed35729b5693ce9dfa8bc010bc"
+  },
+  {
+   "path": "figures/comparison_points.csv",
+   "sha256": "e976009440829d9492fca24133d345a876bb266d8921a120c80d0d30cc71fb79"
+  },
+  {
+   "path": "figures/figures_receipt.json",
+   "sha256": "59c39d5c4ec84302719b9b0197f5c156c0d75a50ff5017d8ba043ad121fbc681"
+  },
+  {
+   "path": "figures/operation.pdf",
+   "sha256": "136d871f1f5271f014cb8da4b28dbf9b1fb7760cb58e83db8aa5cc85cc4e890e"
+  },
+  {
+   "path": "figures/operation.png",
+   "sha256": "c7175847e3d6575630e99ed24235633650cb67f940b042192814d835945119d8"
+  },
+  {
+   "path": "figures/operation.svg",
+   "sha256": "df4cf70fe1395e4e003b487208279c6184e6d9a3b22ce4a220500445a334b75d"
+  },
+  {
+   "path": "figures/operation_points.csv",
+   "sha256": "e72486b8113e1ff9660f55e56f4be4139df02384ea7f904604cd2a3de284122b"
+  },
+  {
+   "path": "figures/s1_context_contributions.pdf",
+   "sha256": "4123b47a7a40af63cf6207358968f51057e872df6988d9e68d0529f1b168da49"
+  },
+  {
+   "path": "figures/s1_context_contributions.png",
+   "sha256": "297fe9b9439f8f9026d906c4ed621355724e809b592b7e08e1c81227f57d2581"
+  },
+  {
+   "path": "figures/s1_context_contributions.svg",
+   "sha256": "6b08f7a069e3ab4d334c0fa336af821aa5534beee363bfde94396dee4326dcee"
+  },
+  {
+   "path": "figures/s1_context_contributions_points.csv",
+   "sha256": "af4dbb51e223bab11e995d91765d38950098f5308cb0caf91fc2f3ab302580ff"
+  },
+  {
+   "path": "figures/s2_sparsity_loss.pdf",
+   "sha256": "bd08418c69887f910136e0780df8e7023bf4b53172c72018adb2a0ea5430d423"
+  },
+  {
+   "path": "figures/s2_sparsity_loss.png",
+   "sha256": "a7efa8132908c20ed002a100398a0b962c1a9d65d518a18c7836267dba7677ee"
+  },
+  {
+   "path": "figures/s2_sparsity_loss.svg",
+   "sha256": "c855a78a13fe40cbbf382eddb07c99ec14454415379ef6c1a307a0e23821ad59"
+  },
+  {
+   "path": "figures/s2_sparsity_loss_points.csv",
+   "sha256": "16fb39dc128eaff41f02c6087f31d359afeeed70b6a9fe6cd5161b04dd8761f3"
+  },
+  {
+   "path": "figures/v3_figure_map_comparison.json",
+   "sha256": "8b5acbd071848293b96305ea18468b5a293685c0f75af57772765d77deff9207"
+  },
+  {
+   "path": "manuscript_build/SOURCE_MAP.json",
+   "sha256": "c6225ba03863c4bdf8c6c4daac7ed88b08387992933ad03912f2cd2ccfb371fd"
+  },
+  {
+   "path": "manuscript_build/manuscript.tex",
+   "sha256": "b33578a835f9c95ca499133a6a1834ff6395ad6b14d8dc29b62bc0374f6fed64"
+  },
+  {
+   "path": "manuscript_build/v3_comparison.json",
+   "sha256": "819bd49e306c20509df0c4fb45823417110e1a37b825026e916d35450f692daf"
+  },
+  {
+   "path": "source_maps/figures.json",
+   "sha256": "b141da316ff60684405e08100f1357abcf77e0b7631968ee0984aab1f552be47"
+  },
+  {
+   "path": "source_maps/manuscript_build.json",
+   "sha256": "76d1e66ce557f1fd989e8a2668524722399ea123659a16c6d5a89f86bc7390df"
+  },
+  {
+   "path": "source_maps/tables.json",
+   "sha256": "31016506d6239f9afc703b445201fc680cc140599e53947572fa20fd10bc92e3"
+  },
+  {
+   "path": "tables/TABLES_NOTES.md",
+   "sha256": "193af38fe1fbd3fd60ab3e58e09f854f631c1a81e367419ccb63a5a3e797cfb6"
+  },
+  {
+   "path": "tables/a1_principal_loss.csv",
+   "sha256": "76a547aa54a60174fff635d53e943a3e50a692c6ecb54cd7b2d40a7662bc2984"
+  },
+  {
+   "path": "tables/a1_principal_loss.md",
+   "sha256": "4fe2769fb2991baa65ec328649b262800249b561e1fa973be2ce519b1e1f9eb6"
+  },
+  {
+   "path": "tables/a1_principal_loss.tex",
+   "sha256": "d72a64c08939ff3119f81457e5b9eb234fb268b9470e55a42b6d4325b1897a46"
+  },
+  {
+   "path": "tables/a2_paired_contextual.csv",
+   "sha256": "fd35819471e3a67efd863fcfff4b23ab72c4d1b95f24db2f46f788c8c1933a49"
+  },
+  {
+   "path": "tables/a2_paired_contextual.md",
+   "sha256": "003182879ae3ac8b23a83f0ae221c4bc8ca5885c9b43f34bea40636e025a6724"
+  },
+  {
+   "path": "tables/a2_paired_primary.csv",
+   "sha256": "0173d9bb9daf8f9e8f5ba5d3f3a1e92757aafecd44c9324f78c6026388e9b0f6"
+  },
+  {
+   "path": "tables/a2_paired_primary.md",
+   "sha256": "290f96a4abab62d7ad92988a5ab1a8d3e5dd59bd4241a79f3d28845f53b3811b"
+  },
+  {
+   "path": "tables/a2_paired_primary.tex",
+   "sha256": "561f3c47a7e6de8ba28f1f4a13e48a543685fa10c0b6e232765a783831323b0e"
+  },
+  {
+   "path": "tables/a3_half_minus_full.csv",
+   "sha256": "3ee598aa04f33a0cfe0350712b00abbc21811a995ad0a9b5ac7337f57f111277"
+  },
+  {
+   "path": "tables/a3_half_minus_full.md",
+   "sha256": "de570f4ff1061daa7d1c03005921a02ed27fbe4710ff3b1994cc8f91601f3858"
+  },
+  {
+   "path": "tables/a3_half_minus_full.tex",
+   "sha256": "6e5502336b83a3618465794c702dc13e65184043bc0ce6f27157ac10f1e26c3a"
+  },
+  {
+   "path": "tables/a4_alpha_frequency.csv",
+   "sha256": "03d6163c4669a1c60ae11a5efd2ef22c3fc5887bcef6ba9e2f9474a537baa1cb"
+  },
+  {
+   "path": "tables/a4_alpha_frequency.md",
+   "sha256": "044c0eed5e159d34cd3586744430c04a3046b62dbc0a6eba7f6f916602c3f325"
+  },
+  {
+   "path": "tables/a4_alpha_frequency.tex",
+   "sha256": "51a85f900583260ddd2e210b356a389f3aef5c070a1c3f3eafcb826699400f27"
+  },
+  {
+   "path": "tables/a5_hgb_controls.csv",
+   "sha256": "84f1dcf5ee6623e042bbebda502df78b49a7fc61154f391608d772df59a2e41a"
+  },
+  {
+   "path": "tables/a5_hgb_controls.md",
+   "sha256": "f989b330570529eefa2e7fa06ee5658b74e69d35f3ae1d9db3e5fc69329f6686"
+  },
+  {
+   "path": "tables/a5_hgb_recipe_facts.csv",
+   "sha256": "f30f75a95de9f7660f58c46146304eadf89269362801c10f76623f7d8b16f769"
+  },
+  {
+   "path": "tables/a6_policy_contrasts.csv",
+   "sha256": "8920446d86488246ad22f351a3c6ee8e460e272cf0f0ba59183fe38a5177a6e5"
+  },
+  {
+   "path": "tables/a6_policy_metrics.csv",
+   "sha256": "c3a9eb41e58e6ccaead78c0a12db6825f552ed37379c5cdeb8bdfd6ad8ba3105"
+  },
+  {
+   "path": "tables/a6_policy_metrics.md",
+   "sha256": "0e8d0e9898222b18302a7fd6abfb60348da316214177cd061af6b2d8a81f61c7"
+  },
+  {
+   "path": "tables/a6_policy_provenance.csv",
+   "sha256": "855aa1edcf9ebf618267325ae83e90f096447f7aecc3cbd93e9772950891d677"
+  },
+  {
+   "path": "tables/a6_policy_provenance.md",
+   "sha256": "b149bb42151826fd6cfc3150d79d9fb3730a82e2ddef975211d5f27c4bca5bec"
+  },
+  {
+   "path": "tables/a6_secondary_contrasts.csv",
+   "sha256": "bbffea4924164e223049910b6c18c0287637db7a1739246b4cffb3c7d1cb3706"
+  },
+  {
+   "path": "tables/a6_secondary_contrasts.md",
+   "sha256": "2f63836ea1d317d5809e9fdeb77607f446d1f5acc42d4ce27a4f779065df705e"
+  },
+  {
+   "path": "tables/a6_secondary_metrics.csv",
+   "sha256": "a79f3406514c9f4cf3d0a5721a1777dab5c957b8df02289a20b2eb95665b65b9"
+  },
+  {
+   "path": "tables/a6_secondary_metrics.md",
+   "sha256": "c824d12eddf16ca302aaa4e3c40aeb9fcd5aa592d8d0ee9dfec89f41e0202cec"
+  },
+  {
+   "path": "tables/a7_datasets.csv",
+   "sha256": "2047ef1b717958a8faec3bd25d8ebc3a8a6f92cfacdc1c3f7279edf1b5fcbe0f"
+  },
+  {
+   "path": "tables/a7_datasets.md",
+   "sha256": "3b486974b7f492210a2506bb16c388e71fbe178d0a8c4c88c6773639b50f36cd"
+  },
+  {
+   "path": "tables/a8_coverage.csv",
+   "sha256": "a0ab416d16b24eab2191a68121faf6c96e966fb111ee805e326b40a9e130e81b"
+  },
+  {
+   "path": "tables/a8_coverage.md",
+   "sha256": "7f9ce30c414a9eafe37c98145289ef755934a4d23337f1f06ef4d902d2ee3ddb"
+  },
+  {
+   "path": "tables/availability_issues.csv",
+   "sha256": "72ecf95e644f3756c3cf415d9a9a9b7df7048c1c6787b270976005a595b823db"
+  },
+  {
+   "path": "tables/b1_arrhythmia_half_contexts.csv",
+   "sha256": "b62404c4f31070a0b1950b7e18b9c30e8472ea963a84cebbbfe0ebb396bdf614"
+  },
+  {
+   "path": "tables/b1_arrhythmia_half_contexts.md",
+   "sha256": "95cc8ef3860ae8d097df3eaba9b642de7b60f79d7a0554261b0c3dfbb43aadcb"
+  },
+  {
+   "path": "tables/b1_loss_concentration.csv",
+   "sha256": "03c9c6b2acf7f91796245c945e0aa787094af71fa12dbb78432b38b572b433cd"
+  },
+  {
+   "path": "tables/b1_summary.csv",
+   "sha256": "1caaea50afd25e7cdd4e90210adc9e807e7f59a6bf7d52609279e24f14526013"
+  },
+  {
+   "path": "tables/b2_coefficient_summary.csv",
+   "sha256": "6a9f57e02fc6f624fa4a6e552fa8709dad6a7c98759b6c4a7f2625e51b2c30b4"
+  },
+  {
+   "path": "tables/b2_coefficient_summary.md",
+   "sha256": "bca600eef364fd7f3155496d3d7f2577b4cc9dabb57f30f399e483ec065802b4"
+  },
+  {
+   "path": "tables/b2_component_transfer.csv",
+   "sha256": "aa28b34587b97f2181282ecc02878d0d824c412f4ab9359f28f5a7fb34383a19"
+  },
+  {
+   "path": "tables/b2_component_transfer.md",
+   "sha256": "9c3a8e7ce22acbb4e3b59dde821f1579505840df03a7ac42242a8c9097d53df4"
+  },
+  {
+   "path": "tables/b2_confident_errors.csv",
+   "sha256": "528b97ee54b3b28021d9bf2e59b2640328f4bf8f447165ec93b6e73bd46e75b2"
+  },
+  {
+   "path": "tables/b2_confident_errors.md",
+   "sha256": "6ad36b8119deff0f5b5dcb4d7c4e1f8c4713eecf4980ac19de798f15e44da76b"
+  },
+  {
+   "path": "tables/b2_definitions.csv",
+   "sha256": "3b18ee3fe2f4aa7c7c7deb6a0ec866db1bb81361da77773c630db793dc9ab462"
+  },
+  {
+   "path": "tables/b2_definitions.md",
+   "sha256": "0bd1e85a5602de74bc154ed9267e87aed3c6559edf501ede4aca135ca1031c1e"
+  },
+  {
+   "path": "tables/b3_sparsity_contexts.csv",
+   "sha256": "599cd7d00f239721458a6f7af227a1e2d51ee1804bf52d4e432d5a8cfea19861"
+  },
+  {
+   "path": "tables/b3_sparsity_contexts.md",
+   "sha256": "d152c3442709e1b977c56d22295b93dfddc7565e3c70d6030d2bd29284a966a5"
+  },
+  {
+   "path": "tables/b3_sparsity_settings.csv",
+   "sha256": "3312ab1745e7d97c8e2e4e47aa780a1cb4206e6d2b393500238520815a617074"
+  },
+  {
+   "path": "tables/b3_sparsity_settings.md",
+   "sha256": "76c0927a2bb53021f4d03a69e3f9368905f5a45d0a2623639541320793c39caf"
+  },
+  {
+   "path": "tables/b3_sparsity_settings.tex",
+   "sha256": "9bfa2320e93f5f31ff3b856e462d5392271ec17e50dd8c0d4ee09d13671c6721"
+  },
+  {
+   "path": "tables/checks.csv",
+   "sha256": "8b08ecdd72ff6d5eeee5f23fed5e7a5c87773b18492186a48fe3c94973b58156"
+  },
+  {
+   "path": "tables/evidence_long.csv",
+   "sha256": "08c42d350b914ababe8906cd004142e81e78ac529ecc5ba84764218198514572"
+  },
+  {
+   "path": "tables/table_coverage.json",
+   "sha256": "f52eae32fe98b7ef3b434ba71ea51e16ee3ef57206e7cde4b20a36eed6dec065"
+  },
+  {
+   "path": "tables/table_source_map.csv",
+   "sha256": "437131996292e2ec047313341c2078f60b6c6bb9cc8b5a8162ddab28f3929e61"
+  }
+ ],
+ "input_read_ledger": {
+  "reads_inside_root": [
+   "configs/public_selection_v8.json",
+   "configs/public_selection_v8_diabetes_a2.json",
+   "configs/regularized_head_v10.json",
+   "configs/smart_validation_v4.json",
+   "configs/termwise_v11.json",
+   "reproduced_v12/tables/a1_principal_loss.md",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/CHRONOLOGY_AND_PROVENANCE.md",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/component_transfer.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/confident_errors.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/arm_catalog.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/coefficient_summary.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/comparator_matrix.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/dataset_inventory.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_bce_full_half.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_contrasts.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_half_minus_full.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_policy_contrasts.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_policy_metrics.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_primary.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_relative_bce.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/existing_secondary_metrics.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/existing/selected_alpha_frequency.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/loss_concentration.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv",
+   "results/evidence/manuscript_strengthening_v10/diagnostics/loss_family.csv",
+   "results/evidence/manuscript_strengthening_v10/termwise/SOURCE_COMPARISON.md",
+   "results/evidence/regularized_head_analysis_v10/ANALYSIS_SPECIFICATION.md",
+   "results/evidence/regularized_head_analysis_v10/DIAGNOSTIC_INTERPRETATION.md",
+   "results/evidence/regularized_head_analysis_v10/eta_alias_supplement/eta_summary_complete.csv",
+   "results/evidence/regularized_head_analysis_v10/tables/arm_summary.csv",
+   "results/evidence/regularized_head_analysis_v10/tables/contrasts.csv",
+   "results/evidence/regularized_head_analysis_v10/tables/half_minus_full.csv",
+   "results/evidence/regularized_head_analysis_v10/tables/policy_contrasts.csv",
+   "results/evidence/regularized_head_analysis_v10/tables/policy_summary.csv",
+   "results/evidence/regularized_head_analysis_v10/tables/primary.csv",
+   "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+   "results/evidence/regularized_head_v10/METHOD_AND_REPRODUCTION.md",
+   "results/evidence/termwise_analysis_v11/ANALYSIS_RECEIPT.json",
+   "results/evidence/termwise_analysis_v11/ANALYSIS_SPECIFICATION.md",
+   "results/evidence/termwise_analysis_v11/CODEX_ANALYSIS.md",
+   "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+   "results/evidence/termwise_analysis_v11/tables/contrasts.csv",
+   "results/evidence/termwise_analysis_v11/tables/eta_summary.csv",
+   "results/evidence/termwise_analysis_v11/tables/half_minus_full.csv",
+   "results/evidence/termwise_analysis_v11/tables/primary.csv",
+   "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+   "results/evidence/termwise_comparison_v11/context_coverage.csv",
+   "results/evidence/termwise_comparison_v11/fit_summary.csv",
+   "results/evidence/termwise_comparison_v11_r1/amendment_exports.csv",
+   "results/evidence/two_component_analysis_v9/CODEX_ANALYSIS.md",
+   "results/evidence/two_component_analysis_v9/INDEPENDENT_METHODS_REVIEW.md",
+   "results/evidence/two_component_analysis_v9/tables/arm_summary.csv",
+   "results/evidence/two_component_analysis_v9/tables/contrasts.csv",
+   "results/evidence/two_component_analysis_v9/tables/eta_summary.csv",
+   "results/evidence/two_component_analysis_v9/tables/half_minus_full.csv",
+   "results/evidence/two_component_analysis_v9/tables/policy_contrasts.csv",
+   "results/evidence/two_component_analysis_v9/tables/policy_summary.csv",
+   "results/evidence/two_component_analysis_v9/tables/primary.csv",
+   "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+   "results/evidence/two_component_calibration_v9/alias_references.csv",
+   "results/evidence/two_component_calibration_v9/context_summary.csv",
+   "results/paper/manuscript_v3_snapshot/FIGURE_SOURCE_MAP.json",
+   "results/paper/manuscript_v3_snapshot/SOURCE_MAP.json",
+   "results/paper/manuscript_v3_snapshot/manuscript.template.tex",
+   "results/paper/manuscript_v3_snapshot/manuscript.tex",
+   "results/paper/v12/inputs/bibliography_v2_block.tex"
+  ],
+  "writes": [
+   "reproduced_v12/figures/arrhythmia.pdf",
+   "reproduced_v12/figures/arrhythmia.png",
+   "reproduced_v12/figures/arrhythmia.svg",
+   "reproduced_v12/figures/arrhythmia_points.csv",
+   "reproduced_v12/figures/captions.md",
+   "reproduced_v12/figures/comparison.pdf",
+   "reproduced_v12/figures/comparison.png",
+   "reproduced_v12/figures/comparison.svg",
+   "reproduced_v12/figures/comparison_points.csv",
+   "reproduced_v12/figures/figures_receipt.json",
+   "reproduced_v12/figures/operation.pdf",
+   "reproduced_v12/figures/operation.png",
+   "reproduced_v12/figures/operation.svg",
+   "reproduced_v12/figures/operation_points.csv",
+   "reproduced_v12/figures/s1_context_contributions.pdf",
+   "reproduced_v12/figures/s1_context_contributions.png",
+   "reproduced_v12/figures/s1_context_contributions.svg",
+   "reproduced_v12/figures/s1_context_contributions_points.csv",
+   "reproduced_v12/figures/s2_sparsity_loss.pdf",
+   "reproduced_v12/figures/s2_sparsity_loss.png",
+   "reproduced_v12/figures/s2_sparsity_loss.svg",
+   "reproduced_v12/figures/s2_sparsity_loss_points.csv",
+   "reproduced_v12/figures/v3_figure_map_comparison.json",
+   "reproduced_v12/manuscript_build/SOURCE_MAP.json",
+   "reproduced_v12/manuscript_build/manuscript.tex",
+   "reproduced_v12/manuscript_build/v3_comparison.json",
+   "reproduced_v12/source_maps/figures.json",
+   "reproduced_v12/source_maps/manuscript_build.json",
+   "reproduced_v12/source_maps/tables.json",
+   "reproduced_v12/tables/TABLES_NOTES.md",
+   "reproduced_v12/tables/a1_principal_loss.csv",
+   "reproduced_v12/tables/a1_principal_loss.md",
+   "reproduced_v12/tables/a1_principal_loss.tex",
+   "reproduced_v12/tables/a2_paired_contextual.csv",
+   "reproduced_v12/tables/a2_paired_contextual.md",
+   "reproduced_v12/tables/a2_paired_primary.csv",
+   "reproduced_v12/tables/a2_paired_primary.md",
+   "reproduced_v12/tables/a2_paired_primary.tex",
+   "reproduced_v12/tables/a3_half_minus_full.csv",
+   "reproduced_v12/tables/a3_half_minus_full.md",
+   "reproduced_v12/tables/a3_half_minus_full.tex",
+   "reproduced_v12/tables/a4_alpha_frequency.csv",
+   "reproduced_v12/tables/a4_alpha_frequency.md",
+   "reproduced_v12/tables/a4_alpha_frequency.tex",
+   "reproduced_v12/tables/a5_hgb_controls.csv",
+   "reproduced_v12/tables/a5_hgb_controls.md",
+   "reproduced_v12/tables/a5_hgb_recipe_facts.csv",
+   "reproduced_v12/tables/a6_policy_contrasts.csv",
+   "reproduced_v12/tables/a6_policy_metrics.csv",
+   "reproduced_v12/tables/a6_policy_metrics.md",
+   "reproduced_v12/tables/a6_policy_provenance.csv",
+   "reproduced_v12/tables/a6_policy_provenance.md",
+   "reproduced_v12/tables/a6_secondary_contrasts.csv",
+   "reproduced_v12/tables/a6_secondary_contrasts.md",
+   "reproduced_v12/tables/a6_secondary_metrics.csv",
+   "reproduced_v12/tables/a6_secondary_metrics.md",
+   "reproduced_v12/tables/a7_datasets.csv",
+   "reproduced_v12/tables/a7_datasets.md",
+   "reproduced_v12/tables/a8_coverage.csv",
+   "reproduced_v12/tables/a8_coverage.md",
+   "reproduced_v12/tables/availability_issues.csv",
+   "reproduced_v12/tables/b1_arrhythmia_half_contexts.csv",
+   "reproduced_v12/tables/b1_arrhythmia_half_contexts.md",
+   "reproduced_v12/tables/b1_loss_concentration.csv",
+   "reproduced_v12/tables/b1_summary.csv",
+   "reproduced_v12/tables/b2_coefficient_summary.csv",
+   "reproduced_v12/tables/b2_coefficient_summary.md",
+   "reproduced_v12/tables/b2_component_transfer.csv",
+   "reproduced_v12/tables/b2_component_transfer.md",
+   "reproduced_v12/tables/b2_confident_errors.csv",
+   "reproduced_v12/tables/b2_confident_errors.md",
+   "reproduced_v12/tables/b2_definitions.csv",
+   "reproduced_v12/tables/b2_definitions.md",
+   "reproduced_v12/tables/b3_sparsity_contexts.csv",
+   "reproduced_v12/tables/b3_sparsity_contexts.md",
+   "reproduced_v12/tables/b3_sparsity_settings.csv",
+   "reproduced_v12/tables/b3_sparsity_settings.md",
+   "reproduced_v12/tables/b3_sparsity_settings.tex",
+   "reproduced_v12/tables/checks.csv",
+   "reproduced_v12/tables/evidence_long.csv",
+   "reproduced_v12/tables/table_coverage.json",
+   "reproduced_v12/tables/table_source_map.csv"
+  ],
+  "outside_root_open_counts_by_prefix": {},
+  "violations": [],
+  "forbidden_import_prefixes": [
+   "ecg_",
+   "scipy",
+   "sklearn",
+   "torch",
+   "interpret",
+   "pandas",
+   "pyarrow",
+   "joblib",
+   "wfdb",
+   "requests",
+   "urllib3"
+  ],
+  "runtime_prefix_reads": 180,
+  "runtime_dirs": [
+   "<python_prefix>",
+   "/opt/homebrew/Cellar/python@3.11/3.11.15/Frameworks/Python.framework/Versions/3.11"
+  ],
+  "imported_top_level_modules": [
+   "PIL",
+   "_elementtree",
+   "encodings",
+   "fontTools",
+   "gc",
+   "lxml",
+   "matplotlib",
+   "timeit",
+   "uharfbuzz",
+   "unicodedata2",
+   "xml"
+  ]
+ },
+ "operation_counts": {
+  "model_fits": 0,
+  "optimizer_calls": 0,
+  "inference_calls": 0,
+  "model_deserializations": 0,
+  "evaluation_row_reads": 0,
+  "resampling": 0
+ },
+ "operation_count_basis": "Renderer modules read only manifest-declared aggregate inputs; the audit hook blocks forbidden imports (scientific packages, scipy, sklearn, torch, interpret, pandas, pyarrow), pickle loads, subprocesses and network calls, and records every file open. Counts are not hardcoded proof; see input_read_ledger.violations.",
+ "seconds": 1.81,
+ "status": "PASS"
+}

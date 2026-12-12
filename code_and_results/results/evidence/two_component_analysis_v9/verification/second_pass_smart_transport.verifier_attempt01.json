@@ -1,0 +1,61 @@
+{
+  "block": "smart_transport",
+  "started_utc": "2026-12-06T05:43:55.357914+00:00",
+  "tolerance": 1e-10,
+  "script_sha256": "c056f29cea9c8000ecd830b7cf9b311f10231b1b83c288a05980f6053a14dd04",
+  "checks": 25293,
+  "max_absolute_error": {
+    "numeric": 0.0,
+    "cell_metrics": 4.440892098500626e-16,
+    "cell_policy": 1.1102230246251565e-16,
+    "cell_counts": 0.0,
+    "profile_counts": 0.0,
+    "eta": 8.326672684688674e-17,
+    "hierarchical_points": 3.885780586188048e-16,
+    "later_weighted": 2.220446049250313e-16,
+    "summary_bands": 4.440892098500626e-16,
+    "contrasts": 5.39499001028787e-16
+  },
+  "table_rows": {
+    "cell_metrics": 585,
+    "cell_policy": 117,
+    "profile_counts": 117,
+    "eta_cell_sensitivity": 33,
+    "arm_summary": 195,
+    "policy_summary": 195,
+    "repeat_metrics": 1170,
+    "contrasts": 225
+  },
+  "weighted_draw_indices_zero_based": [
+    17,
+    999,
+    9999
+  ],
+  "production_code_imported": false,
+  "fits": 0,
+  "inference": 0,
+  "source_mapping_cells": 117,
+  "cohort_rows": 3287,
+  "groups": 3287,
+  "contexts": 3,
+  "independent_weight_stream_sha256": "d580f6e8b68edd261850dddda9e141b6c6a7b58688b91bc1d638b0e1022e86af",
+  "raw_cells_checked": 117,
+  "raw_metric_values_checked": 585,
+  "raw_policy_values_checked": 585,
+  "eta_cells_checked": 33,
+  "later_weighted_cells_checked": 27,
+  "primary_arms_replayed": [
+    "EXACT_A100",
+    "EXACT_NEST_CAL_MIN",
+    "FREE_MI"
+  ],
+  "metrics_saved_draw_values": 5850000,
+  "metrics_saved_nonfinite_values": 0,
+  "policy_saved_draw_values": 5850000,
+  "policy_saved_nonfinite_values": 0,
+  "status": "REVIEW_FAILURE",
+  "exit_code": 1,
+  "error": "favorable repeat count",
+  "traceback": "Traceback (most recent call last):\n  File \"<RESEARCH_CHECKOUT_REDACTED>/scripts/verify_two_component_analysis_v9.py\", line 481, in main\n    record = review.run()\n  File \"<RESEARCH_CHECKOUT_REDACTED>/scripts/verify_two_component_analysis_v9.py\", line 466, in run\n    self.summaries(points,weighted,etas)\n    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^\n  File \"<RESEARCH_CHECKOUT_REDACTED>/scripts/verify_two_component_analysis_v9.py\", line 433, in summaries\n    self.require(row[\"favorable_repeats\"] == favorable,\"favorable repeat count\")\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<RESEARCH_CHECKOUT_REDACTED>/scripts/verify_two_component_analysis_v9.py\", line 75, in require\n    raise AssertionError(label)\nAssertionError: favorable repeat count\n",
+  "finished_utc": "2026-12-06T05:43:58.288483+00:00"
+}

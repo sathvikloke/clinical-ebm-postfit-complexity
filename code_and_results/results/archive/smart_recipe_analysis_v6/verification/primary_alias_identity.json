@@ -1,0 +1,366 @@
+{
+  "passed": true,
+  "contexts": [
+    {
+      "context": "full/r2027/f0",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2027/f1",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2027/f2",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2027/f3",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2027/f4",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2028/f0",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2028/f1",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2028/f2",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2028/f3",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2028/f4",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2029/f0",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2029/f1",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2029/f2",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2029/f3",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "full/r2029/f4",
+      "family": "full",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2027/f0/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2027/f0/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2027/f1/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2027/f1/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2027/f2/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2027/f2/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2027/f3/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2027/f3/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2027/f4/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2027/f4/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2028/f0/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2028/f0/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2028/f1/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2028/f1/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2028/f2/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2028/f2/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2028/f3/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2028/f3/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2028/f4/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2028/f4/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2029/f0/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2029/f0/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2029/f1/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2029/f1/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2029/f2/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2029/f2/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2029/f3/h0",
+      "family": "half",
+      "raw_exactly_equal": false,
+      "calibrated_exactly_equal": false,
+      "decisions_exactly_equal": false,
+      "cutoff_exactly_equal": false
+    },
+    {
+      "context": "half/r2029/f3/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2029/f4/h0",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    },
+    {
+      "context": "half/r2029/f4/h1",
+      "family": "half",
+      "raw_exactly_equal": true,
+      "calibrated_exactly_equal": true,
+      "decisions_exactly_equal": true,
+      "cutoff_exactly_equal": true
+    }
+  ],
+  "all_full_exactly_identical": true
+}

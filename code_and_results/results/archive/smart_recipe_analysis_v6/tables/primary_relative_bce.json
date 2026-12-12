@@ -1,0 +1,16 @@
+{
+  "family": "full",
+  "candidate": "RAW_1SE_BASELINE",
+  "comparator": "GLOBAL",
+  "view": "calibrated",
+  "metric": "relative_bce_reduction",
+  "definition": "(GLOBAL-candidate)/GLOBAL",
+  "unit": "fraction",
+  "point": 0.0,
+  "band_lower": 0.0,
+  "band_upper": 0.0,
+  "valid_draws": 10000,
+  "invalid_draws": 0,
+  "band_status": "available",
+  "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+}

@@ -1,0 +1,1092 @@
+[
+ {
+  "displayed_value": "0.158836",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1588358298750344",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.156909",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_MIN\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1569087046864564",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.156734",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.156733690340994",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.156558",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1565581059101367",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.161723",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1617233608561624",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.157949",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_ADD_F\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1579490067680553",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.158198",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_HGB4_F\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1581975675494101",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.120842",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1208422380603664",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.120842",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"ctg\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1208422380296291",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.121464",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"ctg\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1214639108443961",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.121876",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"ctg\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1218763292820681",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.128437",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1284367040380529",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.133468",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_ADD_FIXED\", \"dataset\": \"ctg\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1334678958595217",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.105769",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_HGB4\", \"dataset\": \"ctg\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1057688558280622",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.431038",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4310382162613351",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.411724",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4117237078016367",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.416439",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4164388353450491",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.414030",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4140304038123852",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.511210",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.5112098562727482",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.405175",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_ADD_FIXED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4051753500841952",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.415453",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_HGB4\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.4154529762433269",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.294433",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.2944325648821484",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.294433",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"diabetes\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.2944325648735544",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.294365",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"diabetes\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.2943646879998227",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.294390",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"diabetes\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.2943901133069967",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.297280",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.2972798136668234",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.296036",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_ADD_FIXED\", \"dataset\": \"diabetes\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.2960355955668445",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.299685",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_HGB4\", \"dataset\": \"diabetes\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.2996845333919307",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.126942",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_GLOBAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1269421532700529",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.125678",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_MIN\", \"dataset\": \"smart_development\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1256778354003955",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.125578",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"smart_development\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.125577871741495",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.126025",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_development\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1260245911521894",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.135398",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1353981355368022",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.127852",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_ADD_F\", \"dataset\": \"smart_development\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1278517910466914",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "0.126102",
+  "item": "RESULT_ROWS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"HIST_HGB4_F\", \"dataset\": \"smart_development\", \"family\": \"full\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.1261022173488868",
+  "transformation": "principal table cell, 6 decimals"
+ },
+ {
+  "displayed_value": "1.21",
+  "item": "SMART_SCALAR_GAIN",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-1.2132811357388615",
+  "transformation": "negated, 2 decimals"
+ },
+ {
+  "displayed_value": "4.48",
+  "item": "ARR_SCALAR_GAIN",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-4.480927151962134",
+  "transformation": "negated, 2 decimals"
+ },
+ {
+  "displayed_value": "0.22",
+  "item": "SMART_RIDGE_GAIN",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.2234412533200554",
+  "transformation": "negated, 2 decimals"
+ },
+ {
+  "displayed_value": "10.94",
+  "item": "ARR_HALF_RIDGE_LOSS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "10.94127737176412",
+  "transformation": "2 decimals"
+ },
+ {
+  "displayed_value": "0.158836",
+  "item": "SMART_GLOBAL",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "reference_mean",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.1588358298750344",
+  "transformation": "6 decimals"
+ },
+ {
+  "displayed_value": "0.156909",
+  "item": "SMART_SELECTED",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "candidate_mean",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.1569087047143663",
+  "transformation": "6 decimals"
+ },
+ {
+  "displayed_value": "0.431038",
+  "item": "ARR_GLOBAL",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "reference_mean",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.4310382162613351",
+  "transformation": "6 decimals"
+ },
+ {
+  "displayed_value": "0.411724",
+  "item": "ARR_SELECTED",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "candidate_mean",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.4117237077935476",
+  "transformation": "6 decimals"
+ },
+ {
+  "displayed_value": "0.58",
+  "item": "SMART_HALF_NEST_GAIN",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"HIST_LEGACY_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.5788280942465011",
+  "transformation": "negated, 2 decimals"
+ },
+ {
+  "displayed_value": "0.54",
+  "item": "SMART_HALF_GLOBAL_LOSS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "0.5434926676829843",
+  "transformation": "2 decimals"
+ },
+ {
+  "displayed_value": "0.11",
+  "item": "SMART_FREE_GAIN",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"FREE_MI\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.1115389651658302",
+  "transformation": "negated, 2 decimals"
+ },
+ {
+  "displayed_value": "0.156558",
+  "item": "SMART_RIDGE_BCE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "candidate_mean",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.1565581059101367",
+  "transformation": "6 decimals"
+ },
+ {
+  "displayed_value": "0.000064",
+  "item": "SMART_RIDGE_BRIER",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"metric\": \"brier\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/contrasts.csv",
+  "source_value": "-6.434101698410179e-05",
+  "transformation": "negated, 6 decimals"
+ },
+ {
+  "displayed_value": "0.610080",
+  "item": "ARR_HALF_FREE_BCE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"FREE_MI\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.6100798351282058",
+  "transformation": "6 decimals"
+ },
+ {
+  "displayed_value": "0.528596",
+  "item": "ARR_HALF_SCALAR_BCE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"arm\": \"EXACT_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"metric\": \"bce\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/arm_summary.csv",
+  "source_value": "0.528595572431891",
+  "transformation": "6 decimals"
+ },
+ {
+  "displayed_value": "0.586431",
+  "item": "ARR_HALF_RIDGE_BCE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "candidate_mean",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.5864306801865286",
+  "transformation": "6 decimals"
+ },
+ {
+  "displayed_value": "3.88",
+  "item": "ARR_HALF_RIDGE_VS_FREE_GAIN",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"FREE_MI\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-3.876403313134833",
+  "transformation": "negated, 2 decimals"
+ },
+ {
+  "displayed_value": "0.97",
+  "item": "TERMWISE_MIN_LOSS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.9670291716854744",
+  "transformation": "minimum point over nine primary termwise-vs-selected-scalar rows, 2 decimals"
+ },
+ {
+  "displayed_value": "24.16",
+  "item": "TERMWISE_MAX_LOSS",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "24.16332763597929",
+  "transformation": "maximum point over nine primary termwise-vs-selected-scalar rows, 2 decimals"
+ },
+ {
+  "displayed_value": "3.77",
+  "item": "CTG_TERMWISE_ADD_GAIN",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"HIST_ADD_FIXED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "-3.769589524932837",
+  "transformation": "negated, 2 decimals"
+ },
+ {
+  "displayed_value": "0.80",
+  "item": "DIAB_TERMWISE_HGB_GAIN",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"HIST_HGB4\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "-0.802417027628961",
+  "transformation": "negated, 2 decimals"
+ },
+ {
+  "displayed_value": "$-1.21\\%$ (range $[-2.20,-0.29]\\%$)",
+  "item": "SMART_SCALAR_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-1.2132811357388615",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$-1.21\\%$ (range $[-2.20,-0.29]\\%$)",
+  "item": "SMART_SCALAR_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-2.1966709133782976",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$-1.21\\%$ (range $[-2.20,-0.29]\\%$)",
+  "item": "SMART_SCALAR_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_MIN\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-0.2891567354770261",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$-4.48\\%$ (range $[-7.94,-1.20]\\%$)",
+  "item": "ARR_SCALAR_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-4.480927151962134",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$-4.48\\%$ (range $[-7.94,-1.20]\\%$)",
+  "item": "ARR_SCALAR_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-7.936738503423171",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$-4.48\\%$ (range $[-7.94,-1.20]\\%$)",
+  "item": "ARR_SCALAR_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"HIST_NEST_CAL_PAIRED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"HIST_GLOBAL\"}",
+  "source_path": "results/evidence/two_component_analysis_v9/tables/relative_bce.csv",
+  "source_value": "-1.1952589549340704",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$-0.22\\%$ (range $[-0.33,-0.11]\\%$)",
+  "item": "SMART_RIDGE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.2234412533200554",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$-0.22\\%$ (range $[-0.33,-0.11]\\%$)",
+  "item": "SMART_RIDGE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.329974659959337",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$-0.22\\%$ (range $[-0.33,-0.11]\\%$)",
+  "item": "SMART_RIDGE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-0.1146710729822479",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+10.94\\%$ (range $[+5.89,+16.37]\\%$)",
+  "item": "ARR_HALF_RIDGE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "10.94127737176412",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+10.94\\%$ (range $[+5.89,+16.37]\\%$)",
+  "item": "ARR_HALF_RIDGE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "5.893054204123287",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+10.94\\%$ (range $[+5.89,+16.37]\\%$)",
+  "item": "ARR_HALF_RIDGE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "16.371711156443396",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+0.56\\%$ (range $[-1.80,+3.10]\\%$)",
+  "item": "ARR_FULL_RIDGE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "0.5602533852288747",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+0.56\\%$ (range $[-1.80,+3.10]\\%$)",
+  "item": "ARR_FULL_RIDGE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "-1.80288616032843",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+0.56\\%$ (range $[-1.80,+3.10]\\%$)",
+  "item": "ARR_FULL_RIDGE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"RIDGE_MI_NESTED\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv",
+  "source_value": "3.095997751441713",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+3.07\\%$ (range $[+0.39,+5.99]\\%$)",
+  "item": "SMART_TERMWISE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "3.0684442774076772",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+3.07\\%$ (range $[+0.39,+5.99]\\%$)",
+  "item": "SMART_TERMWISE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.391454957489955",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+3.07\\%$ (range $[+0.39,+5.99]\\%$)",
+  "item": "SMART_TERMWISE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "5.991167301401034",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+24.16\\%$ (range $[+13.38,+37.39]\\%$)",
+  "item": "ARR_TERMWISE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "24.16332763597929",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+24.16\\%$ (range $[+13.38,+37.39]\\%$)",
+  "item": "ARR_TERMWISE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "13.376178818737474",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "$+24.16\\%$ (range $[+13.38,+37.39]\\%$)",
+  "item": "ARR_TERMWISE_RANGE",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_upper",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "37.39110848302038",
+  "transformation": "signed 2-decimal point and range, LaTeX math"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "3.0684442774076772",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_transport\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.391454957489955",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "7.73429945339124",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "4.627117781354288",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "9.218687261456605",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"smart_development\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_MIN\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "6.046706020823195",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "6.284612178865559",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.4841980855600867",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.785960279754644",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"ctg\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "8.072424654834837",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "24.16332763597929",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "13.376178818737474",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "11.732557646034977",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"arrhythmia\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "5.2377081739890405",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.9670291716854744",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"full\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.6290120491940744",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "point",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "1.2333198158279823",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "not displayed",
+  "item": "TERMWISE_PRIMARY_CHECK",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "ci_lower",
+  "source_key": "{\"candidate\": \"TERMWISE_NNL1_LOCAL\", \"dataset\": \"diabetes\", \"family\": \"half\", \"reference\": \"EXACT_NEST_CAL_PAIRED\"}",
+  "source_path": "results/evidence/termwise_analysis_v11/tables/relative_bce.csv",
+  "source_value": "0.9419045705661304",
+  "transformation": "all nine primary points and lower range bounds must be positive"
+ },
+ {
+  "displayed_value": "Y. Lou, R. Caruana, J. Gehrke, and G. Hooker, ``Accurate intelligible models with pairwise interactions,'' in \\emph{Proc. ACM SIGKDD}, 2013, pp. 623--631, doi: 10.1145/2487575.2487579.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"lou2013\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "Y. Lou, R. Caruana, J. Gehrke, and G. Hooker, ``Accurate intelligible models with pairwise interactions,'' in \\emph{Proc. ACM SIGKDD}, 2013, pp. 623--631, doi: 10.1145/2487575.2487579.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "H. Nori, S. Jenkins, P. Koch, and R. Caruana, ``InterpretML: A unified framework for machine learning interpretability,'' \\emph{arXiv:1909.09223}, 2019.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"nori2019\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "H. Nori, S. Jenkins, P. Koch, and R. Caruana, ``InterpretML: A unified framework for machine learning interpretability,'' \\emph{arXiv:1909.09223}, 2019.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "B. Van Calster, D. J. McLernon, M. van Smeden, L. Wynants, and E. W. Steyerberg, ``Calibration: The Achilles heel of predictive analytics,'' \\emph{BMC Med.}, vol. 17, Art. no. 230, 2019, doi: 10.1186/s12916-019-1466-7.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"vancalster2019\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "B. Van Calster, D. J. McLernon, M. van Smeden, L. Wynants, and E. W. Steyerberg, ``Calibration: The Achilles heel of predictive analytics,'' \\emph{BMC Med.}, vol. 17, Art. no. 230, 2019, doi: 10.1186/s12916-019-1466-7.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "B. M. Greenwell, A. Dahlmann, and S. Dhoble, ``Explainable boosting machines with sparsity: Maintaining explainability in high-dimensional settings,'' \\emph{arXiv:2311.07452}, 2023.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"greenwell2023\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "B. M. Greenwell, A. Dahlmann, and S. Dhoble, ``Explainable boosting machines with sparsity: Maintaining explainability in high-dimensional settings,'' \\emph{arXiv:2311.07452}, 2023.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "Z. J. Wang \\emph{et al.}, ``Interpretability, then what? Editing machine learning models to reflect human knowledge and values,'' in \\emph{Proc. ACM SIGKDD}, 2022, pp. 4132--4142, doi: 10.1145/3534678.3539074.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"wang2022\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "Z. J. Wang \\emph{et al.}, ``Interpretability, then what? Editing machine learning models to reflect human knowledge and values,'' in \\emph{Proc. ACM SIGKDD}, 2022, pp. 4132--4142, doi: 10.1145/3534678.3539074.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "B. Van Calster, M. van Smeden, B. De Cock, and E. W. Steyerberg, ``Regression shrinkage methods for clinical prediction models do not guarantee improved performance: Simulation study,'' \\emph{Stat. Methods Med. Res.}, vol. 29, no. 11, pp. 3166--3178, 2020, doi: 10.1177/0962280220921415.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"vancalster2020\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "B. Van Calster, M. van Smeden, B. De Cock, and E. W. Steyerberg, ``Regression shrinkage methods for clinical prediction models do not guarantee improved performance: Simulation study,'' \\emph{Stat. Methods Med. Res.}, vol. 29, no. 11, pp. 3166--3178, 2020, doi: 10.1177/0962280220921415.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "R. D. Riley \\emph{et al.}, ``Penalization and shrinkage methods produced unreliable clinical prediction models especially when sample size was small,'' \\emph{J. Clin. Epidemiol.}, vol. 132, pp. 88--96, 2021, doi: 10.1016/j.jclinepi.2020.12.005.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"riley2021\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "R. D. Riley \\emph{et al.}, ``Penalization and shrinkage methods produced unreliable clinical prediction models especially when sample size was small,'' \\emph{J. Clin. Epidemiol.}, vol. 132, pp. 88--96, 2021, doi: 10.1016/j.jclinepi.2020.12.005.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "G. C. Cawley and N. L. C. Talbot, ``On over-fitting in model selection and subsequent selection bias in performance evaluation,'' \\emph{J. Mach. Learn. Res.}, vol. 11, pp. 2079--2107, 2010.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"cawley2010\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "G. C. Cawley and N. L. C. Talbot, ``On over-fitting in model selection and subsequent selection bias in performance evaluation,'' \\emph{J. Mach. Learn. Res.}, vol. 11, pp. 2079--2107, 2010.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "S. S. Al-Zaiti \\emph{et al.}, ``Machine learning for ECG diagnosis and risk stratification of occlusion myocardial infarction,'' \\emph{Nat. Med.}, vol. 29, pp. 1804--1813, 2023, doi: 10.1038/s41591-023-02396-3.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"smart2023\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "S. S. Al-Zaiti \\emph{et al.}, ``Machine learning for ECG diagnosis and risk stratification of occlusion myocardial infarction,'' \\emph{Nat. Med.}, vol. 29, pp. 1804--1813, 2023, doi: 10.1038/s41591-023-02396-3.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "D. Campos and J. Bernardes, ``Cardiotocography,'' \\emph{UCI Machine Learning Repository}, 2000, doi: 10.24432/C51S4N.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"ctg\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "D. Campos and J. Bernardes, ``Cardiotocography,'' \\emph{UCI Machine Learning Repository}, 2000, doi: 10.24432/C51S4N.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "H. Guvenir, B. Acar, H. Muderrisoglu, and R. Quinlan, ``Arrhythmia,'' \\emph{UCI Machine Learning Repository}, 1997, doi: 10.24432/C5BS32.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"arrhythmia\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "H. Guvenir, B. Acar, H. Muderrisoglu, and R. Quinlan, ``Arrhythmia,'' \\emph{UCI Machine Learning Repository}, 1997, doi: 10.24432/C5BS32.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "J. Clore, K. Cios, J. DeShazo, and B. Strack, ``Diabetes 130-US hospitals for years 1999--2008,'' \\emph{UCI Machine Learning Repository}, 2014, doi: 10.24432/C5230J.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"diabetes\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "J. Clore, K. Cios, J. DeShazo, and B. Strack, ``Diabetes 130-US hospitals for years 1999--2008,'' \\emph{UCI Machine Learning Repository}, 2014, doi: 10.24432/C5230J.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "B. Strack \\emph{et al.}, ``Impact of HbA1c measurement on hospital readmission rates: Analysis of 70,000 clinical database patient records,'' \\emph{BioMed Res. Int.}, vol. 2014, Art. no. 781670, 2014, doi: 10.1155/2014/781670.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"strack2014\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "B. Strack \\emph{et al.}, ``Impact of HbA1c measurement on hospital readmission rates: Analysis of 70,000 clinical database patient records,'' \\emph{BioMed Res. Int.}, vol. 2014, Art. no. 781670, 2014, doi: 10.1155/2014/781670.",
+  "transformation": "verbatim bibitem in first-citation order"
+ },
+ {
+  "displayed_value": "B. Lengerich, S. Tan, C.-H. Chang, G. Hooker, and R. Caruana, ``Purifying interaction effects with the functional ANOVA: An efficient algorithm for recovering identifiable additive models,'' in \\emph{Proc. AISTATS}, PMLR, vol. 108, 2020, pp. 2402--2412.",
+  "item": "BIBLIOGRAPHY",
+  "output": "manuscript_build/manuscript.tex",
+  "source_column": "bibitem",
+  "source_key": "{\"bibitem\": \"lengerich2020\"}",
+  "source_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+  "source_value": "B. Lengerich, S. Tan, C.-H. Chang, G. Hooker, and R. Caruana, ``Purifying interaction effects with the functional ANOVA: An efficient algorithm for recovering identifiable additive models,'' in \\emph{Proc. AISTATS}, PMLR, vol. 108, 2020, pp. 2402--2412.",
+  "transformation": "verbatim bibitem in first-citation order"
+ }
+]

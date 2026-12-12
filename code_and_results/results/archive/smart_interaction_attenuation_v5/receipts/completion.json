@@ -1,0 +1,20 @@
+{
+  "kind": "v5_completion",
+  "utc": "2026-11-30T02:08:59Z",
+  "f2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3",
+  "disposition": "EXECUTION_READY_FOR_CODEX",
+  "post_closure_receipts": {
+    "independent_check/corruption_postclosure.json": "42c88b2b8b442e71a5f91a2f548e1e6dff461bb840b1359c3de6f204afd9692e",
+    "independent_check/package.json": "061edf1612c38c076f6cce0703a9a417c1dad9ea97e0f473906c01ed85ee0773",
+    "independent_check/package_under_A3.json": "609f25ba029b77b6c5cc54d2440cd572ceebf2a987d15772376b4ab4b32d3b8b"
+  },
+  "return_sha256": "ebce2975415b25ed1e26be441b49d9086f47e5786afc822221f86571cb1bc952",
+  "counts": {
+    "parents_authenticated": 45,
+    "clones_accepted": 135,
+    "ebm_completed_identities": 135,
+    "sigmoid_completed_identities": 1620,
+    "profiles_evaluated": 405,
+    "logical_cells": 330
+  }
+}

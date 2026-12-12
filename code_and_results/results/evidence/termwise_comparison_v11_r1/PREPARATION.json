@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-06T23:59:47.618392+00:00",
+  "status": "PREPARED_NOT_DELIVERED",
+  "source_commit": "7b29ced",
+  "prompt": "docs/CLAUDE_V11_REFERENCE_REPAIR_R1_2026-12-06.md",
+  "prompt_sha256": "2573649bf224603f3bc31a927ae8e002dbd64ae94bcdc25666d129d580e2162b",
+  "word_count": 1937,
+  "new_real_start_max": 54,
+  "new_synthetic_start_max": 100,
+  "max_new_export_bundles": 9,
+  "max_reload_bundles": 5,
+  "hours": 1.5,
+  "closure_minutes": 15,
+  "outcome_owner": "Codex"
+}

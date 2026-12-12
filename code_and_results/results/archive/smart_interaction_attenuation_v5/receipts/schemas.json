@@ -1,0 +1,117 @@
+{
+  "version": "v5.schema.1",
+  "parent_inventory": {
+    "key": "parent_id",
+    "privacy": "portable (hashes only)"
+  },
+  "control_inventory": {
+    "key": [
+      "context",
+      "arm"
+    ],
+    "privacy": "portable (hashes only)"
+  },
+  "fit_events.jsonl": {
+    "key": [
+      "kind",
+      "identity",
+      "attempt_id",
+      "event"
+    ],
+    "privacy": "private"
+  },
+  "component_oof.parquet": {
+    "key": [
+      "row_index"
+    ],
+    "columns": {
+      "row_index": "int64 derivation row",
+      "cal_fold": "int",
+      "z_base": "float logit",
+      "I_raw": "float",
+      "I_pure": "float",
+      "off_support_any": "bool",
+      "off_support_count": "int",
+      "p_native": "float"
+    },
+    "privacy": "private row-level"
+  },
+  "profile_predictions.parquet": {
+    "key": [
+      "profile_key",
+      "row_index"
+    ],
+    "privacy": "private row-level"
+  },
+  "profile_metrics": {
+    "key": [
+      "context",
+      "profile_key",
+      "view",
+      "population",
+      "metric"
+    ],
+    "privacy": "aggregate",
+    "null": "value null with undefined_reason"
+  },
+  "arm_metrics": {
+    "key": [
+      "context",
+      "arm",
+      "view",
+      "population",
+      "metric"
+    ],
+    "privacy": "aggregate"
+  },
+  "subgroup_metrics": {
+    "key": [
+      "context",
+      "arm",
+      "view",
+      "population",
+      "metric"
+    ],
+    "privacy": "aggregate",
+    "rule": ">=20 events and >=20 nonevents, else null + reason"
+  },
+  "policy_counts": {
+    "key": [
+      "context",
+      "arm"
+    ],
+    "fields": "tp fp tn fn sensitivity specificity ppv npv flagged_fraction (null + reason on zero denominator)",
+    "privacy": "aggregate"
+  },
+  "contrasts": {
+    "key": [
+      "family",
+      "a",
+      "b",
+      "view",
+      "metric",
+      "level",
+      "context/repeat"
+    ],
+    "direction": "a minus b",
+    "privacy": "aggregate"
+  },
+  "training_controls": {
+    "key": [
+      "parent_id",
+      "profile_key"
+    ],
+    "label": "training controls, not validation"
+  },
+  "half_agreement": {
+    "key": [
+      "repeat",
+      "fold",
+      "arm"
+    ],
+    "privacy": "aggregate"
+  },
+  "routing.json": {
+    "privacy": "aggregate"
+  }
+}

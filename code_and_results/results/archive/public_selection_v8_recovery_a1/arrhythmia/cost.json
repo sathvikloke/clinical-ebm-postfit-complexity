@@ -1,0 +1,23 @@
+{
+ "ebm": {
+  "accepted": 765,
+  "failed_events": 0,
+  "fit_wall_seconds": 2854.6125656904187,
+  "required_known": 765,
+  "starts": 765
+ },
+ "hgb": {
+  "accepted": 844,
+  "failed_events": 0,
+  "fit_wall_seconds": 122.45680116210133,
+  "required_known": 844,
+  "starts": 844
+ },
+ "sigmoid": {
+  "accepted": 1696,
+  "failed_events": 0,
+  "fit_wall_seconds": 0.6078943721950054,
+  "required_known": 1696,
+  "starts": 1696
+ }
+}

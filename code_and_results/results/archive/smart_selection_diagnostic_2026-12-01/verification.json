@@ -1,0 +1,15 @@
+{
+  "status": "DESCRIPTIVE_DIAGNOSTIC_COMPLETE",
+  "source_sha256": "c5a563513cf84d3f38b378adaae02647f2faa884ab6cdb090c3b0713ba0bd933",
+  "freeze_sha256": "3867693ec28c36e5d0b7a8d94b43a266674677f8e5c86223d6542194dca98ee1",
+  "new_fits": 0,
+  "new_inference": 0,
+  "patient_row_reads": 0,
+  "new_resampling": 0,
+  "contexts": 45,
+  "reconstruction_error": {
+    "full": 4.965352131194867e-13,
+    "half": 4.965548371788087e-13
+  },
+  "scope": "Post-result exploratory summary; hindsight outer minimum is optimistic and not a fitted or validated method."
+}

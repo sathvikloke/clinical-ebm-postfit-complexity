@@ -1,0 +1,21 @@
+{
+  "exit_code": 0,
+  "tables": 13,
+  "rows_by_table": {
+    "arm_summary.csv": 1935,
+    "cell_metrics.csv": 39735,
+    "cell_policy.csv": 7947,
+    "contrasts.csv": 2295,
+    "eta_cell_sensitivity.csv": 2013,
+    "eta_summary.csv": 99,
+    "half_minus_full.csv": 1242,
+    "policy_contrasts.csv": 2295,
+    "policy_summary.csv": 1935,
+    "primary.csv": 36,
+    "profile_counts.csv": 7947,
+    "relative_bce.csv": 459,
+    "repeat_metrics.csv": 11610
+  },
+  "cells_compared": "All collected dataframe cells, including identifiers and metadata; numerical absolute tolerance 1e-10; exact export bytes.",
+  "verifier_sha256": "f73a6663a2bfda615f4c4163b40847fcb4d277d5fcef8dce155e10a2d0bc5d83"
+}

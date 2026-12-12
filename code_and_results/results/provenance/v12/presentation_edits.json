@@ -1,0 +1,25 @@
+{
+ "generation": "v12",
+ "edits": [
+  {
+   "path": "results/research_scope.md",
+   "original_sha256": "e47766ac7be2c8ba3d8b6c1078e6ecc0b056da8b80ed693ca14c088e5451f896",
+   "original_commit": "d6d04fc",
+   "release_sha256": "a55ac184e39b89cc84f32f0fb7d4193de913531dd4f10589536c92fcc179bfad",
+   "transformations": [
+    "repointed 5 links from results/paper/(figures|tables)/ to results/paper/presentation_v8_2026-12-05/",
+    "added a dated note that the record predates v9 to v11"
+   ]
+  },
+  {
+   "path": "results/paper/presentation_v8_2026-12-05/authors.md",
+   "original_path": "results/paper/authors.md",
+   "original_sha256": "92b956e774731483e7a303b903c9c274dfcc7f50d73b1b388a7fa2edc01f1671",
+   "original_commit": "e61fdbb (moved byte-identically from results/paper/authors.md at d6d04fc)",
+   "release_sha256": "6bc17e6a2542dc990d553d87399e6a79e0ded11e50fcaba8ef3ebead2a6c12f2",
+   "transformations": [
+    "repointed one link to ACKNOWLEDGMENTS.md after the move one directory deeper"
+   ]
+  }
+ ]
+}

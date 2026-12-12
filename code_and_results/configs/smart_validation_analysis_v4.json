@@ -1,0 +1,50 @@
+{
+  "study_id": "smart_validation_v4",
+  "owner": "ChatGPT/Codex exclusively",
+  "status": "SPECIFIED_AFTER_V3_DEVELOPMENT_BEFORE_V4_EXTERNAL_OUTCOME_EVALUATION",
+  "execution_config": "configs/smart_validation_v4.json",
+  "primary_candidate": "NAT_F_ADAPT",
+  "primary_comparator": "HGB4_F",
+  "primary_metric": "McClish standardized roc_auc_score(max_fpr=0.1)",
+  "repeats": [2027, 2028, 2029],
+  "primary_estimand": "Compute candidate-minus-comparator metric separately for each matched fitted repeat on the same released external sample, then arithmetic mean of three differences. Do not average predictions. Conditional on the three frozen fitted procedures.",
+  "primary_population": "all3287expectedreleasedexternalrows; count reconcilable only from frozenpredictors/source, outcomes209publishedmetadata tocheckbyCodexafterF2",
+  "primary_view": "calibrated probabilities",
+  "primary_interval": "two-sided95% pairedclusterpercentilebootstrap interval; support for superiority only if lower bound>0; no equivalence/noninferiority claim from crossingzero",
+  "primary_hypothesis_count": 1,
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 2026112901,
+    "unit": "exactfull74predictorvectorclusters; preserve all rows and their multiplicities; original point metrics row-weighted",
+    "strata": "clusteroutcomesignature allpositive/allnegative/mixed; sample original number of clusters with replacement in each nonemptystratum",
+    "paired": "same resampledrows/multiplicities across all models/repeats/metrics/views",
+    "point": "original external sample, not bootstrapmean",
+    "percentiles": [0.025, 0.975],
+    "quantile_method": "numpy.quantile(method=linear)",
+    "invalid": "record every undefined draw and reason; do not redraw until favorable. If fewer9900of10000defined, no inferentialdecision; otherwise report interval conditionalondefined and exactvalidcount",
+    "limits": "conditionalcohort/fittedmodel uncertainty only; does not include developmentselection or trainingprocess uncertainty; exactvectorclusters cannot prove truepatient/siteindependence"
+  },
+  "secondary": {
+    "metrics": ["pauc", "ap", "auroc", "bce_clipped_1e-15", "brier"],
+    "views": ["raw", "calibrated"],
+    "comparisons": ["NAT_F_ADAPT vs HGB24_F", "NAT_F_ADAPT vs ADD_F", "NAT_F_K10_B16 vs HGB4_F", "NAT_F_K10_B16 vs ADD_F", "NAT_F_ADAPT vs NAT_F_K10_B16", "NAT_F_ADAPT vs NAT_C_ADAPT (input comparison)", "NAT_C_ADAPT vs HGB4_C", "NAT_C_ADAPT vs HGB24_C", "HGB24_F vs HGB4_F", "HGB24_C vs HGB4_C"],
+    "intervals": "descriptive unadjusted95% intervals, never substitute these for the primary comparator/hypothesis",
+    "policy": "eachmodel frozen trainingOOF0.90specificitythreshold; TP/FP/TN/FN,sensitivity,specificity,PPV,NPV,flaggedfraction; actualachievedspecificityreported; no matchedouterthresholdselection",
+    "subgroups": "age<65, age>=65, age missing; full74complete/missing; compact25complete/missing. Metrics onlyif >=20positive and20negative; elsecounts. Descriptive, no thresholdchange or subgroupwinnerclaim.",
+    "duplicate_sensitivity": "exclude exactfull74cross-derivation featureoverlap using frozenlabelblindflags; primary retainsall. Preservewithinexternalclusters. Ifundefinedsupport, reportundefined.",
+    "single_model_reporting": "allthree fittedrepeat results and theircomplexities; neverselectbestseed usingexternaloutcomes",
+    "no_ensemble": true
+  },
+  "interpretation": {
+    "candidate_selection": "v4 choice follows observedv3development; clearlyexploratoryselection followed by a separate external-release evaluation withBI1caveat",
+    "primary_positive": "lower95%bound>0supports limitedconditionalexternalpAUCadvantage vsHGB4_F; AP/BCE/Brier, policy and allsecondarycontrasts stillreported",
+    "primary_crosses_zero": "inconclusive superiority; not equivalence, not noninferiority, not no-effectproof",
+    "primary_negative": "retain evidence; no external-informed retraining/rethresholding/replacementcomparator",
+    "contribution": "known nativeEBM/FAST algorithms; possible applicationmethods contribution in performance/complexity/reproducibility, not newgenericselector invention",
+    "clinical": "no prospectiveutility, clinicalsafety, fewerleads/visits, vendorindependence, or humaninterpretabilityclaim from these outputs",
+    "venue": "IEEE BIBMprimary; no acceptance guarantee; manuscriptdeferred"
+  },
+  "opening_receipt": "Codex records timestamp, F1/F2/config/source/input/outputhashes and firstauthorizedoutcomejoin before analysis; analysiscode/finaldetails must be frozen before semanticoutcomeread",
+  "claude_boundary": "No externaloutcomes, externalmetrics, bootstrap, confidenceintervals, pvalues or externaloutcomesubgroups. Claude exports fixed predictions and metadata only. Codex implements/executes final statistical analysis later.",
+  "exposure": "BI1publicheader/notebookpreview incident and v1externalpredictor exports disclosed. No verified project-specificexternaloutcomeperformance in inspected currentreceipts; no whollyuntouched claim."
+}

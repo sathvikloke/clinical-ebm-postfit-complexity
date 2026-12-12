@@ -1,0 +1,61 @@
+{
+  "status": "DIAGNOSIS_COMPLETE",
+  "created_utc": "2026-12-02T05:44:34.758937+00:00",
+  "files": [
+    {
+      "path": "SPEC.md",
+      "sha256": "f0d1df64039ca63d8ebaf14f711c70f32866ef8b5702d21f8caea9075b24878e",
+      "bytes": 2137
+    },
+    {
+      "path": "adaptive_raw_calibrated.csv",
+      "sha256": "0e40ee1cff38cc3920d4f855ee66af41e637b85e41256f7de70154556746c363",
+      "bytes": 329
+    },
+    {
+      "path": "adaptive_raw_calibrated_repeats.csv",
+      "sha256": "79df58377abf0e21615e797fdd3136356cb09e465d56f48f43a63aca9d8abe74",
+      "bytes": 991
+    },
+    {
+      "path": "conservative_contexts.csv",
+      "sha256": "4ebdf20df24fe73db9b12bc3ec8b0b70a8fd7b725a6837c9ea0f68f719511c54",
+      "bytes": 5094
+    },
+    {
+      "path": "conservative_summary.csv",
+      "sha256": "0cc29f055236e98ec141a6c7ee9e63f8a0fe39545a2f4d2bbcb03234415d0b4e",
+      "bytes": 271
+    },
+    {
+      "path": "fixed_alpha_bce_directions.csv",
+      "sha256": "9d08b03d24b09e94e4f19f05005b986459246ec214ce8927a2ad707e73503b3f",
+      "bytes": 518
+    },
+    {
+      "path": "fixed_alpha_repeats.csv",
+      "sha256": "861297d399ef39d256282f203dd7321f753fba3106c5f308dc809b4412abbb33",
+      "bytes": 25162
+    },
+    {
+      "path": "fixed_alpha_summary.csv",
+      "sha256": "b3b6ab97c74ba2080a47797d27a9c1312ea12505c602f957772254eb57fc0bca",
+      "bytes": 7911
+    },
+    {
+      "path": "freeze.json",
+      "sha256": "a9cd6b787bebf8ed846a14476f54314a0ae8c0606197c6742ed5bed36eb98fd3",
+      "bytes": 1200
+    },
+    {
+      "path": "independent_arithmetic_check.json",
+      "sha256": "821702ec50394c98e2a740138bd01eecdf5fd4424d74e7e1c606a4bb9fa08efd",
+      "bytes": 571
+    },
+    {
+      "path": "verification.json",
+      "sha256": "230d3d2dca40764ac87937efe143b5d83e24c8a0882a849a6742b9aa1dd03721",
+      "bytes": 341
+    }
+  ]
+}

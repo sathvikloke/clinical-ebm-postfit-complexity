@@ -1,0 +1,1367 @@
+{
+  "complete": true,
+  "errors": [],
+  "n_final_entries": 24,
+  "dispositions": {
+    "NAT_F_ADAPT:r2027": "completed_verified",
+    "NAT_C_ADAPT:r2027": "completed_verified",
+    "NAT_F_K10_B16:r2027": "aliased_verified",
+    "ADD_F:r2027": "completed_verified",
+    "HGB24_F:r2027": "completed_verified",
+    "HGB24_C:r2027": "completed_verified",
+    "HGB4_F:r2027": "historical_reuse_verified",
+    "HGB4_C:r2027": "historical_reuse_verified",
+    "NAT_F_ADAPT:r2028": "completed_verified",
+    "NAT_C_ADAPT:r2028": "completed_verified",
+    "NAT_F_K10_B16:r2028": "completed_verified",
+    "ADD_F:r2028": "completed_verified",
+    "HGB24_F:r2028": "completed_verified",
+    "HGB24_C:r2028": "completed_verified",
+    "HGB4_F:r2028": "historical_reuse_verified",
+    "HGB4_C:r2028": "historical_reuse_verified",
+    "NAT_F_ADAPT:r2029": "completed_verified",
+    "NAT_C_ADAPT:r2029": "completed_verified",
+    "NAT_F_K10_B16:r2029": "completed_verified",
+    "ADD_F:r2029": "completed_verified",
+    "HGB24_F:r2029": "completed_verified",
+    "HGB24_C:r2029": "completed_verified",
+    "HGB4_F:r2029": "historical_reuse_verified",
+    "HGB4_C:r2029": "historical_reuse_verified"
+  },
+  "final_fit_records": 968,
+  "stability_cells": 120,
+  "stability_fit_records": 480,
+  "records": [
+    {
+      "check": "V05.FINAL.NAT_F_ADAPT.r2027",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.NAT_C_ADAPT.r2027",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.NAT_F_K10_B16.r2027",
+      "status": "PASS",
+      "observed": {
+        "disposition": "aliased_verified",
+        "fits": 0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.ADD_F.r2027",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 16,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB24_F.r2027",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB24_C.r2027",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB4_F.r2027",
+      "status": "PASS",
+      "observed": {
+        "disposition": "historical_reuse_verified",
+        "fits": 0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB4_C.r2027",
+      "status": "PASS",
+      "observed": {
+        "disposition": "historical_reuse_verified",
+        "fits": 0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.NAT_F_ADAPT.r2028",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.NAT_C_ADAPT.r2028",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.NAT_F_K10_B16.r2028",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 4,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.ADD_F.r2028",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 16,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB24_F.r2028",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB24_C.r2028",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB4_F.r2028",
+      "status": "PASS",
+      "observed": {
+        "disposition": "historical_reuse_verified",
+        "fits": 0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB4_C.r2028",
+      "status": "PASS",
+      "observed": {
+        "disposition": "historical_reuse_verified",
+        "fits": 0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.NAT_F_ADAPT.r2029",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.NAT_C_ADAPT.r2029",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.NAT_F_K10_B16.r2029",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 4,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.ADD_F.r2029",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 16,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB24_F.r2029",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB24_C.r2029",
+      "status": "PASS",
+      "observed": {
+        "disposition": "completed_verified",
+        "fits": 76,
+        "calibrator_refit_abs": 0.0,
+        "rescore_max_diff": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB4_F.r2029",
+      "status": "PASS",
+      "observed": {
+        "disposition": "historical_reuse_verified",
+        "fits": 0
+      },
+      "scope": null
+    },
+    {
+      "check": "V05.FINAL.HGB4_C.r2029",
+      "status": "PASS",
+      "observed": {
+        "disposition": "historical_reuse_verified",
+        "fits": 0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2027.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2027.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2027.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2027.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2027.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2027.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2027.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2027.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2027.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2027.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2028.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2028.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2028.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2028.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2028.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2028.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2028.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2028.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2028.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2028.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2029.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2029.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2029.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2029.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2029.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2029.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2029.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2029.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2029.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE10_F.r2029.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2027.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2027.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2027.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2027.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2027.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2027.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2027.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2027.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2027.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2027.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2028.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2028.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2028.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2028.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2028.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2028.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2028.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2028.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2028.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2028.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2029.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2029.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2029.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2029.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2029.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2029.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2029.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2029.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2029.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_NATIVE50_F.r2029.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2027.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2027.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2027.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2027.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2027.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2027.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2027.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2027.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2027.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2027.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2028.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2028.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2028.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2028.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2028.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2028.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2028.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2028.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2028.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2028.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2029.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2029.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2029.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2029.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2029.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2029.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2029.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2029.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2029.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_ADD_F.r2029.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2027.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2027.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2027.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2027.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2027.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2027.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2027.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2027.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2027.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2027.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2028.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2028.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2028.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2028.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2028.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2028.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2028.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2028.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2028.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2028.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2029.f0.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2029.f0.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2029.f1.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2029.f1.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2029.f2.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2029.f2.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2029.f3.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2029.f3.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2029.f4.h0",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    },
+    {
+      "check": "V06.STAB.STAB_HGB4_F.r2029.f4.h1",
+      "status": "PASS",
+      "observed": {
+        "fits": 4,
+        "metric_err": 0.0
+      },
+      "scope": null
+    }
+  ],
+  "scope": "producer pre-export verification: full enumeration of 24 final entries and 120 half cells"
+}

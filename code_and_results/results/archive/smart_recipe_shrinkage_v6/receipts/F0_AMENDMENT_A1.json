@@ -1,0 +1,21 @@
+{
+  "amendment": "A1",
+  "utc": "2026-11-30T04:36:11Z",
+  "f0_sha256": "188f4799abd40025e32be802c5645ca91d560dceca83da218ebffc1daaa0ccb8",
+  "changed_sources": {
+    "scripts/check_smart_recipe_shrinkage_v6.py": {
+      "from": "a09844dc77cdeaa390d7ddaaaa93cc3934e0caf4714674886a6bca0e4f9050ea",
+      "to": "8fa79c3f19fbd9932896e5a91e5336ddd8dbd9ae73d2b30e5ce2dad4d8de0a1b"
+    }
+  },
+  "reason": "Checker defect: after prediction_rows correctly failed for the dropped-rows injection, later row-wise comparisons raised a broadcast ValueError (crash, not a named detection). The checker now records prediction_rows plus context_rowwise_checks_skipped and stops that context's row-wise comparisons.",
+  "affected_identities": "none (checker only; no producer source, fit, prediction or table changed)",
+  "failed_receipts_preserved": [
+    "independent_check/corruption_attempt1_dropped_rows_crash.json",
+    "independent_check/science_pre_A1.json (PASS 1294/1294)"
+  ],
+  "synthetic_evidence": {
+    "assertions": 33,
+    "all_pass": true
+  }
+}

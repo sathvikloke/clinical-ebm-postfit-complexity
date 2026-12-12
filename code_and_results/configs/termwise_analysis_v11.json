@@ -1,0 +1,521 @@
+{
+  "repeats": [
+    2027,
+    2028,
+    2029
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "views": [
+    "calibrated"
+  ],
+  "metrics": [
+    "pauc",
+    "ap",
+    "auroc",
+    "bce",
+    "brier"
+  ],
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 20261205,
+    "chunk_size": 128,
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "quantile_method": "linear",
+    "minimum_valid_draws": 9900,
+    "redraw_invalid": false,
+    "distribution": "Unstratified group multinomial using globally sorted groups; common multiplicities across methods, folds, halves and repeats within a block. Equal repeat means; no cross-dataset pooling.",
+    "stream_scope": "Same specified seed within each separate block; no claim of independent RNG streams and no cross-block joint inference."
+  },
+  "interval_label": "Descriptive pointwise 95% group-reweighting range conditional on saved models, splits and choices; not full-training or confirmatory population uncertainty",
+  "exposure": "All historical task outcomes and v9/v10 results already exposed; v11 termwise outputs not joined to evaluation outcomes before this analysis freeze. Exploratory extension.",
+  "aggregation": {
+    "full": "equal5fold metric mean thenequal3repeat mean",
+    "half": "mean2half metrics withinfold, equal5fold mean, equal3repeat mean",
+    "transport": "equal3repeat metrics",
+    "missing": "NaNs propagate; no nanmean/imputation/redraw or unqualified partial aggregate"
+  },
+  "study_id": "termwise_analysis_v11",
+  "config_path": "configs/termwise_analysis_v11.json",
+  "historical_config": "configs/regularized_head_analysis_v10.json",
+  "output_root": "artifacts/termwise_analysis/v11",
+  "tracked_root": "docs/results/termwise_analysis_v11",
+  "input_manifest": "docs/results/termwise_comparison_v11_r1/ANALYSIS_INPUTS.json",
+  "prediction_references": "docs/results/termwise_comparison_v11_r1/prediction_references_combined.csv",
+  "primary_metric": "bce",
+  "new_arm": "TERMWISE_NNL1_LOCAL",
+  "blocks": {
+    "smart_transport": {
+      "dataset": "smart_transport",
+      "families": [
+        "full"
+      ],
+      "arms": [
+        "TERMWISE_NNL1_LOCAL",
+        "RIDGE_MI_NESTED",
+        "FREE_MI",
+        "EXACT_NEST_CAL_MIN",
+        "EXACT_A100",
+        "HIST_GLOBAL",
+        "HIST_ADD_F",
+        "HIST_HGB4_F",
+        "HIST_NEST_CAL_MIN"
+      ],
+      "evidence_status": "exploratory_after_historical_outcome_exposure",
+      "contrasts": [
+        {
+          "id": "termwise_vs_ridge_mi_nested",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "RIDGE_MI_NESTED",
+          "primary": true,
+          "role": "primary"
+        },
+        {
+          "id": "termwise_vs_free_mi",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "FREE_MI",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_exact_nest_cal_min",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "EXACT_NEST_CAL_MIN",
+          "primary": true,
+          "role": "primary"
+        },
+        {
+          "id": "termwise_vs_exact_a100",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "EXACT_A100",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_global",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_GLOBAL",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_add_f",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_ADD_F",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_hgb4_f",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_HGB4_F",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_nest_cal_min",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_NEST_CAL_MIN",
+          "primary": false,
+          "role": "contextual_control"
+        }
+      ]
+    },
+    "ctg": {
+      "dataset": "ctg",
+      "families": [
+        "full",
+        "half"
+      ],
+      "arms": [
+        "TERMWISE_NNL1_LOCAL",
+        "RIDGE_MI_NESTED",
+        "FREE_MI",
+        "EXACT_NEST_CAL_PAIRED",
+        "EXACT_A100",
+        "HIST_GLOBAL",
+        "HIST_ADD_FIXED",
+        "HIST_HGB4",
+        "HIST_NEST_CAL_PAIRED",
+        "HIST_HGB4_BCE"
+      ],
+      "evidence_status": "exploratory_after_historical_outcome_exposure",
+      "contrasts": [
+        {
+          "id": "termwise_vs_ridge_mi_nested",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "RIDGE_MI_NESTED",
+          "primary": true,
+          "role": "primary"
+        },
+        {
+          "id": "termwise_vs_free_mi",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "FREE_MI",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_exact_nest_cal_paired",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "EXACT_NEST_CAL_PAIRED",
+          "primary": true,
+          "role": "primary"
+        },
+        {
+          "id": "termwise_vs_exact_a100",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "EXACT_A100",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_global",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_GLOBAL",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_add_fixed",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_ADD_FIXED",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_hgb4",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_HGB4",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_nest_cal_paired",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_NEST_CAL_PAIRED",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_hgb4_bce",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_HGB4_BCE",
+          "primary": false,
+          "role": "contextual_control"
+        }
+      ]
+    },
+    "arrhythmia": {
+      "dataset": "arrhythmia",
+      "families": [
+        "full",
+        "half"
+      ],
+      "arms": [
+        "TERMWISE_NNL1_LOCAL",
+        "RIDGE_MI_NESTED",
+        "FREE_MI",
+        "EXACT_NEST_CAL_PAIRED",
+        "EXACT_A100",
+        "HIST_GLOBAL",
+        "HIST_ADD_FIXED",
+        "HIST_HGB4",
+        "HIST_NEST_CAL_PAIRED",
+        "HIST_HGB4_BCE"
+      ],
+      "evidence_status": "exploratory_after_historical_outcome_exposure",
+      "contrasts": [
+        {
+          "id": "termwise_vs_ridge_mi_nested",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "RIDGE_MI_NESTED",
+          "primary": true,
+          "role": "primary"
+        },
+        {
+          "id": "termwise_vs_free_mi",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "FREE_MI",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_exact_nest_cal_paired",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "EXACT_NEST_CAL_PAIRED",
+          "primary": true,
+          "role": "primary"
+        },
+        {
+          "id": "termwise_vs_exact_a100",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "EXACT_A100",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_global",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_GLOBAL",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_add_fixed",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_ADD_FIXED",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_hgb4",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_HGB4",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_nest_cal_paired",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_NEST_CAL_PAIRED",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_hgb4_bce",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_HGB4_BCE",
+          "primary": false,
+          "role": "contextual_control"
+        }
+      ]
+    },
+    "diabetes": {
+      "dataset": "diabetes",
+      "families": [
+        "full",
+        "half"
+      ],
+      "arms": [
+        "TERMWISE_NNL1_LOCAL",
+        "RIDGE_MI_NESTED",
+        "FREE_MI",
+        "EXACT_NEST_CAL_PAIRED",
+        "EXACT_A100",
+        "HIST_GLOBAL",
+        "HIST_ADD_FIXED",
+        "HIST_HGB4",
+        "HIST_NEST_CAL_PAIRED",
+        "HIST_HGB4_BCE",
+        "A2_GLOBAL",
+        "A2_ADD_FIXED",
+        "A2_HGB4",
+        "A2_HGB4_BCE",
+        "A2_NEST_CAL_PAIRED"
+      ],
+      "evidence_status": "exploratory_after_historical_outcome_exposure",
+      "contrasts": [
+        {
+          "id": "termwise_vs_ridge_mi_nested",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "RIDGE_MI_NESTED",
+          "primary": true,
+          "role": "primary"
+        },
+        {
+          "id": "termwise_vs_free_mi",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "FREE_MI",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_exact_nest_cal_paired",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "EXACT_NEST_CAL_PAIRED",
+          "primary": true,
+          "role": "primary"
+        },
+        {
+          "id": "termwise_vs_exact_a100",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "EXACT_A100",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_global",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_GLOBAL",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_add_fixed",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_ADD_FIXED",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_hgb4",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_HGB4",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_nest_cal_paired",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_NEST_CAL_PAIRED",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_hgb4_bce",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_HGB4_BCE",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_a2_global",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "A2_GLOBAL",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_a2_add_fixed",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "A2_ADD_FIXED",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_a2_hgb4",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "A2_HGB4",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_a2_hgb4_bce",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "A2_HGB4_BCE",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_a2_nest_cal_paired",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "A2_NEST_CAL_PAIRED",
+          "primary": false,
+          "role": "contextual_control"
+        }
+      ]
+    },
+    "smart_development": {
+      "dataset": "smart_development",
+      "families": [
+        "full",
+        "half"
+      ],
+      "arms": [
+        "TERMWISE_NNL1_LOCAL",
+        "RIDGE_MI_NESTED",
+        "FREE_MI",
+        "EXACT_NEST_CAL_MIN",
+        "EXACT_A100",
+        "HIST_GLOBAL",
+        "HIST_ADD_F",
+        "HIST_HGB4_F",
+        "HIST_NEST_CAL_MIN"
+      ],
+      "evidence_status": "exploratory_after_historical_outcome_exposure",
+      "contrasts": [
+        {
+          "id": "termwise_vs_ridge_mi_nested",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "RIDGE_MI_NESTED",
+          "primary": true,
+          "role": "primary"
+        },
+        {
+          "id": "termwise_vs_free_mi",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "FREE_MI",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_exact_nest_cal_min",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "EXACT_NEST_CAL_MIN",
+          "primary": true,
+          "role": "primary"
+        },
+        {
+          "id": "termwise_vs_exact_a100",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "EXACT_A100",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_global",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_GLOBAL",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_add_f",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_ADD_F",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_hgb4_f",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_HGB4_F",
+          "primary": false,
+          "role": "contextual_control"
+        },
+        {
+          "id": "termwise_vs_hist_nest_cal_min",
+          "candidate": "TERMWISE_NNL1_LOCAL",
+          "reference": "HIST_NEST_CAL_MIN",
+          "primary": false,
+          "role": "contextual_control"
+        }
+      ]
+    }
+  },
+  "eta_sensitivity": "All selected arms having saved logits, separate descriptive stable-logit BCE sensitivity, no new selection",
+  "forbidden": [
+    "model fitting",
+    "model inference",
+    "threshold changes",
+    "selection changes",
+    "outcome-guided additional arms",
+    "p-values",
+    "pooled tasks",
+    "decision-policy analysis",
+    "outcome-dependent subgroup analysis"
+  ],
+  "expected_logical_cells": 2007,
+  "expected_primary_rows": 36,
+  "expected_new_contexts": 183,
+  "expected_contrasts": 440
+}

@@ -1,0 +1,140 @@
+{
+  "created_utc": "2026-12-01T05:47:48.786706+00:00",
+  "status": "AGGREGATE_PACKAGE_READY",
+  "source_root": "artifacts/smart_recipe_analysis/v6",
+  "tracked_root": "docs/results/smart_recipe_analysis_v6",
+  "row_level_copies": 0,
+  "contents": "aggregate tables, freezes, interpretation and verification summaries; no row labels/predictions, fitted models or private draw arrays",
+  "files": [
+    {
+      "path": "ANALYSIS_FREEZE.json",
+      "bytes": 8158,
+      "sha256": "8da540f8bd99fee54e143d16cbd6d9259eea8a0b820635e1e2af33dd11225ba1"
+    },
+    {
+      "path": "completion.json",
+      "bytes": 790,
+      "sha256": "8014d46646cce2aac7d3df0789635e27d34e8580f6e8f65ad9d38890445e84a4"
+    },
+    {
+      "path": "interpretation.json",
+      "bytes": 1283,
+      "sha256": "1d4a543c01a822029dea09b0d30c668b19cc62b79d7802771e27a5e84cd29a7f"
+    },
+    {
+      "path": "tables/arm_aliases.csv",
+      "bytes": 32185,
+      "sha256": "5835aa7e261d017d70bfc470a05a077c72076bc1b0349be84525dc19c263cddb"
+    },
+    {
+      "path": "tables/arm_bands.csv",
+      "bytes": 24067,
+      "sha256": "08602c8c918f0ca32b1476290767014f9789c010a6f120f966b5be6fcd9d3286"
+    },
+    {
+      "path": "tables/contrast_bands.csv",
+      "bytes": 43378,
+      "sha256": "f2a2c2d0f530b3f1afdfb6d331d7266fc9810390c670cbe6a12f1e1bcab653d3"
+    },
+    {
+      "path": "tables/half_stability.csv",
+      "bytes": 6158,
+      "sha256": "5d3268cdc36de8d6c2b87a852732c8d9f0c1cd25e078f55e229d28af1d006a00"
+    },
+    {
+      "path": "tables/point_metrics.csv",
+      "bytes": 424074,
+      "sha256": "4943212a73e6bdbe2f64f7ed51a3cd1cbfb132457ffd65ff39e4e1ab7c66758a"
+    },
+    {
+      "path": "tables/policy_contrast_bands.csv",
+      "bytes": 21388,
+      "sha256": "2377dd8e33a7f944d8090e254ff63470266ced181e9788b9c0e64bfb2ba61b08"
+    },
+    {
+      "path": "tables/policy_counts.csv",
+      "bytes": 39528,
+      "sha256": "c81d7e86ba0f8b38371a45c8cf145a7b590e30952e3e5f7499bed4954bc88ad2"
+    },
+    {
+      "path": "tables/primary_relative_bce.json",
+      "bytes": 470,
+      "sha256": "f16c9e48400b10bcfe6ad6ae642bc9cff3bc0a0db397df0f158c969be6ea4bbb"
+    },
+    {
+      "path": "tables/relative_bce_bands.csv",
+      "bytes": 2208,
+      "sha256": "2c0d6abef36561f174d87bcce084e358146a2b6908009e1e7f618f4540631978"
+    },
+    {
+      "path": "tables/repeat_points.csv",
+      "bytes": 18382,
+      "sha256": "2ff55395f5b327ed0e0886c0be51cfb1904514a245362165cb45ab6b604cc642"
+    },
+    {
+      "path": "tables/selected_alpha.csv",
+      "bytes": 13454,
+      "sha256": "72db7bc6ce13080f4ecfdb6c039f266014dde7ce79320aac9dd7bdcb5b4180c9"
+    },
+    {
+      "path": "tables/training_amount_interaction_bands.csv",
+      "bytes": 5595,
+      "sha256": "6fdae3659594b374e32a9c8860c294780ce000f59bad746d2f003738f7e1bb7c"
+    },
+    {
+      "path": "verification/aggregation.json",
+      "bytes": 361,
+      "sha256": "6288b636bb5b4044eac962a072caff90ecae63da406e72b3b6cdb0f9669d7832"
+    },
+    {
+      "path": "verification/arm_metrics_reference.json",
+      "bytes": 150,
+      "sha256": "e6be5377e5014d7389c164ddc1ecde82ba8d32a9222b4a040782980a6cb3c818"
+    },
+    {
+      "path": "verification/independent_numerical_review_summary.json",
+      "bytes": 25553,
+      "sha256": "cbd2e9a93946592de6d6b7eafe5fcb2345353e360dc31409a0b6d2303d4b48d2"
+    },
+    {
+      "path": "verification/policy_reference.json",
+      "bytes": 98,
+      "sha256": "ffdeb8645836544f47de0232c38a60147b56c8f7163b613f87df7cb0901271d4"
+    },
+    {
+      "path": "verification/primary_alias_identity.json",
+      "bytes": 9983,
+      "sha256": "276121ad5e8723edeca5651711bf7283495a563b25e2d6656ac492b98b35a84f"
+    },
+    {
+      "path": "verification/profile_metrics_reference.json",
+      "bytes": 150,
+      "sha256": "823b68e0f58d1ccef8fa69a6923b5751eb1e60122e9b19cba384d4334254ce62"
+    },
+    {
+      "path": "verification/selectors_aliases.json",
+      "bytes": 273,
+      "sha256": "d343addf2d2f6eb5e117134f178c42a8a7bc609569ffc3e06db62c5f801e2486"
+    },
+    {
+      "path": "verification/source_integrity_summary.json",
+      "bytes": 4039,
+      "sha256": "608bea1502fba44c490d045e30a4fadecb7f7672b8acc693d32ee5cc9494f7ac"
+    },
+    {
+      "path": "verification/stability.json",
+      "bytes": 99,
+      "sha256": "21f8570555ab498b6c0f7c2057f5a3fe0af3aff36309ce0aa55fbf1c4855ee74"
+    },
+    {
+      "path": "verification/synthetic_tests.json",
+      "bytes": 1283,
+      "sha256": "6b704c124849222620e41c4ee8028619eccde9de2312c53c3ba57cf67064155b"
+    },
+    {
+      "path": "verification/weighted_reference.json",
+      "bytes": 353,
+      "sha256": "15a527e078823b6dec786af923b9bbfaf318b46d2976638ff018665e7f4d8beb"
+    }
+  ]
+}

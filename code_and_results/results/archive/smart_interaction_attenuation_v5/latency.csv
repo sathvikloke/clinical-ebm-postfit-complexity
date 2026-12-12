@@ -1,0 +1,13 @@
+parent_id,batch,path,median_ms,p90_ms,reps,warmup
+full/r2027/f0,1.0,native GLOBAL (predict_proba + sigmoid),0.3995205042883754,0.4073503310792148,20.0,5.0
+full/r2027/f0,1.0,"canonical wrapped PURE_ADAPT (decision_function, eval_terms x3 incl. pure and support copies, profile, sigmoid)",1.8721874803304672,1.8960916204378009,20.0,5.0
+full/r2027/f0,128.0,native GLOBAL (predict_proba + sigmoid),0.4593335324898362,0.47012086724862456,20.0,5.0
+full/r2027/f0,128.0,"canonical wrapped PURE_ADAPT (decision_function, eval_terms x3 incl. pure and support copies, profile, sigmoid)",2.299728977959603,2.3131622932851315,20.0,5.0
+full/r2027/f0,,cold load model.joblib,21.569333970546722,,,
+full/r2027/f0,,cold load parent_sidecar.npz,10.176374926231802,,,
+half/r2027/f0/h0,1.0,native GLOBAL (predict_proba + sigmoid),0.3938750014640391,0.3983329515904188,20.0,5.0
+half/r2027/f0/h0,1.0,"canonical wrapped PURE_ADAPT (decision_function, eval_terms x3 incl. pure and support copies, profile, sigmoid)",1.8255830509588122,1.8492755596525967,20.0,5.0
+half/r2027/f0/h0,128.0,native GLOBAL (predict_proba + sigmoid),0.44966646237298846,0.4582875408232212,20.0,5.0
+half/r2027/f0/h0,128.0,"canonical wrapped PURE_ADAPT (decision_function, eval_terms x3 incl. pure and support copies, profile, sigmoid)",2.242708462290466,2.2735044360160828,20.0,5.0
+half/r2027/f0/h0,,cold load model.joblib,6.977791897952557,,,
+half/r2027/f0/h0,,cold load parent_sidecar.npz,9.550708928145468,,,

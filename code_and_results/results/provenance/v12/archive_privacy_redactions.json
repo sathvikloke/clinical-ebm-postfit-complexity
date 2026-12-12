@@ -1,0 +1,240 @@
+{
+ "generation": "v12",
+ "transformation": "privacy_redacted_v12",
+ "rule": "Absolute local checkout and home-directory paths and the local account name were replaced by the placeholders <research_checkout>, <release_checkout>, <home> and <user>. No other bytes changed. Each listed hash authenticates the redacted bytes only. Pre-redaction hashes are kept in a private ledger and in the previous archive manifest generation, which describes the baseline commit.",
+ "files": [
+  {
+   "path": "results/archive/public_selection_analysis_v8/figures/figure_receipt.json",
+   "redacted_sha256": "871f9e1d0f41a5c6004eda2328d168cb777d3e9e78311af06f55cd531d862b41",
+   "redacted_bytes": 2009,
+   "replacements": {
+    "<research_checkout>": 8
+   }
+  },
+  {
+   "path": "results/archive/smart_attenuation_analysis_v5/verification/source_integrity_summary.json",
+   "redacted_sha256": "b1c8441818784847cb0dc5514171a24465e3ace171e37405813e1c7574067cf5",
+   "redacted_bytes": 8480,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/checker_package.json",
+   "redacted_sha256": "cff7ed93e5fd8367d492cefdf94aa39e5319d8c5300ddd4c4c2bfeff2f3b7580",
+   "redacted_bytes": 894,
+   "replacements": {
+    "<research_checkout>": 2
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/checker_package_under_A3.json",
+   "redacted_sha256": "fc77649051bdb67856d3967ba0c8be278d744c4bdb70a0362ac3c5cd92fb1c37",
+   "redacted_bytes": 893,
+   "replacements": {
+    "<research_checkout>": 2
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/checker_preflight.json",
+   "redacted_sha256": "b1ec989a4c162982bc6ada533e7ed040e213c7a47f83576e7fa55625599cb0db",
+   "redacted_bytes": 900,
+   "replacements": {
+    "<research_checkout>": 2
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/checker_science.json",
+   "redacted_sha256": "6fc810f4dcbbcc599d15e4d05daac0e04e8b7a1d042879ba4471e27dbe711647",
+   "redacted_bytes": 895,
+   "replacements": {
+    "<research_checkout>": 2
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/checker_science_attempt3_FAIL_f0_current_pre_A1.json",
+   "redacted_sha256": "402f594f92b131b422f508cbc7aabf2bc583320f251cf111a8df911396af1733",
+   "redacted_bytes": 1171,
+   "replacements": {
+    "<research_checkout>": 2
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/checker_science_under_A1.json",
+   "redacted_sha256": "c3fdfe371711b9a65e6a02339bd53204e564b2ff9c0ecb2856ff408f967546e5",
+   "redacted_bytes": 895,
+   "replacements": {
+    "<research_checkout>": 2
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/checker_science_under_A2.json",
+   "redacted_sha256": "cc4e1f132dc03cfdc5f14a67e9f821812cb5fb2cffd14f107080082377e3ab29",
+   "redacted_bytes": 895,
+   "replacements": {
+    "<research_checkout>": 2
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/package.json",
+   "redacted_sha256": "cff7ed93e5fd8367d492cefdf94aa39e5319d8c5300ddd4c4c2bfeff2f3b7580",
+   "redacted_bytes": 894,
+   "replacements": {
+    "<research_checkout>": 2
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/synthetic_run_1.json",
+   "redacted_sha256": "6dbfa2d05aca2188337fea43c6c971a5f1a389fdab02eeb196055971a0a25d9a",
+   "redacted_bytes": 28600,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/synthetic_run_2.json",
+   "redacted_sha256": "906b2adba788f4fca84ed0314073099ada346dc1c29dda6dbe8c73601a4bda00",
+   "redacted_bytes": 26546,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/synthetic_run_4.json",
+   "redacted_sha256": "d1fe67c589f39ec15c7d6c9c1d477cc56bb32d3525fb71d7a0c726df4d25e8de",
+   "redacted_bytes": 27969,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/receipts/synthetic_tests.json",
+   "redacted_sha256": "d1fe67c589f39ec15c7d6c9c1d477cc56bb32d3525fb71d7a0c726df4d25e8de",
+   "redacted_bytes": 27969,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_interaction_attenuation_v5/resource_summary.json",
+   "redacted_sha256": "be8dff8727a4929b3c7e88e28c275dd2d3b8564222479564bbaf90f96dcbe447",
+   "redacted_bytes": 3088,
+   "replacements": {
+    "<research_checkout>": 4
+   }
+  },
+  {
+   "path": "results/archive/smart_interactions_v1/external/freeze_receipt.json",
+   "redacted_sha256": "0d9d8669b79778d12d75c7030660e83d5cceeb15073a09b7405b2fbdd7745ca2",
+   "redacted_bytes": 31655,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_interactions_v1/intake/pre_execution_receipt.json",
+   "redacted_sha256": "db605d07822a91551775c07078bb069b2064380d8d01b53529c1345a8f88b62e",
+   "redacted_bytes": 26576,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_methods_evidence_2026-12-01/intake.json",
+   "redacted_sha256": "46de37fde1c097013befa8d58e42d21d4bcee7ed69560d0d138ecfea9a6e54c7",
+   "redacted_bytes": 1298,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_nested_analysis_v7/source_integrity.json",
+   "redacted_sha256": "023ba2912bb73dec9e29f933b6483876e426d3c191f6aa0bf71e98ecf59b0e6b",
+   "redacted_bytes": 14508,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_nested_analysis_v7/synthetic_tests.json",
+   "redacted_sha256": "11bac04113ac728c5055ac264a93f0b0e93f360caf5c4e4280216518047337a1",
+   "redacted_bytes": 1147,
+   "replacements": {
+    "<research_checkout>": 4
+   }
+  },
+  {
+   "path": "results/archive/smart_prototype_repair_2026-12-01/receipts/pytest_POST_FIX_repair2.txt",
+   "redacted_sha256": "c93db66269798fe03af3d01a50ad2a241e65f434366890d69b9e1d59772841e4",
+   "redacted_bytes": 1161,
+   "replacements": {
+    "<research_checkout>": 3
+   }
+  },
+  {
+   "path": "results/archive/smart_prototype_repair_2026-12-01/receipts/pytest_repair_tests_PRE_FIX_attempt2.txt",
+   "redacted_sha256": "14436f55488c19f88736bd76bc5bacb041c7d27873095992033eb4acedfb72db",
+   "redacted_bytes": 76012,
+   "replacements": {
+    "<research_checkout>": 3
+   }
+  },
+  {
+   "path": "results/archive/smart_prototype_repair_2026-12-01/receipts/runner_16_cases_refusal_without_overwrite.txt",
+   "redacted_sha256": "ae2b388bcbc37101759e55631a8471fbdfe7926437d9fab3f4e6cb940b8d78b0",
+   "redacted_bytes": 259,
+   "replacements": {
+    "<research_checkout>": 2
+   }
+  },
+  {
+   "path": "results/archive/smart_prototype_repair_2026-12-01/receipts/runner_default_paths_refusal.txt",
+   "redacted_sha256": "32a735c37fd163d4a1411af13ea49eefa562e2cc8b2a686eb30be3684e98bcbe",
+   "redacted_bytes": 154,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_prototype_repair_2026-12-01/reproduction/old_1e08642_paths.json",
+   "redacted_sha256": "4d7fabf9b40ddffa355ca5081519ebf4aadadecc6a22d94865f7cae6a5c0fcd0",
+   "redacted_bytes": 7343,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_prototype_repair_2026-12-01/reproduction/repaired_paths.json",
+   "redacted_sha256": "4968596c0e0293f5921df669ed5332770d03f3468a870e977b63addf606c1607",
+   "redacted_bytes": 6598,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_prototype_repair_2026-12-01/review/pre_review_repair1/repaired_paths_repair1.json",
+   "redacted_sha256": "b669eed90783b89ae5d0743aadf68ef3b53975f660a78907512ef5191b6ac711",
+   "redacted_bytes": 6600,
+   "replacements": {
+    "<research_checkout>": 1
+   }
+  },
+  {
+   "path": "results/archive/smart_recipe_analysis_v6/verification/source_integrity_summary.json",
+   "redacted_sha256": "851ad905ce7e38e2c2678ec8586cebb96998dd0a13f5b32217ac9422a8cd0743",
+   "redacted_bytes": 3799,
+   "replacements": {
+    "<research_checkout>": 6
+   }
+  },
+  {
+   "path": "results/archive/smart_recipe_shrinkage_v6/runtime.json",
+   "redacted_sha256": "a66bf1a808847a87ab1f37529f6aa74ae5cd33b9534c86f7e5fe85221d38482b",
+   "redacted_bytes": 1853,
+   "replacements": {
+    "<research_checkout>": 2
+   }
+  }
+ ],
+ "placeholder_conventions": "Archive receipts use lowercase placeholders (<research_checkout>, <release_checkout>, <home>, <user>). Migrated v9-v11 configs and evidence use uppercase placeholders (<RESEARCH_CHECKOUT_REDACTED>, <HOME_REDACTED>) recorded in migration_source.json and migration_evidence.json. Both mean a removed local path; no private directory names follow either placeholder."
+}

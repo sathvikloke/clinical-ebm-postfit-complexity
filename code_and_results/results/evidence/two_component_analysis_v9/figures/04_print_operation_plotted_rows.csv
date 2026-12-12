@@ -1,0 +1,22 @@
+element,x,y,text,font_size_pt,source,data_type
+text,0.02,0.92500000000000004,(a) Frozen parent,9,configs/two_component_calibration_v9.json,method_definition
+text,0.315,0.92500000000000004,(b) Calibration heads,9,configs/two_component_calibration_v9.json,method_definition
+text,0.81000000000000005,0.92500000000000004,(c) Evaluation,9,configs/two_component_calibration_v9.json,method_definition
+text,0.02,0.68000000000000005,$z=M+I$,13,configs/two_component_calibration_v9.json,method_definition
+text,0.02,0.54000000000000004,"M: intercept + main terms
+I: stored pairwise terms",8,configs/two_component_calibration_v9.json,method_definition
+text,0.02,0.32000000000000001,Parent terms fixed,8,configs/two_component_calibration_v9.json,method_definition
+text,0.315,0.78000000000000003,Exact scalar,8.5,configs/two_component_calibration_v9.json,method_definition
+text,0.315,0.66000000000000003,$p_{\alpha}=\sigma(c+t[M+\alpha I])$,11,configs/two_component_calibration_v9.json,method_definition
+text,0.315,0.56499999999999995,Fixed inherited α; fit c and signed t.,8,configs/two_component_calibration_v9.json,method_definition
+text,0.315,0.47499999999999998,"$(\beta_M,\beta_I)=(t,\alpha t)$",9,configs/two_component_calibration_v9.json,method_definition
+text,0.315,0.35499999999999998,Free components,8.5,configs/two_component_calibration_v9.json,method_definition
+text,0.315,0.23499999999999999,$p_{\rm free}=\sigma(b+\beta_M M+\beta_I I)$,11,configs/two_component_calibration_v9.json,method_definition
+text,0.315,0.14000000000000001,"Fit b and signed, unconstrained βM, βI.",8,configs/two_component_calibration_v9.json,method_definition
+text,0.81000000000000005,0.72999999999999998,"Freeze heads,
+α and cutoffs.",8.3000000000000007,configs/two_component_calibration_v9.json,method_definition
+text,0.81000000000000005,0.40000000000000002,"Score fixed
+evaluation
+memberships.",8.3000000000000007,configs/two_component_calibration_v9.json,method_definition
+text,0.02,0.044999999999999998,Same training OOF components and smoothed targets; unpenalized fitting.,8,configs/two_component_calibration_v9.json,method_definition
+text,0.02,-0.017999999999999999,"OOF to parents, in sample to heads. Evaluation outcomes were previously exposed.",8,configs/two_component_calibration_v9.json,method_definition

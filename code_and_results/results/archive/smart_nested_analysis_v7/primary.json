@@ -1,0 +1,15 @@
+{
+  "family": "full",
+  "candidate": "NEST_CAL_MIN",
+  "comparator": "LEGACY_CAL_MIN",
+  "view": "calibrated",
+  "metric": "bce",
+  "point": -0.00034645708829139643,
+  "band_lower": -0.0007793750815010047,
+  "band_upper": 8.90540337523053e-05,
+  "valid_draws": 10000,
+  "invalid_draws": 0,
+  "band_status": "available",
+  "procedure_scope": "strict_v7_full",
+  "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval"
+}

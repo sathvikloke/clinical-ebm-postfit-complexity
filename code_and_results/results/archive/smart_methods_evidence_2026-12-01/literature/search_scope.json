@@ -1,0 +1,169 @@
+{
+  "lane": "L2 focused prior-work evidence lane",
+  "master": "docs/superpowers/plans/2026-12-01-claude-smart-methods-contribution-evidence.md (section 'Focused prior-work evidence lane')",
+  "written_before_new_sources_utc": "2026-12-01T06:12:00Z",
+  "lane_start_utc": "2026-12-01T06:05:57Z",
+  "observed_date": "2026-12-01",
+  "reader": "Claude (single agent instance; literature lane worker under a coordinator)",
+  "question": "What has already been demonstrated about (a) attenuating fitted interaction terms in additive models / EBMs, (b) dependence of probability quality (proper scoring rules) on training-data amount, especially for shrinkage, and (c) disagreement between ranking performance, probability loss and stability, in ECG-feature OMI prediction and adjacent settings? Components are assessed separately.",
+  "current_operation_being_compared": "Post-fit, no-refit scaling of the summed pairwise-interaction logit contributions of a fitted EBM by one global alpha in {0,0.25,0.5,0.75,1}, alpha chosen on training-only meta-fold BCE (RAW_ADAPT: minimum; RAW_1SE_BASELINE: one-SE toward alpha=1), followed by sigmoid recalibration; full vs half training under a matched recipe (source: docs/results/smart_recipe_shrinkage_v6/methods_evidence.md).",
+  "families": {
+    "F1": "Interaction shrinkage, pruning, regularization or post-fit attenuation/editing in GAMs, GA2Ms and EBMs (method prior art).",
+    "F2": "Model or explanation stability under training-data changes; prediction stability vs learned-term stability.",
+    "F3": "Rare-event / small-sample probability estimation, calibration and shrinkage where discrimination and proper scoring rules disagree.",
+    "F4": "OMI prediction from measured ECG features and the SMART source programme (clinical prior art).",
+    "F5": "Evaluation guidance: repeated CV, adaptive reuse, one-SE rule origin, CV error estimation. Context only, not novelty evidence."
+  },
+  "planned_queries": [
+    {
+      "family": "F1",
+      "query": "explainable boosting machine post-hoc sparsity lasso term reweighting"
+    },
+    {
+      "family": "F1",
+      "query": "interaction shrinkage generalized additive model pairwise interactions GA2M"
+    },
+    {
+      "family": "F1",
+      "query": "purification interaction effects functional ANOVA additive models"
+    },
+    {
+      "family": "F1",
+      "query": "editing GAM shape functions post-hoc EBM GAM Changer"
+    },
+    {
+      "family": "F2",
+      "query": "stability of clinical prediction models machine learning bootstrap instability"
+    },
+    {
+      "family": "F2",
+      "query": "GAM shape function differences across fitting algorithms trustworthiness"
+    },
+    {
+      "family": "F3",
+      "query": "shrinkage penalization clinical prediction models unreliable small sample size"
+    },
+    {
+      "family": "F3",
+      "query": "calibration hierarchy risk models"
+    },
+    {
+      "family": "F4",
+      "query": "occlusion myocardial infarction machine learning ECG features SMART"
+    },
+    {
+      "family": "F5",
+      "query": "cross-validation what does it estimate; one standard error rule origin"
+    }
+  ],
+  "discovery_mechanisms": [
+    "Existing audit registry docs/results/contribution_audit_2026-11-26/literature/papers.csv and nearest_neighbors.csv (reuse first)",
+    "Known foundational citations named in the assignment brief (Lengerich 2020; Greenwell 2023; Nori 2019; GAM Changer; Riley; Van Calster; Steyerberg; Bates/Hastie/Tibshirani; ESL; Al-Zaiti/ECG-SMART-NET)",
+    "Targeted web search and arXiv/PMC/publisher landing pages for identifiers and legitimate full text",
+    "Citation links inside sources actually read (logged as refinements)"
+  ],
+  "maximum_counts": {
+    "unique_primary_works_screened": 24,
+    "deep_fulltext_extractions": 12,
+    "alternative_legitimate_routes_per_blocked_work": 2
+  },
+  "time_budget": {
+    "active_hours_max": 2.0,
+    "note": "Ceiling within the assignment's shared four-hour cap; actual elapsed recorded in LITERATURE_RETURN.md"
+  },
+  "inclusion_rules": [
+    "Primary methods papers, official software/methods papers, original empirical studies, author manuscripts and official proceedings; review articles only to locate primaries",
+    "Foundational work allowed regardless of venue or impact factor",
+    "Software documentation may establish implementation semantics only"
+  ],
+  "exclusion_rules": [
+    "No paywall bypass, no unofficial mirrors, no User-Agent spoofing; at most two alternative legitimate routes per blocked work",
+    "Abstract-only reading is never recorded as full text",
+    "No new cohort search for favourable validation; public-cohort eligibility decision remains in force",
+    "No patient data, no models, no fitting, no outcome reads, no emails or author contact",
+    "Copyrighted full texts stay in the git-ignored cache artifacts/smart_methods_evidence/2026-12-01/literature/",
+    "Historical audit files are read-only inputs; no in-place repair",
+    "Generic architecture or foundation-model papers not addressing the three components are out of scope"
+  ],
+  "refinement_log": [
+    {
+      "utc": "2026-12-01T06:08Z",
+      "mechanism": "Direct identifier retrieval (arXiv/author site)",
+      "action": "Retrieved known foundational/nearest works named in the brief: 2311.07452, 1911.04974, 2112.03245, 1909.09223, 2006.06466, 2211.01061, 2104.00673, Lou KDD13 author PDF"
+    },
+    {
+      "utc": "2026-12-01T06:08Z",
+      "mechanism": "Europe PMC title search",
+      "queries": [
+        "TITLE:\"Regression shrinkage methods for clinical prediction models do not guarantee improved performance\"",
+        "TITLE:\"Penalization and shrinkage methods produced unreliable clinical prediction models\"",
+        "TITLE:\"A calibration hierarchy for risk models was defined\"",
+        "TITLE:\"Calibration: the Achilles heel of predictive analytics\"",
+        "TITLE:\"Stability of clinical prediction models developed using statistical or machine learning methods\""
+      ]
+    },
+    {
+      "utc": "2026-12-01T06:09Z",
+      "mechanism": "Web search",
+      "query": "\"Regression shrinkage methods for clinical prediction models do not guarantee improved performance\" pdf",
+      "purpose": "legitimate full-text route for L10"
+    },
+    {
+      "utc": "2026-12-01T06:09Z",
+      "mechanism": "Web search",
+      "query": "explainable boosting machine interaction terms post-hoc shrinkage OR pruning OR reweighting stability 2024 2025",
+      "outcome": "confirmed L01 as nearest; surfaced 2512.00528, 2611.08245, 2603.17175 (not screened further: pretraining/fairness, wind-farm policy distillation, domain-informed EBM; judged off-operation from titles/snippets only)"
+    },
+    {
+      "utc": "2026-12-01T06:10Z",
+      "mechanism": "Web search",
+      "query": "lirias.kuleuven.be Van Calster \"shrinkage methods\" \"do not guarantee improved performance\"",
+      "outcome": "Leiden repository route found (used)"
+    },
+    {
+      "utc": "2026-12-01T06:10Z",
+      "mechanism": "Web search",
+      "query": "explainable boosting machine occlusion myocardial infarction OR \"acute coronary syndrome\" ECG features interpretable",
+      "outcome": "no EBM-on-ECG-features OMI study surfaced in results; L24 (EBM on biomarkers) recorded as DISCOVERED. This is one query, not proof of absence."
+    },
+    {
+      "utc": "2026-12-01T06:12Z",
+      "mechanism": "Software source inspection",
+      "action": "grep of installed interpret 0.7.8 for purification and scale(); grep of project src/ and scripts/ for purify/set_option"
+    },
+    {
+      "utc": "2026-12-01T06:12Z",
+      "mechanism": "Web search (refinement after reading L01/L02)",
+      "query": "post-hoc attenuation OR shrinkage of interaction terms generalized additive model pairwise interactions calibration log loss small sample arXiv",
+      "outcome": "GAMI-Net (L03) added; CoGA2M 2611.05012 (L22) screened; BAM 2611.05940, CALMs 2602.16503, GAM selection 1506.03850 seen as titles only (not counted)"
+    },
+    {
+      "utc": "2026-12-01T06:12Z",
+      "mechanism": "Web search",
+      "query": "explainable boosting machine shape function stability bootstrap resampling interaction terms reproducibility clinical",
+      "outcome": "no study measuring EBM term/interaction stability under resampling surfaced in results (one query; not proof of absence)"
+    },
+    {
+      "utc": "2026-12-01T06:13Z",
+      "mechanism": "Crossref / arXiv API / PMLR landing page",
+      "action": "version and DOI resolution for L02, L03, L05, L08, L09, L20, L04 family"
+    },
+    {
+      "utc": "2026-12-01T06:13Z",
+      "mechanism": "Citation chain",
+      "action": "L23 Friedman & Popescu ISLE discovered from L01 Sec 2"
+    }
+  ],
+  "titles_seen_not_counted": [
+    "arXiv 2512.00528 (EBM incremental enhancements)",
+    "arXiv 2611.08245 (policy distillation, wind farm)",
+    "arXiv 2603.17175 (domain-informed EBMs, lateral spread)",
+    "arXiv 2611.05940 (BAM)",
+    "arXiv 2602.16503 (CALMs)",
+    "arXiv 1506.03850 (GAM selection)",
+    "arXiv 2301.09890 (Think before you shrink)",
+    "arXiv 1907.11493 (preprint of L10, same work family)",
+    "Diagnostics 2024 EBM metabolomics AMI (PMC11240568)",
+    "arXiv 2312.08304 (XGBoost counterfactual ECG MI)"
+  ]
+}

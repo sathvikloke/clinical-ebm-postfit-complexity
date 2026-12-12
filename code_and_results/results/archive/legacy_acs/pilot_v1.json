@@ -1,0 +1,1402 @@
+{
+  "run_id": "pilot_v1",
+  "status": "completed",
+  "evidence_level": "exploratory_cross_validation_only",
+  "actual_dataset": "VHD100 v1.0",
+  "actual_inputs": "48 fixed lead-I ECG features; no pretrained encoder",
+  "main_12_lead_study_validated": false,
+  "clinical_contribution_established": false,
+  "N": 100,
+  "n_positive": 39,
+  "n_independent_datasets": 1,
+  "n_outer_folds": 5,
+  "n_core_seeds": 3,
+  "n_candidate_fits": 240,
+  "max_epochs": 30,
+  "early_stopping_patience": 5,
+  "prior_outcomes_seen": false,
+  "aggregate_artifact_sha256": "4f83f0eb6788d94916137428f3d7cdca4439454a5943d1f955e166d4f6403629",
+  "recipe_sha256": "e95a7a3f4f2cd7c96289fb338666ef7a54a767620d9ea95b51517db79ae33fe1",
+  "source_code_sha256": "ad6da1f5dad04c9ea42091a3c59033b1315bc98f1d4b667e935c89f5a9d52df8",
+  "fits_reaching_epoch_cap": 129,
+  "summed_fit_elapsed_seconds": 19.36498329298047,
+  "methods": {
+    "A1_matched_negatives_random_positives": {
+      "mean_sensitivity": 0.26495726495726496,
+      "mean_auroc": 0.5577973938629677,
+      "mean_auprc": 0.5003885263930726,
+      "seed_sensitivity": [
+        0.23076923076923078,
+        0.28205128205128205,
+        0.28205128205128205
+      ],
+      "seed_subgroups": [
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.16666666666666666,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 1,
+            "sensitivity": 0.16666666666666666
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.23333333333333334,
+            "n_positive": 30,
+            "selected_count": 16,
+            "selected_positive": 7,
+            "sensitivity": 0.23333333333333334
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 4,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.5,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 3,
+            "sensitivity": 0.5
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.16666666666666666,
+            "n_positive": 30,
+            "selected_count": 13,
+            "selected_positive": 5,
+            "sensitivity": 0.16666666666666666
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.6666666666666666,
+            "n_positive": 9,
+            "selected_count": 7,
+            "selected_positive": 6,
+            "sensitivity": 0.6666666666666666
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.3333333333333333,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 2,
+            "sensitivity": 0.3333333333333333
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.3,
+            "n_positive": 30,
+            "selected_count": 17,
+            "selected_positive": 9,
+            "sensitivity": 0.3
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 3,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        }
+      ]
+    },
+    "B0_linear_AS": {
+      "mean_sensitivity": 0.2735042735042735,
+      "mean_auroc": 0.5502311895754518,
+      "mean_auprc": 0.4994691217211367,
+      "seed_sensitivity": [
+        0.23076923076923078,
+        0.28205128205128205,
+        0.3076923076923077
+      ],
+      "seed_subgroups": [
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.16666666666666666,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 1,
+            "sensitivity": 0.16666666666666666
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.23333333333333334,
+            "n_positive": 30,
+            "selected_count": 16,
+            "selected_positive": 7,
+            "sensitivity": 0.23333333333333334
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 4,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.5,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 3,
+            "sensitivity": 0.5
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.16666666666666666,
+            "n_positive": 30,
+            "selected_count": 13,
+            "selected_positive": 5,
+            "sensitivity": 0.16666666666666666
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.6666666666666666,
+            "n_positive": 9,
+            "selected_count": 7,
+            "selected_positive": 6,
+            "sensitivity": 0.6666666666666666
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.3333333333333333,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 2,
+            "sensitivity": 0.3333333333333333
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.3333333333333333,
+            "n_positive": 30,
+            "selected_count": 17,
+            "selected_positive": 10,
+            "sensitivity": 0.3333333333333333
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 3,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        }
+      ]
+    },
+    "B1_residual_BCE": {
+      "mean_sensitivity": 0.2735042735042735,
+      "mean_auroc": 0.5614403811125124,
+      "mean_auprc": 0.49055493774222253,
+      "seed_sensitivity": [
+        0.23076923076923078,
+        0.28205128205128205,
+        0.3076923076923077
+      ],
+      "seed_subgroups": [
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.16666666666666666,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 1,
+            "sensitivity": 0.16666666666666666
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.23333333333333334,
+            "n_positive": 30,
+            "selected_count": 16,
+            "selected_positive": 7,
+            "sensitivity": 0.23333333333333334
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 4,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.5,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 3,
+            "sensitivity": 0.5
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.16666666666666666,
+            "n_positive": 30,
+            "selected_count": 13,
+            "selected_positive": 5,
+            "sensitivity": 0.16666666666666666
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.6666666666666666,
+            "n_positive": 9,
+            "selected_count": 7,
+            "selected_positive": 6,
+            "sensitivity": 0.6666666666666666
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.3333333333333333,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 2,
+            "sensitivity": 0.3333333333333333
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.3333333333333333,
+            "n_positive": 30,
+            "selected_count": 17,
+            "selected_positive": 10,
+            "sensitivity": 0.3333333333333333
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 3,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        }
+      ]
+    },
+    "B2_class_weighted": {
+      "mean_sensitivity": 0.2564102564102564,
+      "mean_auroc": 0.5572369342861146,
+      "mean_auprc": 0.4835300667245881,
+      "seed_sensitivity": [
+        0.23076923076923078,
+        0.2564102564102564,
+        0.28205128205128205
+      ],
+      "seed_subgroups": [
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.16666666666666666,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 1,
+            "sensitivity": 0.16666666666666666
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.23333333333333334,
+            "n_positive": 30,
+            "selected_count": 16,
+            "selected_positive": 7,
+            "sensitivity": 0.23333333333333334
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 4,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.5,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 3,
+            "sensitivity": 0.5
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.13333333333333333,
+            "n_positive": 30,
+            "selected_count": 13,
+            "selected_positive": 4,
+            "sensitivity": 0.13333333333333333
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.6666666666666666,
+            "n_positive": 9,
+            "selected_count": 7,
+            "selected_positive": 6,
+            "sensitivity": 0.6666666666666666
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.3333333333333333,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 2,
+            "sensitivity": 0.3333333333333333
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.3,
+            "n_positive": 30,
+            "selected_count": 17,
+            "selected_positive": 9,
+            "sensitivity": 0.3
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 3,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        }
+      ]
+    },
+    "B3_matched_control_BCE": {
+      "mean_sensitivity": 0.2735042735042735,
+      "mean_auroc": 0.5643827938909907,
+      "mean_auprc": 0.49211452311948234,
+      "seed_sensitivity": [
+        0.23076923076923078,
+        0.28205128205128205,
+        0.3076923076923077
+      ],
+      "seed_subgroups": [
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.16666666666666666,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 1,
+            "sensitivity": 0.16666666666666666
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.23333333333333334,
+            "n_positive": 30,
+            "selected_count": 16,
+            "selected_positive": 7,
+            "sensitivity": 0.23333333333333334
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 4,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.5,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 3,
+            "sensitivity": 0.5
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.16666666666666666,
+            "n_positive": 30,
+            "selected_count": 13,
+            "selected_positive": 5,
+            "sensitivity": 0.16666666666666666
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.6666666666666666,
+            "n_positive": 9,
+            "selected_count": 7,
+            "selected_positive": 6,
+            "sensitivity": 0.6666666666666666
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.3333333333333333,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 2,
+            "sensitivity": 0.3333333333333333
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.3333333333333333,
+            "n_positive": 30,
+            "selected_count": 17,
+            "selected_positive": 10,
+            "sensitivity": 0.3333333333333333
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 3,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        }
+      ]
+    },
+    "B4_random_supervised_contrastive": {
+      "mean_sensitivity": 0.2735042735042735,
+      "mean_auroc": 0.5620008406893654,
+      "mean_auprc": 0.4972118835116059,
+      "seed_sensitivity": [
+        0.23076923076923078,
+        0.28205128205128205,
+        0.3076923076923077
+      ],
+      "seed_subgroups": [
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.16666666666666666,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 1,
+            "sensitivity": 0.16666666666666666
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.23333333333333334,
+            "n_positive": 30,
+            "selected_count": 16,
+            "selected_positive": 7,
+            "sensitivity": 0.23333333333333334
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 4,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.5,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 3,
+            "sensitivity": 0.5
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.16666666666666666,
+            "n_positive": 30,
+            "selected_count": 13,
+            "selected_positive": 5,
+            "sensitivity": 0.16666666666666666
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.6666666666666666,
+            "n_positive": 9,
+            "selected_count": 7,
+            "selected_positive": 6,
+            "sensitivity": 0.6666666666666666
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.3333333333333333,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 2,
+            "sensitivity": 0.3333333333333333
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.3333333333333333,
+            "n_positive": 30,
+            "selected_count": 17,
+            "selected_positive": 10,
+            "sensitivity": 0.3333333333333333
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 3,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        }
+      ]
+    },
+    "B5_phenotype_soft_similarity": {
+      "mean_sensitivity": 0.28205128205128205,
+      "mean_auroc": 0.5604595768530195,
+      "mean_auprc": 0.5006166794822043,
+      "seed_sensitivity": [
+        0.2564102564102564,
+        0.28205128205128205,
+        0.3076923076923077
+      ],
+      "seed_subgroups": [
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.16666666666666666,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 1,
+            "sensitivity": 0.16666666666666666
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.26666666666666666,
+            "n_positive": 30,
+            "selected_count": 16,
+            "selected_positive": 8,
+            "sensitivity": 0.26666666666666666
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 4,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.5,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 3,
+            "sensitivity": 0.5
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.16666666666666666,
+            "n_positive": 30,
+            "selected_count": 13,
+            "selected_positive": 5,
+            "sensitivity": 0.16666666666666666
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.6666666666666666,
+            "n_positive": 9,
+            "selected_count": 7,
+            "selected_positive": 6,
+            "sensitivity": 0.6666666666666666
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.3333333333333333,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 2,
+            "sensitivity": 0.3333333333333333
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.3333333333333333,
+            "n_positive": 30,
+            "selected_count": 17,
+            "selected_positive": 10,
+            "sensitivity": 0.3333333333333333
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 3,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        }
+      ]
+    },
+    "M_conditional_pair_residual": {
+      "mean_sensitivity": 0.26495726495726496,
+      "mean_auroc": 0.5621409555835786,
+      "mean_auprc": 0.4977371812294664,
+      "seed_sensitivity": [
+        0.23076923076923078,
+        0.28205128205128205,
+        0.28205128205128205
+      ],
+      "seed_subgroups": [
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.16666666666666666,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 1,
+            "sensitivity": 0.16666666666666666
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.23333333333333334,
+            "n_positive": 30,
+            "selected_count": 16,
+            "selected_positive": 7,
+            "sensitivity": 0.23333333333333334
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 4,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.5,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 3,
+            "sensitivity": 0.5
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.16666666666666666,
+            "n_positive": 30,
+            "selected_count": 13,
+            "selected_positive": 5,
+            "sensitivity": 0.16666666666666666
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.6666666666666666,
+            "n_positive": 9,
+            "selected_count": 7,
+            "selected_positive": 6,
+            "sensitivity": 0.6666666666666666
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        },
+        {
+          "low_ef": {
+            "N": 100,
+            "capture": 0.3333333333333333,
+            "n_positive": 6,
+            "selected_count": 20,
+            "selected_positive": 2,
+            "sensitivity": 0.3333333333333333
+          },
+          "preserved_ef": {
+            "N": 78,
+            "capture": 0.3,
+            "n_positive": 30,
+            "selected_count": 17,
+            "selected_positive": 9,
+            "sensitivity": 0.3
+          },
+          "reduced_ef": {
+            "N": 22,
+            "capture": 0.2222222222222222,
+            "n_positive": 9,
+            "selected_count": 3,
+            "selected_positive": 2,
+            "sensitivity": 0.2222222222222222
+          },
+          "severe_as": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          },
+          "unknown_ef": {
+            "N": 0,
+            "capture": null,
+            "n_positive": 0,
+            "selected_count": 0,
+            "selected_positive": 0,
+            "sensitivity": null
+          }
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "N": 100,
+    "bootstrap_seed": 2030,
+    "ci95": [
+      -0.020202020202020204,
+      0.037037037037037035
+    ],
+    "ci_lower": -0.020202020202020204,
+    "ci_upper": 0.037037037037037035,
+    "fraction": 0.2,
+    "interval_method": "paired_patient_percentile_95",
+    "mean_sensitivity_a": 0.26495726495726496,
+    "mean_sensitivity_b": 0.2735042735042735,
+    "n_bootstrap": 2000,
+    "n_input": 100,
+    "n_invalid_zero_positive": 0,
+    "n_positive": 39,
+    "n_seeds": 3,
+    "n_unknown_as_excluded": 0,
+    "n_valid": 2000,
+    "observed_delta": -0.008547008547008553,
+    "seed_deltas": [
+      0.0,
+      0.0,
+      -0.02564102564102566
+    ],
+    "seed_range": [
+      -0.02564102564102566,
+      0.0
+    ],
+    "seed_sensitivity_a": [
+      0.23076923076923078,
+      0.28205128205128205,
+      0.28205128205128205
+    ],
+    "seed_sensitivity_b": [
+      0.23076923076923078,
+      0.28205128205128205,
+      0.3076923076923077
+    ],
+    "selected_count": 20,
+    "uncertainty_scope": "patient_sampling_conditional_on_fitted_seeds"
+  },
+  "site_only": {
+    "N": 100,
+    "n_positive": 39,
+    "selected_count": 20,
+    "primary_sensitivity": 0.5128205128205128,
+    "auroc": 0.8728457335014711
+  },
+  "fold_selected_comparators": [
+    "B0_linear_AS",
+    "B0_linear_AS",
+    "B1_residual_BCE",
+    "B0_linear_AS",
+    "B0_linear_AS"
+  ],
+  "within_sites": {
+    "China": {
+      "N": 70,
+      "methods": {
+        "A1_matched_negatives_random_positives": {
+          "global_policy_AS_capture_per_seed": [
+            0.0,
+            0.5555555555555556,
+            0.2222222222222222
+          ],
+          "within_site_auroc_per_seed": [
+            0.35336976320582886,
+            0.6648451730418944,
+            0.5227686703096539
+          ]
+        },
+        "B0_linear_AS": {
+          "global_policy_AS_capture_per_seed": [
+            0.0,
+            0.5555555555555556,
+            0.2222222222222222
+          ],
+          "within_site_auroc_per_seed": [
+            0.3260473588342441,
+            0.6666666666666666,
+            0.5282331511839709
+          ]
+        },
+        "B1_residual_BCE": {
+          "global_policy_AS_capture_per_seed": [
+            0.0,
+            0.5555555555555556,
+            0.2222222222222222
+          ],
+          "within_site_auroc_per_seed": [
+            0.34608378870673956,
+            0.6612021857923497,
+            0.51183970856102
+          ]
+        },
+        "B2_class_weighted": {
+          "global_policy_AS_capture_per_seed": [
+            0.0,
+            0.4444444444444444,
+            0.2222222222222222
+          ],
+          "within_site_auroc_per_seed": [
+            0.34972677595628415,
+            0.6520947176684881,
+            0.5136612021857924
+          ]
+        },
+        "B3_matched_control_BCE": {
+          "global_policy_AS_capture_per_seed": [
+            0.0,
+            0.5555555555555556,
+            0.2222222222222222
+          ],
+          "within_site_auroc_per_seed": [
+            0.34972677595628415,
+            0.6630236794171219,
+            0.5136612021857924
+          ]
+        },
+        "B4_random_supervised_contrastive": {
+          "global_policy_AS_capture_per_seed": [
+            0.0,
+            0.5555555555555556,
+            0.2222222222222222
+          ],
+          "within_site_auroc_per_seed": [
+            0.35336976320582886,
+            0.6648451730418944,
+            0.5154826958105646
+          ]
+        },
+        "B5_phenotype_soft_similarity": {
+          "global_policy_AS_capture_per_seed": [
+            0.0,
+            0.5555555555555556,
+            0.2222222222222222
+          ],
+          "within_site_auroc_per_seed": [
+            0.3296903460837888,
+            0.663023679417122,
+            0.517304189435337
+          ]
+        },
+        "M_conditional_pair_residual": {
+          "global_policy_AS_capture_per_seed": [
+            0.0,
+            0.5555555555555556,
+            0.2222222222222222
+          ],
+          "within_site_auroc_per_seed": [
+            0.3497267759562842,
+            0.663023679417122,
+            0.5136612021857924
+          ]
+        }
+      },
+      "n_positive": 9
+    },
+    "US": {
+      "N": 30,
+      "methods": {
+        "A1_matched_negatives_random_positives": {
+          "global_policy_AS_capture_per_seed": [
+            0.3,
+            0.2,
+            0.3
+          ],
+          "within_site_auroc_per_seed": [
+            null,
+            null,
+            null
+          ]
+        },
+        "B0_linear_AS": {
+          "global_policy_AS_capture_per_seed": [
+            0.3,
+            0.2,
+            0.3333333333333333
+          ],
+          "within_site_auroc_per_seed": [
+            null,
+            null,
+            null
+          ]
+        },
+        "B1_residual_BCE": {
+          "global_policy_AS_capture_per_seed": [
+            0.3,
+            0.2,
+            0.3333333333333333
+          ],
+          "within_site_auroc_per_seed": [
+            null,
+            null,
+            null
+          ]
+        },
+        "B2_class_weighted": {
+          "global_policy_AS_capture_per_seed": [
+            0.3,
+            0.2,
+            0.3
+          ],
+          "within_site_auroc_per_seed": [
+            null,
+            null,
+            null
+          ]
+        },
+        "B3_matched_control_BCE": {
+          "global_policy_AS_capture_per_seed": [
+            0.3,
+            0.2,
+            0.3333333333333333
+          ],
+          "within_site_auroc_per_seed": [
+            null,
+            null,
+            null
+          ]
+        },
+        "B4_random_supervised_contrastive": {
+          "global_policy_AS_capture_per_seed": [
+            0.3,
+            0.2,
+            0.3333333333333333
+          ],
+          "within_site_auroc_per_seed": [
+            null,
+            null,
+            null
+          ]
+        },
+        "B5_phenotype_soft_similarity": {
+          "global_policy_AS_capture_per_seed": [
+            0.3333333333333333,
+            0.2,
+            0.3333333333333333
+          ],
+          "within_site_auroc_per_seed": [
+            null,
+            null,
+            null
+          ]
+        },
+        "M_conditional_pair_residual": {
+          "global_policy_AS_capture_per_seed": [
+            0.3,
+            0.2,
+            0.3
+          ],
+          "within_site_auroc_per_seed": [
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "n_positive": 30
+    }
+  },
+  "limitations": [
+    "Small public valve-disease sample; no independent external validation",
+    "Reduced-lead fixed ECG features, not the EchoNext Mini backbone",
+    "Site and disease labels are strongly associated; site-only discrimination is a confounding check",
+    "Pooled cross-fit ranking combines independently fitted score scales",
+    "Patient bootstrap conditions on fitted out-of-fold predictions; training uncertainty omitted",
+    "No outcome improvement or clinical deployment claim",
+    "B3 full-batch sampling retains every training patient; it is not an effective resampling comparison here",
+    "Main-study secondary10%/30% policies and subgroup uncertainty are not implemented in this exploratory report"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+ "accepted": 2013,
+ "analytic_intercept_audits": 183,
+ "by_block_lane_family": {
+  "arrhythmia|full|clipped": {
+   "accepted": 75,
+   "expected": 75,
+   "exported": 75
+  },
+  "arrhythmia|full|exact": {
+   "accepted": 75,
+   "expected": 75,
+   "exported": 75
+  },
+  "arrhythmia|full|free": {
+   "accepted": 15,
+   "expected": 15,
+   "exported": 15
+  },
+  "arrhythmia|half|clipped": {
+   "accepted": 150,
+   "expected": 150,
+   "exported": 150
+  },
+  "arrhythmia|half|exact": {
+   "accepted": 150,
+   "expected": 150,
+   "exported": 150
+  },
+  "arrhythmia|half|free": {
+   "accepted": 30,
+   "expected": 30,
+   "exported": 30
+  },
+  "ctg|full|clipped": {
+   "accepted": 75,
+   "expected": 75,
+   "exported": 75
+  },
+  "ctg|full|exact": {
+   "accepted": 75,
+   "expected": 75,
+   "exported": 75
+  },
+  "ctg|full|free": {
+   "accepted": 15,
+   "expected": 15,
+   "exported": 15
+  },
+  "ctg|half|clipped": {
+   "accepted": 150,
+   "expected": 150,
+   "exported": 150
+  },
+  "ctg|half|exact": {
+   "accepted": 150,
+   "expected": 150,
+   "exported": 150
+  },
+  "ctg|half|free": {
+   "accepted": 30,
+   "expected": 30,
+   "exported": 30
+  },
+  "diabetes|full|clipped": {
+   "accepted": 75,
+   "expected": 75,
+   "exported": 75
+  },
+  "diabetes|full|exact": {
+   "accepted": 75,
+   "expected": 75,
+   "exported": 75
+  },
+  "diabetes|full|free": {
+   "accepted": 15,
+   "expected": 15,
+   "exported": 15
+  },
+  "diabetes|half|clipped": {
+   "accepted": 150,
+   "expected": 150,
+   "exported": 150
+  },
+  "diabetes|half|exact": {
+   "accepted": 150,
+   "expected": 150,
+   "exported": 150
+  },
+  "diabetes|half|free": {
+   "accepted": 30,
+   "expected": 30,
+   "exported": 30
+  },
+  "smart_development|full|clipped": {
+   "accepted": 75,
+   "expected": 75,
+   "exported": 75
+  },
+  "smart_development|full|exact": {
+   "accepted": 75,
+   "expected": 75,
+   "exported": 75
+  },
+  "smart_development|full|free": {
+   "accepted": 15,
+   "expected": 15,
+   "exported": 15
+  },
+  "smart_development|half|clipped": {
+   "accepted": 150,
+   "expected": 150,
+   "exported": 150
+  },
+  "smart_development|half|exact": {
+   "accepted": 150,
+   "expected": 150,
+   "exported": 150
+  },
+  "smart_development|half|free": {
+   "accepted": 30,
+   "expected": 30,
+   "exported": 30
+  },
+  "smart_transport|full|clipped": {
+   "accepted": 15,
+   "expected": 15,
+   "exported": 15
+  },
+  "smart_transport|full|exact": {
+   "accepted": 15,
+   "expected": 15,
+   "exported": 15
+  },
+  "smart_transport|full|free": {
+   "accepted": 3,
+   "expected": 3,
+   "exported": 3
+  }
+ },
+ "calibration_attempts": 2013,
+ "cutoffs": 2013,
+ "dev_cache_applications": 45,
+ "dispositions": {
+  "ACCEPTED": 2013
+ },
+ "expected_contexts": 183,
+ "expected_identities": 2013,
+ "export_patches": [
+  "EXPORT_PATCH_1.json"
+ ],
+ "exported": 2013,
+ "new_ebm_fits": 0,
+ "new_hgb_fits": 0,
+ "reload_verification_passes": 4,
+ "scientific_parent_scoring_attempt_dirs": 276,
+ "scientific_parent_scoring_completed": 138,
+ "scientific_parent_scoring_started": 138,
+ "scoring_attempts_crashed_before_model_load": 138,
+ "second_attempts": 0
+}

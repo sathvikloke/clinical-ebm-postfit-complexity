@@ -1,0 +1,280 @@
+{
+  "publication_edition_date": "2026-12-11",
+  "scope": "Fresh-environment reproduction of the committed aggregate presentation. No training or patient-level statistical replay.",
+  "v12_commit": "4adb44c11bf3bea0d0ae3db525b3943e604b89fc",
+  "v12_manifest_sha256": "b5f058dce525771653deb3a3fe6953af859a9de2cae4c6914c6430ce7e978e6a",
+  "python": "3.11.15 (main, Mar  3 2026, 00:52:57) [Clang 17.0.0 (clang-1700.6.3.2)]",
+  "package_versions": {
+    "numpy": "2.1.3",
+    "matplotlib": "3.10.0",
+    "PIL": "13.0.0"
+  },
+  "verification": {
+    "interface": "verify_release_v12",
+    "manifest": "release_manifest_v12.json",
+    "status": "PASS",
+    "failed_gates": [],
+    "gates": [
+      {
+        "gate": "manifest_paths_safe_unique",
+        "required": true,
+        "disposition": "PASS",
+        "expected": "unique relative paths inside root",
+        "observed": {
+          "duplicates": 0,
+          "unsafe": 0
+        },
+        "rule": "no absolute, parent escape, placeholder or outside symlink",
+        "details": []
+      },
+      {
+        "gate": "manifest_generation",
+        "required": true,
+        "disposition": "PASS",
+        "expected": "v12",
+        "observed": "v12",
+        "rule": "equality",
+        "details": []
+      },
+      {
+        "gate": "payload_present",
+        "required": true,
+        "disposition": "PASS",
+        "expected": 1471,
+        "observed": 1471,
+        "rule": "every manifest file exists",
+        "details": []
+      },
+      {
+        "gate": "payload_hashes",
+        "required": true,
+        "disposition": "PASS",
+        "expected": "all match",
+        "observed": 0,
+        "rule": "sha256 and byte length equality",
+        "details": []
+      },
+      {
+        "gate": "no_unlisted_files",
+        "required": true,
+        "disposition": "PASS",
+        "expected": 0,
+        "observed": 0,
+        "rule": "every file in the tree is declared (excluding .git, caches, declared runtime/output prefixes)",
+        "details": []
+      },
+      {
+        "gate": "historical_archive",
+        "required": true,
+        "disposition": "PASS",
+        "expected": {
+          "retained": 683,
+          "removed_with_replacement": 4
+        },
+        "observed": {
+          "problems": 0
+        },
+        "rule": "retained archive bytes unchanged; removed scripts absent with hashed replacements; prior manifest generation preserved",
+        "details": []
+      },
+      {
+        "gate": "source_provenance",
+        "required": true,
+        "disposition": "PASS",
+        "expected": {
+          "migrated_records": 321,
+          "snapshot_files": 21
+        },
+        "observed": {
+          "problems": 0
+        },
+        "rule": "release bytes equal recorded release or cleaned hash; byte copies equal source; v3 snapshot equals its build receipt and contract hashes",
+        "details": []
+      },
+      {
+        "gate": "privacy_scan",
+        "required": true,
+        "disposition": "PASS",
+        "expected": 0,
+        "observed": 0,
+        "rule": "no home paths, local username, email addresses, keys or tokens in text files",
+        "details": []
+      },
+      {
+        "gate": "maintained_code_clean",
+        "required": true,
+        "disposition": "PASS",
+        "expected": 0,
+        "observed": 0,
+        "rule": "active-tree Python (excluding byte-preserved evidence, archive and v3 snapshot) compiles without execution and has no explanatory comments or docstrings",
+        "details": []
+      },
+      {
+        "gate": "relative_links",
+        "required": true,
+        "disposition": "PASS",
+        "expected": 0,
+        "observed": 0,
+        "rule": "every relative link in current reader-facing documents resolves inside the release",
+        "details": []
+      },
+      {
+        "gate": "required_qualifications",
+        "required": true,
+        "disposition": "PASS",
+        "expected": 15,
+        "observed": 15,
+        "rule": "each required qualification phrase is present",
+        "details": []
+      },
+      {
+        "gate": "table_schemas",
+        "required": true,
+        "disposition": "PASS",
+        "expected": 27,
+        "observed": 27,
+        "rule": "declared columns, row counts and unique composite keys",
+        "details": []
+      },
+      {
+        "gate": "aggregate_reproduction",
+        "required": true,
+        "disposition": "PASS",
+        "expected": "all deterministic outputs byte-identical; rendered graphics recorded",
+        "observed": {
+          "deterministic_files_identical": 67,
+          "graphics_recorded": 15
+        },
+        "rule": "CSV/Markdown/TeX/JSON byte equality; PDF/SVG/PNG hashes recorded without byte requirement (numeric extracts compared as CSV)",
+        "details": [
+          {
+            "path": "figures/arrhythmia.pdf",
+            "committed_sha256": "39669f2cc126c07cb8efd5c6296f7fb5913a10f2d7d1cf8eb910dacf6cacb115",
+            "reproduced_sha256": "39669f2cc126c07cb8efd5c6296f7fb5913a10f2d7d1cf8eb910dacf6cacb115",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/arrhythmia.png",
+            "committed_sha256": "af193c0ab2a86c72752c00600cf32cf0a4e023b9653c649377b3ed09acca816e",
+            "reproduced_sha256": "af193c0ab2a86c72752c00600cf32cf0a4e023b9653c649377b3ed09acca816e",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/arrhythmia.svg",
+            "committed_sha256": "de38627b1edddda53c583dcdb32557ed296b6fa91c4b29614f5a948473428747",
+            "reproduced_sha256": "de38627b1edddda53c583dcdb32557ed296b6fa91c4b29614f5a948473428747",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/comparison.pdf",
+            "committed_sha256": "6a6cfb7eabc6eda5511bc3e1019151f0eff3bd45d07222048d2f30cc1ed4089c",
+            "reproduced_sha256": "6a6cfb7eabc6eda5511bc3e1019151f0eff3bd45d07222048d2f30cc1ed4089c",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/comparison.png",
+            "committed_sha256": "dac929793ea71a1df0d3fd7408a8c96b651ba6c7d44932f9e1517b2ec1756e5e",
+            "reproduced_sha256": "dac929793ea71a1df0d3fd7408a8c96b651ba6c7d44932f9e1517b2ec1756e5e",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/comparison.svg",
+            "committed_sha256": "5fb34f26d8ea9e884473cb63a3855fb58aa98fed35729b5693ce9dfa8bc010bc",
+            "reproduced_sha256": "5fb34f26d8ea9e884473cb63a3855fb58aa98fed35729b5693ce9dfa8bc010bc",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/operation.pdf",
+            "committed_sha256": "136d871f1f5271f014cb8da4b28dbf9b1fb7760cb58e83db8aa5cc85cc4e890e",
+            "reproduced_sha256": "136d871f1f5271f014cb8da4b28dbf9b1fb7760cb58e83db8aa5cc85cc4e890e",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/operation.png",
+            "committed_sha256": "c7175847e3d6575630e99ed24235633650cb67f940b042192814d835945119d8",
+            "reproduced_sha256": "c7175847e3d6575630e99ed24235633650cb67f940b042192814d835945119d8",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/operation.svg",
+            "committed_sha256": "df4cf70fe1395e4e003b487208279c6184e6d9a3b22ce4a220500445a334b75d",
+            "reproduced_sha256": "df4cf70fe1395e4e003b487208279c6184e6d9a3b22ce4a220500445a334b75d",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/s1_context_contributions.pdf",
+            "committed_sha256": "4123b47a7a40af63cf6207358968f51057e872df6988d9e68d0529f1b168da49",
+            "reproduced_sha256": "4123b47a7a40af63cf6207358968f51057e872df6988d9e68d0529f1b168da49",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/s1_context_contributions.png",
+            "committed_sha256": "297fe9b9439f8f9026d906c4ed621355724e809b592b7e08e1c81227f57d2581",
+            "reproduced_sha256": "297fe9b9439f8f9026d906c4ed621355724e809b592b7e08e1c81227f57d2581",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/s1_context_contributions.svg",
+            "committed_sha256": "6b08f7a069e3ab4d334c0fa336af821aa5534beee363bfde94396dee4326dcee",
+            "reproduced_sha256": "6b08f7a069e3ab4d334c0fa336af821aa5534beee363bfde94396dee4326dcee",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/s2_sparsity_loss.pdf",
+            "committed_sha256": "bd08418c69887f910136e0780df8e7023bf4b53172c72018adb2a0ea5430d423",
+            "reproduced_sha256": "bd08418c69887f910136e0780df8e7023bf4b53172c72018adb2a0ea5430d423",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/s2_sparsity_loss.png",
+            "committed_sha256": "a7efa8132908c20ed002a100398a0b962c1a9d65d518a18c7836267dba7677ee",
+            "reproduced_sha256": "a7efa8132908c20ed002a100398a0b962c1a9d65d518a18c7836267dba7677ee",
+            "byte_equal": true
+          },
+          {
+            "path": "figures/s2_sparsity_loss.svg",
+            "committed_sha256": "c855a78a13fe40cbbf382eddb07c99ec14454415379ef6c1a307a0e23821ad59",
+            "reproduced_sha256": "c855a78a13fe40cbbf382eddb07c99ec14454415379ef6c1a307a0e23821ad59",
+            "byte_equal": true
+          }
+        ]
+      }
+    ],
+    "counts": {
+      "files_hashed": 1471,
+      "aggregate_tables_read": 27,
+      "privacy_text_files_scanned": 1489,
+      "python_files_syntax_checked": 366,
+      "links_checked": 302
+    },
+    "operation_counts": {
+      "model_fits": 0,
+      "optimizer_calls": 0,
+      "inference_calls": 0,
+      "model_deserializations": 0,
+      "evaluation_row_reads": 0,
+      "resampling": 0
+    },
+    "operation_count_basis": "This verifier imports only the standard library and reads manifest-declared release files; an audit hook blocks forbidden imports, pickle loads, subprocesses and network calls.",
+    "guard": {
+      "violations": [],
+      "imported_top_level_modules": [],
+      "files_read_inside_root": 1556
+    }
+  },
+  "renderer": {
+    "status": "PASS",
+    "produced_file_count": 82,
+    "operation_counts": {
+      "model_fits": 0,
+      "optimizer_calls": 0,
+      "inference_calls": 0,
+      "model_deserializations": 0,
+      "evaluation_row_reads": 0,
+      "resampling": 0
+    },
+    "operation_count_basis": "Renderer modules read only manifest-declared aggregate inputs; the audit hook blocks forbidden imports (scientific packages, scipy, sklearn, torch, interpret, pandas, pyarrow), pickle loads, subprocesses and network calls, and records every file open. Counts are not hardcoded proof; see input_read_ledger.violations.",
+    "guard_violations": []
+  },
+  "second_pass": "Separate read-only metadata and snapshot comparison returned bounded PASS; all 1473 preserved files matched the source snapshot. It did not independently run this renderer."
+}

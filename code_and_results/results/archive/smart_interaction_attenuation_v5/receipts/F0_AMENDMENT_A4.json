@@ -1,0 +1,27 @@
+{
+  "amendment": "A4",
+  "post_closure": true,
+  "utc": "2026-11-30T02:12Z",
+  "f0_sha256": "2489afde8f440ec332e3ee63c01f84149aa1a7eb02ee54865ceb86a865994f6a",
+  "references_F2_sha256": "1c1c197e10b560962dbefed507e8f51bf711d9ce50d673ea029672dc16889dc3",
+  "chains_from": "F0_AMENDMENT_A3.json",
+  "chains_from_sha256": "8eb8df016334a87d92faad01ca4f6d86f8590cf1f32c8cbb08adb2aa9c2e470e",
+  "changed_sources": {
+    "scripts/check_smart_interaction_attenuation_v5.py": {
+      "from": "a4ecf673638d39fea5f28d5431051e7dad1abfa600fd1cbbc6d7bba033b8bf22",
+      "to": "18356888502ce53cf9892f1ce1d7af4a73c7eb3b42f24f3df29bb5e999ac5fd9"
+    }
+  },
+  "reason": "Post-closure corruption harness defect: the missing-indexed-payload injection deleted the first indexed CSV (tables/arm_alias.csv), which other checks also read, so the checker crashed (FileNotFoundError) instead of naming artifact_index. A crash is not accepted as detection; the injection now deletes tables/latency.csv, read by no other check.",
+  "affected_identities": "none; F2-sealed package unchanged; checker harness only",
+  "failed_receipts_preserved": [
+    "post-closure corruption crash before receipt write (recorded here)",
+    "independent_check/package_under_A3.json (package stage PASS 5661/5661 before this harness-only change)"
+  ],
+  "synthetic_evidence": {
+    "assertions_file": "verification/postclosure_A4_assertions.jsonl",
+    "n_assertions": 94,
+    "all_pass": true
+  },
+  "scientific_grid_tolerances_or_caps_changed": false
+}

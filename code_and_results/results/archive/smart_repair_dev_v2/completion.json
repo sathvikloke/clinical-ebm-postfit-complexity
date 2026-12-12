@@ -1,0 +1,42 @@
+{
+  "status": "DEVELOPMENT_READY_FOR_CODEX",
+  "verification": {
+    "complete": true,
+    "errors": [],
+    "counts": {
+      "completed_cells": 120,
+      "expected_cells": 120,
+      "by_arm": {
+        "SHORT_NONE": 15,
+        "SHORT_FAST": 15,
+        "SHORT_FREQ": 15,
+        "SHORT_MEAN": 15,
+        "REG_NONE": 15,
+        "REG_FAST": 15,
+        "REG_FREQ": 15,
+        "REG_MEAN": 15
+      },
+      "screen_contexts": 210,
+      "fit_events": {
+        "started": 4704,
+        "completed": 4701,
+        "failed": 0,
+        "base_completed": 1956,
+        "screen_completed": 2745,
+        "native_bags_completed": 11829
+      },
+      "external_access": false
+    },
+    "base_fit_records": 1920,
+    "screen_fit_records": 2730,
+    "max_prediction_error": 0.0,
+    "max_metric_error": 0.0,
+    "zero_pair_models": 0,
+    "zero_full_rankings": 0,
+    "freeze": "18d3b3df80676867946d7c5270cd40b5e3b764f59e9428e40d80f630e0e05d07",
+    "external_access": false,
+    "scope": "development-only mechanical verification; no contribution decision"
+  },
+  "active_hours": 0.28482700447241466,
+  "external_access": false
+}

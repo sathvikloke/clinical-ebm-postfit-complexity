@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "utc": "2026-11-27T07:00:37.298465+00:00",
+  "new_cells": 120,
+  "baseline_cells": 90,
+  "outer_metric_values": 2100,
+  "max_new_saved_metric_difference": 0.0,
+  "max_new_train_metric_difference": 0.0,
+  "max_raw_prediction_difference": 0.0,
+  "max_calibrated_prediction_difference": 0.0,
+  "table_checks": {
+    "fold": {
+      "rows": 2100,
+      "maximum_differences": {
+        "value": 1.1102230246251565e-16
+      }
+    },
+    "repeat": {
+      "rows": 420,
+      "maximum_differences": {
+        "value": 9.71445146547012e-17,
+        "n_folds": 0.0
+      }
+    },
+    "overall": {
+      "rows": 140,
+      "maximum_differences": {
+        "value": 9.71445146547012e-17,
+        "n_repeats": 0.0,
+        "repeat_min": 9.71445146547012e-17,
+        "repeat_max": 9.020562075079397e-17
+      }
+    },
+    "repeat_contrasts": {
+      "rows": 900,
+      "maximum_differences": {
+        "difference": 9.958396954279358e-17
+      }
+    },
+    "overall_contrasts": {
+      "rows": 300,
+      "maximum_differences": {
+        "difference": 9.93129189996722e-17,
+        "n_repeats": 0.0,
+        "minimum": 9.958396954279358e-17,
+        "maximum": 9.952975943416931e-17
+      }
+    }
+  },
+  "source_identity": "18d3b3df80676867946d7c5270cd40b5e3b764f59e9428e40d80f630e0e05d07",
+  "frozen_sources_unchanged": 25,
+  "prior_baseline_files_unchanged": 180,
+  "external_access": false,
+  "training_performed": false,
+  "limits": [
+    "Same observed development dataset; no independent clinical validation",
+    "No uncertainty inference",
+    "Not a full audit of all1920 nested fits; checker verifies final predictions, alignment, supplied train metrics, baselines and aggregates"
+  ]
+}

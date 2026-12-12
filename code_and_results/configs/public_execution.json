@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "study_id": "acs_omi_public_v1",
+  "status": "specification_implementation_required",
+  "active_handoff": "docs/CLAUDE_PUBLIC_EXECUTION.md",
+  "execution_owner": "Claude",
+  "analysis_owner": "Codex",
+  "public_only": true,
+  "physionet_required": false,
+  "credentialed_data_required": false,
+  "pretrained_checkpoint_required": false,
+  "target": "record_level_OMI",
+  "training_only_stratum": "documented_STEMI",
+  "inference_inputs": [
+    "ECG_waveform"
+  ],
+  "source": {
+    "dataset": "ACS-ECG",
+    "host": "Figshare",
+    "article_id": 29925314,
+    "version": 1,
+    "license": "CC0",
+    "api": "https://api.figshare.com/v2/articles/29925314/versions/1",
+    "labeled_records": 17960,
+    "labeled_patient_ids": 17018,
+    "official_unlabeled_records": 1995,
+    "official_unlabeled_patient_ids": 1891,
+    "raw_file_id": 62951395,
+    "raw_bytes": 1277577332,
+    "raw_md5": "acea6ca86a2d0b937ecfe7d1df6d30a2",
+    "raw_sha256": "9a5a1bf1655b28d09de152bd4bf443c491cef4a1adff108b40938ee90e6693c4"
+  },
+  "split": {
+    "train_fraction": 0.7,
+    "validation_fraction": 0.1,
+    "locked_fraction": 0.2,
+    "seed": 2027,
+    "unit": "patient_or_exact_duplicate_component",
+    "representative_salt": "acs_omi_public_v1_eval_record"
+  },
+  "core_methods": [
+    "C_BCE",
+    "C_WEIGHTED",
+    "C_FOCAL",
+    "C_GROUP_SAMPLER",
+    "C_SUPCON_OMI",
+    "C_SUPCON_JOINT",
+    "C_AUX_STEMI",
+    "C_HARD_NEG",
+    "C_MATCHED_BCE",
+    "M_FULL",
+    "A_NEG_ONLY",
+    "A_POS_ONLY"
+  ],
+  "baseline_methods": [
+    "C_BCE",
+    "C_WEIGHTED",
+    "C_FOCAL",
+    "C_GROUP_SAMPLER",
+    "C_SUPCON_OMI",
+    "C_SUPCON_JOINT",
+    "C_AUX_STEMI",
+    "C_HARD_NEG",
+    "C_MATCHED_BCE"
+  ],
+  "training": {
+    "seed_tuning": 2027,
+    "selected_seeds": [
+      2027,
+      2028,
+      2029
+    ],
+    "trials_per_method": 4,
+    "max_epochs": 80,
+    "patience": 12,
+    "supervised_batch": 64,
+    "validation_selection": "average_precision_then_unweighted_raw_logit_BCE",
+    "input_hz": 250,
+    "full_resolution_hz": 500
+  },
+  "planned_fit_counts": {
+    "core": 72,
+    "factorial": 12,
+    "assignment_specificity": 9,
+    "label_budget_maximum": 18,
+    "native_rate_robustness": 6,
+    "major_fit_maximum": 117,
+    "engineering_preflight_maximum": 8,
+    "locked_export_maximum": 81,
+    "duplicate_aliases_reduce_counts": true
+  },
+  "final_output_policy": {
+    "claude_computes_final_metrics": false,
+    "claude_interprets_results": false,
+    "predictions_and_labels_separate": true,
+    "completion_state": "EXECUTION_READY_FOR_CODEX",
+    "hard_block_state": "UNRESOLVED_HARD_BLOCK",
+    "positive_results_are_not_an_execution_completion_test": true
+  },
+  "analysis_reserved_to_codex": {
+    "primary": "mean_seed_difference_in_standardized_partial_AUROC_max_fpr_0.10",
+    "definition": "sklearn.metrics.roc_auc_score(max_fpr=0.10)",
+    "threshold": "validation_negative_logit_order_statistic_ceil_0.90_n_minus_1; positive iff logit > cutoff"
+  },
+  "deferred_resources": [
+    "EchoNext",
+    "MIMIC-IV-Echo",
+    "historical_AS_protocol"
+  ],
+  "not_yet_implemented": [
+    "ecg_public package",
+    "public waveform trainer",
+    "complete controlled sampler family",
+    "freeze checked label-free inference exporter",
+    "artifact matrix verifier"
+  ],
+  "prohibited_completion_substitutes": [
+    "download_only",
+    "smoke_test_only",
+    "single_model",
+    "single_favorable_validation_score",
+    "manuscript_draft"
+  ]
+}

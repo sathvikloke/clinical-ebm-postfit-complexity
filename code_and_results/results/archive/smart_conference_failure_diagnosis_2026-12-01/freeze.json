@@ -1,0 +1,30 @@
+{
+  "specified_utc": "2026-12-02T05:38:21.579149+00:00",
+  "exposure": "Already inspected v6 outcomes; post-result descriptive diagnosis",
+  "inputs": [
+    {
+      "path": "docs/results/smart_conference_failure_diagnosis_2026-12-01/SPEC.md",
+      "sha256": "f0d1df64039ca63d8ebaf14f711c70f32866ef8b5702d21f8caea9075b24878e"
+    },
+    {
+      "path": "scripts/smart_conference_failure_diagnosis_20261201.py",
+      "sha256": "3298238ef35d22f9b4e1992b181a51457c107feda549e4c8a3f2ada71a05ec16"
+    },
+    {
+      "path": "docs/results/smart_recipe_shrinkage_v6/selected_alpha.csv",
+      "sha256": "c5a563513cf84d3f38b378adaae02647f2faa884ab6cdb090c3b0713ba0bd933"
+    },
+    {
+      "path": "docs/results/smart_recipe_shrinkage_v6/profile_metrics.csv",
+      "sha256": "b6dd5d8441ad8381c756891f351e79796c7f133075e8c88b6746d11e4ca1f547"
+    },
+    {
+      "path": "docs/results/smart_recipe_shrinkage_v6/arm_metrics.csv",
+      "sha256": "26d9d4f53ad2ed8cc2f8c62d82fa006d926c0f630b304374152fbe6d93c52d89"
+    },
+    {
+      "path": "docs/results/smart_selection_diagnostic_2026-12-01/family_summary.csv",
+      "sha256": "ba57bafb3928aa79e680f3a0d9a76e121294ffdb33d9988c38a1089decc23c47"
+    }
+  ]
+}

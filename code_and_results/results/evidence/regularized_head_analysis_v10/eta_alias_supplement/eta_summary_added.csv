@@ -1,0 +1,10 @@
+dataset,family,arm,eta_bce,historical_probability_bce,eta_minus_historical_bce,separate_sensitivity,bootstrap_range
+smart_transport,full,EXACT_NEST_CAL_MIN,0.15690870468645646,0.15690870468645646,0.0,True,not_requested
+ctg,full,EXACT_NEST_CAL_PAIRED,0.12084223802962912,0.12084223802962918,-5.551115123125783e-17,True,not_requested
+ctg,half,EXACT_NEST_CAL_PAIRED,0.14111262471632077,0.14111262471632077,0.0,True,not_requested
+arrhythmia,full,EXACT_NEST_CAL_PAIRED,0.4117237078016367,0.4117237078016367,0.0,True,not_requested
+arrhythmia,half,EXACT_NEST_CAL_PAIRED,0.528595572431891,0.528595572431891,0.0,True,not_requested
+diabetes,full,EXACT_NEST_CAL_PAIRED,0.2944325648735541,0.2944325648735541,0.0,True,not_requested
+diabetes,half,EXACT_NEST_CAL_PAIRED,0.2963439666121532,0.2963439666121532,0.0,True,not_requested
+smart_development,full,EXACT_NEST_CAL_MIN,0.12567783540039557,0.12567783540039557,0.0,True,not_requested
+smart_development,half,EXACT_NEST_CAL_MIN,0.13349655826041582,0.13349655826041582,0.0,True,not_requested

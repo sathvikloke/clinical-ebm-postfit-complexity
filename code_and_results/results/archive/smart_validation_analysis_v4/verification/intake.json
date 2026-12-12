@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-30T00:09:48.280939+00:00",
+  "outcome_values_read": false,
+  "checked_index_entries": 917,
+  "exports": 24,
+  "rows": 3287,
+  "F0": "c6bd6c60df9fe19c55d9feeceacf19f73f06cbb06a0a78dcf2a284790d35f616",
+  "F1": "cf90cdfa423d379fe79fb42f74db96ca413ce9eb89a9c8ed0b2d626608fac5c8",
+  "F2": "b6cb00ff32d832d43fd4823040e79b9503b5ad79a0e1c64f30766e4a790ce445",
+  "source_sha256": "dc35bc719624b16487e9a0863eaf13e162f3e2eceeae1640c2999b46b516071d",
+  "status": "PASS"
+}

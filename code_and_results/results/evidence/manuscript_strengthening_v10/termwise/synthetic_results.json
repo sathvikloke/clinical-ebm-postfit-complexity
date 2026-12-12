@@ -1,0 +1,249 @@
+{
+  "all_passed": true,
+  "ceiling": 100,
+  "checks": [
+    {
+      "check": "lambda_max_kkt_threshold",
+      "detail": {
+        "kkt_above": {
+          "active_stationarity": 0.0,
+          "inactive_dual_violation": 0.0,
+          "intercept_stationarity": 1.8873791418627663e-17,
+          "max_violation": 1.8873791418627663e-17,
+          "min_beta": 0.0
+        },
+        "kkt_below": {
+          "active_stationarity": 1.1102230246251565e-15,
+          "inactive_dual_violation": 0.0,
+          "intercept_stationarity": 2.665645482125001e-15,
+          "max_violation": 2.665645482125001e-15,
+          "min_beta": 0.0
+        },
+        "lambda_max": 0.1757593061476856,
+        "max_beta_above": 0.0,
+        "max_beta_below": 0.0822531893185602
+      },
+      "optimizer_starts": 2,
+      "passed": true
+    },
+    {
+      "check": "nonnegativity_and_exact_zero",
+      "detail": {
+        "beta": [
+          0.9704556894678374,
+          0.7330637206502647,
+          0.0,
+          0.0,
+          0.373748752514232
+        ],
+        "kkt": {
+          "active_stationarity": 2.3980562327552413e-11,
+          "inactive_dual_violation": 0.0,
+          "intercept_stationarity": 1.5592960256327614e-11,
+          "max_violation": 2.3980562327552413e-11,
+          "min_beta": 0.0
+        },
+        "negative_association_column_beta": 0.0
+      },
+      "optimizer_starts": 1,
+      "passed": true
+    },
+    {
+      "check": "constant_and_duplicate_columns",
+      "detail": {
+        "dropped_constant_indices": [
+          3
+        ],
+        "duplicate_weight_sum": 0.9461960859445293,
+        "note": "duplicate split is not unique; only the sum and objective are identified",
+        "objective_with": 0.5212610653291174,
+        "objective_without": 0.5212610653291174,
+        "single_weight": 0.94619608842475
+      },
+      "optimizer_starts": 2,
+      "passed": true
+    },
+    {
+      "check": "column_permutation_equivariance",
+      "detail": {
+        "intercept_diff": 0.0,
+        "max_abs_beta_diff": 1.1102230246251565e-16
+      },
+      "optimizer_starts": 1,
+      "passed": true
+    },
+    {
+      "check": "parent_intercept_reconstruction",
+      "detail": {
+        "double_counted_intercept_error_if_added_twice": 2.3000000000000007,
+        "rule": "head logit is b + Z beta with fresh b; original intercept is never added again",
+        "unit_weight_original_intercept_max_abs": 0.0
+      },
+      "optimizer_starts": 0,
+      "passed": true
+    },
+    {
+      "check": "separation_finite_and_single_class_rejected",
+      "detail": {
+        "beta": [
+          1.8785133208650204,
+          3.275567296350099
+        ],
+        "kkt": {
+          "active_stationarity": 1.6706726604085505e-10,
+          "inactive_dual_violation": 0.0,
+          "intercept_stationarity": 1.738386006628831e-10,
+          "max_violation": 1.738386006628831e-10,
+          "min_beta": 1.8785133208650204
+        },
+        "ratio_min": 0.0001,
+        "single_class_raised_structural_block": true
+      },
+      "optimizer_starts": 1,
+      "passed": true
+    },
+    {
+      "check": "stable_extreme_logits",
+      "detail": {
+        "kkt": {
+          "active_stationarity": 6.212457659415804e-09,
+          "inactive_dual_violation": 0.0,
+          "intercept_stationarity": 7.691205635336947e-11,
+          "max_violation": 6.212457659415804e-09,
+          "min_beta": 0.0
+        },
+        "loss_at_pm800": 533.3333333333334
+      },
+      "optimizer_starts": 1,
+      "passed": true
+    },
+    {
+      "check": "mean_versus_sum_normalization",
+      "detail": {
+        "lambda_max_mean_2n": 0.1757593061476857,
+        "lambda_max_mean_n": 0.1757593061476856,
+        "lambda_max_sum_2n": 140.60744491814856,
+        "lambda_max_sum_n": 70.30372245907424,
+        "max_abs_beta_diff_mean_normalized": 2.220446049250313e-16,
+        "note": "mean-normalized path is invariant to row duplication; sum-normalized threshold doubles"
+      },
+      "optimizer_starts": 2,
+      "passed": true
+    },
+    {
+      "check": "adversarial_Vj_label_ancestry",
+      "detail": {
+        "D0_extraction_identical": true,
+        "D0_fitted_parameters_identical": true,
+        "D0_lambda_path_identical": true,
+        "V0_held_losses_changed": true,
+        "ratio_ks": [
+          0,
+          8,
+          16
+        ],
+        "selected_k_original": 16
+      },
+      "optimizer_starts": 8,
+      "passed": true
+    },
+    {
+      "check": "cross_clone_schema_swap_rejected",
+      "detail": {
+        "foreign_schema_raised": true,
+        "wrong_width_raised": true
+      },
+      "optimizer_starts": 0,
+      "passed": true
+    },
+    {
+      "check": "path_l1_monotone_and_kkt",
+      "detail": {
+        "k0_alias": "kkt_intercept_only (no optimizer)",
+        "ks": [
+          0,
+          4,
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32
+        ],
+        "l1_norms_k4_to_k32": [
+          1.0097145581795393,
+          1.8350456579907433,
+          2.1737922998576527,
+          2.2934350018930383,
+          2.3327628761970574,
+          2.3453579464959944,
+          2.349357015770072,
+          2.350623258278556
+        ],
+        "worst_kkt": 2.3899481916070386e-09
+      },
+      "optimizer_starts": 8,
+      "passed": true
+    }
+  ],
+  "clinical_inputs_used": false,
+  "cumulative_synthetic_starts": 30,
+  "kkt_tolerance": 1e-06,
+  "optimizer": {
+    "method": "scipy.optimize.minimize L-BFGS-B",
+    "options": {
+      "ftol": 1e-15,
+      "gtol": 1e-11,
+      "maxcor": 20,
+      "maxiter": 20000,
+      "maxls": 50
+    }
+  },
+  "optimizer_starts_this_run": 26,
+  "seed": 20261206,
+  "start_accounting": {
+    "by_source": {
+      "pytest": 5,
+      "synthetic_suite": 26,
+      "timing_proxy": 3
+    },
+    "ceiling": 100,
+    "cumulative_synthetic_optimizer_starts": 34
+  },
+  "timing_proxy": {
+    "caveat": "synthetic Gaussian contributions; real term matrices have different conditioning, sparsity and constant columns",
+    "records": [
+      {
+        "kkt_max_violation": 3.406039641952116e-10,
+        "n": 229,
+        "nit": 144,
+        "ratio_k": 16,
+        "seconds": 0.011946416001592297,
+        "shape_label": "arrhythmia_clone_like",
+        "terms": 329
+      },
+      {
+        "kkt_max_violation": 1.0579396321659662e-10,
+        "n": 2149,
+        "nit": 15,
+        "ratio_k": 16,
+        "seconds": 0.004840458001126535,
+        "shape_label": "smart_clone_like",
+        "terms": 124
+      },
+      {
+        "kkt_max_violation": 2.3125783311429317e-10,
+        "n": 10667,
+        "nit": 12,
+        "ratio_k": 16,
+        "seconds": 0.013210500001150649,
+        "shape_label": "diabetes_clone_like",
+        "terms": 97
+      }
+    ],
+    "synthetic_only": true,
+    "utc": "2026-12-06T07:49:07Z"
+  },
+  "utc": "2026-12-06T07:47:47Z"
+}

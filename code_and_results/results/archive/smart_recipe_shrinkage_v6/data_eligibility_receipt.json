@@ -1,0 +1,39 @@
+{
+  "lane": "B",
+  "candidates": 5,
+  "new_primary_pages_opened": [
+    {
+      "url": "https://peerj.com/articles/cs-3576/",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://doi.org/10.6084/m9.figshare.29925314",
+      "status": "HTTP 302 redirect to springernature.figshare.com"
+    },
+    {
+      "url": "https://springernature.figshare.com/articles/dataset/A_large-scale_12-lead_electrocardiogram_dataset_for_acute_coronary_syndrome_prediction_containing_19_955_ECGs/29925314",
+      "status": "HTTP 403"
+    },
+    {
+      "url": "https://api.figshare.com/v2/articles/29925314",
+      "status": "HTTP 200; three files, CC0 1.0, no measurement table or vendor algorithm named"
+    },
+    {
+      "url": "web search: peerj-cs.3576 NSTEMI ECG dataset",
+      "status": "result page only; snippets not used as evidence"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.7717/peerj-cs.3576&format=json&resultType=core",
+      "status": "timeout (WebFetch)"
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.7717/peerj-cs.3576&format=json&resultType=core",
+      "status": "HTTP 200 retry (curl); hitCount 0"
+    }
+  ],
+  "active_minutes_estimate": 15,
+  "row_downloads": false,
+  "external_label_inspection": false,
+  "candidate_model_fits": 0,
+  "conclusion": "No public cohort is verified as compatible for independent evaluation of the frozen SMART OMI model (74 Philips-DXL-derived measurements plus age). Four candidates are incompatible_for_this_question; PeerJ cs-3576 remains uncertain_pending_named_evidence because its article is still inaccessible (HTTP 403, no Europe PMC record). The official ACS-ECG Figshare metadata lists no measurement table and names no Philips/DXL algorithm. The memo's finding stands; no validation arm should be promised."
+}

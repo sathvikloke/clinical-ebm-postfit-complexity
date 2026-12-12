@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "study_id": "smart_reciprocal_v1",
+  "implementation_status": "SPECIFIED_NOT_IMPLEMENTED",
+  "recipient": "Claude",
+  "analysis_owner": "Codex",
+  "question": "Do prespecified nonlinear inferior/high-lateral reciprocal ST/T terms improve a compact additive OMI predictor beyond its raw-feature and matched-grouping controls, with a useful trade-off against full-feature models?",
+  "inputs": {
+    "root": "artifacts/public_readiness/acs",
+    "derivation": {
+      "file": "SMART_Derivation_dataset.csv",
+      "sha256": "f0f0ee9906af1c5c70ef2195d1ff5f68f26ff7e302aad28a3251ef66efba0e91",
+      "rows": 4026,
+      "events": 210
+    },
+    "external": {
+      "file": "SMART_External_validation_dataset.csv",
+      "sha256": "dc35bc719624b16487e9a0863eaf13e162f3e2eceeae1640c2999b46b516071d",
+      "published_rows": 3287,
+      "published_events": 209,
+      "claude_semantic_access": "predictor columns only after development gate and model/analysis freeze"
+    },
+    "source_commit": "6fa548ece670020c81355a8750f75407f351b9f3",
+    "outcome": "Outcome_Occlusion_MI",
+    "positive_value": 1,
+    "full_predictor_count": 74
+  },
+  "output_root": "artifacts/smart_reciprocal/v1",
+  "repeats": [
+    2027,
+    2028,
+    2029
+  ],
+  "features": {
+    "compact": [
+      "Age",
+      "HR",
+      "QRSd",
+      "st80_I",
+      "st80_III",
+      "st80_aVL",
+      "st80_aVF",
+      "st80_V1",
+      "st80_V2",
+      "st80_V3",
+      "st80_V4",
+      "st80_V5",
+      "st80_V6",
+      "tamp_I",
+      "tamp_II",
+      "tamp_III",
+      "tamp_aVR",
+      "tamp_aVL",
+      "tamp_aVF",
+      "tamp_V1",
+      "tamp_V2",
+      "tamp_V3",
+      "tamp_V4",
+      "tamp_V5",
+      "tamp_V6"
+    ],
+    "full": "all 74 released predictors excluding Outcome_Occlusion_MI, frozen ordered names at intake",
+    "grouping_features": "all original 74 predictors including original missingness, before fitting transforms",
+    "compact_count": 25,
+    "amplitude_units": "released signed amplitude units; absolute physical conversion unverified",
+    "construction_order": "derive interactions before centering/scaling; any missing underlying amplitude -> derived value 0 plus original feature missingness flags; never replace missing raw amplitude with measured zero",
+    "prefixes": [
+      "st80",
+      "tamp"
+    ],
+    "geometries": {
+      "anatomical": [
+        [
+          "III",
+          "aVF"
+        ],
+        [
+          "I",
+          "aVL"
+        ]
+      ],
+      "sham_a": [
+        [
+          "I",
+          "III"
+        ],
+        [
+          "aVL",
+          "aVF"
+        ]
+      ],
+      "sham_b": [
+        [
+          "I",
+          "aVF"
+        ],
+        [
+          "III",
+          "aVL"
+        ]
+      ]
+    },
+    "formula": "for each prefix, a=mean(first group), b=mean(second group); forward=min(max(a,0),max(-b,0)); reverse=min(max(b,0),max(-a,0)); four terms per geometry",
+    "raw_missing_flags": "Research arms only: one fixed binary flag for every raw input predictor even if no fitting missing values. F_PUBLISHED_RF uses original 74 predictors without extra flags.",
+    "semantic_gate": {
+      "basis_document": "docs/research/SMART_RECIPROCAL_BASIS_2026-11-25.md",
+      "required": [
+        "source defines ST80/Tamp as signed baseline-relative amplitudes",
+        "authors pinned notebook applies StandardScaler after CSV load",
+        "release is not per-lead centered before derived construction; retain documented evidence and numeric derivation-only check"
+      ],
+      "unsupported": "absolute mV or uV conversion; clinical STEMI cutoffs; synchronous T-peak reciprocal potentials",
+      "failure": "complete independent implementation and provenance work; do not fit scientific candidate with unsupported physicalzero semantics; return precise evidence block"
+    }
+  },
+  "preprocessing": {
+    "research_imputation": "training-median; all-missing training column -> 0 with retained missing flag, logged",
+    "research_lr_scaling": "training StandardScaler on imputed raw values; flags retained as 0/1",
+    "spline": {
+      "n_knots": 4,
+      "degree": 2,
+      "knots": "quantile",
+      "include_bias": false,
+      "extrapolation": "linear",
+      "scope": "each of 25 imputed raw predictors, never missingness flags",
+      "scaling": "training StandardScaler on spline basis and added reciprocal terms; flags remain 0/1",
+      "constant_feature_rule": "If an imputed raw predictor has fewer than two distinct training values, emit a fixed zero basis block of the expected per-feature width for that predictor; keep its missing flag. Do not discover constants on validation or external rows.",
+      "tied_quantile_knot_rule": "Compute four training quantile knots for each imputed raw variable. If fewer than four distinct quantile knot values but at least two distinct training values, replace by four equally spaced knots between training min and max. Constant-feature rule applies first. No validation/external values used."
+    },
+    "published_imputation": "training mode with deterministic smallest-value tie; all-missing column ->0 logged",
+    "published_scaling": "training StandardScaler",
+    "published_missing_flags": false
+  },
+  "models": [
+    {
+      "id": "F_LR",
+      "input": "full",
+      "family": "logistic",
+      "grid": "lr"
+    },
+    {
+      "id": "F_RF",
+      "input": "full",
+      "family": "random_forest",
+      "grid": "rf"
+    },
+    {
+      "id": "F_HGB",
+      "input": "full",
+      "family": "hist_gradient_boosting",
+      "grid": "hgb"
+    },
+    {
+      "id": "F_PUBLISHED_RF",
+      "input": "full",
+      "family": "published_rf",
+      "grid": "published"
+    },
+    {
+      "id": "C_LR",
+      "input": "compact",
+      "family": "logistic",
+      "grid": "lr"
+    },
+    {
+      "id": "C_GAM",
+      "input": "compact",
+      "family": "spline_logistic",
+      "geometry": null,
+      "grid": "lr"
+    },
+    {
+      "id": "C_HGB",
+      "input": "compact",
+      "family": "hist_gradient_boosting",
+      "grid": "hgb"
+    },
+    {
+      "id": "R_GAM",
+      "input": "compact",
+      "family": "spline_logistic",
+      "geometry": "anatomical",
+      "grid": "lr"
+    },
+    {
+      "id": "S_A_GAM",
+      "input": "compact",
+      "family": "spline_logistic",
+      "geometry": "sham_a",
+      "grid": "lr"
+    },
+    {
+      "id": "S_B_GAM",
+      "input": "compact",
+      "family": "spline_logistic",
+      "geometry": "sham_b",
+      "grid": "lr"
+    }
+  ],
+  "primary_candidate": "R_GAM",
+  "grids": {
+    "lr": {
+      "C": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "penalty": "l2",
+      "solver": "lbfgs",
+      "max_iter": 5000,
+      "tol": 1e-08,
+      "class_weight": null
+    },
+    "rf": {
+      "n_estimators": 500,
+      "criterion": "gini",
+      "class_weight": "balanced_subsample",
+      "bootstrap": true,
+      "max_features": [
+        "sqrt",
+        0.5
+      ],
+      "min_samples_leaf": [
+        2,
+        10
+      ],
+      "n_jobs": 1
+    },
+    "hgb": {
+      "max_iter": 200,
+      "learning_rate": 0.05,
+      "early_stopping": false,
+      "min_samples_leaf": 20,
+      "max_leaf_nodes": [
+        7,
+        15
+      ],
+      "l2_regularization": [
+        1.0,
+        10.0
+      ],
+      "class_weight": null
+    },
+    "published": {
+      "n_estimators": 20,
+      "criterion": "entropy",
+      "class_weight": "balanced_subsample",
+      "random_state": 42,
+      "max_features": "log2",
+      "min_samples_split": 0.01,
+      "min_samples_leaf": 0.005,
+      "min_impurity_decrease": 0.01,
+      "bootstrap": true,
+      "ccp_alpha": 0.01,
+      "max_samples": 0.75,
+      "oob_score": true,
+      "n_jobs": 1
+    }
+  },
+  "evaluation": {
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "splitter": "StratifiedGroupKFold, shuffle=True",
+    "group_definition": "hash of raw full predictor vector including missingness; no outcome in hash",
+    "all_methods_share_outer_and_inner_splits": true,
+    "selection_order": [
+      "mean inner-fold standardized pAUC(max_fpr=0.1), descending",
+      "mean inner-fold AP, descending",
+      "mean inner-fold BCE, ascending",
+      "fixed grid order"
+    ],
+    "tie_absolute_tolerance": 1e-12,
+    "inner_prediction": "uncalibrated candidate scores; raw estimator probabilities for BCE",
+    "research_calibration": {
+      "method": "sigmoid",
+      "folds": 3,
+      "ensemble": false,
+      "grouped_indices": true,
+      "all_transforms_inside_calibrated_estimator": true
+    },
+    "published_calibration": {
+      "method": "isotonic",
+      "folds": 5,
+      "ensemble": true,
+      "grouped_indices": true,
+      "all_transforms_inside_calibrated_estimator": true,
+      "deviation": "published RF settings with group-safe nesting; not exact published performance reproduction"
+    },
+    "primary_development_aggregation": "compute each metric per outer fold; arithmetic mean of five folds per repeat; mean of three repeat means",
+    "secondary_aggregation": "pooled out-of-fold predictions within each repeat, never concatenate repeated subjects as independent",
+    "metrics": [
+      "pauc",
+      "ap",
+      "auroc",
+      "bce",
+      "brier"
+    ],
+    "pauc_max_fpr": 0.1,
+    "policy": {
+      "target_training_specificity": 0.9,
+      "cutoff_source": "calibrated fitted model predictions on its own outer-training rows; explicitly in-sample threshold design, no validation/test access",
+      "prediction_rule": "probability >= cutoff",
+      "selection": "lowest candidate cutoff meeting training specificity>=0.90, including nextafter(max_score,+inf); deterministic exact ties",
+      "scope": "Secondary retrospective check of this specific in-sample training-threshold policy; no 90% specificity guarantee and no fair matched out-of-sample specificity claim across differently overfit models.",
+      "report": [
+        "sensitivity",
+        "observed_specificity",
+        "flagged_fraction",
+        "TP",
+        "FP",
+        "TN",
+        "FN"
+      ]
+    },
+    "outer_completed_cells": 150
+  },
+  "development_gate": {
+    "all_required": true,
+    "best_full_candidates": [
+      "F_LR",
+      "F_RF",
+      "F_HGB",
+      "F_PUBLISHED_RF"
+    ],
+    "best_full_selection": [
+      "mean fold pAUC descending",
+      "mean fold AP descending",
+      "mean fold BCE ascending",
+      "listed candidate order"
+    ],
+    "conditions": [
+      "R_GAM mean pAUC minus C_GAM >0",
+      "R_GAM minus C_GAM mean pAUC positive in at least two of three repeat means",
+      "R_GAM mean pAUC minus S_A_GAM mean pAUC >0",
+      "R_GAM mean pAUC minus S_B_GAM mean pAUC >0",
+      "R_GAM mean pAUC >= best_full mean pAUC -0.01",
+      "R_GAM mean AP >= same best_full mean AP -0.02",
+      "R_GAM mean pAUC >= C_HGB mean pAUC -0.005"
+    ],
+    "tolerances_are": "engineering advance criteria, not clinical noninferiority margins or evidence of success",
+    "on_fail": "complete all 150 development cells and exports, retain outcomes, return to Codex; do not access external predictors or run external inference",
+    "on_pass": "select final hyperparameters with grouped 3-fold derivation CV for each repeat, fit/calibrate all 10 methods for all 3 repeats, freeze models and analysis plan, export all 30 external predictions without loading external outcomes"
+  },
+  "final_export": {
+    "expected_models_if_gate_passes": 30,
+    "external_predictor_reader": "pd.read_csv(..., usecols=explicit_frozen_74_predictor_names); do not read-and-drop outcome",
+    "external_labels_owner": "Codex exclusively",
+    "analysis_spec": "configs/smart_reciprocal_analysis_v1.json",
+    "source_freeze_before_external_inference": true,
+    "no_external_preprocessing_fit": true,
+    "no_external_model_selection": true,
+    "cross_cohort_duplicate_check": "feature-only exact hashes after model freeze; flag in local exports, never alter frozen primary analysis or tune"
+  },
+  "operations": {
+    "coordinators": 1,
+    "device": "cpu",
+    "max_parallel_jobs": 4,
+    "threads_per_job": 1,
+    "new_model_downloads": false,
+    "paid_compute": false,
+    "routine_execution_authorized": true,
+    "preserve_attempts": true,
+    "resume_requires": [
+      "config",
+      "all executed source modules",
+      "input hashes",
+      "feature map",
+      "split manifest",
+      "library versions",
+      "model recipe"
+    ],
+    "profile_before_scaling": "complete first outer fold across all methods and project remaining time; report measured forecast",
+    "no_stop_at": "tests, first fit, one fold, one seed, favorable metric",
+    "max_attempts_per_fit": 2,
+    "convergence_rule": "ConvergenceWarnings are failed optimization checks, not successful cells; one deterministic max_iter10000 retry at unchanged tolerance is permitted and logged. Other mathematical changes require a versioned amendment before further outcome use."
+  },
+  "prohibited": [
+    "training on external data",
+    "external outcome evaluation by Claude",
+    "using ACS held-out results as fresh confirmation",
+    "writing patient-level artifacts to tracked files or messages",
+    "inventing STEMI or HATW criteria from absent measurements",
+    "manuscript drafting",
+    "new grids after outcomes"
+  ],
+  "active_handoff": "docs/superpowers/plans/2026-11-25-claude-smart-reciprocal-execution.md"
+}

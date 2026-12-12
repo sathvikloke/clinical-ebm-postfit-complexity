@@ -1,0 +1,1621 @@
+a,b,comparison,view,metric,repeat,difference,better_direction
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,ap,2027,0.006432779414852097,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,ap,2028,-0.00929934768851004,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,ap,2029,0.011042884884869764,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,auroc,2027,0.0018892890548037888,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,auroc,2028,-0.004295053563628803,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,auroc,2029,0.00033377475347129426,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,bce,2027,-0.0013235818077748096,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,bce,2028,0.0003634180574000334,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,bce,2029,-0.0008876778165045063,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,brier,2027,-0.00038799418336566555,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,brier,2028,1.5002214842532724e-05,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,brier,2029,-0.00024772048392111834,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,pauc,2027,0.00017060408431712748,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,pauc,2028,-9.350722869139183e-05,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),calibrated,pauc,2029,0.004720648830998653,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,ap,2027,0.006432779414852097,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,ap,2028,-0.00929934768851004,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,ap,2029,0.011042884884869764,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,auroc,2027,0.0018892890548037888,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,auroc,2028,-0.004295053563628803,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,auroc,2029,0.00033377475347129426,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,bce,2027,-0.0014522316617974484,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,bce,2028,0.0006763429873408722,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,bce,2029,-0.0007845722888771833,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,brier,2027,-0.00035841911458254355,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,brier,2028,0.00010979607731955582,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,brier,2029,-0.0002031357711094195,lower
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,pauc,2027,0.00017060408431712748,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,pauc,2028,-9.350722869139183e-05,higher
+NAT_C_K10_B16,V2_REG_FAST,primary: native compact k10/b16 vs v2 reference FAST (same input),raw,pauc,2029,0.004720648830998653,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,ap,2027,-0.006491141405299938,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,ap,2028,-0.0039473276701824656,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,ap,2029,-0.020725829110614047,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,auroc,2027,-0.0026569082038080394,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,auroc,2028,0.0028279699015065773,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,auroc,2029,-0.0028992913743328685,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,bce,2027,0.00022481054859849192,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,bce,2028,-0.00238144829659101,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,bce,2029,0.001064361249295015,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,brier,2027,0.000313900730469871,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,brier,2028,-0.00040131313625716564,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,brier,2029,0.000606719421340246,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,pauc,2027,-0.006060352178259842,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,pauc,2028,0.004838466403945363,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,calibrated,pauc,2029,-0.0009201652122253767,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,ap,2027,-0.006491141405299938,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,ap,2028,-0.0039473276701824656,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,ap,2029,-0.020725829110614047,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,auroc,2027,-0.0026569082038080394,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,auroc,2028,0.0028279699015065773,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,auroc,2029,-0.0028992913743328685,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,bce,2027,-0.013429433573108218,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,bce,2028,-0.0032239032694572067,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,bce,2029,-0.003777052552662391,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,brier,2027,-0.0005783288880466184,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,brier,2028,-0.0005802116865531795,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,brier,2029,-7.03514039315789e-05,lower
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,pauc,2027,-0.006060352178259842,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,pauc,2028,0.004838466403945363,higher
+NAT_C_ADAPT,HGB24_C,primary: adaptive native vs matched-input expanded HGB,raw,pauc,2029,-0.0009201652122253767,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,ap,2027,0.004622572148902215,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,ap,2028,-0.0031129617685157207,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,ap,2029,0.008336798924231503,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,auroc,2027,0.004979502462278518,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,auroc,2028,0.004198991090632043,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,auroc,2029,0.005404590324924019,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,bce,2027,-0.0006770558071863275,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,bce,2028,-0.00010613657965130585,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,bce,2029,-0.002807385428562681,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,brier,2027,0.00010574063591285016,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,brier,2028,0.0001053944122371836,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,brier,2029,-0.000528156837151017,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,pauc,2027,0.0035006499615869435,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,pauc,2028,-0.002574637672509761,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,pauc,2029,0.007314696617188976,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,ap,2027,0.004622572148902215,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,ap,2028,-0.0031129617685157207,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,ap,2029,0.008336798924231503,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,auroc,2027,0.004979502462278518,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,auroc,2028,0.004198991090632043,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,auroc,2029,0.005404590324924019,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,bce,2027,-0.0004653299487114848,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,bce,2028,-0.0005272108262508179,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,bce,2029,-0.0024296796273543253,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,brier,2027,8.689635383532512e-05,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,brier,2028,-7.238272072829233e-05,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,brier,2029,-0.0005201524091965268,lower
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,pauc,2027,0.0035006499615869435,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,pauc,2028,-0.002574637672509761,higher
+NAT_C_ADAPT,NAT_C_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,pauc,2029,0.007314696617188976,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,ap,2027,0.029188353895947206,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,ap,2028,0.021608605007081616,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,ap,2029,0.057208644181768464,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,auroc,2027,0.012323037179254204,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,auroc,2028,0.0068250122257280665,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,auroc,2029,0.011084011485895218,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,bce,2027,-0.005307223493028562,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,bce,2028,-0.004103333606805232,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,bce,2029,-0.008398025588861768,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,brier,2027,-0.0012552630641148657,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,brier,2028,-0.0013895868043158413,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,brier,2029,-0.0025438647988184626,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,pauc,2027,0.01640809241222163,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,pauc,2028,0.008909619801692026,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),calibrated,pauc,2029,0.028555442194127867,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,ap,2027,0.029188353895947206,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,ap,2028,0.021608605007081616,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,ap,2029,0.057208644181768464,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,auroc,2027,0.012323037179254204,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,auroc,2028,0.0068250122257280665,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,auroc,2029,0.011084011485895218,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,bce,2027,-0.005044599550176498,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,bce,2028,-0.00445643365210463,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,bce,2029,-0.008277350724407606,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,brier,2027,-0.0013507243102048802,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,brier,2028,-0.0016768202073979485,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,brier,2029,-0.0025962521293862242,lower
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,pauc,2027,0.01640809241222163,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,pauc,2028,0.008909619801692026,higher
+NAT_C_ADAPT,ADD_C,adaptive native vs matched additive (same input),raw,pauc,2029,0.028555442194127867,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,ap,2027,-0.024582896972921764,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,ap,2028,-0.0008664356155815289,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,ap,2029,-0.00927401670229877,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,auroc,2027,-0.004612075459858311,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,auroc,2028,-0.004531821110723033,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,auroc,2029,-0.0005591904978577977,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,bce,2027,0.0032284076938976225,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,bce,2028,0.00010955837189766116,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,bce,2029,0.00019244627203540698,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,brier,2027,0.0010916634332475625,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,brier,2028,-0.0002426893954021042,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,brier,2029,0.0002535967318583812,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,pauc,2027,-0.01226061749424856,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,pauc,2028,0.0035646989443404165,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,pauc,2029,0.0014787264245095244,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,ap,2027,-0.024582896972921764,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,ap,2028,-0.0008664356155815289,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,ap,2029,-0.00927401670229877,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,auroc,2027,-0.004612075459858311,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,auroc,2028,-0.004531821110723033,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,auroc,2029,-0.0005591904978577977,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,bce,2027,0.0017295936909591525,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,bce,2028,0.0002905525784306917,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,bce,2029,-0.0010698386809130933,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,brier,2027,0.0006744827989605268,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,brier,2028,-0.00044551297380908406,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,brier,2029,-1.1916445056193992e-05,lower
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,pauc,2027,-0.01226061749424856,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,pauc,2028,0.0035646989443404165,higher
+NAT_C_ADAPT,V1_C_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,pauc,2029,0.0014787264245095244,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,ap,2027,-0.018091755567621826,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,ap,2028,0.0030808920546009366,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,ap,2029,0.011451812408315276,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,auroc,2027,-0.001955167256050272,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,auroc,2028,-0.007359791012229611,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,auroc,2029,0.002340100876475071,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,bce,2027,0.0030035971452991306,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,bce,2028,0.002491006668488671,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,bce,2029,-0.000871914977259608,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,brier,2027,0.0007777627027776915,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,brier,2028,0.00015862374085506142,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,brier,2029,-0.0003531226894818648,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,pauc,2027,-0.006200265315988718,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,pauc,2028,-0.0012737674596049464,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,pauc,2029,0.002398891636734901,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,ap,2027,-0.018091755567621826,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,ap,2028,0.0030808920546009366,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,ap,2029,0.011451812408315276,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,auroc,2027,-0.001955167256050272,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,auroc,2028,-0.007359791012229611,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,auroc,2029,0.002340100876475071,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,bce,2027,0.01515902726406737,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,bce,2028,0.0035144558478878984,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,bce,2029,0.0027072138717492977,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,brier,2027,0.0012528116870071451,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,brier,2028,0.00013469871274409545,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,brier,2029,5.843495887538491e-05,lower
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,pauc,2027,-0.006200265315988718,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,pauc,2028,-0.0012737674596049464,higher
+HGB24_C,V1_C_HGB_NATIVE,expanded vs historical HGB search (same input),raw,pauc,2029,0.002398891636734901,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.011113713554202154,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2028,-0.0008343659016667448,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2029,-0.02906262803484555,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,-0.007636410666086557,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,-0.0013710211891254653,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,-0.008303881699256888,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2027,0.0009018663557848194,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.002275311716939704,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2029,0.003871746677857696,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.00020816009455702084,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.0005067075484943492,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.001134876258491263,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,-0.009561002139846786,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.007413104076455124,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,-0.008234861829414353,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.011113713554202154,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2028,-0.0008343659016667448,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2029,-0.02906262803484555,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2027,-0.007636410666086557,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2028,-0.0013710211891254653,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2029,-0.008303881699256888,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.012964103624396733,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.002696692443206389,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.0013473729253080657,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.0006652252418819435,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.0005078289658248872,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2029,0.0004498010052649479,lower
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2027,-0.009561002139846786,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.007413104076455124,higher
+NAT_C_K10_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2029,-0.008234861829414353,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2027,0.02456578174704499,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2028,0.024721566775597337,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2029,0.04887184525753696,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2027,0.007343534716975686,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2028,0.002626021135096024,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2029,0.005679421160971199,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2027,-0.004630167685842235,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2028,-0.003997197027153926,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2029,-0.005590640160299087,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0013610037000277159,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2028,-0.001494981216553025,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2029,-0.0020157079616674456,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2027,0.012907442450634687,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2028,0.011484257474201787,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2029,0.02124074557693889,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,ap,2027,0.02456578174704499,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,ap,2028,0.024721566775597337,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,ap,2029,0.04887184525753696,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,auroc,2027,0.007343534716975686,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,auroc,2028,0.002626021135096024,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,auroc,2029,0.005679421160971199,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,bce,2027,-0.004579269601465014,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,bce,2028,-0.003929222825853812,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,bce,2029,-0.005847671097053281,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,brier,2027,-0.0014376206640402053,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,brier,2028,-0.0016044374866696562,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,brier,2029,-0.0020760997201896975,lower
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,pauc,2027,0.012907442450634687,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,pauc,2028,0.011484257474201787,higher
+NAT_C_K10_B16,ADD_C,fixed native vs matched additive (same input),raw,pauc,2029,0.02124074557693889,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.0032578599134221453,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2028,-0.014207935695981999,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2029,-0.03301731712558775,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,-0.009686223725352328,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,-0.0012470237415449503,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,-0.01147925758119761,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2027,0.001306198446058976,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.0008991544012495745,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2029,0.004617547609313294,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.00024783328524854986,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-4.693316730253194e-07,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.001329690258477366,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,-0.010508333279498627,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.004115987145367761,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,-0.008011385347620248,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.0032578599134221453,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2028,-0.014207935695981999,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2029,-0.03301731712558775,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2027,-0.009686223725352328,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2028,-0.0012470237415449503,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2029,-0.01147925758119761,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.01227110955185981,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.0012571571832646067,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.0003095833027285111,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.000646326869598729,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2028,3.1739294618991776e-05,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2029,0.0006584595537005161,lower
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2027,-0.010508333279498627,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.004115987145367761,higher
+NAT_C_K10_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2029,-0.008011385347620248,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2027,0.032421635387825,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2028,0.011347996981282082,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2029,0.04491715616679476,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2027,0.0052937216577099155,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2028,0.002750018582676539,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2029,0.0025040452790304757,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2027,-0.004225835595568078,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2028,-0.0026210397114637962,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2029,-0.004844839228843489,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0013213305093361868,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2028,-0.000988742999731701,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2029,-0.0018208939616813427,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2027,0.011960111310982846,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2028,0.008187140543114424,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2029,0.021464222058732996,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,ap,2027,0.032421635387825,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,ap,2028,0.011347996981282082,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,ap,2029,0.04491715616679476,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,auroc,2027,0.0052937216577099155,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,auroc,2028,0.002750018582676539,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,auroc,2029,0.0025040452790304757,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,bce,2027,-0.0038862755289280904,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,bce,2028,-0.00248968756591203,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,bce,2029,-0.004809881474473726,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,brier,2027,-0.0014187222917569908,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,brier,2028,-0.0010648692262257772,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,brier,2029,-0.0018674411717541292,lower
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,pauc,2027,0.011960111310982846,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,pauc,2028,0.008187140543114424,higher
+NAT_C_K10_B32,ADD_C,fixed native vs matched additive (same input),raw,pauc,2029,0.021464222058732996,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.02209383539064058,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2028,0.0030869098297858777,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2029,-0.016806413314490842,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,-0.0068269199756766374,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,0.00541626736233769,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,-0.006538001713198294,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2027,0.0020182810877117374,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.003306563919682759,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2029,0.0020783582783643617,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.0008050186919158833,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.000513217666516956,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.0006544942835554138,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,-0.013050138248986487,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.0097131424003718,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,-0.004401144642206978,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.02209383539064058,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2028,0.0030869098297858777,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2029,-0.016806413314490842,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2027,-0.0068269199756766374,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2028,0.00541626736233769,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2029,-0.006538001713198294,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.011216016700980436,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.004312822889158935,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.0028548049953134036,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2027,-4.7998013005465245e-05,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.0006598773858175269,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2029,2.792111228486216e-06,lower
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2027,-0.013050138248986487,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.0097131424003718,higher
+NAT_C_K25_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2029,-0.004401144642206978,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2027,0.013585659910606562,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2028,0.02864284250704996,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2029,0.06112805997789167,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2027,0.008153025407385606,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2028,0.00941330968655918,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2029,0.0074453011470297925,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2027,-0.0035137529539153167,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2028,-0.005028449229896981,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2029,-0.0073840285597924216,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0007641451026688534,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2028,-0.0015014913345756317,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2029,-0.002496089936603295,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2027,0.009418306341494986,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2028,0.013784295798118462,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2029,0.025074462764146266,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,ap,2027,0.013585659910606562,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,ap,2028,0.02864284250704996,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,ap,2029,0.06112805997789167,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,auroc,2027,0.008153025407385606,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,auroc,2028,0.00941330968655918,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,auroc,2029,0.0074453011470297925,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,bce,2027,-0.002831182678048716,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,bce,2028,-0.005545353271806358,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,bce,2029,-0.007355103167058619,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,brier,2027,-0.0008203934351637271,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,brier,2028,-0.001756485906662296,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,brier,2029,-0.002523108614226159,lower
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,pauc,2027,0.009418306341494986,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,pauc,2028,0.013784295798118462,higher
+NAT_C_K25_B16,ADD_C,fixed native vs matched additive (same input),raw,pauc,2029,0.025074462764146266,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.005254077263226187,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2028,-0.0009937324824401683,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2029,-0.021291304276597645,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,-0.0031569745172407293,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,0.0019985535909818886,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,-0.005528916897227343,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2027,0.00012315422410308363,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.0024442086068726665,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2029,0.0022409535020981586,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.00031286113678111876,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.00039757549675379505,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.0007966248497892486,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,-0.008630971265832676,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.006025810222706762,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,-0.005640419029937616,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.005254077263226187,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2028,-0.0009937324824401683,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2029,-0.021291304276597645,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2027,-0.0031569745172407293,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2028,0.0019985535909818886,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2029,-0.005528916897227343,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.013519121963616154,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.0027562149209019726,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.002622717339329117,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.0005992065198465873,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.0004152346760892059,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2029,0.00017585550425451568,lower
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2027,-0.008630971265832676,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.006025810222706762,higher
+NAT_C_K25_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2029,-0.005640419029937616,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2027,0.030425418038020957,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2028,0.024562200194823913,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2029,0.05664316901578487,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2027,0.011822970865821514,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2028,0.005995595915203378,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2029,0.008454385963000743,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2027,-0.0054088798175239705,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2028,-0.004166093917086888,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2029,-0.007221433336058625,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2027,-0.001256302657803618,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2028,-0.0013858491648124707,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2029,-0.00235395937036946,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2027,0.013837473324648797,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2028,0.010096963620453425,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2029,0.023835188376415628,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,ap,2027,0.030425418038020957,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,ap,2028,0.024562200194823913,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,ap,2029,0.05664316901578487,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,auroc,2027,0.011822970865821514,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,auroc,2028,0.005995595915203378,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,auroc,2029,0.008454385963000743,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,bce,2027,-0.005134287940684434,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,bce,2028,-0.003988745303549396,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,bce,2029,-0.007123015511074332,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,brier,2027,-0.0013716019420048492,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,brier,2028,-0.001511843196933975,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,brier,2029,-0.0023500452212001297,lower
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,pauc,2027,0.013837473324648797,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,pauc,2028,0.010096963620453425,higher
+NAT_C_K25_B32,ADD_C,fixed native vs matched additive (same input),raw,pauc,2029,0.023835188376415628,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.008047679297025767,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2028,-0.002717715676010646,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2029,-0.028616031447809498,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,-0.0030743460198821015,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,0.002343404113691938,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,-0.0060591305362523995,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2027,0.00036048055473988927,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.0025507072099553996,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2029,0.0024709020617232624,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.0003442236867533602,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.0003452975434526523,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.0008602842366795121,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,-0.008541399804490646,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.00967317428005321,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,-0.002899989568726169,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.008047679297025767,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2028,-0.002717715676010646,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2029,-0.028616031447809498,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2027,-0.0030743460198821015,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2028,0.002343404113691938,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2029,-0.0060591305362523995,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.013127209771735732,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.00296934044721045,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.002319393227229405,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.0005536632866320196,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.000412604390511169,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2029,0.00022942258005088922,lower
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2027,-0.008541399804490646,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.00967317428005321,higher
+NAT_C_K50_B16,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2029,-0.002899989568726169,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2027,0.027631816004221377,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2028,0.022838217001253436,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2029,0.04931844184457301,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2027,0.011905599363180142,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2028,0.006340446437913427,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2029,0.007924172323975687,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2027,-0.005171553486887165,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2028,-0.004272592520169621,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2029,-0.006991484776433521,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0012249401078313765,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2028,-0.001333571211511328,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2029,-0.0022902999834791965,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2027,0.013927044785990828,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2028,0.013744327677799872,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2029,0.026575617837627075,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,ap,2027,0.027631816004221377,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,ap,2028,0.022838217001253436,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,ap,2029,0.04931844184457301,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,auroc,2027,0.011905599363180142,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,auroc,2028,0.006340446437913427,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,auroc,2029,0.007924172323975687,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,bce,2027,-0.004742375748804012,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,bce,2028,-0.004201870829857873,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,bce,2029,-0.00681969139897462,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,brier,2027,-0.0013260587087902814,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,brier,2028,-0.001509212911355938,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,brier,2029,-0.002296478145403756,lower
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,pauc,2027,0.013927044785990828,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,pauc,2028,0.013744327677799872,higher
+NAT_C_K50_B16,ADD_C,fixed native vs matched additive (same input),raw,pauc,2029,0.026575617837627075,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.011986695088490096,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2028,-0.0036481360206913616,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,ap,2029,-0.013312043244103178,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,-0.004872843654268766,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,0.003560506752709136,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,-0.0020774080915247906,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2027,0.0013273844059989992,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.0024238998974012993,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,bce,2029,0.0008132529176108072,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.0005987580258705258,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.00034274534357914277,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.0005731348421437604,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,-0.009866308207016283,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.008776523079860876,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,-0.001652982266501457,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.011986695088490096,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2028,-0.0036481360206913616,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,ap,2029,-0.013312043244103178,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2027,-0.004872843654268766,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2028,0.003560506752709136,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,auroc,2029,-0.0020774080915247906,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.011877714065393286,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.00318586808859031,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.004087262861030172,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.0002475494727535582,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.0004383308315202353,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,brier,2029,-5.041010703300819e-05,lower
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2027,-0.009866308207016283,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.008776523079860876,higher
+NAT_C_K50_B32,HGB24_C,fixed native vs matched-input expanded HGB,raw,pauc,2029,-0.001652982266501457,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2027,0.023692800212757048,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2028,0.02190779665657272,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,ap,2029,0.06462243004827933,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2027,0.010107101728793477,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2028,0.007557549076930625,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,auroc,2029,0.011905894768703296,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2027,-0.004204649635628055,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2028,-0.004145785207615521,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,bce,2029,-0.008649133920545976,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0009704057687142109,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2028,-0.0013310190116378184,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,brier,2029,-0.0025774493780149482,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2027,0.01260213638346519,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2028,0.01284767647760754,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),calibrated,pauc,2029,0.027822625139851787,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,ap,2027,0.023692800212757048,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,ap,2028,0.02190779665657272,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,ap,2029,0.06462243004827933,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,auroc,2027,0.010107101728793477,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,auroc,2028,0.007557549076930625,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,auroc,2029,0.011905894768703296,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,bce,2027,-0.003492880042461566,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,bce,2028,-0.004418398471237733,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,bce,2029,-0.008587561032775387,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,brier,2027,-0.00101994489491182,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,brier,2028,-0.0015349393523650043,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,brier,2029,-0.0025763108324876535,lower
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,pauc,2027,0.01260213638346519,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,pauc,2028,0.01284767647760754,higher
+NAT_C_K50_B32,ADD_C,fixed native vs matched additive (same input),raw,pauc,2029,0.027822625139851787,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,ap,2027,-0.0028484229931233784,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,ap,2028,0.0063716425403166355,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,ap,2029,0.002391973024102656,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,auroc,2027,-0.0001835156387599568,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,auroc,2028,0.0019384332411329641,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,auroc,2029,-0.0017574900255137305,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,bce,2027,-0.0010048841542828757,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,bce,2028,-0.002687328171391404,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,bce,2029,0.00018653738131144126,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,brier,2027,0.00024006029287081815,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,brier,2028,-0.0006050720949579147,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,brier,2029,0.0003495158238845941,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,pauc,2027,0.009404259573239093,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,pauc,2028,0.0039309677091775574,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,calibrated,pauc,2029,0.00022435928215391865,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,ap,2027,-0.0028484229931233784,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,ap,2028,0.0063716425403166355,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,ap,2029,0.002391973024102656,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,auroc,2027,-0.0001835156387599568,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,auroc,2028,0.0019384332411329641,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,auroc,2029,-0.0017574900255137305,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,bce,2027,-0.028688686029010257,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,bce,2028,-0.01410795540068599,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,bce,2029,-0.01942311406929434,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,brier,2027,-0.0009739429766057253,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,brier,2028,-0.0019954583527105677,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,brier,2029,-0.0014776284279069615,lower
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,pauc,2027,0.009404259573239093,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,pauc,2028,0.0039309677091775574,higher
+NAT_F_ADAPT,HGB24_F,primary: adaptive native vs matched-input expanded HGB,raw,pauc,2029,0.00022435928215391865,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,ap,2027,0.00836017895978547,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,ap,2028,0.004983064755929023,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,ap,2029,0.004547571578176313,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,auroc,2027,0.0012827392115518643,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,auroc,2028,-0.005221239571722824,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,auroc,2029,-0.0022385852268487216,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,bce,2027,-0.0001473036656412241,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,bce,2028,0.0022363679414768994,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,bce,2029,0.0018331160121390633,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,brier,2027,-0.00013536045173626055,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,brier,2028,9.966909797519408e-05,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,brier,2029,-9.502020908599973e-05,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,pauc,2027,0.0008096171264494467,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,pauc,2028,-0.004849680003949475,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),calibrated,pauc,2029,-0.003242362635015539,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,ap,2027,0.00836017895978547,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,ap,2028,0.004983064755929023,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,ap,2029,0.004547571578176313,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,auroc,2027,0.0012827392115518643,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,auroc,2028,-0.005221239571722824,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,auroc,2029,-0.0022385852268487216,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,bce,2027,0.00315772660360103,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,bce,2028,0.004878320338475101,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,bce,2029,0.003092164034039474,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,brier,2027,8.715573820983202e-05,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,brier,2028,6.479127598165574e-05,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,brier,2029,-5.382316225062411e-05,lower
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,pauc,2027,0.0008096171264494467,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,pauc,2028,-0.004849680003949475,higher
+NAT_F_ADAPT,NAT_F_K10_B16,primary: adaptive vs fixed k10/b16 (same input),raw,pauc,2029,-0.003242362635015539,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,ap,2027,0.0015692013405940175,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,ap,2028,0.017785297257736477,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,ap,2029,0.009998419250392021,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,auroc,2027,-0.0006546177608948156,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,auroc,2028,-0.0011339332776270084,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,auroc,2029,-0.003744269095517283,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,bce,2027,-0.0008213439358371877,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,bce,2028,-0.0002638141295335378,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,bce,2029,0.001837816937831166,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,brier,2027,-0.000864568891116517,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,brier,2028,-0.000777023605739377,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,brier,2029,-9.20720439303302e-05,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,pauc,2027,0.0018851039506920797,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,pauc,2028,0.009749029310805235,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),calibrated,pauc,2029,-0.0015147043891158285,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,ap,2027,0.0015692013405940175,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,ap,2028,0.017785297257736477,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,ap,2029,0.009998419250392021,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,auroc,2027,-0.0006546177608948156,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,auroc,2028,-0.0011339332776270084,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,auroc,2029,-0.003744269095517283,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,bce,2027,0.004931445230331122,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,bce,2028,0.0022144740211210018,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,bce,2029,0.002783076484409286,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,brier,2027,-0.00038771573932561837,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,brier,2028,-0.0008064926782178766,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,brier,2029,-0.00020754475499041442,lower
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,pauc,2027,0.0018851039506920797,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,pauc,2028,0.009749029310805235,higher
+NAT_F_ADAPT,ADD_F,adaptive native vs matched additive (same input),raw,pauc,2029,-0.0015147043891158285,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,ap,2027,-0.01681562297213912,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,ap,2028,0.0020703050568615655,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,ap,2029,0.0036863340337981443,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,auroc,2027,-0.007854661308453248,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,auroc,2028,-0.0007560828017376675,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,auroc,2029,0.004123991275495009,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,bce,2027,0.00419362606455978,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,bce,2028,0.0003564028527019286,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,bce,2029,0.0014513510486126313,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,brier,2027,0.0008801623133993727,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,brier,2028,-2.5806864058411372e-05,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,brier,2029,0.00021803638431795724,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,pauc,2027,0.0032532939652242243,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,pauc,2028,0.00484180156420233,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),calibrated,pauc,2029,-0.0031026681477825946,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,ap,2027,-0.01681562297213912,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,ap,2028,0.0020703050568615655,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,ap,2029,0.0036863340337981443,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,auroc,2027,-0.007854661308453248,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,auroc,2028,-0.0007560828017376675,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,auroc,2029,0.004123991275495009,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,bce,2027,0.002923567948196565,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,bce,2028,-0.0035392449099603818,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,bce,2029,0.00042637359946620657,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,brier,2027,0.00031422681368588334,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,brier,2028,-0.0008437442570847845,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,brier,2029,-0.00021778373046595773,lower
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,pauc,2027,0.0032532939652242243,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,pauc,2028,0.00484180156420233,higher
+NAT_F_ADAPT,V1_F_HGB_NATIVE,adaptive native vs historical 4-candidate HGB (same input),raw,pauc,2029,-0.0031026681477825946,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,ap,2027,-0.013967199979015743,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,ap,2028,-0.00430133748345507,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,ap,2029,0.0012943610096954883,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,auroc,2027,-0.007671145669693291,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,auroc,2028,-0.0026945160428706316,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,auroc,2029,0.00588148130100874,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,bce,2027,0.005198510218842656,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,bce,2028,0.0030437310240933324,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,bce,2029,0.00126481366730119,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,brier,2027,0.0006401020205285546,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,brier,2028,0.0005792652308995033,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,brier,2029,-0.00013147943956663688,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,pauc,2027,-0.006150965608014869,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,pauc,2028,0.000910833855024773,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),calibrated,pauc,2029,-0.0033270274299365132,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,ap,2027,-0.013967199979015743,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,ap,2028,-0.00430133748345507,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,ap,2029,0.0012943610096954883,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,auroc,2027,-0.007671145669693291,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,auroc,2028,-0.0026945160428706316,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,auroc,2029,0.00588148130100874,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,bce,2027,0.03161225397720682,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,bce,2028,0.010568710490725608,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,bce,2029,0.019849487668760546,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,brier,2027,0.0012881697902916087,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,brier,2028,0.0011517140956257832,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,brier,2029,0.0012598446974410038,lower
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,pauc,2027,-0.006150965608014869,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,pauc,2028,0.000910833855024773,higher
+HGB24_F,V1_F_HGB_NATIVE,expanded vs historical HGB search (same input),raw,pauc,2029,-0.0033270274299365132,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.011208601952908848,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2028,0.0013885777843876124,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2029,-0.0021555985540736566,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,-0.0014662548503118211,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,0.0071596728128557885,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,0.0004810952013349912,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2027,-0.0008575804886416516,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.004923696112868303,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2029,-0.001646578630827622,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.0003754207446070787,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.0007047411929331088,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.00044453603297059385,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,0.008594642446789647,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.008780647713127032,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,0.0034667219171694574,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.011208601952908848,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2028,0.0013885777843876124,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2029,-0.0021555985540736566,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2027,-0.0014662548503118211,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2028,0.0071596728128557885,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2029,0.0004810952013349912,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.03184641263261129,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.01898627573916109,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.022515278103333813,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.0010610987148155573,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.0020602496286922234,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2029,-0.0014238052656563374,lower
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2027,0.008594642446789647,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.008780647713127032,higher
+NAT_F_K10_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2029,0.0034667219171694574,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2027,-0.006790977619191452,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2028,0.012802232501807453,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2029,0.005450847672215708,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2027,-0.00193735697244668,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2028,0.004087306294095816,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2029,-0.0015056838686685614,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2027,-0.0006740402701959636,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2028,-0.002500182071010437,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2029,4.700925692102675e-06,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0007292084393802564,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2028,-0.0008766927037145711,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2029,2.9481651556695354e-06,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2027,0.001075486824242633,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2028,0.01459870931475471,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2029,0.0017276582458997103,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,ap,2027,-0.006790977619191452,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,ap,2028,0.012802232501807453,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,ap,2029,0.005450847672215708,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,auroc,2027,-0.00193735697244668,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,auroc,2028,0.004087306294095816,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,auroc,2029,-0.0015056838686685614,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,bce,2027,0.001773718626730092,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,bce,2028,-0.002663846317354099,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,bce,2029,-0.00030908754963018814,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,brier,2027,-0.0004748714775354504,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,brier,2028,-0.0008712839541995324,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,brier,2029,-0.0001537215927397903,lower
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,pauc,2027,0.001075486824242633,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,pauc,2028,0.01459870931475471,higher
+NAT_F_K10_B16,ADD_F,fixed native vs matched additive (same input),raw,pauc,2029,0.0017276582458997103,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.01389800602744351,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2028,-0.007286115331862519,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2029,-0.01858949137080934,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,-0.0036686497836969645,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,0.0023881329086158365,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,-0.00367449350368787,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2027,-5.324695270350621e-05,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.0024242397087103074,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2029,0.00041400848812706004,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.0007627991580479443,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.00011794303175547555,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.0007904255979579305,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,0.004697256686266749,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.0010010080225802964,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,-0.010442147115890421,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.01389800602744351,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2028,-0.007286115331862519,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2029,-0.01858949137080934,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2027,-0.0036686497836969645,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2028,0.0023881329086158365,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2029,-0.00367449350368787,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.03007089459783671,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.01640947069390919,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.019132269596358498,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.0005952017035712395,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.0015383250714539193,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2029,-0.0009342535630838256,lower
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2027,0.004697256686266749,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.0010010080225802964,higher
+NAT_F_K10_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2029,-0.010442147115890421,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2027,-0.009480381693726114,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2028,0.004127539385557322,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2029,-0.010983045144519976,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2027,-0.004139751905831823,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2028,-0.000684233610144136,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2029,-0.005661272573691423,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2027,0.0001302932657421818,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2028,-7.256668524413534e-07,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2029,0.0020652880446467847,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0003418300259393908,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2028,-0.00028989454253693786,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2029,0.00034883773014300623,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2027,-0.002821898936280265,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2028,0.006819069624207974,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2029,-0.012181210787160168,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,ap,2027,-0.009480381693726114,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,ap,2028,0.004127539385557322,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,ap,2029,-0.010983045144519976,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,auroc,2027,-0.004139751905831823,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,auroc,2028,-0.000684233610144136,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,auroc,2029,-0.005661272573691423,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,bce,2027,0.0035492366615046678,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,bce,2028,-8.704127210219792e-05,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,bce,2029,0.0030739209573451276,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,brier,2027,-8.974466291132577e-06,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,brier,2028,-0.00034935939696122825,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,brier,2029,0.00033583010983272155,lower
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,pauc,2027,-0.002821898936280265,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,pauc,2028,0.006819069624207974,higher
+NAT_F_K10_B32,ADD_F,fixed native vs matched additive (same input),raw,pauc,2029,-0.012181210787160168,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.007271786479736697,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2028,0.006251472908765043,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2029,-0.00443819526827971,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,0.002142739991503939,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,-0.00095201208780471,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,0.0010510241055551317,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2027,-0.0025240154530556946,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.002342065473785293,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2029,-4.622025847206279e-05,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.0002167974198634473,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.0006311958491541161,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.0006335356157742347,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,0.013134307523640087,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.004386804272593858,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,-0.0016127363649284243,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.007271786479736697,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2028,0.006251472908765043,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2029,-0.00443819526827971,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2027,0.002142739991503939,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2028,-0.00095201208780471,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2029,0.0010510241055551317,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.03236629687285081,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.014404488264606607,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.02020066853566213,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.0010682739939352273,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.0019298632328046128,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2029,-0.0012304243014779129,lower
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2027,0.013134307523640087,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.004386804272593858,higher
+NAT_F_K25_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2029,-0.0016127363649284243,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2027,-0.002854162146019301,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2028,0.017665127626184884,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2029,0.003168250958009655,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2027,0.0016716378693690803,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2028,-0.0040243786065646825,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2029,-0.0009357549644484209,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2027,-0.0023404752346100066,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2028,8.144856807257295e-05,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2029,0.001605059298047662,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0008878317641238878,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2028,-0.0008031473599355785,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2029,0.0001919477479593104,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2027,0.005615151901093074,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2028,0.010204865874221536,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2029,-0.0033518000361981715,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,ap,2027,-0.002854162146019301,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,ap,2028,0.017665127626184884,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,ap,2029,0.003168250958009655,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,auroc,2027,0.0016716378693690803,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,auroc,2028,-0.0040243786065646825,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,auroc,2029,-0.0009357549644484209,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,bce,2027,0.001253834386490571,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,bce,2028,0.001917941157200384,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,bce,2029,0.0020055220180414945,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,brier,2027,-0.00048204675665512037,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,brier,2028,-0.0007408975583119218,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,brier,2029,3.965937143863424e-05,lower
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,pauc,2027,0.005615151901093074,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,pauc,2028,0.010204865874221536,higher
+NAT_F_K25_B16,ADD_F,fixed native vs matched additive (same input),raw,pauc,2029,-0.0033518000361981715,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.004866443205971072,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2028,0.00816472997802209,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2029,0.001960386849570228,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,0.002448113659990314,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,0.002165611288135416,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,0.001135713874887423,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2027,-0.002559785794156555,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.0026914155693275182,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2029,-0.0019437270123167094,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.00040151168634313533,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.0005885273636677193,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.00023349143461052352,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,0.008399245206087147,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.0018627887614046656,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,0.00025862559439970845,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.004866443205971072,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2028,0.00816472997802209,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2029,0.001960386849570228,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2027,0.002448113659990314,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2028,0.002165611288135416,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2029,0.001135713874887423,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.03189598166616403,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.015904841087813315,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.02196012284016563,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.0008919133850161312,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.002076489692119418,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2029,-0.0016592990996363646,lower
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2027,0.008399245206087147,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.0018627887614046656,higher
+NAT_F_K25_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2029,0.00025862559439970845,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2027,-0.00044881887225367567,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2028,0.01957838469544193,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2029,0.009566833075859593,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2027,0.0019770115378554554,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2028,-0.0009067552306245563,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2029,-0.0008510651951161297,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2027,-0.002376245575710867,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2028,-0.00026790152746965223,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2029,-0.0002924474557969847,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0007031174976441998,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2028,-0.0007604788744491817,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2029,-0.0002080964332044008,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2027,0.0008800895835401334,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2028,0.007680850363032343,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2029,-0.0014804380768700387,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,ap,2027,-0.00044881887225367567,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,ap,2028,0.01957838469544193,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,ap,2029,0.009566833075859593,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,auroc,2027,0.0019770115378554554,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,auroc,2028,-0.0009067552306245563,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,auroc,2029,-0.0008510651951161297,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,bce,2027,0.0017241495931773487,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,bce,2028,0.00041758833399367645,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,bce,2029,0.00024606771353799517,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,brier,2027,-0.00030568614773602426,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,brier,2028,-0.0008875240176267271,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,brier,2029,-0.0003892154267198175,lower
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,pauc,2027,0.0008800895835401334,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,pauc,2028,0.007680850363032343,higher
+NAT_F_K25_B32,ADD_F,fixed native vs matched additive (same input),raw,pauc,2029,-0.0014804380768700387,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2027,-0.002221723726968161,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2028,0.006741460897868201,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2029,0.009596562387391261,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,0.0012798698587911383,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,0.002680127305060842,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,0.0009948998553117594,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2027,-0.0013638005091277383,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.0034711098604224,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2029,-0.0009403547685019609,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.00036980383876164535,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.0007344312318632307,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2029,9.32085978579758e-05,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,0.012016662040403192,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.004075923751435506,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,0.004376635555415231,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2027,-0.002221723726968161,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2028,0.006741460897868201,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2029,0.009596562387391261,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2027,0.0012798698587911383,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2028,0.002680127305060842,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2029,0.0009948998553117594,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.029145441549954465,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.014677991476530844,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.020228354711312124,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.0007309910871098127,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.0021348751781181535,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2029,-0.0017491623811663193,lower
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2027,0.012016662040403192,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.004075923751435506,higher
+NAT_F_K50_B16,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2029,0.004376635555415231,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2027,0.002195900606749235,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2028,0.018155115615288042,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2029,0.017203008613680626,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2027,0.0008087677366562795,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2028,-0.0003922392136991304,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2029,-0.0009918792146917932,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2027,-0.0011802602906820503,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2028,-0.001047595818564534,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2029,0.0007109247880177638,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0007348253452256898,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2028,-0.000906382742644693,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2029,-0.0003483792699569485,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2027,0.0044975064178561786,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2028,0.009893985353063184,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2029,0.0026375718841454843,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,ap,2027,0.002195900606749235,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,ap,2028,0.018155115615288042,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,ap,2029,0.017203008613680626,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,auroc,2027,0.0008087677366562795,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,auroc,2028,-0.0003922392136991304,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,auroc,2029,-0.0009918792146917932,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,bce,2027,0.004474689709386914,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,bce,2028,0.0016444379452761476,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,bce,2029,0.001977835842391501,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,brier,2027,-0.00014476384982970575,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,brier,2028,-0.0009459095036254625,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,brier,2029,-0.00047907870824977217,lower
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,pauc,2027,0.0044975064178561786,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,pauc,2028,0.009893985353063184,higher
+NAT_F_K50_B16,ADD_F,fixed native vs matched additive (same input),raw,pauc,2029,0.0026375718841454843,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2027,0.0010073568999361404,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2028,0.0018638121566181276,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,ap,2029,-0.0023712326700313646,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2027,-0.00128260446965911,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2028,0.00040861515654755376,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,auroc,2029,0.0024519655273324004,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2027,-0.0014796399237877733,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2028,-0.0010570630000477643,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,bce,2029,-0.0014338778738876845,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2027,0.0001515704510812732,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2028,-0.00011453310223528274,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,brier,2029,0.0002357333744187201,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2027,0.014099848904697398,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2028,0.0003410142850411857,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,calibrated,pauc,2029,-0.0020790941770709725,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2027,0.0010073568999361404,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2028,0.0018638121566181276,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,ap,2029,-0.0023712326700313646,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2027,-0.00128260446965911,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2028,0.00040861515654755376,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,auroc,2029,0.0024519655273324004,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2027,-0.029265235710169313,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2028,-0.011937560137718378,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,bce,2029,-0.020032592655139736,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2027,-0.001069186714915786,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2028,-0.0014885916391434648,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,brier,2029,-0.001535305034611134,lower
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2027,0.014099848904697398,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2028,0.0003410142850411857,higher
+NAT_F_K50_B32,HGB24_F,fixed native vs matched-input expanded HGB,raw,pauc,2029,-0.0020790941770709725,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2027,0.005424981233653536,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2028,0.013277466874037969,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,ap,2029,0.0052352135562580004,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2027,-0.0017537065917939687,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2028,-0.0026637513622124187,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,auroc,2029,0.0004651864573288478,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2027,-0.0012960997053420853,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2028,0.0013664510418101017,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,bce,2029,0.00021740168263204018,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2027,-0.0009530587329060619,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2028,-0.00028648461301674505,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,brier,2029,-0.0002058544933962042,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2027,0.006580693282150385,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2028,0.006159075886668863,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),calibrated,pauc,2029,-0.0038181578483407197,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,ap,2027,0.005424981233653536,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,ap,2028,0.013277466874037969,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,ap,2029,0.0052352135562580004,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,auroc,2027,-0.0017537065917939687,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,auroc,2028,-0.0026637513622124187,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,auroc,2029,0.0004651864573288478,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,bce,2027,0.0043548955491720664,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,bce,2028,0.004384869284088613,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,bce,2029,0.0021735978985638893,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,brier,2027,-0.0004829594776356791,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,brier,2028,-0.00029962596465077374,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,brier,2029,-0.000265221361694587,lower
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,pauc,2027,0.006580693282150385,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,pauc,2028,0.006159075886668863,higher
+NAT_F_K50_B32,ADD_F,fixed native vs matched additive (same input),raw,pauc,2029,-0.0038181578483407197,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,ap,2027,0.06312813849449639,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,ap,2028,0.06120056486790271,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,ap,2029,0.07098721995904139,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,auroc,2027,0.007119882357250695,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,auroc,2028,0.018544636099139367,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,auroc,2029,0.008993361299087343,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,bce,2027,-0.006136461430084533,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,bce,2028,-0.009478856649710626,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,bce,2029,-0.008528370574536481,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,brier,2027,-0.002128920230046738,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,brier,2028,-0.0025562676637654186,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,brier,2029,-0.0025550462028486806,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,pauc,2027,0.03083061570326362,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,pauc,2028,0.032621135372255416,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,calibrated,pauc,2029,0.0304873029177134,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,ap,2027,0.06312813849449639,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,ap,2028,0.06120056486790271,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,ap,2029,0.07098721995904139,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,auroc,2027,0.007119882357250695,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,auroc,2028,0.018544636099139367,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,auroc,2029,0.008993361299087343,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,bce,2027,-0.004171587495661738,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,bce,2028,-0.010359683597610886,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,bce,2029,-0.008707572893181026,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,brier,2027,-0.0019997283449104883,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,brier,2028,-0.0025215550300775047,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,brier,2029,-0.0025684211140186153,lower
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,pauc,2027,0.03083061570326362,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,pauc,2028,0.032621135372255416,higher
+NAT_F_K10_B16,NAT_C_K10_B16,cross-input: full vs compact at identical capacity,raw,pauc,2029,0.0304873029177134,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,ap,2027,0.05258288077918172,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,ap,2028,0.06589944154596783,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,ap,2029,0.05850801623304791,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,auroc,2027,0.006967300483131322,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,auroc,2028,0.0136490987473189,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,auroc,2029,0.008013148476005205,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,bce,2027,-0.005736459984420544,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,bce,2028,-0.00835555756124276,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,bce,2029,-0.007213584387037397,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,brier,2027,-0.0017812150072974015,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,brier,2028,-0.0024757077194091093,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,brier,2029,-0.002403970637847447,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,pauc,2027,0.027880561082392563,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,pauc,2028,0.028138612612796043,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,calibrated,pauc,2029,0.016354957402859416,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,ap,2027,0.05258288077918172,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,ap,2028,0.06589944154596783,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,ap,2029,0.05850801623304791,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,auroc,2027,0.006967300483131322,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,auroc,2028,0.0136490987473189,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,auroc,2029,0.008013148476005205,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,bce,2027,-0.0030890635334240857,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,bce,2028,-0.009222413812300767,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,bce,2029,-0.006362354008785265,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,brier,2027,-0.001552729705949385,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,brier,2028,-0.0025391987332830795,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,brier,2029,-0.0022875279598816717,lower
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,pauc,2027,0.027880561082392563,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,pauc,2028,0.028138612612796043,higher
+NAT_F_K10_B32,NAT_C_K10_B32,cross-input: full vs compact at identical capacity,raw,pauc,2029,0.016354957402859416,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,ap,2027,0.07804507580410697,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,ap,2028,0.062142184260827515,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,ap,2029,0.05644840852448063,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,auroc,2027,0.009919386508656536,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,auroc,2028,0.0036456626470157127,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,auroc,2029,0.00779741021724889,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,bce,2027,-0.008919311126425494,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,bce,2028,-0.005865973807884561,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,bce,2029,-0.005134623802687588,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,brier,2027,-0.002884402152149232,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,brier,2028,-0.002476212201963819,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,brier,2029,-0.0018856646451091905,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,pauc,2027,0.03885941688925376,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,pauc,2028,0.025927253607805567,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,calibrated,pauc,2029,0.021574127448408142,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,ap,2027,0.07804507580410697,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,ap,2028,0.062142184260827515,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,ap,2029,0.05644840852448063,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,auroc,2027,0.009919386508656536,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,auroc,2028,0.0036456626470157127,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,auroc,2029,0.00779741021724889,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,bce,2027,-0.006439558659317557,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,bce,2028,-0.004161765677103857,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,bce,2029,-0.004885531255504005,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,brier,2027,-0.0026241308529066365,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,brier,2028,-0.0022391202141972544,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,brier,2029,-0.001928031255803729,lower
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,pauc,2027,0.03885941688925376,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,pauc,2028,0.025927253607805567,higher
+NAT_F_K25_B16,NAT_C_K25_B16,cross-input: full vs compact at identical capacity,raw,pauc,2029,0.021574127448408142,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,ap,2027,0.0636106609504582,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,ap,2028,0.06813608364231061,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,ap,2029,0.06733188160443737,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,auroc,2027,0.006554814718707003,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,auroc,2028,0.01018099979431164,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,auroc,2029,0.0068730151706102305,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,bce,2027,-0.007059954603917701,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,bce,2028,-0.007077679216236879,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,bce,2029,-0.007194725780266031,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,brier,2027,-0.0022075303305347793,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,brier,2028,-0.0025491858862405833,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,brier,2029,-0.0024278393925067365,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,pauc,2027,0.02970518758854701,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,pauc,2028,0.02709057027428141,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,calibrated,pauc,2029,0.024684763795466913,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,ap,2027,0.0636106609504582,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,ap,2028,0.06813608364231061,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,ap,2029,0.06733188160443737,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,auroc,2027,0.006554814718707003,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,auroc,2028,0.01018099979431164,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,auroc,2029,0.0068730151706102305,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,bce,2027,-0.0036661381899950607,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,bce,2028,-0.007218726468567527,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,bce,2029,-0.006877073215991791,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,brier,2027,-0.0018965617371464183,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,brier,2028,-0.0026303893832403807,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,brier,2029,-0.0025299694469882103,lower
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,pauc,2027,0.02970518758854701,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,pauc,2028,0.02709057027428141,higher
+NAT_F_K25_B32,NAT_C_K25_B32,cross-input: full vs compact at identical capacity,raw,pauc,2029,0.024684763795466913,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,ap,2027,0.06904898246326069,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,ap,2028,0.0684367977557272,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,ap,2029,0.08229278431347026,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,auroc,2027,0.005303942420149199,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,auroc,2028,0.010350665288527017,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,auroc,2029,0.007262414790059624,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,bce,2027,-0.00610129564952569,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,bce,2028,-0.007750874904249028,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,bce,2029,-0.006421302096076387,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,brier,2027,-0.0022706007280885107,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,brier,2028,-0.0027473677077372374,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,brier,2029,-0.0026317816161495478,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,pauc,2027,0.033233032961521025,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,pauc,2028,0.025656341206965805,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,calibrated,pauc,2029,0.02606234429527099,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,ap,2027,0.06904898246326069,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,ap,2028,0.0684367977557272,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,ap,2029,0.08229278431347026,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,auroc,2027,0.005303942420149199,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,auroc,2028,0.010350665288527017,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,auroc,2029,0.007262414790059624,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,bce,2027,-0.0013075102656659177,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,bce,2028,-0.005778751330976578,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,bce,2029,-0.005448629199237998,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,brier,2027,-0.0017811826724546675,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,brier,2028,-0.002691405154817153,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,brier,2029,-0.0026733998043145385,lower
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,pauc,2027,0.033233032961521025,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,pauc,2028,0.025656341206965805,higher
+NAT_F_K50_B16,NAT_C_K50_B16,cross-input: full vs compact at identical capacity,raw,pauc,2029,0.02606234429527099,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,ap,2027,0.07621707888162932,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,ap,2028,0.06448956935915784,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,ap,2029,0.05502100105234131,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,auroc,2027,0.004539965726085615,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,auroc,2028,0.0068620505009965305,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,auroc,2029,0.004737758017352656,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,bce,2027,-0.007184038915444835,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,bce,2028,-0.005463635356428492,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,bce,2029,-0.005257176057349655,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,brier,2027,-0.0027433684548860485,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,brier,2028,-0.002130021777982799,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,brier,2029,-0.0022021074450530517,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,pauc,2027,0.03664112822834087,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,pauc,2028,0.022818082940763817,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,calibrated,pauc,2029,0.018359607260560074,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,ap,2027,0.07621707888162932,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,ap,2028,0.06448956935915784,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,ap,2029,0.05502100105234131,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,auroc,2027,0.004539965726085615,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,auroc,2028,0.0068620505009965305,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,auroc,2029,0.004737758017352656,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,bce,2027,-0.0026768001322232116,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,bce,2028,-0.0028217923507842524,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,bce,2029,-0.003484997509264842,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,brier,2027,-0.0024254921141391023,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,brier,2028,-0.002019395174833398,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,brier,2029,-0.002179709770675456,lower
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,pauc,2027,0.03664112822834087,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,pauc,2028,0.022818082940763817,higher
+NAT_F_K50_B32,NAT_C_K50_B32,cross-input: full vs compact at identical capacity,raw,pauc,2029,0.018359607260560074,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,ap,2027,0.06686574530537964,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,ap,2028,0.06929659139234745,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,ap,2029,0.0671979926129862,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,auroc,2027,0.003423119106524042,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,auroc,2028,0.0091244054367845,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,auroc,2029,0.0013501857473146028,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,bce,2027,-0.00560670928853943,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,bce,2028,-0.007136352128582421,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,bce,2029,-0.003887869133834737,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,brier,2027,-0.0023700213176958487,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,brier,2028,-0.002561992978027408,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,brier,2029,-0.0021219095747836633,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,pauc,2027,0.028139582868126123,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,pauc,2028,0.030346093040815703,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,calibrated,pauc,2029,0.019930243665508884,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,ap,2027,0.06686574530537964,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,ap,2028,0.06929659139234745,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,ap,2029,0.0671979926129862,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,auroc,2027,0.003423119106524042,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,auroc,2028,0.0091244054367845,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,auroc,2029,0.0013501857473146028,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,bce,2027,-0.0005485309433492236,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,bce,2028,-0.004954152432884967,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,bce,2029,-0.0031857292317872266,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,brier,2027,-0.0019994689605359814,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,brier,2028,-0.0023843810333675566,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,brier,2029,-0.0021020918670727126,lower
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,pauc,2027,0.028139582868126123,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,pauc,2028,0.030346093040815703,higher
+NAT_F_ADAPT,NAT_C_ADAPT,cross-input: adaptive full vs adaptive compact,raw,pauc,2029,0.019930243665508884,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,ap,2027,0.09448489786073283,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,ap,2028,0.07311989914169259,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,ap,2029,0.11440821754436264,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,auroc,2027,0.01640077404667306,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,auroc,2028,0.017083350940139574,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,auroc,2029,0.016178466328727104,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,bce,2027,-0.010092588845730804,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,bce,2028,-0.010975871605854115,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,bce,2029,-0.014123711660527671,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,brier,2027,-0.0027607154906941975,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,brier,2028,-0.0031745561766038724,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,brier,2029,-0.004573702329671796,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,pauc,2027,0.042662571329655674,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,pauc,2028,0.029506683531702493,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,calibrated,pauc,2029,0.05000039024875258,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,ap,2027,0.09448489786073283,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,ap,2028,0.07311989914169259,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,ap,2029,0.11440821754436264,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,auroc,2027,0.01640077404667306,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,auroc,2028,0.017083350940139574,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,auroc,2029,0.016178466328727104,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,bce,2027,-0.010524575723856844,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,bce,2028,-0.011625060106110599,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,bce,2029,-0.014246156440604119,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,brier,2027,-0.0029624775314152432,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,brier,2028,-0.0032547085625476285,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,brier,2029,-0.0044907992414685224,lower
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,pauc,2027,0.042662571329655674,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,pauc,2028,0.029506683531702493,higher
+ADD_F,ADD_C,cross-input: full vs compact additive,raw,pauc,2029,0.05000039024875258,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,ap,2027,0.06322302689320308,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,ap,2028,0.05897762118184835,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,ap,2029,0.0440801904782695,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,auroc,2027,0.0009497265414759593,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,auroc,2028,0.010013942097158113,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,auroc,2029,0.00020838439849546475,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,bce,2027,-0.004377014585658062,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,bce,2028,-0.006830472253782027,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,bce,2029,-0.0030100452658511634,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,brier,2027,-0.002296180880096796,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,brier,2028,-0.002358234019326659,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,brier,2029,-0.0018647059773280114,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,pauc,2027,0.012674971116627187,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,pauc,2028,0.03125359173558351,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,calibrated,pauc,2029,0.01878571917112959,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,ap,2027,0.06322302689320308,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,ap,2028,0.05897762118184835,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,ap,2029,0.0440801904782695,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,auroc,2027,0.0009497265414759593,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,auroc,2028,0.010013942097158113,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,auroc,2029,0.00020838439849546475,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,bce,2027,0.014710721512552816,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,bce,2028,0.005929899698343816,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,bce,2029,0.012460332284844722,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,brier,2027,-0.0016038548719768744,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,brier,2028,-0.0009691343672101685,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,brier,2029,-0.00069481484309733,lower
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,pauc,2027,0.012674971116627187,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,pauc,2028,0.03125359173558351,higher
+HGB24_F,HGB24_C,cross-input: full vs compact expanded HGB,raw,pauc,2029,0.01878571917112959,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,ap,2027,-0.06971416829850302,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,ap,2028,-0.06292494885203082,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,ap,2029,-0.06480601958888355,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,auroc,2027,-0.0036066347452839986,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,auroc,2028,-0.0071859721956515354,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,auroc,2029,-0.0031076757728283333,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,bce,2027,0.004601825134256554,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,bce,2028,0.004449023957191017,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,bce,2029,0.004074406515146178,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,brier,2027,0.002610081610566667,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,brier,2028,0.0019569208830694934,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,brier,2029,0.0024714253986682574,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,pauc,2027,-0.01873532329488703,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,pauc,2028,-0.026415125331638145,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),calibrated,pauc,2029,-0.019705884383354966,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,ap,2027,-0.06971416829850302,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,ap,2028,-0.06292494885203082,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,ap,2029,-0.06480601958888355,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,auroc,2027,-0.0036066347452839986,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,auroc,2028,-0.0071859721956515354,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,auroc,2029,-0.0031076757728283333,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,bce,2027,-0.028140155085661034,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,bce,2028,-0.009153802967801022,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,bce,2029,-0.016237384837507113,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,brier,2027,0.001025525983930256,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,brier,2028,0.000388922680656989,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,brier,2029,0.0006244634391657511,lower
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,pauc,2027,-0.01873532329488703,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,pauc,2028,-0.026415125331638145,higher
+NAT_C_ADAPT,HGB24_F,cross-input: adaptive compact native vs full expanded HGB (not same-input),raw,pauc,2029,-0.019705884383354966,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,ap,2027,0.007271501488914034,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,ap,2028,-0.005956373144290095,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,ap,2029,0.013325595121388367,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,auroc,2027,0.0005558847748479145,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,auroc,2028,-0.0005853310877356188,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,auroc,2029,0.0010537860153670975,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,bce,2027,-0.0006295754273743237,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,bce,2028,0.0009434373892281134,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,bce,2029,-0.0014918035331076274,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,brier,2027,-0.0005156467235564455,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,brier,2028,0.0002735355390442798,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,brier,2029,-0.0006635454725355955,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,pauc,2027,0.00027899534293174266,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,pauc,2028,0.0013204984589052504,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),calibrated,pauc,2029,0.007835653934759712,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,ap,2027,0.007271501488914034,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,ap,2028,-0.005956373144290095,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,ap,2029,0.013325595121388367,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,auroc,2027,0.0005558847748479145,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,auroc,2028,-0.0005853310877356188,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,auroc,2029,0.0010537860153670975,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,bce,2027,-0.0006202301123829079,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,bce,2028,0.0008900016162523283,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,bce,2029,-0.0018187255972243188,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,brier,2027,-0.00047664018807859476,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,brier,2028,0.0002986756110870195,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,brier,2029,-0.0007200939697219744,lower
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,pauc,2027,0.00027899534293174266,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,pauc,2028,0.0013204984589052504,higher
+ALN_FREQ_C,ALN_FAST_C,primary: aligned Frequency10 vs aligned FAST (same input),raw,pauc,2029,0.007835653934759712,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,ap,2027,0.002551165837904268,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,ap,2028,-0.009135432283800204,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,ap,2029,-0.003794024278655883,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,auroc,2027,0.0021860740799554135,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,auroc,2028,-0.0013994012537495992,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,auroc,2029,-0.003900363288165787,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,bce,2027,-0.0003648144669231024,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,bce,2028,0.0001227034935024629,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,bce,2029,0.0009575109969137685,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,brier,2027,0.00017563945218260213,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,brier,2028,6.143568974173452e-05,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,brier,2029,0.0003206846098000732,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,pauc,2027,-0.0009858990512796595,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,pauc,2028,7.288197197385937e-05,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,calibrated,pauc,2029,-0.0038089780692506237,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,ap,2027,0.002551165837904268,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,ap,2028,-0.009135432283800204,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,ap,2029,-0.003794024278655883,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,auroc,2027,0.0021860740799554135,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,auroc,2028,-0.0013994012537495992,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,auroc,2029,-0.003900363288165787,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,bce,2027,-0.0005325772233692738,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,bce,2028,0.0002215459507829698,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,bce,2029,0.001537149965698703,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,brier,2027,0.0001567732579825648,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,brier,2028,6.313126894524207e-05,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,brier,2029,0.00040620719195227917,lower
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,pauc,2027,-0.0009858990512796595,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,pauc,2028,7.288197197385937e-05,higher
+ALN_FAST_C,V2_REG_FAST,primary: aligned FAST vs v2 reference FAST,raw,pauc,2029,-0.0038089780692506237,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,ap,2027,0.005828529964336471,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,ap,2028,0.0009245696304477358,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,ap,2029,0.0013972085805658008,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,auroc,2027,0.003870547045216388,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,auroc,2028,-0.00022940805731774816,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,auroc,2029,0.0004222886587247343,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,bce,2027,-0.0012038437755279296,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,bce,2028,-2.507111278085561e-05,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,bce,2029,-2.273976083960738e-05,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,brier,2027,-0.00031374814617077945,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,brier,2028,-7.660427679839765e-05,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,brier,2029,-0.00010971255335972402,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,pauc,2027,0.0012062687436945607,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,pauc,2028,0.00322041466586398,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,calibrated,pauc,2029,0.0007098300837905525,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,ap,2027,0.005828529964336471,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,ap,2028,0.0009245696304477358,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,ap,2029,0.0013972085805658008,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,auroc,2027,0.003870547045216388,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,auroc,2028,-0.00022940805731774816,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,auroc,2029,0.0004222886587247343,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,bce,2027,-0.0013557643599887148,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,bce,2028,-0.00019116370567562324,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,bce,2029,-0.00015471598383651197,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,brier,2027,-0.0003116549716694478,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,brier,2028,-0.00012866733115372148,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,brier,2029,-0.00013859129740687037,lower
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,pauc,2027,0.0012062687436945607,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,pauc,2028,0.00322041466586398,higher
+ALN_FREQ_C,V2_REG_FREQ,primary: aligned Frequency10 vs v2 reference Frequency10,raw,pauc,2029,0.0007098300837905525,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,ap,2027,-0.003881613576947829,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,ap,2028,0.00016391540470983568,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,ap,2029,-0.014836909163525647,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,auroc,2027,0.00029678502515162464,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,auroc,2028,0.002895652309879204,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,auroc,2029,-0.004234138041637081,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,bce,2027,0.0009587673408517072,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,bce,2028,-0.0002407145638975705,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,bce,2029,0.0018451888134182748,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,brier,2027,0.0005636336355482677,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,brier,2028,4.64334748992018e-05,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,brier,2029,0.0005684050937211915,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,pauc,2027,-0.001156503135596787,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,pauc,2028,0.0001663892006652512,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,calibrated,pauc,2029,-0.008529626900249276,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,ap,2027,-0.003881613576947829,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,ap,2028,0.00016391540470983568,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,ap,2029,-0.014836909163525647,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,auroc,2027,0.00029678502515162464,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,auroc,2028,0.002895652309879204,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,auroc,2029,-0.004234138041637081,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,bce,2027,0.0009196544384281746,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,bce,2028,-0.0004547970365579024,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,bce,2029,0.0023217222545758864,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,brier,2027,0.0005151923725651084,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,brier,2028,-4.666480837431375e-05,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,brier,2029,0.0006093429630616987,lower
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,pauc,2027,-0.001156503135596787,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,pauc,2028,0.0001663892006652512,higher
+ALN_FAST_C,NAT_C_K10_B16,aligned FAST vs native compact k10/b16,raw,pauc,2029,-0.008529626900249276,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,ap,2027,0.003389887911966205,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,ap,2028,-0.005792457739580259,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,ap,2029,-0.0015113140421372795,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,auroc,2027,0.0008526697999995392,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,auroc,2028,0.0023103212221435854,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,auroc,2029,-0.0031803520262699836,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,bce,2027,0.0003291919134773835,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,bce,2028,0.0007027228253305429,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,bce,2029,0.0003533852803106474,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,brier,2027,4.79869119918222e-05,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,brier,2028,0.0003199690139434816,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,brier,2029,-9.514037881440396e-05,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,pauc,2027,-0.0008775077926650443,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,pauc,2028,0.0014868876595705016,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,calibrated,pauc,2029,-0.0006939729654895643,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,ap,2027,0.003389887911966205,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,ap,2028,-0.005792457739580259,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,ap,2029,-0.0015113140421372795,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,auroc,2027,0.0008526697999995392,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,auroc,2028,0.0023103212221435854,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,auroc,2029,-0.0031803520262699836,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,bce,2027,0.0002994243260452667,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,bce,2028,0.00043520457969442594,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,bce,2029,0.0005029966573515676,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,brier,2027,3.8552184486513597e-05,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,brier,2028,0.00025201080271270576,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,brier,2029,-0.00011075100666027571,lower
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,pauc,2027,-0.0008775077926650443,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,pauc,2028,0.0014868876595705016,higher
+ALN_FREQ_C,NAT_C_K10_B16,aligned Frequency10 vs native compact k10/b16,raw,pauc,2029,-0.0006939729654895643,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,ap,2027,0.027955669659011195,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,ap,2028,0.018929109036017078,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,ap,2029,0.04736053121539968,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,auroc,2027,0.008196204516975225,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,auroc,2028,0.004936342357239609,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,auroc,2029,0.002499069134701215,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,bce,2027,-0.004300975772364851,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,bce,2028,-0.003294474201823383,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,bce,2029,-0.00523725487998844,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,brier,2027,-0.0013130167880358937,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,brier,2028,-0.0011750122026095433,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,brier,2029,-0.0021108483404818495,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,pauc,2027,0.012029934657969643,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,pauc,2028,0.012971145133772288,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,calibrated,pauc,2029,0.020546772611449327,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,ap,2027,0.027955669659011195,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,ap,2028,0.018929109036017078,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,ap,2029,0.04736053121539968,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,auroc,2027,0.008196204516975225,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,auroc,2028,0.004936342357239609,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,auroc,2029,0.002499069134701215,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,bce,2027,-0.004279845275419747,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,bce,2028,-0.003494018246159386,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,bce,2029,-0.005344674439701713,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,brier,2027,-0.0013990684795536917,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,brier,2028,-0.0013524266839569504,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,brier,2029,-0.002186850726849973,lower
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,pauc,2027,0.012029934657969643,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,pauc,2028,0.012971145133772288,higher
+ALN_FREQ_C,ADD_C,aligned Frequency10 vs compact additive,raw,pauc,2029,0.020546772611449327,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,ap,2027,0.02068416817009716,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,ap,2028,0.024885482180307172,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,ap,2029,0.034034936094011314,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,auroc,2027,0.007640319742127311,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,auroc,2028,0.005521673444975228,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,auroc,2029,0.0014452831193341176,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,bce,2027,-0.0036714003449905275,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,bce,2028,-0.004237911591051496,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,bce,2029,-0.0037454513468808126,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,brier,2027,-0.0007973700644794482,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,brier,2028,-0.001448547741653823,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,brier,2029,-0.001447302867946254,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,pauc,2027,0.0117509393150379,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,pauc,2028,0.011650646674867038,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,calibrated,pauc,2029,0.012711118676689614,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,ap,2027,0.02068416817009716,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,ap,2028,0.024885482180307172,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,ap,2029,0.034034936094011314,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,auroc,2027,0.007640319742127311,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,auroc,2028,0.005521673444975228,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,auroc,2029,0.0014452831193341176,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,bce,2027,-0.003659615163036839,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,bce,2028,-0.004384019862411714,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,bce,2029,-0.0035259488424773944,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,brier,2027,-0.000922428291475097,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,brier,2028,-0.00165110229504397,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,brier,2029,-0.0014667567571279988,lower
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,pauc,2027,0.0117509393150379,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,pauc,2028,0.011650646674867038,higher
+ALN_FAST_C,ADD_C,aligned FAST vs compact additive,raw,pauc,2029,0.012711118676689614,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,ap,2027,-0.007723825642235949,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,ap,2028,-0.006626823641247004,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,ap,2029,-0.03057394207698283,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,auroc,2027,-0.006783740866087018,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,auroc,2028,0.00093930003301812,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,auroc,2029,-0.011484233725526871,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,bce,2027,0.001231058269262203,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,bce,2028,-0.0015725888916091613,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,bce,2029,0.004225131958168343,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,brier,2027,0.00025614700654884304,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,brier,2028,-0.00018673853455086764,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,brier,2029,0.001039735879676859,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,pauc,2027,-0.01043850993251183,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,pauc,2028,0.008899991736025625,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,calibrated,pauc,2029,-0.008928834794903917,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,ap,2027,-0.007723825642235949,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,ap,2028,-0.006626823641247004,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,ap,2029,-0.03057394207698283,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,auroc,2027,-0.006783740866087018,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,auroc,2028,0.00093930003301812,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,auroc,2029,-0.011484233725526871,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,bce,2027,-0.012664679298351467,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,bce,2028,-0.002261487863511963,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,bce,2029,-0.0008443762679564981,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,brier,2027,-0.0006266730573954299,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,brier,2028,-0.0002558181631121814,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,brier,2029,0.00033904999860467216,lower
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,pauc,2027,-0.01043850993251183,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,pauc,2028,0.008899991736025625,higher
+ALN_FREQ_C,HGB24_C,aligned Frequency10 vs compact expanded HGB,raw,pauc,2029,-0.008928834794903917,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,ap,2027,0.0024386420523702657,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,ap,2028,0.006717027370027995,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,ap,2029,0.0029085226227030803,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,auroc,2027,0.003017877245216849,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,auroc,2028,-0.0025397292794613335,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,auroc,2029,0.003602640684994718,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,bce,2027,-0.0015330356890053132,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,bce,2028,-0.0007277939381113985,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,bce,2029,-0.0003761250411502548,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,brier,2027,-0.00036173505816260165,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,brier,2028,-0.00039657329074187925,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,brier,2029,-1.457217454532006e-05,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,pauc,2027,0.002083776536359605,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,pauc,2028,0.0017335270062934782,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,calibrated,pauc,2029,0.0014038030492801168,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,ap,2027,0.0024386420523702657,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,ap,2028,0.006717027370027995,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,ap,2029,0.0029085226227030803,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,auroc,2027,0.003017877245216849,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,auroc,2028,-0.0025397292794613335,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,auroc,2029,0.003602640684994718,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,bce,2027,-0.0016551886860339815,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,bce,2028,-0.0006263682853700492,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,bce,2029,-0.0006577126411880796,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,brier,2027,-0.0003502071561559614,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,brier,2028,-0.00038067813386642724,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,brier,2029,-2.7840290746594665e-05,lower
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,pauc,2027,0.002083776536359605,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,pauc,2028,0.0017335270062934782,higher
+NAT_C_K10_B16,V2_REG_FREQ,native compact k10/b16 vs v2 reference Frequency10,raw,pauc,2029,0.0014038030492801168,higher

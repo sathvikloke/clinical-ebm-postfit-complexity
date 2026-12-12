@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-30T03:16:35.433303+00:00",
+  "status": "COMPLETE_MIXED_EXPLORATORY_EVIDENCE",
+  "report": "docs/results/SMART_ATTENUATION_V5_CODEX_ANALYSIS_2026-11-29.md",
+  "report_sha256": "1069b11c20c4ec7fce8308c7dac8864e9ef6bfe9678f9936f0b6e0cb9d5837cf",
+  "numerical_review": "docs/results/SMART_ATTENUATION_V5_NUMERICAL_REVIEW_2026-11-29.md",
+  "numerical_review_sha256": "e3e7981a29e0aed67ecf811700ccfb801457a185402920a1227a8de39a21ea18",
+  "analysis_source_commit": "22110b4",
+  "source_execution_commit": "d451660",
+  "new_model_fits": 0,
+  "new_inference": 0,
+  "external_reads": false,
+  "primary_difference_bce": -0.0006785798220596828,
+  "primary_relative_bce_reduction": 0.005297155657971173,
+  "primary_band_bce": [
+    -0.0016137902392112167,
+    0.00024293249284086814
+  ],
+  "band_type": "descriptive group reweighting, not population CI",
+  "decision": "Keep small raw-shrinkage full-lane signal; no consistent purification superiority; preserve full/half tradeoffs and all controls; no new model assignment.",
+  "manuscript_deferred": true,
+  "further_claude_computation_assigned": false
+}

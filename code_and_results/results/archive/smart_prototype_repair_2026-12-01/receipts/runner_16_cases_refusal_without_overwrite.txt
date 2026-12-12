@@ -1,0 +1,2 @@
+refusing to replace existing <research_checkout>/docs/results/smart_prototype_repair_2026-12-01/synthetic_rerun/synthetic_results.json, <research_checkout>/artifacts/smart_prototype_repair/2026-12-01/term_reweighting/last_fixture.npz (use --overwrite)
+EXIT 2

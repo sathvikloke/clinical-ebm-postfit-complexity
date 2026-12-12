@@ -1,0 +1,15 @@
+{
+  "status": "COMPLETE_NUMERICAL_IMPACT_INTERPRETED",
+  "analysis_code_plan_commit": "45230aa",
+  "claude_return_commit": "8512135",
+  "analysis_freeze_sha256": "c0fb069909c93025c5430343480f80934b74e9c640648f187ade128e753f6beb",
+  "index_sha256": "3fefd461a73dc28d12579afc96ec9e7b13a367b1385c9a9eebf378eaa7e14cd9",
+  "cells": 450,
+  "scientific_conclusion_changed": false,
+  "original_gate_failure_preserved": true,
+  "a2_prefreeze_real_solves_disclosed": 38,
+  "additional_fitting_assigned": false,
+  "new_fits": 0,
+  "new_model_inference": 0,
+  "manuscript_started": false
+}

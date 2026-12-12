@@ -1,0 +1,270 @@
+{
+  "study_id": "smart_interaction_attenuation_v5",
+  "status": "SPECIFIED_NOT_IMPLEMENTED_NOT_RUN",
+  "date_local": "2026-11-29",
+  "timezone": "America/Chicago",
+  "source_state_commit": "0a1fa1f",
+  "execution_owner": "Claude",
+  "analysis_interpretation_owner": "Codex",
+  "venue": "EMBC 2027 working target; evidence first; manuscript deferred",
+  "purpose": "Exploratory development test of attenuation of supported purified EBM pair contributions beyond matched global calibration, with raw-basis, zero-component and strong model controls.",
+  "data": {
+    "derivation": "artifacts/public_readiness/acs/SMART_Derivation_dataset.csv",
+    "derivation_sha256": "f0f0ee9906af1c5c70ef2195d1ff5f68f26ff7e302aad28a3251ef66efba0e91",
+    "rows": 4026,
+    "events": 210,
+    "label": "Outcome_Occlusion_MI",
+    "feature_manifest": "artifacts/smart_reciprocal/v1/intake/feature_manifest.json",
+    "feature_manifest_sha256": "0238d751bbe8eabe865031d54ab0107451f7625c74ed9ceec6dfddacecbbb398",
+    "input": "full_predictors",
+    "features": 74,
+    "groups": "original exact full74 predictor-vector groups; not verified patient/site IDs",
+    "external_read_or_scoring_allowed": false,
+    "new_downloads": false,
+    "reuse_disclosure": "All derivation outcomes previously inspected in adaptive development; SMART external v4 outcomes opened by Codex; no fresh holdout or confirmatory claim."
+  },
+  "parents": {
+    "full_alias_pattern": "artifacts/smart_capacity_alignment/v3/aliases/NAT_F_ADAPT/r{repeat}_f{fold}.json",
+    "full_count": 15,
+    "half_completion_pattern": "artifacts/smart_validation/v4/private/stability/STAB_NATIVE50_F/r{repeat}/f{fold}/h{half}/completion.json",
+    "half_count": 30,
+    "repeats": [
+      2027,
+      2028,
+      2029
+    ],
+    "outer_folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "halves": [
+      0,
+      1
+    ],
+    "new_parent_fits": 0,
+    "recovery_fits": 0,
+    "base_recipe": "Full: exact already-selected alias recipe and parameters. Half: native k50,bins16,max_bins128,reg_lambda1. Preserve all other original REG settings, RNG salt and original grouped bags."
+  },
+  "clone_reconstruction": {
+    "calibration_folds": 3,
+    "full_clone_fits": 45,
+    "half_clone_fits": 90,
+    "total_new_ebm_fits": 135,
+    "identity": "Match original fitting rows/labels/groups/features/matrix, learner and bag seeds, parameters and effective bags; use original subset partition; new output root and explicit attempt cap.",
+    "raw_oof_bridge_max_abs": 1e-10,
+    "no_full_parent_components_as_oof": true
+  },
+  "purification": {
+    "reference": "product of positive marginal bin weights from each exact fitted model pair-specific bin_weights_ tensor; not observed joint distribution and not physiological independence",
+    "support": "Require W finite and nonnegative with the same shape as H and a positive finite total. A=W.sum(axis=1)>0; B=W.sum(axis=0)>0. Include every cell A x B, including cells with zero observed joint count. Require H[np.ix_(A,B)] finite.",
+    "formula": "u=W.sum(1)[A]/W.sum(); v=W.sum(0)[B]/W.sum(); Hact=H[np.ix_(A,B)]; Pact=Hact-(Hact@v)[:,None]-(u@Hact)[None,:]+float(u@Hact@v)",
+    "extension": "P=np.zeros_like(H); P[np.ix_(A,B)]=Pact. Preserve the original pair shape. P=0 whenever either marginal bin unsupported. Preserve observed missing bins. No imputation or replacement of nonfinite Hact.",
+    "scoring": "Score copied pair tensors via original native bin mapping. I_pure=sum purified pair terms; z_alpha=z_base+(alpha-1)*I_pure. RAW uses sum of original pair terms.",
+    "zero_endpoint": "PURE_ZERO removes supported purified pair contributions; not globally additive off active product support. RAW_ZERO removes original pair terms. Neither endpoint is the separately fitted ADD_F.",
+    "independent_reference": "interpret.utils.purify(Hact, outer(u,v), tolerance=1e-12, is_randomized=False); compare active-grid output and reconstruct returned impurities/intercept. Do not enable develop purify_result.",
+    "max_score_reconstruction_abs": 1e-09,
+    "max_alpha_one_raw_probability_abs": 1e-12,
+    "tensor_tolerance": "1e-10*(1+max(abs(Hact))) for purity and tensor reconstruction; no post-result widening",
+    "nonfinite": "Require a finite scalar or single-element binary intercept and finite evaluated z_base, I_raw, I_pure and z_alpha before expit. Nonfinite active Hact, an evaluated score/component or any native/proposed probability blocks that identity. Record original nonfinite cells outside active support; do not sanitize. Continue independent valid lanes."
+  },
+  "postprocessor": {
+    "alpha_order": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "bases": [
+      "RAW",
+      "PURE"
+    ],
+    "common_alpha_one": true,
+    "unique_profiles_per_parent": 9,
+    "meta_folds": "Original three parent calibration fold memberships over the assembled OOF table; fit on other two, score held meta fold. These are training controls, not fully nested independent validation.",
+    "selection_metric": "BCE clipped at1e-15; arithmetic mean of three meta-fold BCE values",
+    "tie_tolerance_abs": 1e-12,
+    "tie_rule": "Find minimum mean BCE; choose smallest alpha with score <= minimum+1e-12 within each basis. No other metric tie-break.",
+    "calibration": "Same existing sigmoid-on-clipped-logit family, prior smoothing, optimizer and sign as frozen helpers. Fit final sigmoid on all parent OOF rows separately for every unique profile; raw=expit(z_alpha). Preserve effective_slope, orientation_flag and degenerate_flag, including negative/near-zero slopes; no new sign constraint or silent correction.",
+    "policy": "Use all unique calibrated parent-OOF scores plus np.nextafter(max_score,np.inf) as ascending candidates. Select the lowest candidate with empirical training specificity >=0.90; positive iff probability >= cutoff. Preserve the no-positive sentinel even above1; no quantile substitution, cutoff clipping or outer threshold selection.",
+    "meta_sigmoid_fits_per_parent": 27,
+    "final_sigmoid_fits_per_parent": 9,
+    "sigmoid_fits_total": 1620,
+    "sigmoid_accounting": "Nine unique profiles per parent each have three meta-fold and one final sigmoid identities. RAW/PURE alpha1 share all four identities; adaptive/endpoint arms alias existing profiles and raw/calibrated views add no fits. Reuse historical baseline calibrators. Verifier fitting calls on study data are forbidden: use stored coefficients and numerical application/objective checks. Every authorized study-data sigmoid fit and permitted technical retry counts against identity/attempt limits; counting does not authorize checker refits. Synthetic fixtures are separately labelled and accounted for.",
+    "sigmoid_verification": {
+      "objective_source": "Mathematical definition of platt_objective in scripts/check_smart_validation_v4.py:109; sum of prior-smoothed logistic loss with original clipping, scaled logits when max(abs(logit))>=30, and gradient in coordinates A=a*s,b.",
+      "finite_loss_and_gradient_required": true,
+      "gradient_infinity_norm_max": 1e-05,
+      "independent_application_max_abs": 1e-12,
+      "solver_status": "Record the original solver status when exposed; otherwise record unavailable_from_frozen_helper and retain warnings plus the separate stationarity result. Do not fabricate convergence or change the optimizer to obtain a status.",
+      "forbidden": "Do not call historical check_sigmoid_optimum or refit_sigmoid: they fit another calibrator. No coefficient-equality requirement or other new optimizer/loss tests."
+    },
+    "historical_global": "Reconstructed alpha1 GLOBAL is the matched v5 calibrator/policy. Historical calibrator and policy remain comparison receipts; report exact differences, never claim automatic equality."
+  },
+  "arms": {
+    "full": [
+      "GLOBAL",
+      "RAW_ZERO",
+      "PURE_ZERO",
+      "RAW_ADAPT",
+      "PURE_ADAPT",
+      "ADD_F",
+      "HGB24_F",
+      "HGB4_F"
+    ],
+    "half": [
+      "GLOBAL",
+      "RAW_ZERO",
+      "PURE_ZERO",
+      "RAW_ADAPT",
+      "PURE_ADAPT",
+      "ADD_F",
+      "HGB4_F"
+    ],
+    "full_logical_cells": 120,
+    "half_logical_cells": 210,
+    "full_profile_evaluations": 135,
+    "half_profile_evaluations": 270,
+    "total_profile_evaluations": 405,
+    "baseline_reuse": "Exact v3 full ADD_F/HGB24_F and historical v1 full HGB4_F outer cells; exact v4 STAB_ADD_F/STAB_HGB4_F half cells. Authenticate original partitions and producer-specific completion or bridge/state receipts; no new baseline fits or calibrator refits.",
+    "historical_hgb4_full": {
+      "logical_arm": "HGB4_F",
+      "producer_arm": "F_HGB_NATIVE",
+      "producer_path_pattern": "artifacts/smart_interactions/v1/cells/E1/r{repeat}/f{fold}/F_HGB_NATIVE/{identity16}/{attempt}/",
+      "bridge": "artifacts/smart_capacity_alignment/v3/bridge/historical_controls.json",
+      "bridge_label": "V1_F_HGB_NATIVE",
+      "state": "artifacts/smart_interactions/v1/state/state.json",
+      "authentication": "No per-cell completion.json exists. Resolve exact result_path from the matching bridge entry, verify result_sha256 and predictions_sha256, and match the completed historical state task result.dir/identity. Authenticate model_sha256 from result.json if loading its model. Never guess an attempt from directory order.",
+      "oof": "If needed, historical oof.parquet has raw_oof, cal_oof and cal_fold; it is not calibration_oof.parquet/calibrated_oof. predictions.parquet retains raw, calibrated and policy_positive."
+    }
+  },
+  "evaluation": {
+    "metrics": [
+      "pauc",
+      "ap",
+      "auroc",
+      "bce",
+      "brier"
+    ],
+    "views": [
+      "raw",
+      "calibrated"
+    ],
+    "primary_candidate": "PURE_ADAPT",
+    "primary_comparator": "GLOBAL",
+    "primary_metric": "calibrated BCE",
+    "primary_estimand": "Equal mean of five outer fold differences within each repeat; then equal mean of three repeat means. Original-sample point values. No pooled repeats as independent people.",
+    "secondary_pairs": [
+      [
+        "RAW_ADAPT",
+        "GLOBAL"
+      ],
+      [
+        "PURE_ADAPT",
+        "RAW_ADAPT"
+      ],
+      [
+        "PURE_ZERO",
+        "GLOBAL"
+      ],
+      [
+        "RAW_ZERO",
+        "GLOBAL"
+      ],
+      [
+        "PURE_ADAPT",
+        "PURE_ZERO"
+      ],
+      [
+        "RAW_ADAPT",
+        "RAW_ZERO"
+      ],
+      [
+        "PURE_ADAPT",
+        "ADD_F"
+      ],
+      [
+        "PURE_ADAPT",
+        "HGB24_F"
+      ],
+      [
+        "PURE_ADAPT",
+        "HGB4_F"
+      ]
+    ],
+    "half_pairs": "Same pairs where both arms exist; omit HGB24_F comparison. Compare both half paths on unchanged common outer evaluation rows.",
+    "profiles": "Retain every alpha profile; never choose a winner using outer values.",
+    "policies": [
+      "tp",
+      "fp",
+      "tn",
+      "fn",
+      "sensitivity",
+      "specificity",
+      "ppv",
+      "npv",
+      "flagged_fraction"
+    ],
+    "policy_field_mapping": "Map apply_policy TP/FP/TN/FN to tp/fp/tn/fn and observed_specificity to specificity; retain sensitivity and flagged_fraction. Compute ppv=TP/(TP+FP) and npv=TN/(TN+FN). A zero denominator yields null plus an explicit undefined reason, never zero or an omitted result.",
+    "stability": [
+      "raw and calibrated Spearman",
+      "mean absolute probability difference",
+      "policy agreement",
+      "raw/purified/attenuated pair contribution RMS and mean absolute magnitude",
+      "selected-alpha agreement",
+      "pair identities and effective nonzero support; empty not perfect agreement"
+    ],
+    "subgroups": "For each native EBM parent, all-active means every original pair selects supported marginal bins; off-support means at least one pair selects an unsupported marginal bin. Freeze that parent's masks and reuse them across all its profiles, arms and baseline comparisons; do not use baseline-specific masks or redefine support after attenuation. Score metrics only with >=20 events and >=20 nonevents in that evaluation population; retain counts otherwise. Never filter primary. No new clinical subgroup search.",
+    "uncertainty": "No confidence intervals, p-values, final held-out analysis or clinical/novelty interpretation by Claude. Codex owns these after complete return."
+  },
+  "routing": {
+    "status_only": "Engineering triage of exploratory point results; not significance, noninferiority, clinical acceptability or authority to reopen external data. All matrix work completes regardless of category.",
+    "relative_bce_reduction": "(mean_GLOBAL_BCE-mean_PURE_ADAPT_BCE)/mean_GLOBAL_BCE",
+    "promising": {
+      "relative_bce_reduction_min": 0.01,
+      "bce_better_in_all_three_repeats": true,
+      "mean_pauc_difference_min": -0.002,
+      "mean_ap_difference_min": -0.005,
+      "each_repeat_pauc_difference_min": -0.005,
+      "each_repeat_ap_difference_min": -0.01
+    },
+    "adverse_any": {
+      "relative_bce_increase_min": 0.01,
+      "mean_pauc_difference_strictly_below": -0.005,
+      "mean_ap_difference_strictly_below": -0.01
+    },
+    "other": "WEAK_OR_MIXED; retain small favorable values explicitly",
+    "primary_hierarchy": "Integrity incomplete first; else adverse if any adverse condition; else promising if all promising; otherwise weak/mixed. No alternate candidate substitution."
+  },
+  "operations": {
+    "output_root": "artifacts/smart_interaction_attenuation/v5",
+    "tracked_aggregate_root": "docs/results/smart_interaction_attenuation_v5",
+    "max_workers": 4,
+    "threads_per_fit": 1,
+    "active_wall_cap_hours": 24,
+    "new_ebm_fit_identity_cap": 135,
+    "ebm_fit_attempt_cap": 270,
+    "new_sigmoid_fit_identity_cap": 1620,
+    "sigmoid_fit_attempt_cap": 3240,
+    "max_attempts_per_identity": 2,
+    "first_profile_worker_count": 1,
+    "one_coordinator": true,
+    "paid_compute": false,
+    "gpu_required": false,
+    "new_runner_implemented_by": "Claude",
+    "freeze_before_real_fits": true,
+    "full_return_regardless_of_score_direction": true,
+    "old_coordinators_forbidden": true,
+    "manuscript": false,
+    "retries": "Technical failures only; preserve failed attempts. Numerical-source identity mismatch blocks, never tolerance changes or lucky-seed rerun."
+  },
+  "analysis_after_return": {
+    "owner": "Codex",
+    "inputs": "Complete private development predictions/labels/alignment separately plus all aggregate point evidence and numerical receipts",
+    "scope": "Interpret prospective v5 exploratory contrasts with all historical adaptive reuse disclosed; no automatic independent confirmation or reuse of opened v4 external outcomes",
+    "additional_data_or_fits": "Require separately specified future study; not implicitly authorized by a promising routing label."
+  }
+}

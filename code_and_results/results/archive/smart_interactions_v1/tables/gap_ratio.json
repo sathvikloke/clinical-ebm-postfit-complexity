@@ -1,0 +1,156 @@
+[
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FAST10",
+    "arm_pauc": 0.7146172492801538,
+    "denominator": 0.0594122735413668,
+    "fraction": 0.08205576163153137,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": 0.004875119355697732,
+    "probability_version": "raw",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FREQ10",
+    "arm_pauc": 0.706882110817082,
+    "denominator": 0.0594122735413668,
+    "fraction": -0.048138523185495746,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": -0.002860019107374101,
+    "probability_version": "raw",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_MEAN10",
+    "arm_pauc": 0.7127269830472919,
+    "denominator": 0.0594122735413668,
+    "fraction": 0.05023967178696759,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": 0.0029848531228358066,
+    "probability_version": "raw",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FAST5",
+    "arm_pauc": 0.7148183425100049,
+    "denominator": 0.0594122735413668,
+    "fraction": 0.08544047017514658,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": 0.0050762125855488005,
+    "probability_version": "raw",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FAST20",
+    "arm_pauc": 0.6937774401892987,
+    "denominator": 0.0594122735413668,
+    "fraction": -0.2687102981178077,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": -0.01596468973515741,
+    "probability_version": "raw",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FREQ5",
+    "arm_pauc": 0.7123806837880293,
+    "denominator": 0.0594122735413668,
+    "fraction": 0.044410922294298646,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": 0.0026385538635732564,
+    "probability_version": "raw",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FREQ20",
+    "arm_pauc": 0.6999871503358827,
+    "denominator": 0.0594122735413668,
+    "fraction": -0.16419131952224214,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": -0.00975497958857341,
+    "probability_version": "raw",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FAST10",
+    "arm_pauc": 0.7146172492801538,
+    "denominator": 0.0594122735413668,
+    "fraction": 0.08205576163153137,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": 0.004875119355697732,
+    "probability_version": "calibrated",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FREQ10",
+    "arm_pauc": 0.706882110817082,
+    "denominator": 0.0594122735413668,
+    "fraction": -0.048138523185495746,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": -0.002860019107374101,
+    "probability_version": "calibrated",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_MEAN10",
+    "arm_pauc": 0.7127269830472919,
+    "denominator": 0.0594122735413668,
+    "fraction": 0.05023967178696759,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": 0.0029848531228358066,
+    "probability_version": "calibrated",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FAST5",
+    "arm_pauc": 0.7148183425100049,
+    "denominator": 0.0594122735413668,
+    "fraction": 0.08544047017514658,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": 0.0050762125855488005,
+    "probability_version": "calibrated",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FAST20",
+    "arm_pauc": 0.6937774401892987,
+    "denominator": 0.0594122735413668,
+    "fraction": -0.2687102981178077,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": -0.01596468973515741,
+    "probability_version": "calibrated",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FREQ5",
+    "arm_pauc": 0.7123806837880293,
+    "denominator": 0.0594122735413668,
+    "fraction": 0.044410922294298646,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": 0.0026385538635732564,
+    "probability_version": "calibrated",
+    "status": "DEFINED"
+  },
+  {
+    "additive_pauc": 0.7097421299244561,
+    "arm": "C_FREQ20",
+    "arm_pauc": 0.6999871503358827,
+    "denominator": 0.0594122735413668,
+    "fraction": -0.16419131952224214,
+    "hgb_pauc": 0.7691544034658229,
+    "numerator": -0.00975497958857341,
+    "probability_version": "calibrated",
+    "status": "DEFINED"
+  }
+]

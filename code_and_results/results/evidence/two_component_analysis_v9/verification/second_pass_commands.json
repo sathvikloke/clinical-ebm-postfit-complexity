@@ -1,0 +1,100 @@
+{
+  "commands": [
+    {
+      "command": [
+        "python",
+        "scripts/verify_two_component_analysis_v9.py",
+        "--block",
+        "smart_transport"
+      ],
+      "observed_tool_exit_code": 1,
+      "receipt": "artifacts/two_component_analysis/v9/verification/second_pass_smart_transport.verifier_attempt01.json",
+      "explanation": "Verifier strict sign comparison used independently recomputed points; floating-point differences below tolerance can flip near-zero signs. Verifier corrected to reconstruct sign annotations from saved points after independent point validation. Production output unchanged."
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_two_component_analysis_v9.py",
+        "--block",
+        "smart_transport"
+      ],
+      "observed_tool_exit_code": 0,
+      "receipt": "artifacts/two_component_analysis/v9/verification/second_pass_smart_transport.json",
+      "stdout": "artifacts/two_component_analysis/v9/verification/second_pass_smart_transport.stdout.txt",
+      "script_sha256": "3e7935d7deca848dab5469ef0633a2d4c1aa44d0161de5c95dffdd6d2ea74346"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_two_component_analysis_v9.py",
+        "--block",
+        "ctg"
+      ],
+      "observed_tool_exit_code": 0,
+      "receipt": "artifacts/two_component_analysis/v9/verification/second_pass_ctg.json",
+      "stdout": "artifacts/two_component_analysis/v9/verification/second_pass_ctg.stdout.txt",
+      "script_sha256": "3e7935d7deca848dab5469ef0633a2d4c1aa44d0161de5c95dffdd6d2ea74346"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_two_component_analysis_v9.py",
+        "--block",
+        "arrhythmia"
+      ],
+      "observed_tool_exit_code": 0,
+      "receipt": "artifacts/two_component_analysis/v9/verification/second_pass_arrhythmia.json",
+      "stdout": "artifacts/two_component_analysis/v9/verification/second_pass_arrhythmia.stdout.txt",
+      "script_sha256": "3e7935d7deca848dab5469ef0633a2d4c1aa44d0161de5c95dffdd6d2ea74346"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_two_component_analysis_v9.py",
+        "--block",
+        "smart_development"
+      ],
+      "observed_tool_exit_code": 0,
+      "receipt": "artifacts/two_component_analysis/v9/verification/second_pass_smart_development.json",
+      "stdout": "artifacts/two_component_analysis/v9/verification/second_pass_smart_development.stdout.txt",
+      "script_sha256": "3e7935d7deca848dab5469ef0633a2d4c1aa44d0161de5c95dffdd6d2ea74346"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/verify_two_component_analysis_v9.py",
+        "--block",
+        "diabetes"
+      ],
+      "observed_tool_exit_code": 0,
+      "receipt": "artifacts/two_component_analysis/v9/verification/second_pass_diabetes.json",
+      "stdout": "artifacts/two_component_analysis/v9/verification/second_pass_diabetes.stdout.txt",
+      "script_sha256": "3e7935d7deca848dab5469ef0633a2d4c1aa44d0161de5c95dffdd6d2ea74346"
+    },
+    {
+      "command": [
+        "python",
+        "artifacts/two_component_analysis/v9/verification/second_pass_package_check.py"
+      ],
+      "observed_tool_exit_code": 0,
+      "receipt": "artifacts/two_component_analysis/v9/verification/second_pass_package.json"
+    },
+    {
+      "command": [
+        "python",
+        "artifacts/two_component_analysis/v9/verification/second_pass_objective_check.py"
+      ],
+      "observed_tool_exit_code": 0,
+      "receipt": "artifacts/two_component_analysis/v9/verification/second_pass_training_objective.json"
+    },
+    {
+      "command": [
+        "python",
+        "artifacts/two_component_analysis/v9/verification/second_pass_collected_tables.py"
+      ],
+      "observed_tool_exit_code": 0,
+      "receipt": "artifacts/two_component_analysis/v9/verification/second_pass_collected_tables.json"
+    }
+  ],
+  "missing_draw_replay_observed_exit_code": 0
+}

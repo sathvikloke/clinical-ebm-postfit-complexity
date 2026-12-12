@@ -1,0 +1,60 @@
+{
+ "F2_path": "artifacts/public_selection/v8/freezes/F2_smart_transport.json",
+ "F2_sha256": "cb7e5f2b12e3ed2c4dce81ef037682328ef02ed2e976fa101662a715131fdb00",
+ "files": [
+  {
+   "bytes": 15003,
+   "path": "arm_references.csv",
+   "sha256": "5b6e185bc441fc75851d9a5d69080660884bdc3d4ecb37c13fe8624d281d3425"
+  },
+  {
+   "bytes": 1392,
+   "path": "checker_receipt.json",
+   "sha256": "bb48cee8c1d7c240622c37bed68ea734997a6b279e45a869aa5106b80ae4bda1"
+  },
+  {
+   "bytes": 266,
+   "path": "context_status.csv",
+   "sha256": "cab76dfa7f060c255cc10693a26824520bbc3bce3d89632231cecbc0b2a4f623"
+  },
+  {
+   "bytes": 3234,
+   "path": "corruption_receipt.json",
+   "sha256": "c2e9414cd5c109c307220c8416af5d57d3797d5b1dfd4e5a36136d20f0f8d3fd"
+  },
+  {
+   "bytes": 398,
+   "path": "cost.json",
+   "sha256": "8c6f8da359d4b79bada2c0145b0de24eee6d8c6ad6e65364f77c141051733d13"
+  },
+  {
+   "bytes": 50,
+   "path": "coverage_summary.csv",
+   "sha256": "5ec505ed8a9473d99cf9e4644ad0238ff121c778d5fc43168c8ad7d957dda6e6"
+  },
+  {
+   "bytes": 714,
+   "path": "export_summary.json",
+   "sha256": "8bdf46188bd45a0134dcd1ac95bc9afeb8eb2d20d33f173bc588bd192f2ecb7c"
+  },
+  {
+   "bytes": 9738,
+   "path": "intake_summary.json",
+   "sha256": "3a793e1d8a64cb95535587aa59eb1bcdb9f96e4c451feeee8c58ef54cfdded1c"
+  },
+  {
+   "bytes": 7706,
+   "path": "selectors.csv",
+   "sha256": "99a0f52dc3debf320b2ec8fbc4987b48ed8ba26b0a9914c867d15f88811b9be5"
+  },
+  {
+   "bytes": 30544,
+   "path": "training_control_losses.csv",
+   "sha256": "d4b6e74b87621ecb079e3d3728a6d1d65e0b691cc3ed5d1edd5e0b092eb4317e"
+  }
+ ],
+ "kind": "v8_portable_receipt",
+ "lane": "smart_transport",
+ "status": "EXECUTION_READY_FOR_CODEX",
+ "utc": "2026-12-03T03:34:54Z"
+}

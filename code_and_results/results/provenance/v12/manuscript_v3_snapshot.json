@@ -1,0 +1,159 @@
+{
+ "generation": "v12",
+ "note": "Byte-identical working-manuscript snapshot of draft v3. Not submission-ready; human rewriting and approval pending. build.py and render_figures.py are the original non-portable v3 scripts preserved as provenance.",
+ "expected_hash_checks": {
+  "manuscript.pdf": true,
+  "manuscript_source.zip": true,
+  "manuscript.tex": true,
+  "BUILD_RECEIPT.json": true
+ },
+ "files": [
+  {
+   "source_path": "manuscript/draft_v3/manuscript.pdf",
+   "release_path": "results/paper/manuscript_v3_snapshot/manuscript.pdf",
+   "sha256": "ec0f9ef1119beff2a6c8c7d6a9e41ef94c7f8b39afbaa1f1c7ca4da4653ec3eb",
+   "bytes": 181551,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/manuscript.tex",
+   "release_path": "results/paper/manuscript_v3_snapshot/manuscript.tex",
+   "sha256": "b33578a835f9c95ca499133a6a1834ff6395ad6b14d8dc29b62bc0374f6fed64",
+   "bytes": 23819,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/manuscript.template.tex",
+   "release_path": "results/paper/manuscript_v3_snapshot/manuscript.template.tex",
+   "sha256": "3cff0af354926a5755d173a9338efc2153f95d0e2358b7863f55cb9ae87b5109",
+   "bytes": 20513,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/manuscript_editable.md",
+   "release_path": "results/paper/manuscript_v3_snapshot/manuscript_editable.md",
+   "sha256": "5e80db03730da47585b250cf4527d2efa7fd000b147e7216231e6ecb4e09ad3c",
+   "bytes": 22050,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/manuscript_source.zip",
+   "release_path": "results/paper/manuscript_v3_snapshot/manuscript_source.zip",
+   "sha256": "4ed44440766c30e8c59f84cc1992104f40e6219a2cd8e000c556b2a54665a25b",
+   "bytes": 191377,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/SOURCE_MAP.json",
+   "release_path": "results/paper/manuscript_v3_snapshot/SOURCE_MAP.json",
+   "sha256": "4d6416e6b3813fe789dee10d1f09218c10fa0cedb5fc72af3236312841bf9539",
+   "bytes": 87377,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/FIGURE_SOURCE_MAP.json",
+   "release_path": "results/paper/manuscript_v3_snapshot/FIGURE_SOURCE_MAP.json",
+   "sha256": "1136180266f066281e285176ec6d6cb671e5d255952c225b4243e3c9cd680cfd",
+   "bytes": 76596,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/BUILD_RECEIPT.json",
+   "release_path": "results/paper/manuscript_v3_snapshot/BUILD_RECEIPT.json",
+   "sha256": "40137865196dac3f89572f265c05f297ebcd01aac319e85cd403316434ddedc8",
+   "bytes": 2841,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/SECOND_PASS_REVIEW.md",
+   "release_path": "results/paper/manuscript_v3_snapshot/SECOND_PASS_REVIEW.md",
+   "sha256": "cb2bbb8e91a10afeceae871b573a296a91e19ac02f4ced160add4075054d4e7e",
+   "bytes": 3030,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/LAYOUT_REVIEW.json",
+   "release_path": "results/paper/manuscript_v3_snapshot/LAYOUT_REVIEW.json",
+   "sha256": "344fbe6ec44bd86c74cbb223525054848bcd5c68381c6ce5ad46669b147f6787",
+   "bytes": 2009,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/SOURCE_PACKAGE_CHECK.json",
+   "release_path": "results/paper/manuscript_v3_snapshot/SOURCE_PACKAGE_CHECK.json",
+   "sha256": "7a9c07e8331b53c3477c6076c7c2490efd03276d5a1dd4b67bf9c000d0cefa21",
+   "bytes": 7096,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/editable_export_receipt.json",
+   "release_path": "results/paper/manuscript_v3_snapshot/editable_export_receipt.json",
+   "sha256": "7ed6cd0623e2b2e95fdb1128d4f0d931bf9b3597ab4f0069ac97832e63a0bf4f",
+   "bytes": 1076,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/build.py",
+   "release_path": "results/paper/manuscript_v3_snapshot/build.py",
+   "sha256": "8e7a380635eee833a7c13dd8b5be7509cf989c5008606964dd07f08bdace0a19",
+   "bytes": 8057,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/render_figures.py",
+   "release_path": "results/paper/manuscript_v3_snapshot/render_figures.py",
+   "sha256": "89bf519eaca3da576c8a5c3b5e833f4a4f0f5f33d123bc7b2514736f2a414472",
+   "bytes": 10882,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/export_editable.py",
+   "release_path": "results/paper/manuscript_v3_snapshot/export_editable.py",
+   "sha256": "8e13563d36e3414ec18cac6bbfa12bfe1016ce60b1c52c61b25cbf5ce3d17f29",
+   "bytes": 8812,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/assets/arrhythmia_print.pdf",
+   "release_path": "results/paper/manuscript_v3_snapshot/assets/arrhythmia_print.pdf",
+   "sha256": "075c68050fabbf8d988589aad11c67039f54e099529b7645a287da407e73cc61",
+   "bytes": 23759,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/assets/arrhythmia_print.png",
+   "release_path": "results/paper/manuscript_v3_snapshot/assets/arrhythmia_print.png",
+   "sha256": "db6bea2adac6913a1280d0dd2a45949811e361519f1459cd36fd5cc5e955abb2",
+   "bytes": 45399,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/assets/comparison_print.pdf",
+   "release_path": "results/paper/manuscript_v3_snapshot/assets/comparison_print.pdf",
+   "sha256": "298358b62e8198e871243c4c6261299f5c7f1188ead3ced205bc5f7d3476e7df",
+   "bytes": 43354,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/assets/comparison_print.png",
+   "release_path": "results/paper/manuscript_v3_snapshot/assets/comparison_print.png",
+   "sha256": "66a40b2b9920ec172c972880d0e2c9a962d1ce9752b796633e5ec88cc69ffaf2",
+   "bytes": 101918,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/assets/operation_print.pdf",
+   "release_path": "results/paper/manuscript_v3_snapshot/assets/operation_print.pdf",
+   "sha256": "d8bb7d7456607d3d5746135fbdd09d4c9c9e918df970d16d864f39ccdfad1a9f",
+   "bytes": 53643,
+   "transformation": "byte_copy"
+  },
+  {
+   "source_path": "manuscript/draft_v3/assets/operation_print.png",
+   "release_path": "results/paper/manuscript_v3_snapshot/assets/operation_print.png",
+   "sha256": "5b1fe0d37ef41ff9f69e71bb3dfc795daaa81119fa31ddb3ed2891693cb3a67a",
+   "bytes": 127971,
+   "transformation": "byte_copy"
+  }
+ ]
+}

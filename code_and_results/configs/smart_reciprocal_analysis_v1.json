@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "study_id": "smart_reciprocal_v1",
+  "status": "PRESPECIFIED_CONDITIONAL_EXTERNAL_ANALYSIS_NOT_IMPLEMENTED",
+  "owner": "Codex",
+  "freeze_time_basis": "written before new SMART training/evaluation; future freezing binds final model hashes before external inference",
+  "external_source": {
+    "file": "SMART_External_validation_dataset.csv",
+    "sha256": "dc35bc719624b16487e9a0863eaf13e162f3e2eceeae1640c2999b46b516071d",
+    "published_rows": 3287,
+    "published_events": 209,
+    "claude_semantic_access": "predictor columns only after development gate and model/analysis freeze"
+  },
+  "eligible_population": "all released external rows; source publication treats rows as patients, identifiers unavailable for independent reconstruction",
+  "fixed_primary": "R_GAM",
+  "metric": "standardized partial AUROC at FPR<=0.1",
+  "aggregation": "arithmetic mean of within-repeat separately evaluated metric differences over repeats 2027/2028/2029; not ensemble",
+  "comparator_full": "one full-feature method selected by frozen derivation-only gate ranking",
+  "primary_family": [
+    {
+      "name": "reciprocal_increment",
+      "metric": "pauc",
+      "new": "R_GAM",
+      "baseline": "C_GAM",
+      "lower_bound_must_exceed": 0
+    },
+    {
+      "name": "geometry_vs_sham_a",
+      "metric": "pauc",
+      "new": "R_GAM",
+      "baseline": "S_A_GAM",
+      "lower_bound_must_exceed": 0
+    },
+    {
+      "name": "geometry_vs_sham_b",
+      "metric": "pauc",
+      "new": "R_GAM",
+      "baseline": "S_B_GAM",
+      "lower_bound_must_exceed": 0
+    },
+    {
+      "name": "full_feature_pauc_retention",
+      "metric": "pauc",
+      "new": "R_GAM",
+      "baseline": "frozen_best_full",
+      "lower_bound_must_exceed": -0.01
+    },
+    {
+      "name": "full_feature_ap_retention",
+      "metric": "ap",
+      "new": "R_GAM",
+      "baseline": "frozen_best_full",
+      "lower_bound_must_exceed": -0.02
+    }
+  ],
+  "inference": {
+    "resamples": 10000,
+    "seed": 20261125,
+    "paired": true,
+    "same_draws_all_models": true,
+    "unit": "exact predictor-vector clusters of released external rows; row weighted point metrics; absent true patient IDs disclosed",
+    "stratification": "cluster outcome signature: all OMI positive, all OMI negative, mixed; draw same number of clusters per nonempty stratum with replacement; retain all member rows",
+    "intervals": "descriptive 95% two-sided percentile; five directional family decisions additionally use 1st percentile lower bound (Bonferroni alpha0.05/5)",
+    "scope": "conditional on released cohort, three selected fitted procedures and prior dataset exposure; no retraining uncertainty or universal clinical guarantee"
+  },
+  "interpretation": {
+    "geometry_supported": "all three incremental lower bounds exceed 0",
+    "measurement_tradeoff_supported": "both full-feature retention lower bounds exceed fixed engineering bounds; describe bounds as engineering tolerances, not clinically validated margins",
+    "overall_candidate_supported": "geometry_supported and measurement_tradeoff_supported, with probability quality and policy harms explicitly assessed",
+    "mixed": "report exact supported components without rewriting primary hypotheses",
+    "no_gain": "preserve all evidence and do not tune on external outcomes"
+  },
+  "secondary": [
+    "all five metrics per method and repeat",
+    "all pairwise prespecified R_GAM comparisons against C_HGB,F_LR,F_RF,F_HGB,F_PUBLISHED_RF, descriptive",
+    "Brier/BCE changes vs best full and compact controls",
+    "frozen training-derived cutoff sensitivity,specificity and workload with exact counts",
+    "age strata <65 and >=65 descriptive if >=20 positive and20 negative; otherwise counts only",
+    "label-blind duplicate overlap sensitivity excluding exact cross-cohort feature duplicates; primary retains all rows",
+    "measurement count, serialized model bytes and measured CPU prediction-only latency; no feature-extraction or patient-outcome savings claim"
+  ],
+  "exposure_statement": "SMART external aggregate support previously inspected; authors notebook rendering exposed a published five-row preview. No project-specific external model evaluation found by scoped repository search before this specification. This is not an untouched worldwide benchmark or fully blinded dataset.",
+  "forbidden": "no test-driven method, comparator, threshold or margin replacement; no claims of five external datasets, reduced electrodes, prospective impact, hardware independence or a new generic algorithm"
+}

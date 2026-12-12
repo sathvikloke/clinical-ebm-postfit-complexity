@@ -1,0 +1,120 @@
+{
+  "basis": "five accepted final-parent profiles; per-block throughput and term count assumed for unprofiled parents and clones",
+  "blocks": {
+    "arrhythmia": {
+      "assumed_terms_per_model": 329,
+      "clone_rows_fit_plus_held": 30960,
+      "clones": 135,
+      "contexts": 45,
+      "forecast_float64_bytes": 108648960,
+      "forecast_model_load_seconds": 26.879002560308436,
+      "forecast_traversal_seconds": 1.8499699197127486,
+      "measured_traversal_seconds_per_row_term": 1.3621630025452603e-07,
+      "parent_rows": 10320,
+      "parents": 45,
+      "term_cells": 13581120
+    },
+    "ctg": {
+      "assumed_terms_per_model": 71,
+      "clone_rows_fit_plus_held": 153072,
+      "clones": 135,
+      "contexts": 45,
+      "forecast_float64_bytes": 115926528,
+      "forecast_model_load_seconds": 18.33321762023843,
+      "forecast_traversal_seconds": 0.533068892377189,
+      "measured_traversal_seconds_per_row_term": 3.678667180489967e-08,
+      "parent_rows": 51024,
+      "parents": 45,
+      "term_cells": 14490816
+    },
+    "diabetes": {
+      "assumed_terms_per_model": 97,
+      "clone_rows_fit_plus_held": 1440000,
+      "clones": 135,
+      "contexts": 45,
+      "forecast_float64_bytes": 1489920000,
+      "forecast_model_load_seconds": 18.708757558779325,
+      "forecast_traversal_seconds": 3.912429960037116,
+      "measured_traversal_seconds_per_row_term": 2.1007463273395166e-08,
+      "parent_rows": 480000,
+      "parents": 45,
+      "term_cells": 186240000
+    },
+    "smart_development": {
+      "assumed_terms_per_model": 124,
+      "clone_rows_fit_plus_held": 289872,
+      "clones": 135,
+      "contexts": 45,
+      "forecast_float64_bytes": 383404032,
+      "forecast_model_load_seconds": 92.0668950000254,
+      "forecast_traversal_seconds": 1.005113367684211,
+      "measured_traversal_seconds_per_row_term": 2.0972411008639805e-08,
+      "parent_rows": 96624,
+      "parents": 45,
+      "term_cells": 47925504
+    },
+    "smart_transport": {
+      "assumed_terms_per_model": 124,
+      "clone_rows_fit_plus_held": 36234,
+      "clones": 9,
+      "contexts": 3,
+      "forecast_float64_bytes": 47925504,
+      "forecast_model_load_seconds": 6.033171504037455,
+      "forecast_traversal_seconds": 0.11107048799749464,
+      "measured_traversal_seconds_per_row_term": 1.8540522891109442e-08,
+      "parent_rows": 12078,
+      "parents": 3,
+      "term_cells": 5990688
+    }
+  },
+  "extraction_uncertainty": [
+    "clone term counts can differ (arrhythmia main-term count equals feature count; pair count fixed at k=50 by recipe)",
+    "model load time dominated by joblib deserialization; measured 0.10-0.51 s",
+    "single measurement per block; no repeat timing; warm file cache unknown"
+  ],
+  "forecast_data_preparation_seconds_upper": 109.8,
+  "forecast_extraction_seconds_total": 169.4326968711978,
+  "forecast_private_storage_bytes": 2145825024,
+  "future_optimizer_fits": {
+    "measured_real_optimizer_seconds": null,
+    "note": "no real termwise optimizer has been run; real fitting time is unmeasured",
+    "per_context_max": 97,
+    "rule": "3 clones x 32 non-alias ratios + 1 final refit; ratio k=0 is the analytic intercept-only alias",
+    "synthetic_timing_proxy": [
+      {
+        "kkt_max_violation": 3.406039641952116e-10,
+        "n": 229,
+        "nit": 144,
+        "ratio_k": 16,
+        "seconds": 0.011946416001592297,
+        "shape_label": "arrhythmia_clone_like",
+        "terms": 329
+      },
+      {
+        "kkt_max_violation": 1.0579396321659662e-10,
+        "n": 2149,
+        "nit": 15,
+        "ratio_k": 16,
+        "seconds": 0.004840458001126535,
+        "shape_label": "smart_clone_like",
+        "terms": 124
+      },
+      {
+        "kkt_max_violation": 2.3125783311429317e-10,
+        "n": 10667,
+        "nit": 12,
+        "ratio_k": 16,
+        "seconds": 0.013210500001150649,
+        "shape_label": "diabetes_clone_like",
+        "terms": 97
+      }
+    ],
+    "total_max": 17751
+  },
+  "not_forecast": [
+    "real optimizer convergence and failure rates",
+    "held-loss computation and selection",
+    "prediction export, verification and packaging",
+    "Codex outcome analysis"
+  ]
+}

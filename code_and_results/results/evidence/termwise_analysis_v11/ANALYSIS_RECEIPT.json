@@ -1,0 +1,64 @@
+{
+  "status": "COMPLETE_INDEPENDENTLY_REVIEWED",
+  "utc": "2026-12-07T00:35:40.248351+00:00",
+  "client_date": "2026-12-06",
+  "timezone": "America/Chicago",
+  "analysis_code_commit": "900300e",
+  "analysis_freeze_sha256": "82ab54718b49eb36c22b729b8ba40ecf8904ea62228d0c9fea6767562f441708",
+  "source_files_verified": 6807,
+  "code_files_verified": 25,
+  "synthetic_tests_passed": 68,
+  "new_model_fits": 0,
+  "new_model_inference": 0,
+  "logical_cells": 2007,
+  "termwise_contexts": 183,
+  "primary_rows": 36,
+  "metric_contrasts": 440,
+  "relative_contrasts": 88,
+  "half_minus_full_rows": 240,
+  "bootstrap_draws_per_block": 10000,
+  "seed": 20261205,
+  "independent_review_sha256": "6abeb46a61938116360ed90bf082a2ab2e2f087a337fcd99293b77e4771085bf",
+  "independent_checker_sha256": "21f996e5409dd13b865a08be83a3bc665336c71a0c392e1edfc35a48202d8923",
+  "tracked_outputs": {
+    "ANALYSIS_SPECIFICATION.md": "b73098fab5d5e114f8c22410d35fd005088d7999109854dfffea630aa517ad06",
+    "CLAIM_MATRIX.md": "eb1fc85b97d285193ba6b7808fdccc4b23c6c38dac8e36c95941e03f86aecc55",
+    "CODEX_ANALYSIS.md": "5031f03538bb5e71033d7873c97d09e7c5d26954c96668ed1706f1908f769557",
+    "INDEPENDENT_NUMERICAL_REVIEW.md": "20ca0ec9325efd8d88d3eda3b6cdb8e036b594c04e43ae56b53fd02b52e1166e",
+    "primary_comparison.pdf": "d13c2f1ea20cca54fd6416af376b0fdfd26e85bf0e47d45f124d6d12c8797169",
+    "primary_comparison.png": "f599ebecebe06e4e33f6b1fb567269c6c0a1dd445d41af163a28bfd1bca97315",
+    "principal_results.csv": "507a125ca2a32cbeb9cafc4b309943927f9082daebbcf3a0a3822b275343f928",
+    "tables/arm_summary.csv": "5cc5619294e3cd405247f1f9693cba0738d5a3797627ebb7793fee004058990b",
+    "tables/contrasts.csv": "6e9708b191bcb0fc629fb85eec50521a7ae58f1c65a147a457d5bdfe620f367a",
+    "tables/eta_summary.csv": "0c59edd91c0bc20cde2b53c98bba208bf62c056ac1ee33ccbcb40b94cd83dc84",
+    "tables/half_minus_full.csv": "9bffeb18aaed879f9e3605017ce5aac8bd9524b9abaf1a75b951236d17c9ea45",
+    "tables/primary.csv": "0f56067cd5925762d7d072de6ed887eb2c4e35a5766bf0ae4d97fa4e57d50b6c",
+    "tables/relative_bce.csv": "03052b01b4afb0f1c03c2009a71fdd9de3855b0f1e1ef418c49777beab3fcd71",
+    "tables/repeat_metrics.csv": "30a679005fa3700b3682be821f4ff1005850e38fdbea19adac42807bf038815d"
+  },
+  "decision": "Close experimental extension; integrate completed comparisons into manuscript. Termwise is not a replacement for selected scalar or ridge in these settings.",
+  "manuscript_updated_in_this_analysis": false,
+  "push_performed": false,
+  "blocks": {
+    "smart_transport": {
+      "execution_receipt_sha256": "f5d4a81641f7c1e8589980e60a880b9573f6e53b7e26834e747a9cee3f48ee4b",
+      "weight_sha256": "d580f6e8b68edd261850dddda9e141b6c6a7b58688b91bc1d638b0e1022e86af"
+    },
+    "ctg": {
+      "execution_receipt_sha256": "607d90c016a34e98124b48dfad2f714215aa5ab28e60cbcc0759e0a2f89bdfad",
+      "weight_sha256": "dd51208259f46234f1f0ca0fe8eead20d9a4248850c035c6e59d3979846db57b"
+    },
+    "arrhythmia": {
+      "execution_receipt_sha256": "af654ca8113b90b5439503a274b71a8b458e8033f585a0faac5d0bcad0714d2a",
+      "weight_sha256": "6787f7139be27e9f8c003ce715370b68f9d38413eb307a38d0dc248b4c654fbd"
+    },
+    "diabetes": {
+      "execution_receipt_sha256": "4d0012bd620558011a74265964318f5f81ea7774e814504c91651c5678543b67",
+      "weight_sha256": "dfa08f4d7dc8d18eb88bb68d0df9837087752fa17d4e9c36b7aa04470d696763"
+    },
+    "smart_development": {
+      "execution_receipt_sha256": "dca0d1cae3e81555fb6ff47e3cd97ba28a8a884b09863464bad3945649b379fa",
+      "weight_sha256": "5dd5dfa9efda66fde9183ab1871493d31e0761b30a8a8c3dc86aad528429044f"
+    }
+  }
+}

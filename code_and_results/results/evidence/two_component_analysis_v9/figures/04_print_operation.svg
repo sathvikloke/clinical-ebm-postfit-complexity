@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="514.8pt" height="180pt" viewBox="0 0 514.8 180" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 180 
+L 514.8 180 
+L 514.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 140.99814 49.6485 
+Q 146.719791 49.6485 151.658818 49.6485 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #595959; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 148.458818 48.0485 
+L 151.658818 49.6485 
+L 148.458818 51.2485 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #595959; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 140.99814 121.176 
+Q 146.719791 121.176 151.658818 121.176 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #595959; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 148.458818 119.576 
+L 151.658818 121.176 
+L 148.458818 122.776 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #595959; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 403.545511 85.833 
+Q 407.980736 85.833 411.633336 85.833 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #595959; stroke-width: 0.7; stroke-linecap: round"/>
+    <path d="M 408.433336 84.233 
+L 411.633336 85.833 
+L 408.433336 87.433 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #595959; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 10.296 21.879 
+L 123.552 21.879 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #a6a6a6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 162.162 21.879 
+L 388.674 21.879 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #a6a6a6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 416.988 21.879 
+L 504.504 21.879 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #a6a6a6; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 126.126 63.954 
+L 138.996 63.954 
+L 138.996 49.6485 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #595959; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 138.996 63.954 
+L 138.996 121.176 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #595959; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 388.674 49.6485 
+L 401.544 49.6485 
+L 401.544 121.176 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #595959; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 388.674 121.176 
+L 401.544 121.176 
+" clip-path="url(#pe9f3a6519a)" style="fill: none; stroke: #595959; stroke-width: 0.7; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202020" x="10.296" y="12.6225" transform="rotate(-0 10.296 12.6225)">(a) Frozen parent</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202020" x="162.162" y="12.6225" transform="rotate(-0 162.162 12.6225)">(b) Calibration heads</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 600; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202020" x="416.988" y="12.6225" transform="rotate(-0 416.988 12.6225)">(c) Evaluation</text>
+   </g>
+   <g id="text_4">
+    <!-- $z=M+I$ -->
+    <g style="fill: #202020" transform="translate(10.296 53.856)">
+     <text>
+      <tspan x="0" y="-0.515625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #202020">z</tspan>
+      <tspan x="22.781738" y="-0.515625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #202020">M</tspan>
+      <tspan x="49.956055" y="-0.515625" style="font-style: oblique; font-size: 13px; font-family: 'DejaVu Sans'; fill: #202020">I</tspan>
+      <tspan x="9.356445" y="-0.515625" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #202020">=</tspan>
+      <tspan x="36.530762" y="-0.515625" style="font-size: 13px; font-family: 'DejaVu Sans'; fill: #202020">+</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(10.296 83.49675)">M: intercept + main terms</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(10.296 95.190437)">I: stored pairwise terms</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #595959" x="10.296" y="114.444" transform="rotate(-0 10.296 114.444)">Parent terms fixed</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 600; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202020" x="162.162" y="37.026" transform="rotate(-0 162.162 37.026)">Exact scalar</text>
+   </g>
+   <g id="text_8">
+    <!-- $p_{\alpha}=\sigma(c+t[M+\alpha I])$ -->
+    <g style="fill: #202020" transform="translate(162.162 57.222)">
+     <text>
+      <tspan x="0" y="-0.640625" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">p</tspan>
+      <tspan x="25.861816" y="-0.640625" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">σ</tspan>
+      <tspan x="37.125" y="-0.640625" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">c</tspan>
+      <tspan x="56.675781" y="-0.640625" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">t</tspan>
+      <tspan x="65.280273" y="-0.640625" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">M</tspan>
+      <tspan x="88.273926" y="-0.640625" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">α</tspan>
+      <tspan x="95.524902" y="-0.640625" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">I</tspan>
+      <tspan x="6.982422" y="1.164062" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'; fill: #202020">α</tspan>
+      <tspan x="14.501953" y="-0.640625" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">=</tspan>
+      <tspan x="32.833496" y="-0.640625" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">(</tspan>
+      <tspan x="45.315918" y="-0.640625" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">+</tspan>
+      <tspan x="60.98877" y="-0.640625" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">[</tspan>
+      <tspan x="76.914062" y="-0.640625" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">+</tspan>
+      <tspan x="98.769043" y="-0.640625" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">]</tspan>
+      <tspan x="103.060547" y="-0.640625" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">)</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202020" x="162.162" y="73.2105" transform="rotate(-0 162.162 73.2105)">Fixed inherited α; fit c and signed t.</text>
+   </g>
+   <g id="text_10">
+    <!-- $(\beta_M,\beta_I)=(t,\alpha t)$ -->
+    <g style="fill: #202020" transform="translate(162.162 88.3575)">
+     <text>
+      <tspan x="0" y="-0.109375" style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">(</tspan>
+      <tspan x="14.936572" y="-0.109375" style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">,</tspan>
+      <tspan x="27.398584" y="-0.109375" style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">)</tspan>
+      <tspan x="32.663232" y="-0.109375" style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">=</tspan>
+      <tspan x="41.957666" y="-0.109375" style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">(</tspan>
+      <tspan x="48.997705" y="-0.109375" style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">,</tspan>
+      <tspan x="63.073389" y="-0.109375" style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">)</tspan>
+      <tspan x="3.51123" y="-0.109375" style="font-style: oblique; font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">β</tspan>
+      <tspan x="19.55083" y="-0.109375" style="font-style: oblique; font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">β</tspan>
+      <tspan x="45.468896" y="-0.109375" style="font-style: oblique; font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">t</tspan>
+      <tspan x="53.611963" y="-0.109375" style="font-style: oblique; font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">α</tspan>
+      <tspan x="59.54458" y="-0.109375" style="font-style: oblique; font-size: 9px; font-family: 'DejaVu Sans'; fill: #202020">t</tspan>
+      <tspan x="9.254883" y="1.367188" style="font-style: oblique; font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #202020">M</tspan>
+      <tspan x="25.294482" y="1.367188" style="font-style: oblique; font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #202020">I</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 600; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202020" x="162.162" y="108.5535" transform="rotate(-0 162.162 108.5535)">Free components</text>
+   </g>
+   <g id="text_12">
+    <!-- $p_{\rm free}=\sigma(b+\beta_M M+\beta_I I)$ -->
+    <g style="fill: #202020" transform="translate(162.162 128.7495)">
+     <text>
+      <tspan x="0" y="-0.578125" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">p</tspan>
+      <tspan x="36.137256" y="-0.578125" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">σ</tspan>
+      <tspan x="47.400439" y="-0.578125" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">b</tspan>
+      <tspan x="67.885791" y="-0.578125" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">β</tspan>
+      <tspan x="81.850098" y="-0.578125" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">M</tspan>
+      <tspan x="104.84375" y="-0.578125" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">β</tspan>
+      <tspan x="114.435449" y="-0.578125" style="font-style: oblique; font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">I</tspan>
+      <tspan x="6.982422" y="1.226562" style="font-size: 7.7px; font-family: 'DejaVu Sans'; fill: #202020">f</tspan>
+      <tspan x="9.693213" y="1.226562" style="font-size: 7.7px; font-family: 'DejaVu Sans'; fill: #202020">r</tspan>
+      <tspan x="12.858936" y="1.226562" style="font-size: 7.7px; font-family: 'DejaVu Sans'; fill: #202020">e</tspan>
+      <tspan x="17.59624" y="1.226562" style="font-size: 7.7px; font-family: 'DejaVu Sans'; fill: #202020">e</tspan>
+      <tspan x="24.777393" y="-0.578125" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">=</tspan>
+      <tspan x="43.108936" y="-0.578125" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">(</tspan>
+      <tspan x="56.525928" y="-0.578125" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">+</tspan>
+      <tspan x="93.483887" y="-0.578125" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">+</tspan>
+      <tspan x="117.67959" y="-0.578125" style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #202020">)</tspan>
+      <tspan x="74.905811" y="1.226562" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'; fill: #202020">M</tspan>
+      <tspan x="111.86377" y="1.226562" style="font-style: oblique; font-size: 7.7px; font-family: 'DejaVu Sans'; fill: #202020">I</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #202020" x="162.162" y="144.738" transform="rotate(-0 162.162 144.738)">Fit b and signed, unconstrained βM, βI.</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(416.988 51.747703)">Freeze heads,</text>
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(416.988 62.933898)">α and cutoffs.</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(416.988 107.286703)">Score fixed</text>
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(416.988 118.472898)">evaluation</text>
+    <text style="font-size: 8.3px; font-family: 'DejaVu Sans'; fill: #202020" transform="translate(416.988 129.659094)">memberships.</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #595959" x="10.296" y="160.7265" transform="rotate(-0 10.296 160.7265)">Same training OOF components and smoothed targets; unpenalized fitting.</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #595959" x="10.296" y="171.3294" transform="rotate(-0 10.296 171.3294)">OOF to parents, in sample to heads. Evaluation outcomes were previously exposed.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe9f3a6519a">
+   <rect x="0" y="0" width="514.8" height="168.3"/>
+  </clipPath>
+ </defs>
+</svg>

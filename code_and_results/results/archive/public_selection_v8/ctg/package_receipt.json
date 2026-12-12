@@ -1,0 +1,65 @@
+{
+ "F2_path": "artifacts/public_selection/v8/freezes/F2_ctg.json",
+ "F2_sha256": "fe6f8040225e85229faa375addae6f4cc14093c43d99e5c526a2740a99b159ac",
+ "files": [
+  {
+   "bytes": 240793,
+   "path": "arm_references.csv",
+   "sha256": "0f5e6771d6e5156ebc3727f48fb38f903a73aea0fece218dd589b22bcb42090b"
+  },
+  {
+   "bytes": 3378,
+   "path": "checker_receipt.json",
+   "sha256": "f8d3acf565e02f81e524f3d32c88411d99f43e6b017005d872f54302a7bc0c39"
+  },
+  {
+   "bytes": 2829,
+   "path": "context_status.csv",
+   "sha256": "9f44557652d818f643f1e3cfdff94151253274eddc02a3e7fa733ceca10b2e9e"
+  },
+  {
+   "bytes": 3920,
+   "path": "corruption_receipt.json",
+   "sha256": "bd9230c8c421d3c80e375a98ee124daffe193b66a1cef723c6fa7693992bb49b"
+  },
+  {
+   "bytes": 424,
+   "path": "cost.json",
+   "sha256": "9a820f3d52c317fcb3ddf87b320716d9fe8bfb5912b9bfda5d87c1d236df0250"
+  },
+  {
+   "bytes": 141,
+   "path": "coverage_summary.csv",
+   "sha256": "df0d202683e8850c81134963b5c5dc7088b9c3ee40cdeb93193a07296c91eca8"
+  },
+  {
+   "bytes": 773,
+   "path": "export_summary.json",
+   "sha256": "e09e3aca720bf5d778f1c0d9b12836ed7a252cd0c4b8de1b1f8db537861c64f9"
+  },
+  {
+   "bytes": 80657,
+   "path": "hgb_selectors.csv",
+   "sha256": "25222ce9a94158249237eca3ef6f806ba834fde1d50bd1a116dc719f978053e7"
+  },
+  {
+   "bytes": 4739,
+   "path": "intake_summary.json",
+   "sha256": "e4185908c7024e80db6a8584d8bbefc3fccafd5c402994a31a8c6adc7c813ace"
+  },
+  {
+   "bytes": 108013,
+   "path": "selectors.csv",
+   "sha256": "a34e896a39fb948a6d6db5af4e1eb856d2e31d22a8b4b047ade9d3a3aa460d08"
+  },
+  {
+   "bytes": 416785,
+   "path": "training_control_losses.csv",
+   "sha256": "5297dbb62239b2467951fa366d871cac179575c0c0498d1e3b1c562a94c07984"
+  }
+ ],
+ "kind": "v8_portable_receipt",
+ "lane": "ctg",
+ "status": "EXECUTION_READY_FOR_CODEX",
+ "utc": "2026-12-03T03:34:58Z"
+}

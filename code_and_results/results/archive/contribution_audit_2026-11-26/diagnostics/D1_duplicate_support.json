@@ -1,0 +1,169 @@
+{
+  "all_folds_group_isolated": true,
+  "cohort_missing_count_median_full": 0.0,
+  "duplicate_groups": 1,
+  "duplicate_missing_pattern_distinct_full": 1,
+  "duplicate_rows_missing_counts": {
+    "compact_25": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "full_74": [
+      74,
+      74,
+      74,
+      74
+    ]
+  },
+  "events_in_duplicate_groups": 0,
+  "group_size_distribution": {
+    "1": 4022,
+    "4": 1
+  },
+  "identity_limit": "rows are source-reported patients; no patient or site identifier exists in the release, so patient independence beyond exact-vector grouping cannot be verified",
+  "missingness_note": "missingness is a property of this release, not evidence of a prospective acquisition process",
+  "population": "all 4,026 derivation rows; groups = exact canonical 74-predictor vector hashes",
+  "reconciliation": {
+    "expected": {
+      "events": 210,
+      "groups": 4023,
+      "rows": 4026
+    },
+    "match": true,
+    "observed": {
+      "events": 210,
+      "groups": 4023,
+      "rows": 4026
+    }
+  },
+  "reused_evidence": {
+    "note": "prior per-cell group_overlap=0 receipts; recomputed here from splits.parquet",
+    "path": "artifacts/smart_reciprocal/v1/intake/split_summary.json",
+    "sha256": "2729ca03f3154907dc1ca6360259bbb37dd77b395e5af602f186a7094825335c"
+  },
+  "rows_in_duplicate_groups": 4,
+  "split_boundary_check": [
+    {
+      "eval_rows": 803,
+      "fold": 0,
+      "groups_crossing_boundary": 0,
+      "repeat": 2027,
+      "rows_partitioned": true,
+      "train_rows": 3223
+    },
+    {
+      "eval_rows": 808,
+      "fold": 1,
+      "groups_crossing_boundary": 0,
+      "repeat": 2027,
+      "rows_partitioned": true,
+      "train_rows": 3218
+    },
+    {
+      "eval_rows": 805,
+      "fold": 2,
+      "groups_crossing_boundary": 0,
+      "repeat": 2027,
+      "rows_partitioned": true,
+      "train_rows": 3221
+    },
+    {
+      "eval_rows": 805,
+      "fold": 3,
+      "groups_crossing_boundary": 0,
+      "repeat": 2027,
+      "rows_partitioned": true,
+      "train_rows": 3221
+    },
+    {
+      "eval_rows": 805,
+      "fold": 4,
+      "groups_crossing_boundary": 0,
+      "repeat": 2027,
+      "rows_partitioned": true,
+      "train_rows": 3221
+    },
+    {
+      "eval_rows": 803,
+      "fold": 0,
+      "groups_crossing_boundary": 0,
+      "repeat": 2028,
+      "rows_partitioned": true,
+      "train_rows": 3223
+    },
+    {
+      "eval_rows": 808,
+      "fold": 1,
+      "groups_crossing_boundary": 0,
+      "repeat": 2028,
+      "rows_partitioned": true,
+      "train_rows": 3218
+    },
+    {
+      "eval_rows": 805,
+      "fold": 2,
+      "groups_crossing_boundary": 0,
+      "repeat": 2028,
+      "rows_partitioned": true,
+      "train_rows": 3221
+    },
+    {
+      "eval_rows": 805,
+      "fold": 3,
+      "groups_crossing_boundary": 0,
+      "repeat": 2028,
+      "rows_partitioned": true,
+      "train_rows": 3221
+    },
+    {
+      "eval_rows": 805,
+      "fold": 4,
+      "groups_crossing_boundary": 0,
+      "repeat": 2028,
+      "rows_partitioned": true,
+      "train_rows": 3221
+    },
+    {
+      "eval_rows": 803,
+      "fold": 0,
+      "groups_crossing_boundary": 0,
+      "repeat": 2029,
+      "rows_partitioned": true,
+      "train_rows": 3223
+    },
+    {
+      "eval_rows": 805,
+      "fold": 1,
+      "groups_crossing_boundary": 0,
+      "repeat": 2029,
+      "rows_partitioned": true,
+      "train_rows": 3221
+    },
+    {
+      "eval_rows": 808,
+      "fold": 2,
+      "groups_crossing_boundary": 0,
+      "repeat": 2029,
+      "rows_partitioned": true,
+      "train_rows": 3218
+    },
+    {
+      "eval_rows": 805,
+      "fold": 3,
+      "groups_crossing_boundary": 0,
+      "repeat": 2029,
+      "rows_partitioned": true,
+      "train_rows": 3221
+    },
+    {
+      "eval_rows": 805,
+      "fold": 4,
+      "groups_crossing_boundary": 0,
+      "repeat": 2029,
+      "rows_partitioned": true,
+      "train_rows": 3221
+    }
+  ]
+}

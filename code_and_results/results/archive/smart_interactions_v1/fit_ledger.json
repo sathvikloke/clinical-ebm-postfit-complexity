@@ -1,0 +1,26 @@
+{
+  "base_fits_without_screening": 1980,
+  "executed_base_fits": {
+    "E1+E2": 3120,
+    "E3": 600,
+    "E4": 36,
+    "E7": 432
+  },
+  "executed_total_training_fits": 7386,
+  "note": "cells are not fits; screening fits are reference additive EBMs (1 full + 12 subsample per context); FREQ/MEAN/FAST share each context's rankings (cache hits are lookups, not fits)",
+  "planned_request_caps": {
+    "E1+E2": 3120,
+    "E3": 600,
+    "E4": 36,
+    "E7": 432,
+    "screening": 3198
+  },
+  "screening_cache_hits_in_cells": 2208,
+  "screening_contexts_built": 246,
+  "screening_contexts_total": 246,
+  "screening_fits_executed": 3198,
+  "task_failures": {},
+  "task_retries": {},
+  "total_cap_before_retries": 7386,
+  "utc": "2026-11-27T04:44:31.423113Z"
+}

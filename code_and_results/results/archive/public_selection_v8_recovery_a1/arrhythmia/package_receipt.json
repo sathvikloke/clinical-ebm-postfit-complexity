@@ -1,0 +1,66 @@
+{
+ "F2_path": "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/gen_2/F2.json",
+ "F2_sha256": "cd2b9a389c8f5d00540a6d0919065b633daec63e216483c1eec910ca430445d3",
+ "files": [
+  {
+   "bytes": 249947,
+   "path": "arm_references.csv",
+   "sha256": "ba306cff90e2cdbcbe9771506a5e2603668b56f1fb71deacfa7e9ed0f00b465e"
+  },
+  {
+   "bytes": 5346,
+   "path": "checker_receipt.json",
+   "sha256": "9a8fa580f71a1f394ce4b744565a98356b61ed37776956f2f1ac722895a61cb8"
+  },
+  {
+   "bytes": 3120,
+   "path": "context_status.csv",
+   "sha256": "eb9e3db2344f238503c5b33f588fe3210721d8cfaaaadfa5a5d3c6cdde99d7fa"
+  },
+  {
+   "bytes": 6666,
+   "path": "corruption_receipt.json",
+   "sha256": "e57c03ef87e36674b13baef66550fdfc7a92c33505849a5d70082cc57b2a0a63"
+  },
+  {
+   "bytes": 424,
+   "path": "cost.json",
+   "sha256": "fa0e4cc87b917ac7b16efe8520310743cd2ebecf7a63001bd1144076357bb882"
+  },
+  {
+   "bytes": 141,
+   "path": "coverage_summary.csv",
+   "sha256": "a340ee3c8173c09727b39427402a893b5d5d750c590ad09824947e23a55c15f3"
+  },
+  {
+   "bytes": 1233,
+   "path": "export_summary.json",
+   "sha256": "6ce20c02b6defd6ca9c77e2eb8a575915818aa40fe18f69734ab46c45dfff50f"
+  },
+  {
+   "bytes": 82872,
+   "path": "hgb_selectors.csv",
+   "sha256": "b73cb32bd38f65e953c849cdc6a6868c12ff843a0838bb9886cff238a9607507"
+  },
+  {
+   "bytes": 13801,
+   "path": "intake_summary.json",
+   "sha256": "75de67fc9d280d2f54d2d04b968726cc93108f8c5ae3a71d706cc48316157cd7"
+  },
+  {
+   "bytes": 111396,
+   "path": "selectors.csv",
+   "sha256": "8fdcab38d025294a0ffcc850499b46e0b3f97be959ce05fc380ad7dbee567558"
+  },
+  {
+   "bytes": 441932,
+   "path": "training_control_losses.csv",
+   "sha256": "5849bdc067a2e8f1258e5f97e97c55c9bbea1f6041014c05acb4323b1e4e6cb0"
+  }
+ ],
+ "generation": 2,
+ "kind": "v8_A1_portable_receipt",
+ "lane": "arrhythmia",
+ "status": "EXECUTION_READY_FOR_CODEX",
+ "utc": "2026-12-04T00:24:30Z"
+}

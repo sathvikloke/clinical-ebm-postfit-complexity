@@ -1,0 +1,42 @@
+{
+ "structural": {
+  "literature": "24 unique works/families; 12 extractions with all required keys and locators; 18 matrix rows, 0 blank/invalid cells",
+  "coverage_rows": 23
+ },
+ "provenance": {
+  "consumed_inputs": 19,
+  "all_unchanged": true,
+  "package_receipt_matches": true
+ },
+ "figure_table_mapping": {
+  "values_checked": 98,
+  "mismatches": 0,
+  "table_rows": 12
+ },
+ "renderer_tests": {
+  "passed": 8,
+  "failed": 0
+ },
+ "claim_checks": {
+  "items": 8,
+  "verified": 8,
+  "corrections": 2
+ },
+ "privacy": {
+  "full_text_or_binary_files_in_packet": [],
+  "row_level_csvs": []
+ },
+ "forbidden_label_scan": {
+  "files_with_'95% CI'": []
+ },
+ "prohibited_work": {
+  "new_fits": 0,
+  "new_inference": 0,
+  "new_outcome_reads": 0,
+  "new_statistical_analyses": 0
+ },
+ "failures_retained": [
+  "first two renders had layout defects (fixed; render_receipt.json)",
+  "2 claim-check wording/locator corrections (claim_checks.json)"
+ ]
+}

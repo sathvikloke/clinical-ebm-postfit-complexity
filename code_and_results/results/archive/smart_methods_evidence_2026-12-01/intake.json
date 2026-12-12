@@ -1,0 +1,30 @@
+{
+ "assignment": "SMART_METHODS_CONTRIBUTION_EVIDENCE_2026-12-01",
+ "checkout": "<research_checkout>",
+ "branch": "codex/omi-results-analysis",
+ "head_at_acknowledgment": "7cb666b",
+ "head_observed_later": "557aeb3",
+ "head_change": "557aeb3 records verified remote delivery and evidence intake (manifest, delivery JSON, STATE, TASKS); no consumed scientific input changed",
+ "ancestry": {
+  "36bb27d_execution": true,
+  "4bf4fb4_analysis_code": true,
+  "95ec240_results_and_decision": true,
+  "test": "git merge-base --is-ancestor <c> HEAD exit 0"
+ },
+ "working_tree_at_start": "clean",
+ "master": {
+  "path": "docs/superpowers/plans/2026-12-01-claude-smart-methods-contribution-evidence.md",
+  "sha256": "6b151d686cc7e9964cb7a06bbf13ab674e19d66c11c7c849caf2529b5ad48c1f",
+  "words": 10018
+ },
+ "analysis_freeze_sha256": "8da540f8bd99fee54e143d16cbd6d9259eea8a0b820635e1e2af33dd11225ba1",
+ "manifest_inputs_authenticated": true,
+ "start_utc": "2026-12-01T06:05:21Z",
+ "role_boundary": "Claude: source retrieval, extraction, fact cards, matrices, rendering, packaging. Codex: interpretation, novelty/contribution decision, any further experiment authorization.",
+ "prohibited_counts_intended": {
+  "new_fits": 0,
+  "new_inference": 0,
+  "new_outcome_reads": 0,
+  "new_statistical_analyses": 0
+ }
+}

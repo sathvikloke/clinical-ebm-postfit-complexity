@@ -1,0 +1,73 @@
+{
+  "counts": {
+    "parents_authenticated": 45,
+    "clones_accepted": 135,
+    "ebm_completed_identities": 135,
+    "sigmoid_completed_identities": 1620,
+    "profiles_evaluated": 405,
+    "logical_cells": 330
+  },
+  "blocked_tasks": [],
+  "producer_errors": 0,
+  "checker_failed": 0,
+  "corruption_all_pass": true,
+  "work_cards": {
+    "V5-01": [
+      "intake/source_parent_inventory.jsonl",
+      "intake/control_inventory.jsonl",
+      "intake/reuse_bridge.json",
+      "intake/input_manifest.json",
+      "intake/expected_graph.json"
+    ],
+    "V5-02": [
+      "verification/synthetic_tests.json",
+      "private/*/parent_sidecar.json",
+      "tables/parent_sidecar_support.csv"
+    ],
+    "V5-03": [
+      "private/clones/*/c*/attempt_*/bridge.json",
+      "tables/clone_bridge_support.csv",
+      "fit_events.jsonl"
+    ],
+    "V5-04": [
+      "private/parents/*/parent_freeze.json",
+      "tables/training_controls.csv",
+      "tables/selected_alpha.csv",
+      "tables/profile_inventory.csv"
+    ],
+    "V5-05": [
+      "tables/arm_metrics.csv (full)",
+      "tables/profile_metrics.csv (full)",
+      "tables/policy_counts.csv",
+      "tables/subgroup_metrics.csv",
+      "tables/contrasts.csv"
+    ],
+    "V5-06": [
+      "tables/arm_metrics.csv (half)",
+      "tables/half_agreement.csv",
+      "tables/component_magnitudes.csv"
+    ],
+    "V5-07": [
+      "tables/latency.csv",
+      "tables/resource_summary.json",
+      "tables/parent_sidecar_support.csv"
+    ],
+    "V5-08": [
+      "tables/contrasts.csv",
+      "tables/profile_curve_contrasts.csv",
+      "tables/routing.json"
+    ],
+    "V5-09": [
+      "verification/producer_complete.json",
+      "independent_check/science.json",
+      "independent_check/corruption.json",
+      "ARTIFACT_INDEX.json",
+      "freezes/F2.json"
+    ],
+    "V5-10": [
+      "CODEX_RETURN.md",
+      "completion.json"
+    ]
+  },
+  "disposition": "EXECUTION_READY_FOR_CODEX"
+}

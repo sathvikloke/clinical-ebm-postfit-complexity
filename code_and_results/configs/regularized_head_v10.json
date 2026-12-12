@@ -1,0 +1,213 @@
+{
+  "assignment": "regularized_head_v10_2026_12_06",
+  "execution_owner": "Claude",
+  "analysis_owner": "Codex",
+  "checkout": "<RESEARCH_CHECKOUT_REDACTED>",
+  "base_commit": "19d046a7688d70b87a626cc57ed9596a5697d178",
+  "master": "docs/superpowers/plans/2026-12-06-claude-regularized-head-v10.md",
+  "appendices": [
+    "docs/superpowers/plans/2026-12-06-v10-diagnostics-and-packaging.md",
+    "docs/superpowers/plans/2026-12-06-v10-termwise-feasibility.md"
+  ],
+  "artifact_root": "artifacts/regularized_head/v10",
+  "tracked_root": "docs/results/regularized_head_v10",
+  "sprint_root": "artifacts/manuscript_strengthening/v10",
+  "sprint_tracked_root": "docs/results/manuscript_strengthening_v10",
+  "source_sha256": {
+    "configs/two_component_calibration_v9.json": "d00acd1d02f0454f6b9707ffc54ed9c9052e24c9b10411419bee4e3b651f5bd3",
+    "configs/two_component_analysis_v9.json": "cbcf2af9c3b33445d06f3d4fc416295cc9c23e33714b3a6b6f4a207245d46bff",
+    "docs/results/two_component_calibration_v9/ANALYSIS_INPUTS.json": "4a480543af7cb87ef90b1b2cbcacbbec6f272dbe2b02a4ea9c016abd5e41b40b",
+    "artifacts/two_component_calibration/v9/seal/ACTIVE.json": "b2c68bfd0910ad997a4f048461e12a435f6314b09a3ac9c37bde08fad62fe595",
+    "artifacts/two_component_calibration/v9/seal/gen_3/ARTIFACT_INDEX.json": "58b4cf9395fa2c2b86025f176943adc938fd498e76c7d305c627c7bed38211d5",
+    "artifacts/two_component_calibration/v9/intake/context_registry.jsonl": "003793a61745d0e930564cc59d9a61e3b1bf77f34b7a519218c8ca937989df7e",
+    "artifacts/two_component_calibration/v9/freezes/HEAD_INDEX.json": "10f1676fa33bbc2fc020b020d45cb84bffee71fe3c845e7f2a026bc52a800333",
+    "docs/results/two_component_analysis_v9/ARTIFACT_INDEX.json": "479fdbb096c3f47e64b5921d6beb67f7fd02d229811332f736a4e12524eda37c",
+    "artifacts/two_component_analysis/v9/ANALYSIS_FREEZE.json": "b4fb2775c7ba2048db115b66fb2df2e31cfb08c40feaef7bb117cbe6652330ef",
+    "src/ecg_two_component_v9/solver.py": "0c90547a74a33617f2c9b856ae94204a1d27a47b46c4315e8d8b9a8320cd68dd",
+    "src/ecg_two_component_v9/sources.py": "7e6b941617aeb4054e5e4436ceab5a73571e9f8d30500b5c322576d4005866be",
+    "src/ecg_two_component_analysis_v9/inputs.py": "35bc1185c90014c4ece203aa85fe16bef9e98df178a00e9af54725483800b211",
+    "src/ecg_smart_reciprocal/metrics.py": "5fdc95e01ae0f99d69fa9cdbed60acefbe5b49eed264722ee793ffe7617976d2",
+    "src/ecg_public_selection_v8/data.py": "26adccde92e2cfce662cc3eb82e84e0cbd0361c7b029040a5ca7d9e2d2aee171",
+    "src/ecg_smart_nested_v7/work.py": "2881a4c148e7a74f19dbaed9ffdb6a0be9cf9d068ac376dda34b894daf78089b",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/ARTIFACT_INDEX.json": "db66e7ad13ea8ae46492734b879f9042fada414800522a72262c47e5c8889071",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/freezes/F2.json": "b5b6d1b017ff9ba839459a4f2cb4257fc06ce3f8542115b905e3d3841810b776",
+    "artifacts/smart_recipe_shrinkage/v6/intake/source_manifest.jsonl": "3cb97d388de3026c0f198c35e2fffbfee976aba53026b3d241ea05ddca93336f",
+    "docs/paper/CRITIQUE_RECONCILIATION_AND_SCOPE_2026-12-06.md": "9aaeca418c70b0a668af7be23faa57bc40bde1f96cf3bed2067a83406caf7b94"
+  },
+  "blocks": [
+    {
+      "dataset": "smart_transport",
+      "full": 3,
+      "half": 0
+    },
+    {
+      "dataset": "ctg",
+      "full": 15,
+      "half": 30
+    },
+    {
+      "dataset": "arrhythmia",
+      "full": 15,
+      "half": 30
+    },
+    {
+      "dataset": "diabetes",
+      "full": 15,
+      "half": 30
+    },
+    {
+      "dataset": "smart_development",
+      "full": 15,
+      "half": 30
+    }
+  ],
+  "components": {
+    "order": [
+      "M",
+      "I"
+    ],
+    "main": "z_base-I_raw",
+    "pair": "I_raw",
+    "dtype": "float64",
+    "reconstruct_from_probability": false
+  },
+  "penalties": [
+    0,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1,
+    10
+  ],
+  "solver": {
+    "objective": "sum smoothed logistic BCE + n*lambda/2*(w_M^2+w_I^2)",
+    "intercept_penalized": false,
+    "constraints": "none",
+    "positive_target": "(n1+1)/(n1+2)",
+    "negative_target": "1/(n0+2)",
+    "centering": "fitting-subset arithmetic mean",
+    "scaling": "fitting-subset population RMS deviation",
+    "lambda_zero_support": "v9 zero-scale/rank rejection",
+    "positive_lambda_zero_scale": "scale=1, centered column=0, record inactive flag",
+    "positive_lambda_collinearity": "allowed with finite positive-definite penalized Hessian",
+    "initialization": "logit(mean(smoothed_targets)), zero slopes",
+    "gradient_inf_sum_max": 1e-08,
+    "newton_decrement_squared_mean_max": 1e-12,
+    "max_accepted_iterations": 100,
+    "max_backtracking_trials": 32,
+    "armijo_c1": 0.0001,
+    "step_factor": 0.5,
+    "roundoff_eps_multiplier": 16,
+    "rank_relative_threshold_lambda_zero": 1e-12,
+    "intercept_objective_mean_slack": 1e-10,
+    "raw_standardized_logit_atol": 1e-10,
+    "raw_standardized_logit_rtol": 1e-12,
+    "jitter": false,
+    "pseudoinverse": false,
+    "real_reference_optimizer": false
+  },
+  "selection": {
+    "training": "nested OOF within D_j=T minus V_j",
+    "validation": "original clone held components for V_j",
+    "validation_labels": "hard binary from v9 training panel",
+    "validation_metric": "probability BCE clipped 1e-15",
+    "folds": 3,
+    "aggregation": "equal arithmetic mean of 3 fold mean BCEs",
+    "tie_atol": 1e-12,
+    "tie_choice": "largest lambda",
+    "incomplete_grid": "block context selected result; retain partial candidates",
+    "final_fit": "ordinary full-T OOF",
+    "lambda_zero_final": "reuse authenticated v9 FREE_MI after numerical and identity checks",
+    "additional_sigmoid": false
+  },
+  "policy": {
+    "api": "ecg_smart_reciprocal.metrics.design_threshold",
+    "target_training_specificity": 0.9,
+    "positive_rule": "p >= float(cutoff_repr)",
+    "sentinel": "nextafter(max training p,+inf)",
+    "in_sample_to_head": true
+  },
+  "freezes": {
+    "F0": "ridge producer/checker/config/sources/reviewer before real optimization; D1 own code freeze additionally before new diagnostic outcome joins",
+    "F1": "all training dispositions, selected lambda, coefficients, cutoffs before evaluation cache numerical reads/transforms",
+    "T1": "separate extraction spec before any model load"
+  },
+  "limits": {
+    "wall_hours": 9,
+    "cleanup_minutes": 30,
+    "workers_max": 4,
+    "contexts": 183,
+    "inner_fit_identities": 4392,
+    "final_fit_identities_max": 183,
+    "scientific_fit_identities_max": 4575,
+    "attempts_per_identity_max": 2,
+    "scientific_attempts_max": 9150,
+    "real_verification_refits": 0,
+    "selected_profiles_max": 183,
+    "new_final_cutoffs_max": 183,
+    "ridge_parent_inference": 0,
+    "new_ebm_fits": 0,
+    "new_hgb_fits": 0,
+    "new_datasets": 0,
+    "new_bootstraps_by_claude": 0,
+    "termwise_lane_minutes": 90,
+    "termwise_profile_starts_max": 5,
+    "termwise_profile_minutes_max": 5,
+    "termwise_real_optimizer_fits": 0,
+    "termwise_synthetic_optimizer_starts_max": 100,
+    "paid_compute": false,
+    "numerical_threads_per_worker": 1,
+    "termwise_training_traversals_per_profile": {
+      "eval_terms": 1,
+      "decision_function": 1
+    }
+  },
+  "prediction_schema": {
+    "row_key": "string",
+    "logit": "float64",
+    "probability": "float64",
+    "policy_positive": "bool"
+  },
+  "primary_comparison_references": [
+    "FREE_MI",
+    "inherited-primary EXACT scalar"
+  ],
+  "contextual_comparison_references": [
+    "EXACT_A100",
+    "additive EBM",
+    "ranking-selected HGB",
+    "BCE-selected HGB where available"
+  ],
+  "diagnostic_access_exception": "Only prescribed historical v9 outcome diagnostics under separately frozen exporter; no new ridge outcome joins or final interpretation",
+  "analysis_reserved_for_codex": {
+    "metric": "historical probability BCE",
+    "primary_contrasts": [
+      "RIDGE_MI_NESTED minus FREE_MI",
+      "RIDGE_MI_NESTED minus inherited-primary EXACT scalar"
+    ],
+    "relative_difference": "100*(candidate_mean-reference_mean)/reference_mean",
+    "aggregation": "inherit fixed v9 contexts/folds/repeats/half rules",
+    "uncertainty": "conditional paired group reweightings, to be frozen by Codex before new outcome evaluation",
+    "no_dataset_pooling": true,
+    "exposure": "already exposed exploratory tasks"
+  },
+  "completion_categories": [
+    "EXECUTION_READY_FOR_CODEX",
+    "PARTIAL_VERIFIED_FOR_CODEX",
+    "PARTIAL_TIME_BOUND",
+    "BLOCKED_PROVENANCE"
+  ],
+  "prohibitions": [
+    "new parent fitting",
+    "new datasets",
+    "new ridge evaluation-label joins by Claude",
+    "outcome-driven changes",
+    "manuscript drafting",
+    "public release checkout changes",
+    "push",
+    "source overwrite",
+    "new real termwise optimization"
+  ]
+}

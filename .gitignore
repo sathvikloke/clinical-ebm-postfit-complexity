@@ -1,0 +1,7 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+/code_and_results/.venv/
+/code_and_results/verification_v12*/
+/code_and_results/reproduced_v12*/

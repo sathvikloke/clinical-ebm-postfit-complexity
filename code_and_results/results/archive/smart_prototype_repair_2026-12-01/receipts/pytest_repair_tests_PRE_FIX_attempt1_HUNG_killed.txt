@@ -1,0 +1,2 @@
+FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+[coordinator note 2026-12-02T05:56:07Z] Run stopped by TaskStop after >400 s: test 39 (test_validation_precedes_lambda_zero_precheck) called the 1e08642 fit(step0=NaN) in-process and entered the unbounded backtracking loop. That test was moved into a timeout-guarded subprocess before attempt 2.

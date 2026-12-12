@@ -1,0 +1,2 @@
+refusing to replace existing <research_checkout>/docs/results/smart_overnight_2026-12-01/term_reweighting/synthetic_results.json (use --overwrite)
+EXIT 2

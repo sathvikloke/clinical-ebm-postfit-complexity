@@ -1,0 +1,30 @@
+{
+  "utc": "2026-12-03T01:47:29.934886+00:00",
+  "status": "NUMERICAL_ANALYSIS_COMPLETE_INTERPRETATION_PENDING",
+  "freeze_sha256": "5f5db2549df8b4fa3ec85c8ed4b6d12a6ce9cdb299521f6a19a5350d3f50450a",
+  "draws": 10000,
+  "weight_sha256": "4002a1aae082631b4ea560a3f5375bf6cd3b219fdf216f394e8f59d212aea31e",
+  "elapsed_seconds": 79.72676487499848,
+  "record_count": 4026,
+  "events": 210,
+  "groups": 4023,
+  "cells": 405,
+  "profiles": 225,
+  "counts": {
+    "arm_bands": 180,
+    "contrast_bands": 300,
+    "policy_bands": 90,
+    "policy_contrast_bands": 150,
+    "repeat_points": 540,
+    "relative_bce_bands": 60,
+    "training_amount_interaction_bands": 40
+  },
+  "new_fits": 0,
+  "new_inference": 0,
+  "external_data_read": false,
+  "original_v7_partial_preserved": true,
+  "A2_recovery_affects_only_two_half_selector_cells": true,
+  "exposure": "Specified after v4 external outcomes and v5/v6 development results. New execution rules frozen before v7, but exploratory rather than independently confirmatory. Original strict v7 remains partial. A2 was specified before new arm outcome evaluation and changes one half-context internal stopping bag; full-lane primary remains unchanged.",
+  "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval",
+  "limits": "Fixed scores only; does not propagate fitting, hyperparameter/alpha selection, overlapping training-set dependence, historical adaptive selection or unknown patient/site clustering. No nominal population coverage or multiplicity control claimed. Nested calibration input producers use4/9T instead of2/3T; change cannot be attributed solely to ancestor exclusion. A2half procedure is explicitly amended."
+}

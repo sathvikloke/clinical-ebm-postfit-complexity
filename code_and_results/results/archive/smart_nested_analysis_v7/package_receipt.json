@@ -1,0 +1,140 @@
+{
+  "created_utc": "2026-12-03T01:54:12.275444+00:00",
+  "status": "ANALYSIS_COMPLETE_INTERPRETED",
+  "analysis_code_commit": "e6ad972",
+  "a2_execution_commit": "742da22",
+  "analysis_freeze_sha256": "5f5db2549df8b4fa3ec85c8ed4b6d12a6ce9cdb299521f6a19a5350d3f50450a",
+  "command_results": [
+    {
+      "command": "PYTHONPATH=src .venv/bin/python scripts/smart_nested_analysis_v7.py freeze --config configs/smart_nested_analysis_v7.json",
+      "observed_exit_code": 0
+    },
+    {
+      "command": "PYTHONPATH=src .venv/bin/python scripts/smart_nested_analysis_v7.py run --config configs/smart_nested_analysis_v7.json",
+      "observed_exit_code": 0
+    },
+    {
+      "command": ".venv/bin/python scripts/check_smart_nested_analysis_v7.py --after-analysis-authorized",
+      "observed_exit_code": 0
+    }
+  ],
+  "files": [
+    {
+      "path": "CODEX_ANALYSIS.md",
+      "sha256": "460f430e4a3cdee00b9b9160be4fa41b8bca4aa19bed452f666b114ecbcec1f1",
+      "bytes": 17319
+    },
+    {
+      "path": "analysis_freeze.json",
+      "sha256": "5f5db2549df8b4fa3ec85c8ed4b6d12a6ce9cdb299521f6a19a5350d3f50450a",
+      "bytes": 12926
+    },
+    {
+      "path": "arm_bands.csv",
+      "sha256": "e4acd1f1353c0641d40c689428dcf01c7a87a02a356a14fc822d230d7ee12fbd",
+      "bytes": 38971
+    },
+    {
+      "path": "completion.json",
+      "sha256": "2ab0a3aaa037351787d8eebd57b9024df61394e4e9235abae527da401c061a0f",
+      "bytes": 1733
+    },
+    {
+      "path": "contrast_bands.csv",
+      "sha256": "952932d3ee8a96db6bb7c02625aa6480167908534ea678ca716a9c9dc593afaf",
+      "bytes": 70598
+    },
+    {
+      "path": "independent_numerical_review.json",
+      "sha256": "9b2291ce49d12fd57c98a35644cab349f462739793ff959101234e89ae9faddf",
+      "bytes": 33909
+    },
+    {
+      "path": "point_reference.json",
+      "sha256": "0f4aaa7979636dd46825bd31411b3c2e4e12dc9e3fa7b118da12fcd435750cbb",
+      "bytes": 232
+    },
+    {
+      "path": "policy_bands.csv",
+      "sha256": "8ad445a567008732ef00ce3ff09058a560b4fcedaeac7b948172b3f7f3bfc413",
+      "bytes": 19262
+    },
+    {
+      "path": "policy_contrast_bands.csv",
+      "sha256": "9eae202917e8f68962dacb02920cae5390e7bc635f4a9f8a2732961754fe7aca",
+      "bytes": 34772
+    },
+    {
+      "path": "primary.json",
+      "sha256": "c8ab109b9292bd29fb10448880c8eef105c9008ab36f894592975eda5f6f3511",
+      "bytes": 483
+    },
+    {
+      "path": "relative_bce_bands.csv",
+      "sha256": "f5ae540160b56b3519bbc0c19f22eee9b9facdad5063cd5a11bbeb78761a5982",
+      "bytes": 19075
+    },
+    {
+      "path": "repeat_points.csv",
+      "sha256": "afb4b15e78bc56df8a85f001f9f362ad423d023a56a28aa401dca096ed920b40",
+      "bytes": 36260
+    },
+    {
+      "path": "report_review.json",
+      "sha256": "c64708ad19ffa310c43bc616a6c5b63b6cd34ff686bc7d6c2ea4dfea24bc7b23",
+      "bytes": 423
+    },
+    {
+      "path": "selected_alpha.csv",
+      "sha256": "e6b69120aee8a52f0f6c2a54ea7b739d88ccda55aa4c2a03bf2156983a1fc1b2",
+      "bytes": 33210
+    },
+    {
+      "path": "selection_tradeoff.png",
+      "sha256": "982a3048de3f1aab40a2abd05759d5731094d696fc6d6d71c700df14f7c6f50a",
+      "bytes": 132323
+    },
+    {
+      "path": "selection_tradeoff.svg",
+      "sha256": "0d1ac577690e69ba2aed703d4a39b7806e35989552ff1cfa8e2fdf08cf8187dc",
+      "bytes": 98532
+    },
+    {
+      "path": "source_integrity.json",
+      "sha256": "50e2c5449697bb474c21f6936417c5b6805ca29da215ccbdf0af36c1a9190f15",
+      "bytes": 14548
+    },
+    {
+      "path": "summary_coverage.json",
+      "sha256": "ff7f8e5b5385ca858982ce9deffe3d69ea1cc9f910a10885db2285ece04a687d",
+      "bytes": 492
+    },
+    {
+      "path": "synthetic_tests.json",
+      "sha256": "f36b0fc237bf752f5248f90f76317c1a18ec205e9ecc2b41fec10eafa1962e9d",
+      "bytes": 1307
+    },
+    {
+      "path": "training_amount_interaction_bands.csv",
+      "sha256": "3172d37da352b5df10d42494ef6c02c1776915e6c6e280bf5fed863f2ccd7306",
+      "bytes": 12399
+    },
+    {
+      "path": "weighted_reference.json",
+      "sha256": "b52d618926349c28120ac3c0be57757c8f958950e75880bbc8499b73e336651b",
+      "bytes": 354
+    }
+  ],
+  "private_output_root": "artifacts/smart_nested_analysis/v7",
+  "private_draws_sha256": "c88ee6a709e04ca5ec4eb33d7474a3484dbe2b17837661b2b19dadb76404945c",
+  "private_draw_keys_sha256": "97fff00bf79b16853e4c6bddee42117c19c61cbba6d03955c4c0fcbd1eb0a820",
+  "patient_level_artifacts_tracked": false,
+  "new_fits_by_codex": 0,
+  "new_inference_by_codex": 0,
+  "original_strict_v7_partial_preserved": true,
+  "decision": "SUPPORTED_EXPLORATORY_METHODS_SIGNAL_PRIMARY_SUPERIORITY_UNRESOLVED",
+  "figure_source": {
+    "path": "scripts/plot_smart_nested_analysis_v7.py",
+    "sha256": "45f92f33b7e9ef356b7d83f4206ebc8276b93dffa3bc255db35c788547d38f90"
+  }
+}

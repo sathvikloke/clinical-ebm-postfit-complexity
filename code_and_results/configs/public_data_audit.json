@@ -1,0 +1,798 @@
+{
+  "schema_version": "1.0",
+  "audit_date": "2026-11-11",
+  "scope": "Public-first feasibility audit for ECG detection of moderate-or-greater AS; primary-source desk audit, not a model validation.",
+  "exhaustive": false,
+  "cohort_family_count": 29,
+  "counting_rule": "One row per cohort family; versions, features, challenge repackaging and nested CODE releases are not counted again. MIMIC ECG/Echo are one linked family.",
+  "evidence_level": "Official releases, author repositories, original papers, bounded metadata probes, and local aggregate VHD100/SHDB feasibility reports. No bulk waveform downloads by this inventory task.",
+  "no_account_full_protocol_ready_cohort_verified": false,
+  "direct_no_account_as_ef_candidates": [
+    "vhd100"
+  ],
+  "next_metadata_audit_candidates": [
+    "echoxflow"
+  ],
+  "caveat": "VHD100 has usable AS/EF/wall data but only 100 people, nonstandard lead availability and severe site-label confounding. SHDB is a negative feasibility finding; EchoXFlow remains unverified.",
+  "search_log": {
+    "date": "2026-11-11",
+    "queries": [
+      "site.physionet.org/content echonext 1.1.1 36286",
+      "site.physionet.org/content mimic-iv-ecg 1.0 access open",
+      "VHD100 dataset valvular heart disease electrocardiogram Zenodo",
+      "Tongji Liyuan 620 ECG PCG 16934966",
+      "site.physionet.org/content chapman shaoxing ningbo 45152",
+      "Shandong Provincial Hospital ECG 25770 figshare dataset",
+      "site.physionet.org/content Georgia CPSC 2018 extra 10344 6877",
+      "site.physionet.org/content mimic-iv-echo",
+      "open ECG ejection fraction dataset 2025 2026 aortic stenosis",
+      "public dataset ECG echocardiography labels 2026 2025",
+      "EchoNet Dynamic dataset 10030 access registration license cardiac MRI ECG",
+      "\"CODE-II-open\" Zenodo",
+      "\"ACS-ECG\" dataset figshare 2026",
+      "\"EchoNext\" \"36,286\"",
+      "\"ECG\" \"ejection fraction\" \"dataset\" \"open-access\" \"2026\"",
+      "\"ECG\" \"aortic stenosis\" \"dataset\" \"Zenodo\"",
+      "\"A large-scale multi-label 12-lead electrocardiogram database\"",
+      "site.physionet.org \"Icentia11k\" \"11,000\"",
+      "site.bdsp.io \"Harvard-Emory\"",
+      "site.physionet.org \"SHDB-AF\"",
+      "site.creatis.insa-lyon.fr \"CAMUS\" \"500\"",
+      "site.creatis.insa-lyon.fr \"ACDC\" \"150\"",
+      "site.physionet.org \"CirCor\" \"1568\"",
+      "site.ukbiobank.ac.uk \"12-lead\" \"100,000\"",
+      "site.physionet.org \"CODE-II\"",
+      "\"TMED-2\" \"6790\" \"aortic\"",
+      "\"Duke Clinically Linked Electrocardiogram\" \"data availability\"",
+      "\"Duke Clinically Linked Electrocardiogram\" \"access\"",
+      "site.tmed.cs.tufts.edu \"TMED-2\""
+    ],
+    "method": "Broad discovery followed by primary-source opens, access panels, label dictionaries and author repositories. Negative findings mean not documented/verified in inspected sources."
+  },
+  "datasets": [
+    {
+      "id": "vhd100",
+      "cohort_family": "vhd100",
+      "name": "VHD100 cardio-mechanical valvular cohort",
+      "category": "direct_open_candidate",
+      "host": "Zenodo",
+      "access": "open",
+      "no_account_download": true,
+      "license": "CC BY 4.0",
+      "reported_counts": {
+        "people": 100,
+        "AS_positive_people": 39,
+        "AS_negative_people": 61,
+        "conditioning_complete_after_fixed_screen": 99,
+        "US_positive_people": 30,
+        "US_negative_people": 0,
+        "China_positive_people": 9,
+        "China_negative_people": 61
+      },
+      "ecg": "3-lead ECG plus SCG/GCG",
+      "as_reference": "Released Moderate or greater AS flag, explicitly defined by source cardiologists",
+      "ef_available": true,
+      "wall_conditioning_available": true,
+      "assessment": "Actual AS/EF/wall pilot is feasible; tiny cohort and severe site-label confounding prevent broad validation.",
+      "sources": [
+        "https://zenodo.org/records/5279448",
+        "https://zenodo.org/records/17489962",
+        "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2021.750221/full"
+      ],
+      "notes": "Pinned v1.0 pilot uses one lead-I feature vector per patient. One IVS value fails the fixed validity screen; severe AS is unknown. 12-lead checkpoint inference is inapplicable.",
+      "local_evidence": [
+        "docs/PUBLIC_DATA_IMPLEMENTATION.md"
+      ]
+    },
+    {
+      "id": "shdb_af",
+      "cohort_family": "shdb_af",
+      "name": "SHDB-AF",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "ODC-By 1.0",
+      "reported_counts": {
+        "people": 122,
+        "recordings": 128,
+        "annotated_recordings": 98,
+        "AS_positive_records": 0,
+        "AS_negative_records": 125,
+        "AS_unknown_records": 3,
+        "AS_negative_people": 119,
+        "AS_unknown_people": 3
+      },
+      "ecg": "2-lead Holter, approximately 24 hours, 125 Hz",
+      "as_reference": "Moderate_or_Severe_AS field documented",
+      "ef_available": true,
+      "wall_conditioning_available": false,
+      "assessment": "Rejected for two-class AS validation: actual metadata contain zero positives and no walls.",
+      "sources": [
+        "https://physionet.org/content/shdb-af/1.0.1/"
+      ],
+      "notes": "Source lists AS and EF fields, but local checksum-verified AdditionalData.csv has no positive AS cases. At most negative-only engineering with separately justified Holter adaptation.",
+      "local_evidence": [
+        "docs/SHDB_FEASIBILITY.md"
+      ],
+      "metadata_sha256": "ccf3efa688865fed8563539fca2561e4f598fb7c03aa61d72202a24337353191"
+    },
+    {
+      "id": "tongji_liyuan",
+      "cohort_family": "tongji_liyuan",
+      "name": "Tongji/Liyuan ECG-PCG HFrEF",
+      "category": "adjacent_open",
+      "host": "Zenodo",
+      "access": "open",
+      "no_account_download": true,
+      "license": "CC BY 4.0",
+      "reported_counts": {
+        "people": 620,
+        "paired_recordings": 2480,
+        "tongji_people": 500,
+        "liyuan_people": 120,
+        "HFrEF_people": 65
+      },
+      "ecg": "EKO DUO ECG/PCG at four sequential sites; ECG 500 Hz",
+      "as_reference": "AS severity not documented",
+      "ef_available": true,
+      "wall_conditioning_available": null,
+      "assessment": "Useful genuine low-EF task; cannot validate AS detection.",
+      "sources": [
+        "https://zenodo.org/records/16934966"
+      ],
+      "notes": "LVEF labels; HFrEF threshold <=40%. Four sites are not four simultaneous independent ECG leads. Five subject folds and independent community cohort."
+    },
+    {
+      "id": "echoxflow",
+      "cohort_family": "echoxflow",
+      "name": "EchoXFlow",
+      "category": "open_label_audit_candidate",
+      "host": "Hugging Face / authors GitHub",
+      "access": "open",
+      "no_account_download": true,
+      "license": "CC BY-NC-SA 4.0",
+      "reported_counts": {
+        "examinations": 666,
+        "people_in_paper": 622,
+        "recordings_repo": 35377,
+        "recordings_paper_v1": 37125
+      },
+      "ecg": "Short co-registered ECG traces with native echo/Doppler streams",
+      "as_reference": "No explicit AS-grade field verified",
+      "ef_available": null,
+      "wall_conditioning_available": null,
+      "assessment": "Metadata-only probe found no usable AS outcome table; measurements require further curation.",
+      "sources": [
+        "https://huggingface.co/datasets/Ahus-AIM/EchoXFlow/blob/main/README.md",
+        "https://arxiv.org/html/2605.05447v1",
+        "https://github.com/Ahus-AIM/EchoXFlow",
+        "https://huggingface.co/datasets/Ahus-AIM/EchoXFlow/resolve/main/package_manifest.json",
+        "https://huggingface.co/datasets/Ahus-AIM/EchoXFlow/resolve/main/splits.csv",
+        "https://github.com/Ahus-AIM/EchoXFlow/blob/main/src/echoxflow/schema.py"
+      ],
+      "notes": "No archive download. Short ECG traces and generic measurement annotations need mapping; no verified AS event counts. Prefix inspection cannot establish absence across the entire release.",
+      "small_metadata_probe": {
+        "release_version": "1.0.0",
+        "publication_date": "2026-10-18",
+        "manifest_exams": 666,
+        "archive_bytes_total": 479281111040,
+        "splits_rows": 666,
+        "split_columns": [
+          "exam_id",
+          "five_fold_split"
+        ],
+        "croissant_bytes_reported": 705276151,
+        "croissant_prefix_bytes_inspected": 2097152,
+        "prefix_only": true,
+        "AS_LVEF_wall_terms_found_in_prefix": false,
+        "explicit_outcome_table_verified": false,
+        "croissant_sha256_from_manifest": "8e90e77079cce8804073ff281558d6c4b5f343117ab042e8791427cd0e369454"
+      }
+    },
+    {
+      "id": "mimic_iv",
+      "cohort_family": "mimic_iv",
+      "name": "MIMIC-IV ECG and linked Echo modules",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "mixed_open_and_credentialed",
+      "no_account_download": true,
+      "license": "ECG ODbL 1.0; Echo credentialed health-data license 1.5.0",
+      "reported_counts": {
+        "ecg_approximately": 800000,
+        "ecg_people_approximately": 160000,
+        "echo_studies": 206488,
+        "echo_people": 91372,
+        "echo_DICOM_files": 524137,
+        "echo_DICOM_studies": 7228,
+        "echo_DICOM_people": 4572
+      },
+      "ecg": "Diagnostic 12-lead ECG publicly downloadable",
+      "as_reference": "ECG alone lacks verified echo-confirmed AS endpoint; linked Echo needs credentialing",
+      "ef_available": true,
+      "wall_conditioning_available": true,
+      "assessment": "ECG-only engineering is available now; linked AS study is not no-account.",
+      "sources": [
+        "https://physionet.org/content/mimic-iv-ecg/1.0/",
+        "https://physionet.org/content/mimic-iv-echo/1.0.1/"
+      ],
+      "notes": "ECG page explicitly open despite generic MIMIC FAQ. Echo1.0.1 requires CITI, credentialing and DUA. Echo fields and timing must be mapped; pretraining exposure remains relevant.",
+      "no_account_scope": "ECG module only; no implied permission or availability for linked Echo/clinical tables"
+    },
+    {
+      "id": "code",
+      "cohort_family": "code",
+      "name": "CODE family: CODE-15%, CODE-test, CODE-II",
+      "category": "adjacent_open",
+      "host": "Zenodo / authors GitHub",
+      "access": "mixed_open_and_unverified",
+      "no_account_download": true,
+      "license": "CODE-15% CC BY 4.0; CODE-II announced CC BY-NC-SA 4.0",
+      "reported_counts": {
+        "code15_ECGs": 345779,
+        "code15_people": 233770,
+        "codeII_open_announced_people": 15000,
+        "codeII_test_announced_people": 8475
+      },
+      "ecg": "12-lead ECG; CODE-15% 400 Hz padded 4096 samples",
+      "as_reference": "Rhythm/conduction labels; no verified AS grade",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "CODE-15% is usable for representation/engineering, not AS validation.",
+      "sources": [
+        "https://zenodo.org/records/4916206",
+        "https://www.nature.com/articles/s41746-026-02704-4",
+        "https://github.com/PetrusAbreu/code-ii"
+      ],
+      "notes": "CODE-II paper claims public release but official repository still says PhysioNet coming soon. Actual download unverified; test labels withheld. Do not count derivatives as independent cohorts.",
+      "no_account_scope": "Verified for CODE-15%; not verified for CODE-II"
+    },
+    {
+      "id": "sami_trop",
+      "cohort_family": "sami_trop",
+      "name": "SaMi-Trop open ECG subset",
+      "category": "adjacent_open",
+      "host": "Zenodo",
+      "access": "open",
+      "no_account_download": true,
+      "license": "CC BY 4.0",
+      "reported_counts": {
+        "released_people": 1631,
+        "released_ECGs": 1631,
+        "parent_cohort_people": 1959
+      },
+      "ecg": "12-lead ECG, 400 Hz",
+      "as_reference": "Age/mortality/normal-ECG release, not AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Chagas cohort for adjacent outcome/representation work only.",
+      "sources": [
+        "https://zenodo.org/records/4905618"
+      ],
+      "notes": "Do not treat the 1,959-person parent cohort as the released waveform count."
+    },
+    {
+      "id": "ptb_xl",
+      "cohort_family": "ptb_xl",
+      "name": "PTB-XL including PTB-XL+ derivatives",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "CC BY 4.0",
+      "reported_counts": {
+        "ECGs": 21799,
+        "people": 18869
+      },
+      "ecg": "12-lead 10 s ECG, 500/100 Hz",
+      "as_reference": "ECG diagnostic/form/rhythm statements, not echo AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Strong public ECG engineering benchmark; no AS/EF clinical validation.",
+      "sources": [
+        "https://physionet.org/content/ptb-xl/1.0.3/",
+        "https://physionet.org/content/ptb-xl-plus/1.0.1/"
+      ],
+      "notes": "PTB-XL+ adds features/median beats for the same cohort. Older releases/challenge subsets have different record counts."
+    },
+    {
+      "id": "ptb_diagnostic",
+      "cohort_family": "ptb_diagnostic",
+      "name": "PTB Diagnostic ECG Database",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "ODC-By 1.0",
+      "reported_counts": {
+        "ECGs": 549,
+        "people_reported": 294,
+        "valvular_disease_people": 6
+      },
+      "ecg": "15 channels: 12 standard plus Frank XYZ, 1000 Hz",
+      "as_reference": "Broad valvular-disease class; validated AS severity not established",
+      "ef_available": null,
+      "wall_conditioning_available": null,
+      "assessment": "Tiny valvular subgroup merits header inspection only, not an AS benchmark.",
+      "sources": [
+        "https://physionet.org/content/ptbdb/1.0.0/"
+      ],
+      "notes": "Official diagnostic table states six valvular subjects, not nine. EF/wall coverage not established; multiple ECGs per person."
+    },
+    {
+      "id": "chapman_ningbo",
+      "cohort_family": "chapman_ningbo",
+      "name": "Chapman-Shaoxing / Ningbo family",
+      "category": "adjacent_open",
+      "host": "PhysioNet / Figshare",
+      "access": "open",
+      "no_account_download": true,
+      "license": "CC BY 4.0",
+      "reported_counts": {
+        "released_patient_ECGs": 45152,
+        "earlier_figshare_people": 10646
+      },
+      "ecg": "12-lead 10 s ECG, 500 Hz",
+      "as_reference": "Rhythm and ECG conditions; no echo AS endpoint",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Use for rhythm/domain-shift engineering only.",
+      "sources": [
+        "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+        "https://moody-challenge.physionet.org/2021/"
+      ],
+      "notes": "Challenge subcounts 10,247 and 34,905 refer to that export. Original/reformatted subsets overlap; do not count again."
+    },
+    {
+      "id": "sph",
+      "cohort_family": "sph",
+      "name": "Shandong Provincial Hospital ECG database",
+      "category": "adjacent_open",
+      "host": "Figshare",
+      "access": "open",
+      "no_account_download": true,
+      "license": "CC BY 4.0",
+      "reported_counts": {
+        "ECGs": 25770,
+        "people": 24666
+      },
+      "ecg": "12-lead ECG, 500 Hz",
+      "as_reference": "44 primary ECG statements and 15 modifiers; not AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Useful 12-lead engineering/multilabel classification, not echo validation.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9174207/",
+        "https://doi.org/10.6084/m9.figshare.c.5779802.v1"
+      ],
+      "notes": "SPH means Shandong here; do not confuse with similarly named Shanghai or five-Holter datasets. Source paper confirms public files; DOI fetch failed in browser."
+    },
+    {
+      "id": "cpsc2018",
+      "cohort_family": "cpsc2018",
+      "name": "CPSC2018 and CPSC-Extra family",
+      "category": "adjacent_open",
+      "host": "PhysioNet challenge",
+      "access": "open",
+      "no_account_download": true,
+      "license": "See challenge release license",
+      "reported_counts": {
+        "public_CPSC_recordings": 6877,
+        "public_extra_recordings": 3453
+      },
+      "ecg": "12-lead ECG, 500 Hz",
+      "as_reference": "ECG rhythm/conduction labels; not echo AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Public ECG engineering; Extra and challenge repackaging are one family.",
+      "sources": [
+        "https://moody-challenge.physionet.org/2021/",
+        "https://physionet.org/content/challenge-2021/1.0.3/"
+      ],
+      "notes": "Counts are recordings, not verified unique patients. Hidden validation/test sets remain unavailable."
+    },
+    {
+      "id": "georgia",
+      "cohort_family": "georgia",
+      "name": "Georgia 12-lead ECG Challenge cohort",
+      "category": "adjacent_open",
+      "host": "PhysioNet challenge",
+      "access": "open",
+      "no_account_download": true,
+      "license": "See challenge release license",
+      "reported_counts": {
+        "public_recordings": 10344,
+        "full_source_recordings": 20672
+      },
+      "ecg": "12-lead ECG, 500 Hz",
+      "as_reference": "ECG diagnostic labels; not echo AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Public training portion supports engineering only.",
+      "sources": [
+        "https://moody-challenge.physionet.org/2021/",
+        "https://physionet.org/content/challenge-2021/1.0.3/"
+      ],
+      "notes": "Private validation/test records are not additional available data; patient count not verified."
+    },
+    {
+      "id": "ludb",
+      "cohort_family": "ludb",
+      "name": "Lobachevsky University ECG Database",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "ODC-By 1.0",
+      "reported_counts": {
+        "ECGs": 200
+      },
+      "ecg": "12-lead 10 s ECG, 500 Hz",
+      "as_reference": "Wave boundaries and ECG diagnoses; not echo AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Small delineation/loader benchmark.",
+      "sources": [
+        "https://physionet.org/content/ludb/1.0.1/"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "incart",
+      "cohort_family": "incart",
+      "name": "St Petersburg INCART",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "ODC-By 1.0",
+      "reported_counts": {
+        "half_hour_recordings": 75,
+        "source_Holters": 32
+      },
+      "ecg": "12-lead Holter excerpts, 257 Hz",
+      "as_reference": "Beat/arrhythmia labels; not echo AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Signal and arrhythmia engineering only.",
+      "sources": [
+        "https://physionet.org/content/incartdb/1.0.0/"
+      ],
+      "notes": "Challenge export has 74 excerpts. Keep all excerpts of a source Holter/person together."
+    },
+    {
+      "id": "mitbih_arrhythmia",
+      "cohort_family": "mitbih_arrhythmia",
+      "name": "MIT-BIH Arrhythmia",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "See release license",
+      "reported_counts": {
+        "recordings": 48,
+        "people": 47
+      },
+      "ecg": "2-channel approximately 30 min ECG, 360 Hz",
+      "as_reference": "Beat/rhythm labels; not AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Classic rhythm engineering; no structural-disease validation.",
+      "sources": [
+        "https://physionet.org/content/mitdb/1.0.0/"
+      ],
+      "notes": "Records201 and202 belong to one patient; noise derivatives are not new cohorts."
+    },
+    {
+      "id": "mitbih_af",
+      "cohort_family": "mitbih_af",
+      "name": "MIT-BIH Atrial Fibrillation",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "ODC-By 1.0",
+      "reported_counts": {
+        "records": 25,
+        "records_with_waveforms": 23
+      },
+      "ecg": "2-channel 10 h ECG, 250 Hz",
+      "as_reference": "AF/flutter rhythm annotations; not AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Rhythm task only.",
+      "sources": [
+        "https://physionet.org/content/afdb/1.0.0/"
+      ],
+      "notes": "Two records have annotations without raw waveform signals."
+    },
+    {
+      "id": "bidmc_chf",
+      "cohort_family": "bidmc_chf",
+      "name": "BIDMC Congestive Heart Failure",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "ODC-By 1.0",
+      "reported_counts": {
+        "people": 15
+      },
+      "ecg": "2-channel approximately 20 h ECG, 250 Hz",
+      "as_reference": "NYHA3-4 CHF cohort; not AS or measured-EF binary labels",
+      "ef_available": null,
+      "wall_conditioning_available": false,
+      "assessment": "Tiny CHF physiology example; cannot establish AS or EF screening.",
+      "sources": [
+        "https://physionet.org/content/chfdb/1.0.0/"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "alivecor2017",
+      "cohort_family": "alivecor2017",
+      "name": "AliveCor / PhysioNet2017 AF challenge",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "See release license",
+      "reported_counts": {
+        "public_training_recordings": 8528,
+        "private_test_recordings": 3658
+      },
+      "ecg": "Single-lead 9-60+ s ECG, 300 Hz",
+      "as_reference": "Normal/AF/other/noisy rhythm labels; not AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Short-recording engineering only.",
+      "sources": [
+        "https://physionet.org/content/challenge-2017/1.0.0/"
+      ],
+      "notes": "Patient count not established by recording total; private test data are unavailable."
+    },
+    {
+      "id": "icentia11k",
+      "cohort_family": "icentia11k",
+      "name": "Icentia11k",
+      "category": "adjacent_open",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "CC BY-NC-SA 4.0",
+      "reported_counts": {
+        "people": 11000
+      },
+      "ecg": "Single-lead continuous ECG, 250 Hz, up to two weeks",
+      "as_reference": "Beat/rhythm labels; not AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Large public pretraining/rhythm resource, not AS validation.",
+      "sources": [
+        "https://physionet.org/content/icentia11k-continuous-ecg/1.0/"
+      ],
+      "notes": "Large download: current page lists1.1TB uncompressed. No bulk download performed."
+    },
+    {
+      "id": "acs_ecg",
+      "cohort_family": "acs_ecg",
+      "name": "ACS-ECG 2026",
+      "category": "adjacent_open",
+      "host": "Springer Nature Figshare",
+      "access": "open",
+      "no_account_download": true,
+      "license": "CC0",
+      "reported_counts": {
+        "ECGs": 19955,
+        "people": 18909
+      },
+      "ecg": "12-lead 10 s ECG, 500 Hz",
+      "as_reference": "ACS, STEMI/NSTEMI/UA, OMI/location; not AS",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "New genuinely clinical coronary endpoint, distinct from valve stenosis.",
+      "sources": [
+        "https://springernature.figshare.com/articles/dataset/A_large-scale_12-lead_electrocardiogram_dataset_for_acute_coronary_syndrome_prediction_containing_19_955_ECGs/29925314"
+      ],
+      "notes": "All underwent angiography. Coronary occlusion must not be relabeled aortic stenosis; registry lists1.32GB download."
+    },
+    {
+      "id": "echonext",
+      "cohort_family": "echonext",
+      "name": "EchoNext Mini",
+      "category": "account_or_approval_required",
+      "host": "PhysioNet",
+      "access": "registered_DUA",
+      "no_account_download": false,
+      "license": "Restricted Health Data License1.5.0",
+      "reported_counts": {
+        "ECGs": 100000,
+        "people_paper_reported": 36286
+      },
+      "ecg": "12-lead 250 Hz release arrays",
+      "as_reference": "Echo-derived AS grade and component flags",
+      "ef_available": true,
+      "wall_conditioning_available": true,
+      "assessment": "Best documented match to planned design, but requires account+DUA.",
+      "sources": [
+        "https://physionet.org/content/echonext/1.1.1/",
+        "https://www.nature.com/articles/s41586-025-09227-0.pdf"
+      ],
+      "notes": "Current page requires registration and project DUA, not credentialing/CITI. Array normalization and official patient partitions must be preserved; counts require local manifest audit."
+    },
+    {
+      "id": "heedb",
+      "cohort_family": "heedb",
+      "name": "Harvard-Emory ECG Database",
+      "category": "account_or_approval_required",
+      "host": "BDSP",
+      "access": "credentialed_CITI_DUA",
+      "no_account_download": false,
+      "license": "BDSP Credentialed Health Data License1.5.0",
+      "reported_counts": {
+        "MGH_ECGs_reported": 10608417,
+        "MGH_people_reported": 1818247,
+        "Emory_ECGs_methods": 998844,
+        "Emory_ECGs_release_notes": 1061598,
+        "Emory_people_reported": 349548
+      },
+      "ecg": "12-lead 10 s ECG, 250/500 Hz",
+      "as_reference": "12SL and ICD labels; echo AS severity not established",
+      "ef_available": null,
+      "wall_conditioning_available": null,
+      "assessment": "Unavailable under no-credentials-now preference; not a verified AS+conditioning dataset.",
+      "sources": [
+        "https://www.bdsp.io/content/heedb/5.0/"
+      ],
+      "notes": "Live page has conflicting Emory record counts; report conflict rather than a false exact aggregate. Requires credentialing, CITI and DUA."
+    },
+    {
+      "id": "ukbiobank",
+      "cohort_family": "ukbiobank",
+      "name": "UK Biobank ECG/imaging",
+      "category": "account_or_approval_required",
+      "host": "UK Biobank",
+      "access": "reviewed_application",
+      "no_account_download": false,
+      "license": "UK Biobank research access agreement",
+      "reported_counts": {
+        "parent_cohort_approximately": 500000,
+        "imaging_program_target": 100000
+      },
+      "ecg": "12-lead resting ECG plus linked cardiac MRI",
+      "as_reference": "Linked phenotypes/diagnoses need project-specific AS ascertainment",
+      "ef_available": true,
+      "wall_conditioning_available": null,
+      "assessment": "Relevant future ECG-imaging research resource; not immediate public download.",
+      "sources": [
+        "https://www.ukbiobank.ac.uk/use-our-data/apply-for-access/",
+        "https://www.nature.com/articles/s41467-020-15948-9"
+      ],
+      "notes": "Program target is not an eligible AS count. Approved research access is required. MRI-derived EF and anatomy do not establish availability of the protocol's echo IVS/LVPW pair."
+    },
+    {
+      "id": "echonet_dynamic",
+      "cohort_family": "echonet_dynamic",
+      "name": "EchoNet-Dynamic",
+      "category": "no_usable_ecg_or_unavailable",
+      "host": "Stanford AIMI",
+      "access": "registered_research_agreement",
+      "no_account_download": false,
+      "license": "Stanford research-use agreement",
+      "reported_counts": {
+        "videos": 10030
+      },
+      "ecg": "No released diagnostic ECG waveform established",
+      "as_reference": "Echo EF/volumes/tracings, not ECG AS supervision",
+      "ef_available": true,
+      "wall_conditioning_available": null,
+      "assessment": "Imaging-only release does not supply ECG inputs.",
+      "sources": [
+        "https://echonet.github.io/dynamic/"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "camus",
+      "cohort_family": "camus",
+      "name": "CAMUS",
+      "category": "no_usable_ecg_or_unavailable",
+      "host": "CREATIS",
+      "access": "public_portal",
+      "no_account_download": false,
+      "license": "See dataset terms",
+      "reported_counts": {
+        "people": 500
+      },
+      "ecg": "Echo image sequences; no ECG waveform release documented",
+      "as_reference": "Echo segmentation/volumes, not ECG AS labels",
+      "ef_available": true,
+      "wall_conditioning_available": null,
+      "assessment": "Useful echo imaging dataset, not ECG validation.",
+      "sources": [
+        "https://www.creatis.insa-lyon.fr/Challenge/camus/"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "acdc",
+      "cohort_family": "acdc",
+      "name": "ACDC cardiac MRI",
+      "category": "no_usable_ecg_or_unavailable",
+      "host": "CREATIS",
+      "access": "public_portal",
+      "no_account_download": false,
+      "license": "See dataset terms",
+      "reported_counts": {
+        "people": 150
+      },
+      "ecg": "Cardiac cine-MRI, not released ECG waveforms",
+      "as_reference": "Five cardiac diagnostic groups; not AS severity",
+      "ef_available": true,
+      "wall_conditioning_available": null,
+      "assessment": "MRI-only benchmark cannot substitute for ECG data.",
+      "sources": [
+        "https://www.creatis.insa-lyon.fr/Challenge/acdc/databases.html"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "tmed",
+      "cohort_family": "tmed",
+      "name": "TMED / TMED-2",
+      "category": "no_usable_ecg_or_unavailable",
+      "host": "Tufts",
+      "access": "contact_access_unverified",
+      "no_account_download": false,
+      "license": "Noncommercial research terms",
+      "reported_counts": {
+        "labeled_studies": 599
+      },
+      "ecg": "Echocardiographic images; no diagnostic ECG waveform release established",
+      "as_reference": "Study-level AS grades",
+      "ef_available": null,
+      "wall_conditioning_available": null,
+      "assessment": "Has AS labels but wrong input modality; current direct download not verified.",
+      "sources": [
+        "https://tmed.cs.tufts.edu/",
+        "https://tmed.cs.tufts.edu/data_access.html",
+        "https://tmed.cs.tufts.edu/papers/HuangEtAl_TMED2_DataPerf_2022.pdf"
+      ],
+      "notes": "Current2025-2026 access page asks users to contact authors. Earlier open-access wording does not prove immediate download today."
+    },
+    {
+      "id": "circor",
+      "cohort_family": "circor",
+      "name": "CirCor DigiScope",
+      "category": "no_usable_ecg_or_unavailable",
+      "host": "PhysioNet",
+      "access": "open",
+      "no_account_download": true,
+      "license": "See release license",
+      "reported_counts": {
+        "heart_sound_recordings": 5272,
+        "people": 1568
+      },
+      "ecg": "Phonocardiograms, not ECG waveforms",
+      "as_reference": "Murmur/clinical labels; not ECG AS reference",
+      "ef_available": false,
+      "wall_conditioning_available": false,
+      "assessment": "Heart-sound benchmark cannot validate ECG-only AS detection.",
+      "sources": [
+        "https://physionet.org/content/circor-heart-sound/1.0.3/"
+      ],
+      "notes": "Pediatric/young population; heart sounds and electrocardiograms are different modalities."
+    }
+  ],
+  "unresolved_discovery": [
+    {
+      "name": "Duke CLEAR",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13721091/",
+      "finding": "2026 primary methods paper describes >5 million ECGs with clinical linkage; open waveform access not verified. Do not count as an available public cohort."
+    }
+  ],
+  "rejected_after_local_label_audit": [
+    "shdb_af"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "kind": "v5_F2",
+  "created_utc": "2026-11-30T02:05:33Z",
+  "f0_sha256": "2489afde8f440ec332e3ee63c01f84149aa1a7eb02ee54865ceb86a865994f6a",
+  "amendments": {
+    "F0_AMENDMENT_A1.json": "8d135cb2b113d85644e554dce4123a68d2c44f33394c1b618af3a7f0790b509c",
+    "F0_AMENDMENT_A2.json": "d99bba23c01fe2204a6a4f623bb07f20fe350a4da558b1f2bfa5855570bb3d95",
+    "F0_AMENDMENT_A3.json": "8eb8df016334a87d92faad01ca4f6d86f8590cf1f32c8cbb08adb2aa9c2e470e"
+  },
+  "artifact_index_sha256": "46afcafc8b984d96a34da6a97d9889055382ba659dd51f317b4bca701d679d27",
+  "verification": {
+    "verification/producer_complete.json": "5d030ded9611d0efd25fd3ed2c2124202b234a1a0ef3ed4f97ce57ac377f4e57",
+    "verification/synthetic_run_1.json": "c56bb7cd83d57a5a32c7a9deb137729ff235454a99478efff9d88e739172fe40",
+    "verification/synthetic_run_2.json": "6880655aaf6be43cbb4a6078abea97f6498f02f84cf1f91d43384deee0ff1f59",
+    "verification/synthetic_run_4.json": "a2f5275ec926f4ae3c1fb5789c95503f70806e4358bac5ea1c6d549a5d0fef12",
+    "verification/synthetic_tests.json": "a2f5275ec926f4ae3c1fb5789c95503f70806e4358bac5ea1c6d549a5d0fef12"
+  },
+  "independent_check": {
+    "independent_check/corruption.json": "7fd5af72dc15a3166f972e07c50af74c31e4fc80e25181dee8c6fd34dce23a69",
+    "independent_check/corruption_attempt1_pre_A2_baseline_f0_current.json": "3679d28df7127f8b4f2f40593bf4d524e97dc0471f29f0ff4a0367df5b853bd0",
+    "independent_check/corruption_attempt2_stale_freeze_misnamed.json": "f5f5fb2f14190bdf9a34cabc2c0c7c72cb7823ed69f937b96781f63ff42892c7",
+    "independent_check/preflight.json": "636c08972f7c999b4094f3e1503d7c7abdfb1537e6be8cbf8d7e8167899883a6",
+    "independent_check/science.json": "c1f8ec17db882fd6b310c40c0799b50a32371d9bf1e69f6b593510a4d2f194d9",
+    "independent_check/science_attempt1_CRASH.json": "59eb0219fb3e65fb3e3d3afe18d1e0232cef0199bc2b15b2951015a783a86ecd",
+    "independent_check/science_attempt3_FAIL_f0_current_pre_A1.json": "a434b5c7d955be2062e8e1c9f49d6bbc263f3282ff3154ed5b0df04c541917d7",
+    "independent_check/science_under_A1.json": "7ae0ea27e3a44dfd795450f8a635c5480d165696512d87dfac5a1b322edd5465",
+    "independent_check/science_under_A2.json": "7b1854a268dea912e13e81155a9ceed639b8511963ec362a99b4cd64e8cd294b"
+  },
+  "coverage": {
+    "counts": {
+      "parents_authenticated": 45,
+      "clones_accepted": 135,
+      "ebm_completed_identities": 135,
+      "sigmoid_completed_identities": 1620,
+      "profiles_evaluated": 405,
+      "logical_cells": 330
+    },
+    "blocked_tasks": [],
+    "producer_errors": 0,
+    "checker_failed": 0,
+    "corruption_all_pass": true,
+    "work_cards": {
+      "V5-01": [
+        "intake/source_parent_inventory.jsonl",
+        "intake/control_inventory.jsonl",
+        "intake/reuse_bridge.json",
+        "intake/input_manifest.json",
+        "intake/expected_graph.json"
+      ],
+      "V5-02": [
+        "verification/synthetic_tests.json",
+        "private/*/parent_sidecar.json",
+        "tables/parent_sidecar_support.csv"
+      ],
+      "V5-03": [
+        "private/clones/*/c*/attempt_*/bridge.json",
+        "tables/clone_bridge_support.csv",
+        "fit_events.jsonl"
+      ],
+      "V5-04": [
+        "private/parents/*/parent_freeze.json",
+        "tables/training_controls.csv",
+        "tables/selected_alpha.csv",
+        "tables/profile_inventory.csv"
+      ],
+      "V5-05": [
+        "tables/arm_metrics.csv (full)",
+        "tables/profile_metrics.csv (full)",
+        "tables/policy_counts.csv",
+        "tables/subgroup_metrics.csv",
+        "tables/contrasts.csv"
+      ],
+      "V5-06": [
+        "tables/arm_metrics.csv (half)",
+        "tables/half_agreement.csv",
+        "tables/component_magnitudes.csv"
+      ],
+      "V5-07": [
+        "tables/latency.csv",
+        "tables/resource_summary.json",
+        "tables/parent_sidecar_support.csv"
+      ],
+      "V5-08": [
+        "tables/contrasts.csv",
+        "tables/profile_curve_contrasts.csv",
+        "tables/routing.json"
+      ],
+      "V5-09": [
+        "verification/producer_complete.json",
+        "independent_check/science.json",
+        "independent_check/corruption.json",
+        "ARTIFACT_INDEX.json",
+        "freezes/F2.json"
+      ],
+      "V5-10": [
+        "CODEX_RETURN.md",
+        "completion.json"
+      ]
+    },
+    "disposition": "EXECUTION_READY_FOR_CODEX"
+  },
+  "disposition": "EXECUTION_READY_FOR_CODEX",
+  "external_access": false
+}

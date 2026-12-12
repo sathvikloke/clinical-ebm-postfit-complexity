@@ -1,0 +1,43 @@
+{
+  "start_events": 9372,
+  "unique_fit_ids_started": 9372,
+  "completed": 9372,
+  "failed": 0,
+  "interrupted": 0,
+  "completed_unpublished": 0,
+  "published": 9372,
+  "native_bag_instances_completed": 28368,
+  "by_kind": {
+    "base": {
+      "started": 5880,
+      "completed": 5880,
+      "failed": 0,
+      "interrupted": 0,
+      "completed_unpublished": 0,
+      "fit_seconds_completed": 7545.501882639597
+    },
+    "screen": {
+      "started": 3484,
+      "completed": 3484,
+      "failed": 0,
+      "interrupted": 0,
+      "completed_unpublished": 0,
+      "fit_seconds_completed": 1903.0519840102643
+    },
+    "probe": {
+      "started": 8,
+      "completed": 8,
+      "failed": 0,
+      "interrupted": 0,
+      "completed_unpublished": 0,
+      "fit_seconds_completed": 8.940669208066538
+    }
+  },
+  "published_screen_fits": 3484,
+  "attempt_dirs": {
+    "cells": 255,
+    "cell_failures": 0,
+    "screening": 268,
+    "screening_failures": 0
+  }
+}

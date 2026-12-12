@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-30T00:11:48.590905+00:00",
+  "files": {
+    "ANALYSIS_FREEZE.json": "e22b41d944218ae2e49a5a885e086cd14b4075d9a84f6a69f39ace37315b3fec",
+    "OUTCOME_OPENING.json": "1e9411869d8de42354e75f26d4274b7acc8fd2a612913a5a7c394c80d7ace427",
+    "primary_result.json": "799476046904b2e2bc6fcd4019c7e54892557b5fed4e56c98f70349fd9d1a16c",
+    "private/analysis_inputs.npz": "723f9f7c35fc404493d0947da1020eb2ba46932fc1cadb39dab433f383bfb937",
+    "private/bootstrap_age_ge65.npz": "6a715191134b70a78867e3b36dbedd3a6bf038a46bfcd47ab037b526759d75ea",
+    "private/bootstrap_age_lt65.npz": "c5043786aa83a3ea5874675aa4313177502ac00ea75f8aed0c4b25b0db66a2d6",
+    "private/bootstrap_all.npz": "47940116c396c6f943d25f686dcc45a93ee169f5156d2b9220f661e7ded7ee81",
+    "private/bootstrap_full_complete.npz": "9452fe7b6b24e4c3cfe48e4204b5e52f67bb470f31ac8860d6b63aa7fc0275f9",
+    "private/bootstrap_full_missing.npz": "9b09796d59b0b6a9c9b55f9a2d1ff35301bc469b08ae16e3ec336a2b0dc2b081",
+    "tables/contrasts.csv": "fd6e6668bf063c0baccd191d4b2f19e63cfafc5542fa5e04b36eaaa2671cac67",
+    "tables/metrics_mean.csv": "9bca2ed0cb5194c9d83c945c45245a8a803342d6f33926e20fe957e7e208c736",
+    "tables/metrics_per_repeat.csv": "4ed79688f3dc17afdb9770f17fd595e9a3059ca7207ed651c5e5f07485b73cce",
+    "tables/policies.csv": "2eda6e6436b146f7c9a0354afbd6a4438add5bc3f5126207fba6e111c5a8080a",
+    "tables/reliability.csv": "ef83c78ceb581f515d8741a57f2908f05446e116022cbdd77618b3d671f5890e",
+    "tables/support.csv": "c54848cf5d74512456795ece107b53fafdbe3b7a61710f874521faf293e40aa3",
+    "verification/intake.json": "fb04b35e287670c315b17b254c729b622659fee7f0b3825bf616779865820845",
+    "verification/invalid_draws.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "verification/reference_checks.json": "7af535323008c0e7fa02e78386d3518bd3a2055ac3bf332a6f62858822a0ef2f",
+    "verification/synthetic_tests.json": "a06b0155f6c4ccddd660f77e5a77244be90b20c744c0548dd044eb268305548f"
+  }
+}

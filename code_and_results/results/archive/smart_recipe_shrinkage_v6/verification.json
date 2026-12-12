@@ -1,0 +1,117 @@
+{
+  "producer": {
+    "utc": "2026-11-30T04:35:44Z",
+    "n_checks": 314,
+    "n_errors": 0,
+    "errors": [],
+    "one_se_alpha1_contexts": 44,
+    "verifier_fitting_calls": 0
+  },
+  "independent_science": {
+    "stage": "science",
+    "n_checks": 1295,
+    "n_failed": 0,
+    "failed": [],
+    "seconds": 3.3535568714141846,
+    "fitting_calls": 0,
+    "subset": [],
+    "independence": "no import of ecg_smart_recipe_v6; own parsing/partitions/selector/metrics/thresholds",
+    "checker_sha256": "8fa79c3f19fbd9932896e5a91e5336ddd8dbd9ae73d2b30e5ce2dad4d8de0a1b",
+    "utc": "2026-11-30T04:36:15Z",
+    "invocation": "scripts/check_smart_recipe_shrinkage_v6.py science"
+  },
+  "corruption": {
+    "results": [
+      {
+        "corruption": "UNMODIFIED",
+        "n_failed": 0,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "corruption": "changed_source_identity",
+        "expected": "f0_current",
+        "failed": [
+          "f0_current"
+        ],
+        "crashed": false,
+        "pass": true
+      },
+      {
+        "corruption": "wrong_parent_recipe",
+        "expected": "fixed_recipe_model",
+        "failed": [
+          "fixed_recipe_model"
+        ],
+        "crashed": false,
+        "pass": true
+      },
+      {
+        "corruption": "wrong_alpha_alias",
+        "expected": "arm_alias",
+        "failed": [
+          "arm_alias"
+        ],
+        "crashed": false,
+        "pass": true
+      },
+      {
+        "corruption": "dropped_prediction_rows",
+        "expected": "prediction_rows",
+        "failed": [
+          "context_rowwise_checks_skipped",
+          "prediction_rows"
+        ],
+        "crashed": false,
+        "pass": true
+      },
+      {
+        "corruption": "duplicated_evaluation_keys",
+        "expected": "eval_membership",
+        "failed": [
+          "eval_membership"
+        ],
+        "crashed": false,
+        "pass": true
+      },
+      {
+        "corruption": "corrupted_coefficient",
+        "expected": "sigmoid_stationarity",
+        "failed": [
+          "cutoff_recomputed",
+          "prediction_recomputed",
+          "sigmoid_stationarity"
+        ],
+        "crashed": false,
+        "pass": true
+      },
+      {
+        "corruption": "corrupted_cutoff",
+        "expected": "cutoff_recomputed",
+        "failed": [
+          "cutoff_recomputed",
+          "policy_recomputed"
+        ],
+        "crashed": false,
+        "pass": true
+      },
+      {
+        "corruption": "missing_payload_file",
+        "expected": "missing_payload",
+        "failed": [
+          "missing_payload"
+        ],
+        "crashed": false,
+        "pass": true
+      }
+    ],
+    "all_pass": true,
+    "checker_sha256": "8fa79c3f19fbd9932896e5a91e5336ddd8dbd9ae73d2b30e5ce2dad4d8de0a1b"
+  },
+  "synthetic": {
+    "n_tests": 16,
+    "failed": 0,
+    "all_passed": true,
+    "run": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+ "accepted_reuse": 404,
+ "accepted_reuse_all_compatible": true,
+ "hard_blocks": [],
+ "identities": 405,
+ "per_check_true_counts": {
+  "amended_equals_first_fold_rule": 404,
+  "amended_equals_historical_helper": 404,
+  "bag_seeds_match_trace": 404,
+  "bags_digest_matches_trace": 404,
+  "first_folds_all_qualify": 404,
+  "params_digest_matches_trace": 404,
+  "rows_digest_matches_trace": 404,
+  "seed_matches_trace": 404
+ },
+ "rule": "A2 support-aware bags: original four bag seeds and original 6-fold StratifiedGroupKFold per bag; first yielded fold whose fit and stop parts both contain both classes and share no exact-vector group; class support only; hard block if no fold qualifies",
+ "seconds": 412.53739190101624
+}

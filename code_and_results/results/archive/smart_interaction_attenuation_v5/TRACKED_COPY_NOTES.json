@@ -1,0 +1,7 @@
+{
+  "notes": [
+    "training_controls.csv: constant column 'label' renamed 'evidence_label' in tracked copy (values identical: training_control_not_validation)"
+  ],
+  "source": "artifacts/smart_interaction_attenuation/v5/tables + receipts (aggregate/hash-only)",
+  "row_level_files": 0
+}

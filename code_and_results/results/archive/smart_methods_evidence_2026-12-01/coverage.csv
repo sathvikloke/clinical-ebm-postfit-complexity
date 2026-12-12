@@ -1,0 +1,24 @@
+task_id,lane,question,priority,dependency,owner,required_output,status,evidence_pointer,unresolved_fact,decision_affected,completed_at
+T01,L1,Is the checkout current and is 95ec240 an ancestor?,high,none,coordinator,intake.json,COMPLETE,intake.json,HEAD advanced 7cb666b->557aeb3 (delivery record; benign),none,2026-12-01
+T02,L1,Do consumed aggregates authenticate against the approved package receipt?,high,T01,coordinator,verification/input_lineage.json,COMPLETE,verification/input_lineage.json,,,2026-12-01
+T03,L2,"Were prior-audit corrections applied (CORRECTION_LEDGER, R1/R2 repairs)?",high,T01,L2 agent,literature/contradictions.md,COMPLETE,literature/contradictions.md; literature/papers.csv (verification_note),,,2026-12-01
+T04,L2,F1 interaction attenuation / post-fit editing prior art,high,T03,L2 agent,literature/closest_work_matrix.csv,COMPLETE,L01-L07 rows,L23 (ISLE) not retrieved,nearest method prior art,2026-12-01
+T05,L2,F2 prediction vs term stability,medium,T03,L2 agent,closest_work_matrix.csv,COMPLETE_WITH_LIMITATION,"L08, L09",no EBM term-stability study found in one search,stability claims,2026-12-01
+T06,L2,F3 small-sample shrinkage / probability-loss evidence,high,T03,L2 agent,closest_work_matrix.csv,COMPLETE_WITH_LIMITATION,"L10, L11, L14, L15",L13 metadata only; L10/L11 supplements not opened,half-training reversal framing,2026-12-01
+T07,L2,F4 OMI/SMART clinical prior art,high,T03,L2 agent,closest_work_matrix.csv,COMPLETE_WITH_LIMITATION,L16-L19,L16 Extended Data not inspected (G2),probability-loss novelty on SMART,2026-12-01
+T08,L2,F5 evaluation guidance (context only),low,T03,L2 agent,closest_work_matrix.csv,COMPLETE_WITH_LIMITATION,L20,L21 ESL ACCESS_BLOCKED (G1),one-SE citation provenance,2026-12-01
+T09,L2,Exact post-fit operation comparison,high,T04,L2 agent,literature/closest_work_notes.md,COMPLETE,closest_work_notes.md; claim_checks.json items 1-3,,,2026-12-01
+T10,L2,Conservative-selector prior art,medium,T08,L2 agent,closest_work_matrix.csv (baseline_preference_rule),COMPLETE_WITH_LIMITATION,baseline_preference_rule column,one-SE origin unverified (G1),,2026-12-01
+T11,L2,Training-size and probability-loss evidence,high,T06,L2 agent,closest_work_notes.md,COMPLETE,L10/L11 entries; gaps_and_proposals.md (resolved pointer),,,2026-12-01
+T12,L3,Clinical population and endpoint facts,high,T02,coordinator,methods/facts.csv F01-F03,COMPLETE_WITH_LIMITATION,methods/method_fact_cards.md F01-F03,OMI branch wording from secondary summary (G3),,2026-12-01
+T13,L3,Comparator matching,high,T02,coordinator,methods/comparator_matrix.csv,COMPLETE,methods/comparator_matrix.csv (12 rows),,,2026-12-01
+T14,L3,Exposure history and data lineage,high,T02,coordinator,methods/data_lineage.csv,COMPLETE,methods/data_lineage.csv; facts F16,,,2026-12-01
+T15,L3,"Figure 1 (BCE vs GLOBAL, absolute and relative)",high,T02,coordinator,figures/fig1_bce_vs_global.svg,COMPLETE,figures/fig1_*; figures/source_map.json,,,2026-12-01
+T16,L3,Figure 2 (five metrics vs HGB4_F),high,T02,coordinator,figures/fig2_contrasts_vs_hgb4.svg,COMPLETE,figures/fig2_*,,,2026-12-01
+T17,L3,Figure 3 (paired training-setting contrast),high,T02,coordinator,figures/fig3_training_setting_contrast.svg,COMPLETE,figures/fig3_*,,,2026-12-01
+T18,L3,Complete calibrated results table,high,T02,coordinator,tables/calibrated_results.csv,COMPLETE,tables/calibrated_results.csv/.md (12 rows x 5 metrics),,,2026-12-01
+T19,L3,Source mappings for figures and table,high,T15-T18,coordinator,figures/source_map.json; tables/source_map.json,COMPLETE,"98 mapped values (38 plotted, 60 table)",,,2026-12-01
+T20,L3,Claims mapped to artifact rows and prior work,high,T13,coordinator,methods/claims_to_sources.csv,COMPLETE,8 claims,,,2026-12-01
+T21,L4,Targeted source/transcription checks,high,"T09,T19",coordinator,literature/claim_checks.json; verification.json,COMPLETE,8 literature items (2 wording/locator corrections); renderer guard tests 8/8,,,2026-12-01
+T22,L4,Proposal disposition,medium,T11,coordinator,gaps_and_proposals.md,COMPLETE,1 card (A); input 1 resolved as existing-artifact pointer,,,2026-12-01
+T23,L4,Final packaging and local commit,high,all,coordinator,package_receipt.json; return.md,COMPLETE,package_receipt.json,,,2026-12-01

@@ -1,0 +1,2 @@
+event,kind,identity,task,error,utc
+failed,,,inner::half/r2029/f0/h0::2::1,ValueError('single-class internal bag'),2026-12-02T15:41:49Z

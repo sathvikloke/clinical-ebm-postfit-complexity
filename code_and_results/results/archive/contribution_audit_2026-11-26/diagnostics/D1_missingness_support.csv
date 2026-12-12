@@ -1,0 +1,24 @@
+input,n_columns,row_type,key,rows,positives,negatives,denominator_rows,rank,pattern_missing_columns
+full_74,74,missing_count_bin,0,3443,184,3259,4026,,
+full_74,74,missing_count_bin,1,537,23,514,4026,,
+full_74,74,missing_count_bin,2-4,37,3,34,4026,,
+full_74,74,missing_count_bin,>=5,9,0,9,4026,,
+full_74,74,top_pattern,pattern_rank_1,3443,184,3259,4026,1,(none missing)
+full_74,74,top_pattern,pattern_rank_2,445,18,427,4026,2,PR
+full_74,74,top_pattern,pattern_rank_3,48,0,48,4026,3,fpTaxis
+full_74,74,top_pattern,pattern_rank_4,30,3,27,4026,4,rmsVar
+full_74,74,top_pattern,pattern_rank_5,13,1,12,4026,5,PR;rmsVar
+full_74,74,top_pattern,pattern_rank_6,10,2,8,4026,6,Age
+full_74,74,top_pattern,pattern_rank_7,8,0,8,4026,7,PR;fpTaxis
+full_74,74,top_pattern,pattern_rank_8,7,1,6,4026,8,TMD;TMDpre;TMDpost
+full_74,74,top_pattern,pattern_rank_9,4,0,4,4026,9,Tasym
+full_74,74,top_pattern,pattern_rank_10,4,0,4,4026,10,Age;HR;PR;QRSd;mfpQRSaxis;fpTaxis;txzQRSaxis;QRSTangle;mQRSTangle;TCRTangle;TCRT;TampInfl1;Tamp;TrelAmp;fpTinfl1Axis;fpTinfl1Mag;PCA1;PCA2;PCA3;spatialTaxisDev;TMD;TMDpre;TMDpost;JTc;TpTe;pctRNDPV;pctJNDPV;pctSTNDPV;pctTNDPV;QRS_PCAratio;J_PCAratio;STT_PCAratio;T_PCAratio;RNDPV;JNDPV;STNDPV;TNDPV;pcaTamp;Tasym;rmsMin;rmsVar;MIsz;latConcaveAmp;antConcaveAmp;qdur_aVF;ramp_III;ramp_aVL;ramp_V4;vat_II;vat_III;vat_V2;vat_V4;st80_I;st80_III;st80_aVL;st80_aVF;st80_V1;st80_V2;st80_V3;st80_V4;st80_V5;st80_V6;tamp_I;tamp_II;tamp_III;tamp_aVR;tamp_aVL;tamp_aVF;tamp_V1;tamp_V2;tamp_V3;tamp_V4;tamp_V5;tamp_V6
+full_74,74,top_pattern_coverage,top_10_of_20_patterns,4012,209,3803,4026,,
+compact_25,25,missing_count_bin,0,4012,208,3804,4026,,
+compact_25,25,missing_count_bin,1,10,2,8,4026,,
+compact_25,25,missing_count_bin,2-4,0,0,0,4026,,
+compact_25,25,missing_count_bin,>=5,4,0,4,4026,,
+compact_25,25,top_pattern,pattern_rank_1,4012,208,3804,4026,1,(none missing)
+compact_25,25,top_pattern,pattern_rank_2,10,2,8,4026,2,Age
+compact_25,25,top_pattern,pattern_rank_3,4,0,4,4026,3,Age;HR;QRSd;st80_I;st80_III;st80_aVL;st80_aVF;st80_V1;st80_V2;st80_V3;st80_V4;st80_V5;st80_V6;tamp_I;tamp_II;tamp_III;tamp_aVR;tamp_aVL;tamp_aVF;tamp_V1;tamp_V2;tamp_V3;tamp_V4;tamp_V5;tamp_V6
+compact_25,25,top_pattern_coverage,top_3_of_3_patterns,4026,210,3816,4026,,

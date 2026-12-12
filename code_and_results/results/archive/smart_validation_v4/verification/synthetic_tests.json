@@ -1,0 +1,120 @@
+{
+ "utc": "2026-11-29T07:17:19Z",
+ "test_file": "tests/test_smart_validation_v4.py",
+ "test_file_sha256": "a07a396adc2d0ae816f46bb79f7b00e496d5621fc5ad0bf253f78d86d7a14f2a",
+ "n": 18,
+ "n_fail": 0,
+ "cases": [
+  {
+   "test": "test_hierarchical_differs_from_global_and_fixed_gets_own_winner",
+   "seconds": 0.009,
+   "status": "PASS"
+  },
+  {
+   "test": "test_invalid_inner_tables_fail[missing]",
+   "seconds": 0.001,
+   "status": "PASS"
+  },
+  {
+   "test": "test_invalid_inner_tables_fail[duplicate]",
+   "seconds": 0.001,
+   "status": "PASS"
+  },
+  {
+   "test": "test_invalid_inner_tables_fail[nonfinite]",
+   "seconds": 0.001,
+   "status": "PASS"
+  },
+  {
+   "test": "test_calibration_known_coefficients_clipping_and_full_precision_cutoff",
+   "seconds": 0.005,
+   "status": "PASS"
+  },
+  {
+   "test": "test_threshold_ties_and_sentinel",
+   "seconds": 0.0,
+   "status": "PASS"
+  },
+  {
+   "test": "test_group_crossing_folds_rejected_and_parent_rows_in_clone_rejected",
+   "seconds": 0.276,
+   "status": "PASS"
+  },
+  {
+   "test": "test_explicit_pair_list_refused_by_builder",
+   "seconds": 0.047,
+   "status": "PASS"
+  },
+  {
+   "test": "test_final_adapter_has_no_eval_branch_and_alias_logic",
+   "seconds": 4.184,
+   "status": "PASS"
+  },
+  {
+   "test": "test_hgb24_and_additive_finals",
+   "seconds": 1.019,
+   "status": "PASS"
+  },
+  {
+   "test": "test_stability_cell_and_pair_conventions",
+   "seconds": 0.607,
+   "status": "PASS"
+  },
+  {
+   "test": "test_external_reader_parse_time_allowlist",
+   "seconds": 0.003,
+   "status": "PASS"
+  },
+  {
+   "test": "test_label_blind_flags_and_masks",
+   "seconds": 0.0,
+   "status": "PASS"
+  },
+  {
+   "test": "test_hgb4_bridge_classification_on_corrupted_copies",
+   "seconds": 0.251,
+   "status": "PASS"
+  },
+  {
+   "test": "test_checker_rejects_adversarial_corruptions",
+   "seconds": 0.002,
+   "status": "PASS"
+  },
+  {
+   "test": "test_independent_two_stage_matches_producer_rule",
+   "seconds": 0.39,
+   "status": "PASS"
+  },
+  {
+   "test": "test_cli_help",
+   "seconds": 0.009,
+   "status": "PASS"
+  },
+  {
+   "test": "test_producer_verifier_accepts_clean_and_rejects_corrupted",
+   "seconds": 1.45,
+   "status": "PASS"
+  }
+ ],
+ "scope": "synthetic adversarial fixtures + one corrupted-copy bridge test on historical v1 receipts; none count as real fits or inventory entries",
+ "invariants": [
+  "hierarchical two-stage vs global sort",
+  "invalid inner tables fail",
+  "fixed k10 own winner",
+  "calibration coefficients/clipping/full-precision cutoff",
+  "threshold ties and sentinel",
+  "group-crossing folds rejected",
+  "clone using parent rows rejected",
+  "explicit parent pair list rejected",
+  "final adapter has no evaluation branch",
+  "alias vs own-fit branches",
+  "stability pair/Spearman undefined conventions",
+  "parse-time allowlist reader (outcome, duplicates, missing, extra, empty, nonnumeric)",
+  "label-blind flags/masks",
+  "HGB4 recovery eligibility vs integrity block",
+  "checker adversarial corruptions (missing repeat, duplicate accepted fit, wrong hash, feature order, calibrator sign, outcome column, stale F1, swapped ordinals, inconsistent alias, omitted cell, hidden retry)",
+  "independent two-stage agrees with producer",
+  "producer verifier rejects corrupted copies",
+  "CLI parsing"
+ ]
+}

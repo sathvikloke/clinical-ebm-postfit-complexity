@@ -1,0 +1,66 @@
+{
+ "F2_path": "artifacts/public_selection/v8/recovery_a1/closures/ctg/gen_2/F2.json",
+ "F2_sha256": "783c2f6455ecc0865f54774daaa90d5d4df1a7e968b334ab05777a1a60d8818a",
+ "files": [
+  {
+   "bytes": 240793,
+   "path": "arm_references.csv",
+   "sha256": "0f5e6771d6e5156ebc3727f48fb38f903a73aea0fece218dd589b22bcb42090b"
+  },
+  {
+   "bytes": 5022,
+   "path": "checker_receipt.json",
+   "sha256": "cd93a9fbb286485d2fbebef1f699b374c9111dd2279283d4e6de9431bcf957ab"
+  },
+  {
+   "bytes": 2829,
+   "path": "context_status.csv",
+   "sha256": "9f44557652d818f643f1e3cfdff94151253274eddc02a3e7fa733ceca10b2e9e"
+  },
+  {
+   "bytes": 6539,
+   "path": "corruption_receipt.json",
+   "sha256": "b8c61fa3c6b99fdc669eaa86575a07aac4e933784ebffb111275a9dde9d23457"
+  },
+  {
+   "bytes": 424,
+   "path": "cost.json",
+   "sha256": "9a820f3d52c317fcb3ddf87b320716d9fe8bfb5912b9bfda5d87c1d236df0250"
+  },
+  {
+   "bytes": 141,
+   "path": "coverage_summary.csv",
+   "sha256": "df0d202683e8850c81134963b5c5dc7088b9c3ee40cdeb93193a07296c91eca8"
+  },
+  {
+   "bytes": 1219,
+   "path": "export_summary.json",
+   "sha256": "51b6f7945822bd4509adc96d453b591384e6badab7dc681feab2037065b110bd"
+  },
+  {
+   "bytes": 80657,
+   "path": "hgb_selectors.csv",
+   "sha256": "25222ce9a94158249237eca3ef6f806ba834fde1d50bd1a116dc719f978053e7"
+  },
+  {
+   "bytes": 4739,
+   "path": "intake_summary.json",
+   "sha256": "e4185908c7024e80db6a8584d8bbefc3fccafd5c402994a31a8c6adc7c813ace"
+  },
+  {
+   "bytes": 108013,
+   "path": "selectors.csv",
+   "sha256": "a34e896a39fb948a6d6db5af4e1eb856d2e31d22a8b4b047ade9d3a3aa460d08"
+  },
+  {
+   "bytes": 416785,
+   "path": "training_control_losses.csv",
+   "sha256": "5297dbb62239b2467951fa366d871cac179575c0c0498d1e3b1c562a94c07984"
+  }
+ ],
+ "generation": 2,
+ "kind": "v8_A1_portable_receipt",
+ "lane": "ctg",
+ "status": "EXECUTION_READY_FOR_CODEX",
+ "utc": "2026-12-04T00:15:56Z"
+}

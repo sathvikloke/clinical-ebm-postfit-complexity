@@ -1,0 +1,23 @@
+{
+ "source_path": "manuscript/draft_v2/manuscript.tex",
+ "source_sha256": "855e4b9a7cd6277016c03c3987fe15c6113fa1c845da36ddf76fa1a9ed298ef8",
+ "extraction": "verbatim substring from \\begin{thebibliography} to \\end{thebibliography}, newline appended",
+ "release_path": "results/paper/v12/inputs/bibliography_v2_block.tex",
+ "release_sha256": "42248eb5ad3467d02603b979b51f5f413aaa1ae7110b220f78622544d1f6a5cf",
+ "bibitem_keys": [
+  "lou2013",
+  "nori2019",
+  "vancalster2019",
+  "greenwell2023",
+  "wang2022",
+  "vancalster2020",
+  "riley2021",
+  "cawley2010",
+  "smart2023",
+  "ctg",
+  "arrhythmia",
+  "diabetes",
+  "strack2014",
+  "lengerich2020"
+ ]
+}

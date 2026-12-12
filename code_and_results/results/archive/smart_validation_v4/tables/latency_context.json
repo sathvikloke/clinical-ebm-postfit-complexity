@@ -1,0 +1,22 @@
+{
+  "loadavg_start": [
+    9.12353515625,
+    11.02880859375,
+    9.9736328125
+  ],
+  "loadavg_end": [
+    9.12353515625,
+    11.02880859375,
+    9.9736328125
+  ],
+  "machine": "arm64",
+  "platform": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "physical_models_measured": 23,
+  "logical_entries": 24,
+  "exclusions": "CSV parsing, disk loading, feature extraction; data already in memory",
+  "process": "single coordinator process after the fitting pool exited"
+}

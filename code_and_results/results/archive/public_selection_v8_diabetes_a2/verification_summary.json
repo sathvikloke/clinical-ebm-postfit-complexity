@@ -1,0 +1,136 @@
+{
+ "arm_references": 450,
+ "check_receipt_sha256": "e743d5ae109122e6b0511bfb70d0818d04c524160d9b551ed644690a49bc4f4f",
+ "checker_sha256": "0236f04002be702d4f58db0df9af5a68641888f71c92c2bf48488fb461008f9c",
+ "contexts": 45,
+ "corruption": {
+  "all_rejected_as_intended": true,
+  "cases": [
+   {
+    "as_intended": true,
+    "case": "clean_control",
+    "reasons": [],
+    "rejected": false
+   },
+   {
+    "as_intended": true,
+    "case": "changed_calibration_coefficient",
+    "expected": [
+     "coefficient"
+    ],
+    "reasons": [
+     "coefficient",
+     "cutoff",
+     "export_calibrated",
+     "export_cutoff",
+     "scaling"
+    ],
+    "rejected": true
+   },
+   {
+    "as_intended": true,
+    "case": "modified_training_input",
+    "expected": [
+     "held_hash"
+    ],
+    "reasons": [
+     "held_hash"
+    ],
+    "rejected": true
+   },
+   {
+    "as_intended": true,
+    "case": "modified_training_input_with_rehashed_completion",
+    "expected": [
+     "raw_digest"
+    ],
+    "reasons": [
+     "coefficient",
+     "grid",
+     "raw_digest",
+     "raw_grid_changed"
+    ],
+    "rejected": true
+   },
+   {
+    "as_intended": true,
+    "case": "missing_training_row",
+    "expected": [
+     "rows"
+    ],
+    "reasons": [
+     "rows"
+    ],
+    "rejected": true
+   },
+   {
+    "as_intended": true,
+    "case": "duplicate_training_row",
+    "expected": [
+     "rows"
+    ],
+    "reasons": [
+     "rows"
+    ],
+    "rejected": true
+   },
+   {
+    "as_intended": true,
+    "case": "changed_original_raw_export",
+    "expected": [
+     "original_export"
+    ],
+    "reasons": [
+     "original_export"
+    ],
+    "rejected": true
+   },
+   {
+    "as_intended": true,
+    "case": "wrong_selected_alias",
+    "expected": [
+     "arm_alias"
+    ],
+    "reasons": [
+     "arm_alias"
+    ],
+    "rejected": true
+   },
+   {
+    "as_intended": true,
+    "case": "stale_receipt",
+    "expected": [
+     "stale_input_manifest"
+    ],
+    "reasons": [
+     "stale_input_manifest"
+    ],
+    "rejected": true
+   }
+  ],
+  "checker_sha256": "0236f04002be702d4f58db0df9af5a68641888f71c92c2bf48488fb461008f9c",
+  "clean_control_pass": true,
+  "context": "diabetes/full/r2027/f0",
+  "utc": "2026-12-04T04:28:59Z"
+ },
+ "cutoffs": 335,
+ "failures": [],
+ "grid_cells": 2025,
+ "identities_checked": 1685,
+ "identities_csv_sha256": "51bf5800f78985d098c81b5c7490b61f3da943d90ca4204302a85e49bb5c783d",
+ "integrity_pass": true,
+ "labels_read": "training-role labels from intake cohort column y, indexed only by each context's train/calibration-fold memberships; evaluation_labels.parquet never opened",
+ "max_abs_checker_vs_producer_gradient": 0.0,
+ "max_abs_checker_vs_producer_objective": 0.0,
+ "max_gradient_inf_a2": 9.946046354428623e-09,
+ "models_loaded": 0,
+ "original_files_read": 4913,
+ "original_gate_failures_reproduced": 154,
+ "original_index_files_rechecked": 10925,
+ "pass_original_gate_1e-5_a2": 1685,
+ "pass_target_1e-8": 1685,
+ "prediction_profiles": 335,
+ "seconds": 10.613018989562988,
+ "selector_records": 270,
+ "utc": "2026-12-04T04:28:55Z"
+}

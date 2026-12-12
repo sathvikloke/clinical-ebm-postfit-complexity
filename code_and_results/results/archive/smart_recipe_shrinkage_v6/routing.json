@@ -1,0 +1,38 @@
+{
+  "rule": {
+    "scope": "Complete matrix regardless of scores; mechanical descriptions only",
+    "integrity_first": true,
+    "categories": [
+      "COMPLETE_FAVORABLE_POINT_PATTERN",
+      "COMPLETE_MIXED_OR_NULL",
+      "COMPLETE_ADVERSE_POINT_PATTERN",
+      "PARTIAL_RESOURCE_OR_IDENTITY_BLOCK"
+    ],
+    "favorable_point_pattern": "RAW_1SE_BASELINE calibrated BCE below GLOBAL and RAW_ADAPT in both lane overall means, with no negative overall calibrated AP or calibrated pAUC differences vs GLOBAL in either lane. Not significance, clinical threshold, or authority to expand work.",
+    "adverse_point_pattern": "RAW_1SE_BASELINE calibrated BCE above GLOBAL in both lane overall means.",
+    "otherwise": "COMPLETE_MIXED_OR_NULL; retain small favorable effects and no-effect aliases explicitly",
+    "no_positive_result_requirement": true
+  },
+  "integrity_complete": true,
+  "integrity_reasons": [],
+  "inputs": {
+    "full": {
+      "bce_vs_GLOBAL": 0.0,
+      "bce_vs_RAW_ADAPT": 0.0009178607504642834,
+      "ap_vs_GLOBAL": 0.0,
+      "pauc_vs_GLOBAL": 0.0
+    },
+    "half": {
+      "bce_vs_GLOBAL": -2.5124451448947183e-05,
+      "bce_vs_RAW_ADAPT": -0.0015239608134987104,
+      "ap_vs_GLOBAL": 0.00015905437326516983,
+      "pauc_vs_GLOBAL": 0.00014398162290829575
+    }
+  },
+  "predicates": {
+    "favorable_point_pattern": false,
+    "adverse_point_pattern": false
+  },
+  "route": "COMPLETE_MIXED_OR_NULL",
+  "status_only": "Mechanical reporting aid; not significance, clinical threshold or authority to expand work."
+}

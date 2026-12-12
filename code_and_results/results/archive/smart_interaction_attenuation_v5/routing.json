@@ -1,0 +1,62 @@
+{
+  "rule": {
+    "status_only": "Engineering triage of exploratory point results; not significance, noninferiority, clinical acceptability or authority to reopen external data. All matrix work completes regardless of category.",
+    "relative_bce_reduction": "(mean_GLOBAL_BCE-mean_PURE_ADAPT_BCE)/mean_GLOBAL_BCE",
+    "promising": {
+      "relative_bce_reduction_min": 0.01,
+      "bce_better_in_all_three_repeats": true,
+      "mean_pauc_difference_min": -0.002,
+      "mean_ap_difference_min": -0.005,
+      "each_repeat_pauc_difference_min": -0.005,
+      "each_repeat_ap_difference_min": -0.01
+    },
+    "adverse_any": {
+      "relative_bce_increase_min": 0.01,
+      "mean_pauc_difference_strictly_below": -0.005,
+      "mean_ap_difference_strictly_below": -0.01
+    },
+    "other": "WEAK_OR_MIXED; retain small favorable values explicitly",
+    "primary_hierarchy": "Integrity incomplete first; else adverse if any adverse condition; else promising if all promising; otherwise weak/mixed. No alternate candidate substitution."
+  },
+  "inputs": {
+    "mean_GLOBAL_BCE": 0.1281026773375116,
+    "mean_PURE_ADAPT_BCE": 0.12742409751545195,
+    "relative_bce_reduction": 0.005297155657971173,
+    "mean_bce_difference": -0.0006785798220596837,
+    "mean_pauc_difference": 0.0007924603481300678,
+    "mean_ap_difference": -0.0018751681295101667,
+    "repeat": {
+      "2027": {
+        "bce_diff": -0.000530000207472972,
+        "pauc_diff": 0.002544433591465056,
+        "ap_diff": 0.001066518922462023
+      },
+      "2028": {
+        "bce_diff": -0.0010393824916629935,
+        "pauc_diff": -0.0007167742272503608,
+        "ap_diff": -0.005812643488355041
+      },
+      "2029": {
+        "bce_diff": -0.0004663567670430857,
+        "pauc_diff": 0.0005497216801755078,
+        "ap_diff": -0.0008793798226374827
+      }
+    },
+    "aggregation": "equal mean of 5 outer-fold differences within repeat; equal mean of 3 repeats"
+  },
+  "predicates": {
+    "adverse_relative_bce_increase_ge_0.01": false,
+    "adverse_mean_pauc_lt_-0.005": false,
+    "adverse_mean_ap_lt_-0.010": false,
+    "promising_relative_bce_reduction_ge_0.01": false,
+    "promising_bce_better_all_three_repeats": true,
+    "promising_mean_pauc_ge_-0.002": true,
+    "promising_mean_ap_ge_-0.005": true,
+    "promising_each_repeat_pauc_ge_-0.005": true,
+    "promising_each_repeat_ap_ge_-0.010": true
+  },
+  "integrity_complete": true,
+  "integrity_reasons": [],
+  "route": "WEAK_OR_MIXED_DEV_SIGNAL",
+  "status_only": "Engineering triage of exploratory point results; not significance, noninferiority, clinical acceptability or authority to reopen external data. All matrix work completes regardless of category."
+}

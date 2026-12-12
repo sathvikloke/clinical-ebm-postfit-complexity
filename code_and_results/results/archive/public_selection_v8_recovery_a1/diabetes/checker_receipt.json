@@ -1,0 +1,1646 @@
+{
+ "aggregate": {
+  "a1_identities_checked": 1565,
+  "arm_paths_resolved": 450,
+  "arm_refs_checked": 450,
+  "bags_checked": 765,
+  "contexts_checked": 45,
+  "finite_prediction_files": 335,
+  "fits_checked": 1565,
+  "gradients_evaluated": 1685,
+  "hgb_same": 25,
+  "max_calibrator_application_diff": 0.0,
+  "max_grid_abs_diff": 0.0,
+  "max_platt_gradient": 0.00039473154687641454,
+  "max_profile_algebra_diff": 1.6653345369377348e-16,
+  "non_first_fold_bags": 0,
+  "prediction_files_checked": 335,
+  "reload_model_calls": 200,
+  "reload_parents_checked": 155,
+  "reload_seconds": 10.967843532562256,
+  "selectors_checked": 270,
+  "sigmoids_checked": 1685
+ },
+ "checker_sha256": "3289cd111205f0dbdd1ae68de4692194b4e00ac30de79d80344105fc9d7a7586",
+ "context_results": [
+  {
+   "ctx": "diabetes/full/r2027/f0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2027/f0/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2027/f0/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2027/f1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2027/f1/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2027/f1/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2027/f2",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2027/f2/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2027/f2/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2027/f3",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2027/f3/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2027/f3/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2027/f4",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2027/f4/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2027/f4/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2028/f0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2028/f0/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2028/f0/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2028/f1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2028/f1/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2028/f1/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2028/f2",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2028/f2/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2028/f2/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2028/f3",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2028/f3/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2028/f3/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2028/f4",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2028/f4/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2028/f4/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2029/f0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2029/f0/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2029/f0/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2029/f1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2029/f1/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2029/f1/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2029/f2",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2029/f2/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2029/f2/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2029/f3",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2029/f3/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2029/f3/h1",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/full/r2029/f4",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2029/f4/h0",
+   "ok": true
+  },
+  {
+   "ctx": "diabetes/half/r2029/f4/h1",
+   "ok": true
+  }
+ ],
+ "contexts_required": 45,
+ "contexts_with_freeze": 45,
+ "expected": {
+  "arm_refs": 450,
+  "contexts": 45
+ },
+ "f0_chain": {
+  "F0_common": "669d52b56e5a8e1b07790883d560cd62d37924785be663b75df1d56bcf83b293",
+  "F0_lane": "77335ef222b2992af599936fc5d4faac3c3277e7ec8c5767b84dc40b5f84498d",
+  "runtime": {
+   "interpret": "0.7.8",
+   "numpy": "2.1.3",
+   "pandas": "2.2.3",
+   "python": "3.13.9",
+   "sklearn": "1.6.1"
+  },
+  "sources_checked": 22
+ },
+ "failures": [],
+ "historical_training_probe": "not saved by the original producer (absent before serialization); A1 reload reproduces the saved predictor-only exports instead and cannot establish what an unsaved in-memory model produced",
+ "input_manifest_digest": "7b984e336b006a915cf1c061c488e23b0813acf16f56e84749796265e1fb2722",
+ "input_manifest_files": 10328,
+ "integrity_pass": true,
+ "label_access": {
+  "evaluation_labels_joined_to_predictions": false,
+  "final_heldout_metrics_computed": false,
+  "public_cohort_labels_read_for": [
+   "split reconstruction",
+   "training-side loss/selector/threshold/HGB-tuning recomputation"
+  ],
+  "smart_derivation_labels_read_for": [],
+  "smart_external_outcome_read": false
+ },
+ "lane": "diabetes",
+ "matrix_complete": true,
+ "models_fitted": 0,
+ "original_checker_sha256": "4cd37f860ee5dae2e7b3796e7b3a5caab8ef413a5a435e319875c9b3fbfc51ee",
+ "partitions_recomputed": true,
+ "ready_for_codex_analysis": false,
+ "seconds": 445.35185289382935,
+ "sigmoid_gradient_gate": {
+  "bound_changed": false,
+  "bound_inf_norm": 1e-05,
+  "contexts_with_exceedance": 36,
+  "diagnosis": "prescribed sklearn 1.6.1 _SigmoidCalibration uses L-BFGS-B with gtol=1e-6 and ftol=64*eps on the UNAVERAGED objective; with large n the solver can terminate on the relative-objective (ftol) criterion while the absolute gradient inf-norm slightly exceeds the frozen 1e-5 gate. No v8 code path changes the solver; no refit or tolerance change was made.",
+  "evaluated": 1685,
+  "exceedances": [
+   {
+    "ctx": "diabetes/full/r2027/f0",
+    "events": 1003,
+    "gradient_inf_norm": 1.1748417215073914e-05,
+    "gradient_per_row": 1.1013796957976858e-09,
+    "key": "diabetes/full/r2027/f0/sig/legacy/c0/alpha_0p0",
+    "n": 10667,
+    "objective": 3239.9473397086895
+   },
+   {
+    "ctx": "diabetes/full/r2027/f0",
+    "events": 947,
+    "gradient_inf_norm": 2.450895927097463e-05,
+    "gradient_per_row": 2.2976431303060494e-09,
+    "key": "diabetes/full/r2027/f0/sig/legacy/c1/alpha_0p0",
+    "n": 10667,
+    "objective": 3105.754644193631
+   },
+   {
+    "ctx": "diabetes/full/r2027/f0",
+    "events": 947,
+    "gradient_inf_norm": 6.270633397775782e-05,
+    "gradient_per_row": 5.878535106192727e-09,
+    "key": "diabetes/full/r2027/f0/sig/nest/c1/alpha_0p25",
+    "n": 10667,
+    "objective": 3110.85693424685
+   },
+   {
+    "ctx": "diabetes/full/r2027/f0",
+    "events": 947,
+    "gradient_inf_norm": 1.3588376333473207e-05,
+    "gradient_per_row": 1.2738704728108378e-09,
+    "key": "diabetes/full/r2027/f0/sig/legacy/c1/alpha_0p75",
+    "n": 10667,
+    "objective": 3085.6847245597023
+   },
+   {
+    "ctx": "diabetes/full/r2027/f0",
+    "events": 1456,
+    "gradient_inf_norm": 7.972976082726291e-05,
+    "gradient_per_row": 4.983110051703932e-09,
+    "key": "diabetes/full/r2027/f0/sig/final/alpha_0p0",
+    "n": 16000,
+    "objective": 4744.569891653169
+   },
+   {
+    "ctx": "diabetes/full/r2027/f0",
+    "events": 1456,
+    "gradient_inf_norm": 1.124657799778106e-05,
+    "gradient_per_row": 7.029111248613162e-10,
+    "key": "diabetes/full/r2027/f0/sig/final/alpha_1p0",
+    "n": 16000,
+    "objective": 4707.303648256545
+   },
+   {
+    "ctx": "diabetes/half/r2027/f0/h0",
+    "events": 520,
+    "gradient_inf_norm": 1.0617320882206853e-05,
+    "gradient_per_row": 1.9908720949197173e-09,
+    "key": "diabetes/half/r2027/f0/h0/sig/legacy/c0/alpha_0p25",
+    "n": 5333,
+    "objective": 1656.1344296750785
+   },
+   {
+    "ctx": "diabetes/half/r2027/f0/h0",
+    "events": 480,
+    "gradient_inf_norm": 9.450758216255538e-05,
+    "gradient_per_row": 1.772127923543135e-08,
+    "key": "diabetes/half/r2027/f0/h0/sig/legacy/c1/alpha_0p0",
+    "n": 5333,
+    "objective": 1564.0828185006035
+   },
+   {
+    "ctx": "diabetes/half/r2027/f0/h0",
+    "events": 480,
+    "gradient_inf_norm": 5.45345449052481e-05,
+    "gradient_per_row": 1.0225866286376916e-08,
+    "key": "diabetes/half/r2027/f0/h0/sig/nest/c1/alpha_0p0",
+    "n": 5333,
+    "objective": 1565.263945694585
+   },
+   {
+    "ctx": "diabetes/half/r2027/f0/h0",
+    "events": 749,
+    "gradient_inf_norm": 1.8106204663581593e-05,
+    "gradient_per_row": 2.2632755829476993e-09,
+    "key": "diabetes/half/r2027/f0/h0/sig/final/alpha_0p0",
+    "n": 8000,
+    "objective": 2420.806869836199
+   },
+   {
+    "ctx": "diabetes/half/r2027/f0/h1",
+    "events": 481,
+    "gradient_inf_norm": 1.5458607005227735e-05,
+    "gradient_per_row": 2.8986699803539727e-09,
+    "key": "diabetes/half/r2027/f0/h1/sig/legacy/c0/alpha_0p75",
+    "n": 5333,
+    "objective": 1568.0151745274025
+   },
+   {
+    "ctx": "diabetes/half/r2027/f0/h1",
+    "events": 469,
+    "gradient_inf_norm": 1.4872802872999694e-05,
+    "gradient_per_row": 2.7883020009373253e-09,
+    "key": "diabetes/half/r2027/f0/h1/sig/nest/c2/alpha_0p25",
+    "n": 5334,
+    "objective": 1563.3170136282745
+   },
+   {
+    "ctx": "diabetes/half/r2027/f0/h1",
+    "events": 707,
+    "gradient_inf_norm": 1.4299639268244846e-05,
+    "gradient_per_row": 1.7874549085306057e-09,
+    "key": "diabetes/half/r2027/f0/h1/sig/final/alpha_0p5",
+    "n": 8000,
+    "objective": 2327.4174668866335
+   },
+   {
+    "ctx": "diabetes/half/r2027/f0/h1",
+    "events": 707,
+    "gradient_inf_norm": 1.1383494751271428e-05,
+    "gradient_per_row": 1.4229368439089285e-09,
+    "key": "diabetes/half/r2027/f0/h1/sig/final/alpha_0p75",
+    "n": 8000,
+    "objective": 2326.739111124476
+   },
+   {
+    "ctx": "diabetes/full/r2027/f1",
+    "events": 971,
+    "gradient_inf_norm": 7.750360524738653e-05,
+    "gradient_per_row": 7.265735937694434e-09,
+    "key": "diabetes/full/r2027/f1/sig/nest/c0/alpha_0p25",
+    "n": 10667,
+    "objective": 3157.8044514620656
+   },
+   {
+    "ctx": "diabetes/full/r2027/f1",
+    "events": 971,
+    "gradient_inf_norm": 2.143009056254641e-05,
+    "gradient_per_row": 2.009008208732203e-09,
+    "key": "diabetes/full/r2027/f1/sig/legacy/c0/alpha_0p75",
+    "n": 10667,
+    "objective": 3132.9880109526107
+   },
+   {
+    "ctx": "diabetes/full/r2027/f1",
+    "events": 986,
+    "gradient_inf_norm": 1.1769583529996908e-05,
+    "gradient_per_row": 1.103363975812966e-09,
+    "key": "diabetes/full/r2027/f1/sig/legacy/c1/alpha_1p0",
+    "n": 10667,
+    "objective": 3156.178026969149
+   },
+   {
+    "ctx": "diabetes/full/r2027/f1",
+    "events": 973,
+    "gradient_inf_norm": 1.3721560101487285e-05,
+    "gradient_per_row": 1.286476664305952e-09,
+    "key": "diabetes/full/r2027/f1/sig/nest/c2/alpha_0p25",
+    "n": 10666,
+    "objective": 3173.4778633308256
+   },
+   {
+    "ctx": "diabetes/full/r2027/f1",
+    "events": 1465,
+    "gradient_inf_norm": 1.5222606876363898e-05,
+    "gradient_per_row": 9.514129297727437e-10,
+    "key": "diabetes/full/r2027/f1/sig/final/alpha_1p0",
+    "n": 16000,
+    "objective": 4712.828902953903
+   },
+   {
+    "ctx": "diabetes/full/r2027/f1",
+    "events": 1465,
+    "gradient_inf_norm": 9.307227628596593e-05,
+    "gradient_per_row": 5.817017267872871e-09,
+    "key": "diabetes/full/r2027/f1/sig/add/final",
+    "n": 16000,
+    "objective": 4755.0564615163985
+   },
+   {
+    "ctx": "diabetes/half/r2027/f1/h0",
+    "events": 485,
+    "gradient_inf_norm": 8.196431902361764e-05,
+    "gradient_per_row": 1.536927039632808e-08,
+    "key": "diabetes/half/r2027/f1/h0/sig/legacy/c0/alpha_0p25",
+    "n": 5333,
+    "objective": 1577.5165043438183
+   },
+   {
+    "ctx": "diabetes/half/r2027/f1/h0",
+    "events": 494,
+    "gradient_inf_norm": 1.067186985111016e-05,
+    "gradient_per_row": 2.0007255063948553e-09,
+    "key": "diabetes/half/r2027/f1/h0/sig/nest/c2/alpha_0p0",
+    "n": 5334,
+    "objective": 1604.5853094913748
+   },
+   {
+    "ctx": "diabetes/half/r2027/f1/h0",
+    "events": 494,
+    "gradient_inf_norm": 1.0051410688601036e-05,
+    "gradient_per_row": 1.884403953618492e-09,
+    "key": "diabetes/half/r2027/f1/h0/sig/nest/c2/alpha_0p25",
+    "n": 5334,
+    "objective": 1601.5231619464191
+   },
+   {
+    "ctx": "diabetes/half/r2027/f1/h0",
+    "events": 730,
+    "gradient_inf_norm": 6.359910505437938e-05,
+    "gradient_per_row": 7.949888131797422e-09,
+    "key": "diabetes/half/r2027/f1/h0/sig/add/final",
+    "n": 8000,
+    "objective": 2368.3084714834695
+   },
+   {
+    "ctx": "diabetes/full/r2027/f2",
+    "events": 987,
+    "gradient_inf_norm": 2.1538693857792168e-05,
+    "gradient_per_row": 2.019378760340537e-09,
+    "key": "diabetes/full/r2027/f2/sig/nest/c0/alpha_0p0",
+    "n": 10666,
+    "objective": 3201.280604681415
+   },
+   {
+    "ctx": "diabetes/full/r2027/f2",
+    "events": 987,
+    "gradient_inf_norm": 1.3272609088232912e-05,
+    "gradient_per_row": 1.2443848760765904e-09,
+    "key": "diabetes/full/r2027/f2/sig/nest/c0/alpha_0p25",
+    "n": 10666,
+    "objective": 3192.4105050724893
+   },
+   {
+    "ctx": "diabetes/full/r2027/f2",
+    "events": 934,
+    "gradient_inf_norm": 1.1555693134823741e-05,
+    "gradient_per_row": 1.083312377877917e-09,
+    "key": "diabetes/full/r2027/f2/sig/legacy/c1/alpha_1p0",
+    "n": 10667,
+    "objective": 3030.836592656341
+   },
+   {
+    "ctx": "diabetes/full/r2027/f2",
+    "events": 1005,
+    "gradient_inf_norm": 0.0001245202894537556,
+    "gradient_per_row": 1.1673412342153895e-08,
+    "key": "diabetes/full/r2027/f2/sig/legacy/c2/alpha_0p25",
+    "n": 10667,
+    "objective": 3223.9858138589125
+   },
+   {
+    "ctx": "diabetes/full/r2027/f2",
+    "events": 1005,
+    "gradient_inf_norm": 2.558651488726582e-05,
+    "gradient_per_row": 2.398660812530779e-09,
+    "key": "diabetes/full/r2027/f2/sig/legacy/c2/alpha_0p5",
+    "n": 10667,
+    "objective": 3220.5990370653444
+   },
+   {
+    "ctx": "diabetes/full/r2027/f2",
+    "events": 1463,
+    "gradient_inf_norm": 5.6476102301417086e-05,
+    "gradient_per_row": 3.529756393838568e-09,
+    "key": "diabetes/full/r2027/f2/sig/add/final",
+    "n": 16000,
+    "objective": 4729.019673831797
+   },
+   {
+    "ctx": "diabetes/half/r2027/f2/h0",
+    "events": 495,
+    "gradient_inf_norm": 5.30614497889739e-05,
+    "gradient_per_row": 9.947778363137215e-09,
+    "key": "diabetes/half/r2027/f2/h0/sig/legacy/c2/alpha_0p0",
+    "n": 5334,
+    "objective": 1596.0863002576164
+   },
+   {
+    "ctx": "diabetes/half/r2027/f2/h0",
+    "events": 495,
+    "gradient_inf_norm": 5.569778997693514e-05,
+    "gradient_per_row": 1.0442030366879478e-08,
+    "key": "diabetes/half/r2027/f2/h0/sig/nest/c2/alpha_0p0",
+    "n": 5334,
+    "objective": 1596.9274905538336
+   },
+   {
+    "ctx": "diabetes/half/r2027/f2/h0",
+    "events": 740,
+    "gradient_inf_norm": 6.542587146185497e-05,
+    "gradient_per_row": 8.178233932731872e-09,
+    "key": "diabetes/half/r2027/f2/h0/sig/final/alpha_0p0",
+    "n": 8000,
+    "objective": 2393.2067028222473
+   },
+   {
+    "ctx": "diabetes/full/r2027/f3",
+    "events": 953,
+    "gradient_inf_norm": 0.00010092188789201373,
+    "gradient_per_row": 9.46113132952224e-09,
+    "key": "diabetes/full/r2027/f3/sig/nest/c0/alpha_0p0",
+    "n": 10667,
+    "objective": 3117.2204841105995
+   },
+   {
+    "ctx": "diabetes/full/r2027/f3",
+    "events": 1007,
+    "gradient_inf_norm": 1.1901148084803026e-05,
+    "gradient_per_row": 1.1158023705984462e-09,
+    "key": "diabetes/full/r2027/f3/sig/nest/c1/alpha_0p5",
+    "n": 10666,
+    "objective": 3241.811931283567
+   },
+   {
+    "ctx": "diabetes/full/r2027/f3",
+    "events": 1468,
+    "gradient_inf_norm": 4.536921781550518e-05,
+    "gradient_per_row": 2.835576113469074e-09,
+    "key": "diabetes/full/r2027/f3/sig/final/alpha_0p0",
+    "n": 16000,
+    "objective": 4775.3844746782415
+   },
+   {
+    "ctx": "diabetes/full/r2027/f3",
+    "events": 1468,
+    "gradient_inf_norm": 1.2406549146248835e-05,
+    "gradient_per_row": 7.754093216405523e-10,
+    "key": "diabetes/full/r2027/f3/sig/final/alpha_0p5",
+    "n": 16000,
+    "objective": 4753.861648339873
+   },
+   {
+    "ctx": "diabetes/full/r2027/f3",
+    "events": 1468,
+    "gradient_inf_norm": 2.1387636365943763e-05,
+    "gradient_per_row": 1.3367272728714852e-09,
+    "key": "diabetes/full/r2027/f3/sig/final/alpha_0p75",
+    "n": 16000,
+    "objective": 4748.741844524016
+   },
+   {
+    "ctx": "diabetes/full/r2027/f3",
+    "events": 1468,
+    "gradient_inf_norm": 1.4389262602776398e-05,
+    "gradient_per_row": 8.993289126735249e-10,
+    "key": "diabetes/full/r2027/f3/sig/add/final",
+    "n": 16000,
+    "objective": 4775.376181109565
+   },
+   {
+    "ctx": "diabetes/half/r2027/f3/h1",
+    "events": 479,
+    "gradient_inf_norm": 3.762684000136924e-05,
+    "gradient_per_row": 7.055473467348441e-09,
+    "key": "diabetes/half/r2027/f3/h1/sig/legacy/c1/alpha_0p0",
+    "n": 5333,
+    "objective": 1567.3738329105563
+   },
+   {
+    "ctx": "diabetes/half/r2027/f3/h1",
+    "events": 479,
+    "gradient_inf_norm": 1.2492908397115011e-05,
+    "gradient_per_row": 2.3425667348799944e-09,
+    "key": "diabetes/half/r2027/f3/h1/sig/nest/c1/alpha_0p0",
+    "n": 5333,
+    "objective": 1582.8976576012878
+   },
+   {
+    "ctx": "diabetes/half/r2027/f3/h1",
+    "events": 738,
+    "gradient_inf_norm": 1.1166395445627586e-05,
+    "gradient_per_row": 1.3957994307034483e-09,
+    "key": "diabetes/half/r2027/f3/h1/sig/final/alpha_0p25",
+    "n": 8000,
+    "objective": 2399.91070189745
+   },
+   {
+    "ctx": "diabetes/half/r2027/f3/h1",
+    "events": 738,
+    "gradient_inf_norm": 1.24138493831083e-05,
+    "gradient_per_row": 1.5517311728885375e-09,
+    "key": "diabetes/half/r2027/f3/h1/sig/final/alpha_0p5",
+    "n": 8000,
+    "objective": 2398.3077186979453
+   },
+   {
+    "ctx": "diabetes/full/r2027/f4",
+    "events": 982,
+    "gradient_inf_norm": 1.6419986692994826e-05,
+    "gradient_per_row": 1.5394699693413487e-09,
+    "key": "diabetes/full/r2027/f4/sig/legacy/c0/alpha_0p25",
+    "n": 10666,
+    "objective": 3161.3137672455464
+   },
+   {
+    "ctx": "diabetes/full/r2027/f4",
+    "events": 997,
+    "gradient_inf_norm": 4.431542052429904e-05,
+    "gradient_per_row": 4.154440847876539e-09,
+    "key": "diabetes/full/r2027/f4/sig/legacy/c2/alpha_0p0",
+    "n": 10667,
+    "objective": 3216.9177279698188
+   },
+   {
+    "ctx": "diabetes/full/r2027/f4",
+    "events": 997,
+    "gradient_inf_norm": 1.9691981734126784e-05,
+    "gradient_per_row": 1.8460655980244477e-09,
+    "key": "diabetes/full/r2027/f4/sig/legacy/c2/alpha_0p25",
+    "n": 10667,
+    "objective": 3206.764324287038
+   },
+   {
+    "ctx": "diabetes/full/r2027/f4",
+    "events": 997,
+    "gradient_inf_norm": 1.0135555399415352e-05,
+    "gradient_per_row": 9.501786256131388e-10,
+    "key": "diabetes/full/r2027/f4/sig/nest/c2/alpha_0p25",
+    "n": 10667,
+    "objective": 3222.0371793726054
+   },
+   {
+    "ctx": "diabetes/full/r2027/f4",
+    "events": 1476,
+    "gradient_inf_norm": 1.5209203738208998e-05,
+    "gradient_per_row": 9.505752336380624e-10,
+    "key": "diabetes/full/r2027/f4/sig/final/alpha_1p0",
+    "n": 16000,
+    "objective": 4740.559026446414
+   },
+   {
+    "ctx": "diabetes/half/r2027/f4/h1",
+    "events": 465,
+    "gradient_inf_norm": 1.628852264243728e-05,
+    "gradient_per_row": 3.054288888512522e-09,
+    "key": "diabetes/half/r2027/f4/h1/sig/legacy/c0/alpha_0p25",
+    "n": 5333,
+    "objective": 1539.2453612054665
+   },
+   {
+    "ctx": "diabetes/half/r2027/f4/h1",
+    "events": 465,
+    "gradient_inf_norm": 2.006011509112481e-05,
+    "gradient_per_row": 3.7615066737530115e-09,
+    "key": "diabetes/half/r2027/f4/h1/sig/nest/c0/alpha_0p25",
+    "n": 5333,
+    "objective": 1541.6402819310408
+   },
+   {
+    "ctx": "diabetes/half/r2027/f4/h1",
+    "events": 461,
+    "gradient_inf_norm": 5.662274104397469e-05,
+    "gradient_per_row": 1.061742753496619e-08,
+    "key": "diabetes/half/r2027/f4/h1/sig/legacy/c1/alpha_0p5",
+    "n": 5333,
+    "objective": 1521.3830935912988
+   },
+   {
+    "ctx": "diabetes/half/r2027/f4/h1",
+    "events": 697,
+    "gradient_inf_norm": 7.394077911015984e-05,
+    "gradient_per_row": 9.24259738876998e-09,
+    "key": "diabetes/half/r2027/f4/h1/sig/final/alpha_0p5",
+    "n": 8000,
+    "objective": 2299.940880143039
+   },
+   {
+    "ctx": "diabetes/full/r2028/f0",
+    "events": 952,
+    "gradient_inf_norm": 0.00012498803690874638,
+    "gradient_per_row": 1.1717262295748231e-08,
+    "key": "diabetes/full/r2028/f0/sig/legacy/c0/alpha_0p0",
+    "n": 10667,
+    "objective": 3119.1056119361347
+   },
+   {
+    "ctx": "diabetes/full/r2028/f0",
+    "events": 952,
+    "gradient_inf_norm": 1.688023416335227e-05,
+    "gradient_per_row": 1.5824725005486331e-09,
+    "key": "diabetes/full/r2028/f0/sig/nest/c0/alpha_0p25",
+    "n": 10667,
+    "objective": 3126.2360039410432
+   },
+   {
+    "ctx": "diabetes/full/r2028/f0",
+    "events": 952,
+    "gradient_inf_norm": 1.0272699732638557e-05,
+    "gradient_per_row": 9.63035505075331e-10,
+    "key": "diabetes/full/r2028/f0/sig/nest/c0/alpha_0p5",
+    "n": 10667,
+    "objective": 3118.583572461026
+   },
+   {
+    "ctx": "diabetes/full/r2028/f0",
+    "events": 964,
+    "gradient_inf_norm": 7.59597729000916e-05,
+    "gradient_per_row": 7.121006177940527e-09,
+    "key": "diabetes/full/r2028/f0/sig/legacy/c1/alpha_0p25",
+    "n": 10667,
+    "objective": 3143.887540946485
+   },
+   {
+    "ctx": "diabetes/full/r2028/f0",
+    "events": 964,
+    "gradient_inf_norm": 2.072388686258364e-05,
+    "gradient_per_row": 1.9428036807521928e-09,
+    "key": "diabetes/full/r2028/f0/sig/legacy/c1/alpha_0p5",
+    "n": 10667,
+    "objective": 3139.1257942627444
+   },
+   {
+    "ctx": "diabetes/full/r2028/f0",
+    "events": 912,
+    "gradient_inf_norm": 3.979720526103847e-05,
+    "gradient_per_row": 3.731221194547016e-09,
+    "key": "diabetes/full/r2028/f0/sig/nest/c2/alpha_0p5",
+    "n": 10666,
+    "objective": 3026.8999734924155
+   },
+   {
+    "ctx": "diabetes/full/r2028/f0",
+    "events": 1414,
+    "gradient_inf_norm": 0.00039473154687641454,
+    "gradient_per_row": 2.467072167977591e-08,
+    "key": "diabetes/full/r2028/f0/sig/final/alpha_0p0",
+    "n": 16000,
+    "objective": 4642.455294909816
+   },
+   {
+    "ctx": "diabetes/full/r2028/f0",
+    "events": 1414,
+    "gradient_inf_norm": 1.1915288354202858e-05,
+    "gradient_per_row": 7.447055221376786e-10,
+    "key": "diabetes/full/r2028/f0/sig/final/alpha_0p25",
+    "n": 16000,
+    "objective": 4632.76097036531
+   },
+   {
+    "ctx": "diabetes/full/r2028/f0",
+    "events": 1414,
+    "gradient_inf_norm": 3.800958847932634e-05,
+    "gradient_per_row": 2.375599279957896e-09,
+    "key": "diabetes/full/r2028/f0/sig/add/final",
+    "n": 16000,
+    "objective": 4642.263360061445
+   },
+   {
+    "ctx": "diabetes/full/r2028/f0",
+    "events": 1414,
+    "gradient_inf_norm": 1.1405884848159076e-05,
+    "gradient_per_row": 7.128678030099422e-10,
+    "key": "diabetes/full/r2028/f0/sig/hgb/cand0/final",
+    "n": 16000,
+    "objective": 4702.88661705811
+   },
+   {
+    "ctx": "diabetes/half/r2028/f0/h0",
+    "events": 457,
+    "gradient_inf_norm": 5.371607353462321e-05,
+    "gradient_per_row": 1.0072393312323872e-08,
+    "key": "diabetes/half/r2028/f0/h0/sig/legacy/c1/alpha_0p25",
+    "n": 5333,
+    "objective": 1517.5828486481828
+   },
+   {
+    "ctx": "diabetes/half/r2028/f0/h0",
+    "events": 457,
+    "gradient_inf_norm": 4.328878761349458e-05,
+    "gradient_per_row": 8.117154999717717e-09,
+    "key": "diabetes/half/r2028/f0/h0/sig/nest/c1/alpha_0p5",
+    "n": 5333,
+    "objective": 1516.1775641421357
+   },
+   {
+    "ctx": "diabetes/half/r2028/f0/h0",
+    "events": 466,
+    "gradient_inf_norm": 6.249298145826896e-05,
+    "gradient_per_row": 1.1715969527234525e-08,
+    "key": "diabetes/half/r2028/f0/h0/sig/nest/c2/alpha_0p25",
+    "n": 5334,
+    "objective": 1537.1075672857755
+   },
+   {
+    "ctx": "diabetes/half/r2028/f0/h0",
+    "events": 692,
+    "gradient_inf_norm": 4.823935355702247e-05,
+    "gradient_per_row": 6.0299191946278085e-09,
+    "key": "diabetes/half/r2028/f0/h0/sig/final/alpha_0p25",
+    "n": 8000,
+    "objective": 2290.7051712802386
+   },
+   {
+    "ctx": "diabetes/half/r2028/f0/h0",
+    "events": 692,
+    "gradient_inf_norm": 1.3060683139443086e-05,
+    "gradient_per_row": 1.6325853924303857e-09,
+    "key": "diabetes/half/r2028/f0/h0/sig/add/final",
+    "n": 8000,
+    "objective": 2295.8052833819356
+   },
+   {
+    "ctx": "diabetes/half/r2028/f0/h1",
+    "events": 477,
+    "gradient_inf_norm": 1.4522523903942531e-05,
+    "gradient_per_row": 2.723143428453503e-09,
+    "key": "diabetes/half/r2028/f0/h1/sig/legacy/c0/alpha_0p5",
+    "n": 5333,
+    "objective": 1564.8482575285566
+   },
+   {
+    "ctx": "diabetes/full/r2028/f1",
+    "events": 995,
+    "gradient_inf_norm": 3.202722542994252e-05,
+    "gradient_per_row": 3.002740055310568e-09,
+    "key": "diabetes/full/r2028/f1/sig/legacy/c0/alpha_0p25",
+    "n": 10666,
+    "objective": 3205.896476447936
+   },
+   {
+    "ctx": "diabetes/full/r2028/f1",
+    "events": 995,
+    "gradient_inf_norm": 1.2246251742453751e-05,
+    "gradient_per_row": 1.1481578607213342e-09,
+    "key": "diabetes/full/r2028/f1/sig/legacy/c0/alpha_0p75",
+    "n": 10666,
+    "objective": 3196.4341156478795
+   },
+   {
+    "ctx": "diabetes/full/r2028/f1",
+    "events": 1005,
+    "gradient_inf_norm": 1.3618617217048268e-05,
+    "gradient_per_row": 1.2767054670524297e-09,
+    "key": "diabetes/full/r2028/f1/sig/legacy/c1/alpha_0p75",
+    "n": 10667,
+    "objective": 3199.2276179560413
+   },
+   {
+    "ctx": "diabetes/full/r2028/f1",
+    "events": 930,
+    "gradient_inf_norm": 8.418954990929706e-05,
+    "gradient_per_row": 7.892523662632143e-09,
+    "key": "diabetes/full/r2028/f1/sig/legacy/c2/alpha_0p0",
+    "n": 10667,
+    "objective": 3066.1876295236284
+   },
+   {
+    "ctx": "diabetes/full/r2028/f1",
+    "events": 930,
+    "gradient_inf_norm": 1.080541288445147e-05,
+    "gradient_per_row": 1.0129758024234997e-09,
+    "key": "diabetes/full/r2028/f1/sig/legacy/c2/alpha_0p75",
+    "n": 10667,
+    "objective": 3054.123524722954
+   },
+   {
+    "ctx": "diabetes/full/r2028/f1",
+    "events": 1465,
+    "gradient_inf_norm": 1.0414344856712887e-05,
+    "gradient_per_row": 6.508965535445554e-10,
+    "key": "diabetes/full/r2028/f1/sig/final/alpha_1p0",
+    "n": 16000,
+    "objective": 4727.011328484797
+   },
+   {
+    "ctx": "diabetes/full/r2028/f1",
+    "events": 1465,
+    "gradient_inf_norm": 0.00011800348440260677,
+    "gradient_per_row": 7.375217775162923e-09,
+    "key": "diabetes/full/r2028/f1/sig/add/final",
+    "n": 16000,
+    "objective": 4750.266380817449
+   },
+   {
+    "ctx": "diabetes/half/r2028/f1/h0",
+    "events": 765,
+    "gradient_inf_norm": 2.4972894607344642e-05,
+    "gradient_per_row": 3.1216118259180804e-09,
+    "key": "diabetes/half/r2028/f1/h0/sig/final/alpha_0p25",
+    "n": 8000,
+    "objective": 2451.4482349845352
+   },
+   {
+    "ctx": "diabetes/half/r2028/f1/h1",
+    "events": 465,
+    "gradient_inf_norm": 1.2677545291817272e-05,
+    "gradient_per_row": 2.377188316485519e-09,
+    "key": "diabetes/half/r2028/f1/h1/sig/legacy/c0/alpha_0p5",
+    "n": 5333,
+    "objective": 1535.845118834245
+   },
+   {
+    "ctx": "diabetes/half/r2028/f1/h1",
+    "events": 466,
+    "gradient_inf_norm": 1.4009695270601567e-05,
+    "gradient_per_row": 2.6269820496158947e-09,
+    "key": "diabetes/half/r2028/f1/h1/sig/legacy/c1/alpha_0p25",
+    "n": 5333,
+    "objective": 1536.9364269392672
+   },
+   {
+    "ctx": "diabetes/half/r2028/f1/h1",
+    "events": 700,
+    "gradient_inf_norm": 1.1273432756198076e-05,
+    "gradient_per_row": 1.4091790945247596e-09,
+    "key": "diabetes/half/r2028/f1/h1/sig/final/alpha_0p5",
+    "n": 8000,
+    "objective": 2310.622685761898
+   },
+   {
+    "ctx": "diabetes/full/r2028/f2",
+    "events": 1013,
+    "gradient_inf_norm": 4.066153068293943e-05,
+    "gradient_per_row": 3.812256767573544e-09,
+    "key": "diabetes/full/r2028/f2/sig/legacy/c0/alpha_0p0",
+    "n": 10666,
+    "objective": 3243.3616404662316
+   },
+   {
+    "ctx": "diabetes/full/r2028/f2",
+    "events": 1013,
+    "gradient_inf_norm": 0.00017981350360685155,
+    "gradient_per_row": 1.6858569623743817e-08,
+    "key": "diabetes/full/r2028/f2/sig/nest/c0/alpha_0p0",
+    "n": 10666,
+    "objective": 3245.431272240675
+   },
+   {
+    "ctx": "diabetes/full/r2028/f2",
+    "events": 1013,
+    "gradient_inf_norm": 1.1303661572981127e-05,
+    "gradient_per_row": 1.059784508998793e-09,
+    "key": "diabetes/full/r2028/f2/sig/legacy/c0/alpha_0p25",
+    "n": 10666,
+    "objective": 3232.9545133354077
+   },
+   {
+    "ctx": "diabetes/full/r2028/f2",
+    "events": 1013,
+    "gradient_inf_norm": 1.0855548779886703e-05,
+    "gradient_per_row": 1.0177713088211797e-09,
+    "key": "diabetes/full/r2028/f2/sig/legacy/c0/alpha_1p0",
+    "n": 10666,
+    "objective": 3221.1379126200836
+   },
+   {
+    "ctx": "diabetes/full/r2028/f2",
+    "events": 960,
+    "gradient_inf_norm": 1.4820743722054885e-05,
+    "gradient_per_row": 1.3894013051518595e-09,
+    "key": "diabetes/full/r2028/f2/sig/nest/c1/alpha_0p5",
+    "n": 10667,
+    "objective": 3121.0744965810936
+   },
+   {
+    "ctx": "diabetes/full/r2028/f2",
+    "events": 960,
+    "gradient_inf_norm": 1.8012709773529423e-05,
+    "gradient_per_row": 1.6886387713067801e-09,
+    "key": "diabetes/full/r2028/f2/sig/legacy/c1/alpha_0p75",
+    "n": 10667,
+    "objective": 3092.2608997818097
+   },
+   {
+    "ctx": "diabetes/full/r2028/f2",
+    "events": 1005,
+    "gradient_inf_norm": 0.0001895295493454796,
+    "gradient_per_row": 1.776784000613852e-08,
+    "key": "diabetes/full/r2028/f2/sig/legacy/c2/alpha_0p0",
+    "n": 10667,
+    "objective": 3224.842959306833
+   },
+   {
+    "ctx": "diabetes/full/r2028/f2",
+    "events": 1005,
+    "gradient_inf_norm": 1.125861490436364e-05,
+    "gradient_per_row": 1.0554621640914633e-09,
+    "key": "diabetes/full/r2028/f2/sig/legacy/c2/alpha_1p0",
+    "n": 10667,
+    "objective": 3201.5178646757286
+   },
+   {
+    "ctx": "diabetes/full/r2028/f2",
+    "events": 1489,
+    "gradient_inf_norm": 2.7560305284168862e-05,
+    "gradient_per_row": 1.7225190802605538e-09,
+    "key": "diabetes/full/r2028/f2/sig/final/alpha_0p25",
+    "n": 16000,
+    "objective": 4775.2192129117975
+   },
+   {
+    "ctx": "diabetes/full/r2028/f2",
+    "events": 1489,
+    "gradient_inf_norm": 1.375302888106944e-05,
+    "gradient_per_row": 8.5956430506684e-10,
+    "key": "diabetes/full/r2028/f2/sig/final/alpha_1p0",
+    "n": 16000,
+    "objective": 4757.8503198776025
+   },
+   {
+    "ctx": "diabetes/half/r2028/f2/h0",
+    "events": 507,
+    "gradient_inf_norm": 3.3441202127205605e-05,
+    "gradient_per_row": 6.270617312433078e-09,
+    "key": "diabetes/half/r2028/f2/h0/sig/legacy/c1/alpha_0p25",
+    "n": 5333,
+    "objective": 1627.1727133325696
+   },
+   {
+    "ctx": "diabetes/half/r2028/f2/h0",
+    "events": 508,
+    "gradient_inf_norm": 1.3405488570667153e-05,
+    "gradient_per_row": 2.5132149551307e-09,
+    "key": "diabetes/half/r2028/f2/h0/sig/legacy/c2/alpha_0p0",
+    "n": 5334,
+    "objective": 1633.7924040507094
+   },
+   {
+    "ctx": "diabetes/half/r2028/f2/h0",
+    "events": 757,
+    "gradient_inf_norm": 1.0034990424401258e-05,
+    "gradient_per_row": 1.2543738030501572e-09,
+    "key": "diabetes/half/r2028/f2/h0/sig/add/final",
+    "n": 8000,
+    "objective": 2443.641354597562
+   },
+   {
+    "ctx": "diabetes/half/r2028/f2/h1",
+    "events": 732,
+    "gradient_inf_norm": 2.5216254803339666e-05,
+    "gradient_per_row": 3.1520318504174583e-09,
+    "key": "diabetes/half/r2028/f2/h1/sig/final/alpha_0p0",
+    "n": 8000,
+    "objective": 2380.3503086606943
+   },
+   {
+    "ctx": "diabetes/half/r2028/f2/h1",
+    "events": 732,
+    "gradient_inf_norm": 1.80488089842612e-05,
+    "gradient_per_row": 2.25610112303265e-09,
+    "key": "diabetes/half/r2028/f2/h1/sig/add/final",
+    "n": 8000,
+    "objective": 2379.944226120969
+   },
+   {
+    "ctx": "diabetes/full/r2028/f3",
+    "events": 979,
+    "gradient_inf_norm": 2.309539569722574e-05,
+    "gradient_per_row": 2.1653286796573916e-09,
+    "key": "diabetes/full/r2028/f3/sig/legacy/c0/alpha_1p0",
+    "n": 10666,
+    "objective": 3141.94185773573
+   },
+   {
+    "ctx": "diabetes/full/r2028/f3",
+    "events": 973,
+    "gradient_inf_norm": 1.3119574646225374e-05,
+    "gradient_per_row": 1.2299216880308778e-09,
+    "key": "diabetes/full/r2028/f3/sig/legacy/c2/alpha_0p5",
+    "n": 10667,
+    "objective": 3143.9670247215713
+   },
+   {
+    "ctx": "diabetes/full/r2028/f3",
+    "events": 973,
+    "gradient_inf_norm": 1.7753275280085745e-05,
+    "gradient_per_row": 1.6643175475846766e-09,
+    "key": "diabetes/full/r2028/f3/sig/legacy/c2/alpha_1p0",
+    "n": 10667,
+    "objective": 3139.674530849839
+   },
+   {
+    "ctx": "diabetes/full/r2028/f3",
+    "events": 1471,
+    "gradient_inf_norm": 1.1711633050026649e-05,
+    "gradient_per_row": 7.319770656266656e-10,
+    "key": "diabetes/full/r2028/f3/sig/final/alpha_1p0",
+    "n": 16000,
+    "objective": 4721.3405603723795
+   },
+   {
+    "ctx": "diabetes/full/r2028/f3",
+    "events": 1471,
+    "gradient_inf_norm": 9.820890983291974e-05,
+    "gradient_per_row": 6.138056864557484e-09,
+    "key": "diabetes/full/r2028/f3/sig/add/final",
+    "n": 16000,
+    "objective": 4751.185162211709
+   },
+   {
+    "ctx": "diabetes/half/r2028/f3/h0",
+    "events": 496,
+    "gradient_inf_norm": 3.169734639711895e-05,
+    "gradient_per_row": 5.943623925955175e-09,
+    "key": "diabetes/half/r2028/f3/h0/sig/legacy/c1/alpha_0p0",
+    "n": 5333,
+    "objective": 1606.8043831566165
+   },
+   {
+    "ctx": "diabetes/half/r2028/f3/h0",
+    "events": 744,
+    "gradient_inf_norm": 7.758783217681753e-05,
+    "gradient_per_row": 9.69847902210219e-09,
+    "key": "diabetes/half/r2028/f3/h0/sig/final/alpha_0p0",
+    "n": 8000,
+    "objective": 2403.0596246627592
+   },
+   {
+    "ctx": "diabetes/half/r2028/f3/h1",
+    "events": 492,
+    "gradient_inf_norm": 1.1450530852443592e-05,
+    "gradient_per_row": 2.1471087291287443e-09,
+    "key": "diabetes/half/r2028/f3/h1/sig/legacy/c0/alpha_0p75",
+    "n": 5333,
+    "objective": 1612.38940257609
+   },
+   {
+    "ctx": "diabetes/half/r2028/f3/h1",
+    "events": 481,
+    "gradient_inf_norm": 6.405874127127248e-05,
+    "gradient_per_row": 1.2009512799263682e-08,
+    "key": "diabetes/half/r2028/f3/h1/sig/legacy/c2/alpha_0p25",
+    "n": 5334,
+    "objective": 1565.8201449326875
+   },
+   {
+    "ctx": "diabetes/full/r2028/f4",
+    "events": 1000,
+    "gradient_inf_norm": 2.5775910962977377e-05,
+    "gradient_per_row": 2.416416139774761e-09,
+    "key": "diabetes/full/r2028/f4/sig/nest/c0/alpha_0p0",
+    "n": 10667,
+    "objective": 3231.358719407687
+   },
+   {
+    "ctx": "diabetes/full/r2028/f4",
+    "events": 1000,
+    "gradient_inf_norm": 1.0045542609304903e-05,
+    "gradient_per_row": 9.417401902413896e-10,
+    "key": "diabetes/full/r2028/f4/sig/legacy/c0/alpha_0p75",
+    "n": 10667,
+    "objective": 3202.384554555113
+   },
+   {
+    "ctx": "diabetes/full/r2028/f4",
+    "events": 994,
+    "gradient_inf_norm": 0.00010972398767705727,
+    "gradient_per_row": 1.0286302397774188e-08,
+    "key": "diabetes/full/r2028/f4/sig/legacy/c1/alpha_0p0",
+    "n": 10667,
+    "objective": 3202.847714621048
+   },
+   {
+    "ctx": "diabetes/full/r2028/f4",
+    "events": 994,
+    "gradient_inf_norm": 3.013084825909118e-05,
+    "gradient_per_row": 2.8246787530787644e-09,
+    "key": "diabetes/full/r2028/f4/sig/nest/c1/alpha_0p0",
+    "n": 10667,
+    "objective": 3217.6526723827933
+   },
+   {
+    "ctx": "diabetes/full/r2028/f4",
+    "events": 994,
+    "gradient_inf_norm": 2.249060644032852e-05,
+    "gradient_per_row": 2.108428465391255e-09,
+    "key": "diabetes/full/r2028/f4/sig/nest/c1/alpha_0p25",
+    "n": 10667,
+    "objective": 3209.697585599558
+   },
+   {
+    "ctx": "diabetes/full/r2028/f4",
+    "events": 1489,
+    "gradient_inf_norm": 1.6599969299591066e-05,
+    "gradient_per_row": 1.0374980812244417e-09,
+    "key": "diabetes/full/r2028/f4/sig/final/alpha_0p5",
+    "n": 16000,
+    "objective": 4785.025968910333
+   },
+   {
+    "ctx": "diabetes/full/r2028/f4",
+    "events": 1489,
+    "gradient_inf_norm": 1.2793248416187453e-05,
+    "gradient_per_row": 7.995780260117158e-10,
+    "key": "diabetes/full/r2028/f4/sig/final/alpha_1p0",
+    "n": 16000,
+    "objective": 4774.464881319583
+   },
+   {
+    "ctx": "diabetes/half/r2028/f4/h1",
+    "events": 472,
+    "gradient_inf_norm": 1.8632351826385957e-05,
+    "gradient_per_row": 3.4937843289679275e-09,
+    "key": "diabetes/half/r2028/f4/h1/sig/nest/c0/alpha_0p25",
+    "n": 5333,
+    "objective": 1549.9592471622077
+   },
+   {
+    "ctx": "diabetes/half/r2028/f4/h1",
+    "events": 738,
+    "gradient_inf_norm": 1.3552321561860481e-05,
+    "gradient_per_row": 1.6940401952325602e-09,
+    "key": "diabetes/half/r2028/f4/h1/sig/final/alpha_0p75",
+    "n": 8000,
+    "objective": 2372.6597484147674
+   },
+   {
+    "ctx": "diabetes/full/r2029/f0",
+    "events": 928,
+    "gradient_inf_norm": 1.0117018426569757e-05,
+    "gradient_per_row": 9.48440838714705e-10,
+    "key": "diabetes/full/r2029/f0/sig/legacy/c0/alpha_0p0",
+    "n": 10667,
+    "objective": 3024.892880648632
+   },
+   {
+    "ctx": "diabetes/full/r2029/f0",
+    "events": 928,
+    "gradient_inf_norm": 3.485223979282637e-05,
+    "gradient_per_row": 3.2672953775969222e-09,
+    "key": "diabetes/full/r2029/f0/sig/nest/c0/alpha_0p0",
+    "n": 10667,
+    "objective": 3064.43860240198
+   },
+   {
+    "ctx": "diabetes/full/r2029/f0",
+    "events": 928,
+    "gradient_inf_norm": 1.6840115769412023e-05,
+    "gradient_per_row": 1.5787115186474195e-09,
+    "key": "diabetes/full/r2029/f0/sig/legacy/c0/alpha_0p75",
+    "n": 10667,
+    "objective": 3014.6448869955493
+   },
+   {
+    "ctx": "diabetes/full/r2029/f0",
+    "events": 972,
+    "gradient_inf_norm": 8.265512848026901e-05,
+    "gradient_per_row": 7.748676148895567e-09,
+    "key": "diabetes/full/r2029/f0/sig/legacy/c1/alpha_0p0",
+    "n": 10667,
+    "objective": 3161.9458786200357
+   },
+   {
+    "ctx": "diabetes/full/r2029/f0",
+    "events": 976,
+    "gradient_inf_norm": 6.256493284695352e-05,
+    "gradient_per_row": 5.865829068718688e-09,
+    "key": "diabetes/full/r2029/f0/sig/legacy/c2/alpha_0p0",
+    "n": 10666,
+    "objective": 3171.6528875999147
+   },
+   {
+    "ctx": "diabetes/full/r2029/f0",
+    "events": 976,
+    "gradient_inf_norm": 4.759489843308984e-05,
+    "gradient_per_row": 4.462300621891041e-09,
+    "key": "diabetes/full/r2029/f0/sig/nest/c2/alpha_0p5",
+    "n": 10666,
+    "objective": 3167.34303551546
+   },
+   {
+    "ctx": "diabetes/full/r2029/f0",
+    "events": 1438,
+    "gradient_inf_norm": 0.0002232963761201745,
+    "gradient_per_row": 1.3956023507510906e-08,
+    "key": "diabetes/full/r2029/f0/sig/final/alpha_0p0",
+    "n": 16000,
+    "objective": 4683.326322726343
+   },
+   {
+    "ctx": "diabetes/full/r2029/f0",
+    "events": 1438,
+    "gradient_inf_norm": 2.9811460436235393e-05,
+    "gradient_per_row": 1.863216277264712e-09,
+    "key": "diabetes/full/r2029/f0/sig/add/final",
+    "n": 16000,
+    "objective": 4682.122111394896
+   },
+   {
+    "ctx": "diabetes/half/r2029/f0/h1",
+    "events": 468,
+    "gradient_inf_norm": 4.0418641903292013e-05,
+    "gradient_per_row": 7.578969042432405e-09,
+    "key": "diabetes/half/r2029/f0/h1/sig/legacy/c0/alpha_0p75",
+    "n": 5333,
+    "objective": 1534.9480576447022
+   },
+   {
+    "ctx": "diabetes/full/r2029/f1",
+    "events": 967,
+    "gradient_inf_norm": 2.6179870829423635e-05,
+    "gradient_per_row": 2.4545162975270612e-09,
+    "key": "diabetes/full/r2029/f1/sig/nest/c0/alpha_0p0",
+    "n": 10666,
+    "objective": 3164.77389684791
+   },
+   {
+    "ctx": "diabetes/full/r2029/f1",
+    "events": 967,
+    "gradient_inf_norm": 5.1494203781032866e-05,
+    "gradient_per_row": 4.82788334718103e-09,
+    "key": "diabetes/full/r2029/f1/sig/legacy/c0/alpha_0p25",
+    "n": 10666,
+    "objective": 3149.659869213353
+   },
+   {
+    "ctx": "diabetes/full/r2029/f1",
+    "events": 967,
+    "gradient_inf_norm": 2.825146403040435e-05,
+    "gradient_per_row": 2.648740299119103e-09,
+    "key": "diabetes/full/r2029/f1/sig/nest/c0/alpha_0p25",
+    "n": 10666,
+    "objective": 3154.874511041372
+   },
+   {
+    "ctx": "diabetes/full/r2029/f1",
+    "events": 980,
+    "gradient_inf_norm": 1.646148668044134e-05,
+    "gradient_per_row": 1.5432161507866634e-09,
+    "key": "diabetes/full/r2029/f1/sig/nest/c2/alpha_0p0",
+    "n": 10667,
+    "objective": 3214.5394767232824
+   },
+   {
+    "ctx": "diabetes/full/r2029/f1",
+    "events": 980,
+    "gradient_inf_norm": 4.714529855220917e-05,
+    "gradient_per_row": 4.4197336225939036e-09,
+    "key": "diabetes/full/r2029/f1/sig/legacy/c2/alpha_0p25",
+    "n": 10667,
+    "objective": 3178.557453538431
+   },
+   {
+    "ctx": "diabetes/full/r2029/f1",
+    "events": 1446,
+    "gradient_inf_norm": 1.8736392846108174e-05,
+    "gradient_per_row": 1.171024552881761e-09,
+    "key": "diabetes/full/r2029/f1/sig/final/alpha_0p25",
+    "n": 16000,
+    "objective": 4701.535060658032
+   },
+   {
+    "ctx": "diabetes/full/r2029/f1",
+    "events": 1446,
+    "gradient_inf_norm": 1.1532632015587296e-05,
+    "gradient_per_row": 7.207895009742061e-10,
+    "key": "diabetes/full/r2029/f1/sig/final/alpha_0p5",
+    "n": 16000,
+    "objective": 4694.051926339622
+   },
+   {
+    "ctx": "diabetes/full/r2029/f1",
+    "events": 1446,
+    "gradient_inf_norm": 0.00010862227263430668,
+    "gradient_per_row": 6.788892039644168e-09,
+    "key": "diabetes/full/r2029/f1/sig/add/final",
+    "n": 16000,
+    "objective": 4713.570101363079
+   },
+   {
+    "ctx": "diabetes/half/r2029/f1/h1",
+    "events": 435,
+    "gradient_inf_norm": 1.1879842682431943e-05,
+    "gradient_per_row": 2.2276097285640245e-09,
+    "key": "diabetes/half/r2029/f1/h1/sig/legacy/c0/alpha_0p25",
+    "n": 5333,
+    "objective": 1442.477513305404
+   },
+   {
+    "ctx": "diabetes/full/r2029/f2",
+    "events": 949,
+    "gradient_inf_norm": 0.00015491706590609056,
+    "gradient_per_row": 1.4524382702614903e-08,
+    "key": "diabetes/full/r2029/f2/sig/nest/c0/alpha_0p25",
+    "n": 10666,
+    "objective": 3109.9242509184855
+   },
+   {
+    "ctx": "diabetes/full/r2029/f2",
+    "events": 983,
+    "gradient_inf_norm": 1.8883337830288838e-05,
+    "gradient_per_row": 1.7702576010395461e-09,
+    "key": "diabetes/full/r2029/f2/sig/legacy/c2/alpha_0p5",
+    "n": 10667,
+    "objective": 3180.2133054339965
+   },
+   {
+    "ctx": "diabetes/full/r2029/f2",
+    "events": 1464,
+    "gradient_inf_norm": 3.6091660902570766e-05,
+    "gradient_per_row": 2.255728806410673e-09,
+    "key": "diabetes/full/r2029/f2/sig/final/alpha_0p25",
+    "n": 16000,
+    "objective": 4759.894475107402
+   },
+   {
+    "ctx": "diabetes/full/r2029/f2",
+    "events": 1464,
+    "gradient_inf_norm": 1.1754660448559662e-05,
+    "gradient_per_row": 7.346662780349789e-10,
+    "key": "diabetes/full/r2029/f2/sig/final/alpha_0p5",
+    "n": 16000,
+    "objective": 4750.249396695504
+   },
+   {
+    "ctx": "diabetes/half/r2029/f2/h0",
+    "events": 481,
+    "gradient_inf_norm": 4.191174321947713e-05,
+    "gradient_per_row": 7.858943037591811e-09,
+    "key": "diabetes/half/r2029/f2/h0/sig/legacy/c0/alpha_0p25",
+    "n": 5333,
+    "objective": 1570.1970527403923
+   },
+   {
+    "ctx": "diabetes/half/r2029/f2/h0",
+    "events": 728,
+    "gradient_inf_norm": 6.310061804981615e-05,
+    "gradient_per_row": 7.887577256227018e-09,
+    "key": "diabetes/half/r2029/f2/h0/sig/final/alpha_0p25",
+    "n": 8000,
+    "objective": 2368.8601092041827
+   },
+   {
+    "ctx": "diabetes/half/r2029/f2/h1",
+    "events": 482,
+    "gradient_inf_norm": 4.2700100838265026e-05,
+    "gradient_per_row": 8.006769330257833e-09,
+    "key": "diabetes/half/r2029/f2/h1/sig/legacy/c0/alpha_0p25",
+    "n": 5333,
+    "objective": 1572.8260131415877
+   },
+   {
+    "ctx": "diabetes/half/r2029/f2/h1",
+    "events": 736,
+    "gradient_inf_norm": 4.4098513864554434e-05,
+    "gradient_per_row": 5.5123142330693045e-09,
+    "key": "diabetes/half/r2029/f2/h1/sig/add/final",
+    "n": 8000,
+    "objective": 2390.5565575235214
+   },
+   {
+    "ctx": "diabetes/full/r2029/f3",
+    "events": 972,
+    "gradient_inf_norm": 2.3659360806504992e-05,
+    "gradient_per_row": 2.2179957632422417e-09,
+    "key": "diabetes/full/r2029/f3/sig/nest/c0/alpha_0p0",
+    "n": 10667,
+    "objective": 3166.4174525786675
+   },
+   {
+    "ctx": "diabetes/full/r2029/f3",
+    "events": 972,
+    "gradient_inf_norm": 1.238700885153321e-05,
+    "gradient_per_row": 1.1612457909002727e-09,
+    "key": "diabetes/full/r2029/f3/sig/nest/c0/alpha_0p25",
+    "n": 10667,
+    "objective": 3159.943692288425
+   },
+   {
+    "ctx": "diabetes/full/r2029/f3",
+    "events": 1006,
+    "gradient_inf_norm": 2.3671769326938374e-05,
+    "gradient_per_row": 2.2193670848432754e-09,
+    "key": "diabetes/full/r2029/f3/sig/nest/c1/alpha_0p0",
+    "n": 10666,
+    "objective": 3246.4936332169755
+   },
+   {
+    "ctx": "diabetes/full/r2029/f3",
+    "events": 1468,
+    "gradient_inf_norm": 0.00011992976601504779,
+    "gradient_per_row": 7.495610375940487e-09,
+    "key": "diabetes/full/r2029/f3/sig/final/alpha_0p0",
+    "n": 16000,
+    "objective": 4752.185682950814
+   },
+   {
+    "ctx": "diabetes/half/r2029/f3/h0",
+    "events": 487,
+    "gradient_inf_norm": 9.760176568274781e-05,
+    "gradient_per_row": 1.829804381003896e-08,
+    "key": "diabetes/half/r2029/f3/h0/sig/legacy/c1/alpha_0p25",
+    "n": 5334,
+    "objective": 1577.0114237136677
+   },
+   {
+    "ctx": "diabetes/half/r2029/f3/h0",
+    "events": 486,
+    "gradient_inf_norm": 2.2161489258594477e-05,
+    "gradient_per_row": 4.155538957171287e-09,
+    "key": "diabetes/half/r2029/f3/h0/sig/legacy/c2/alpha_0p5",
+    "n": 5333,
+    "objective": 1579.04059338743
+   },
+   {
+    "ctx": "diabetes/half/r2029/f3/h0",
+    "events": 737,
+    "gradient_inf_norm": 1.8090367007062014e-05,
+    "gradient_per_row": 2.261295875882752e-09,
+    "key": "diabetes/half/r2029/f3/h0/sig/final/alpha_0p25",
+    "n": 8000,
+    "objective": 2392.5965583753323
+   },
+   {
+    "ctx": "diabetes/half/r2029/f3/h1",
+    "events": 468,
+    "gradient_inf_norm": 1.0042208621406606e-05,
+    "gradient_per_row": 1.8826787816660306e-09,
+    "key": "diabetes/half/r2029/f3/h1/sig/nest/c0/alpha_0p0",
+    "n": 5334,
+    "objective": 1560.4862773067373
+   },
+   {
+    "ctx": "diabetes/half/r2029/f3/h1",
+    "events": 479,
+    "gradient_inf_norm": 1.4117580394436425e-05,
+    "gradient_per_row": 2.647211774692748e-09,
+    "key": "diabetes/half/r2029/f3/h1/sig/legacy/c1/alpha_0p25",
+    "n": 5333,
+    "objective": 1569.6768756547574
+   },
+   {
+    "ctx": "diabetes/full/r2029/f4",
+    "events": 988,
+    "gradient_inf_norm": 0.00024671275243548507,
+    "gradient_per_row": 2.3130766213715083e-08,
+    "key": "diabetes/full/r2029/f4/sig/legacy/c0/alpha_0p0",
+    "n": 10666,
+    "objective": 3187.4009443229043
+   },
+   {
+    "ctx": "diabetes/full/r2029/f4",
+    "events": 988,
+    "gradient_inf_norm": 5.4941008805542424e-05,
+    "gradient_per_row": 5.151041515614328e-09,
+    "key": "diabetes/full/r2029/f4/sig/nest/c0/alpha_0p25",
+    "n": 10666,
+    "objective": 3194.88018714182
+   },
+   {
+    "ctx": "diabetes/full/r2029/f4",
+    "events": 1027,
+    "gradient_inf_norm": 9.019388161135566e-05,
+    "gradient_per_row": 8.4554121694343e-09,
+    "key": "diabetes/full/r2029/f4/sig/nest/c1/alpha_0p0",
+    "n": 10667,
+    "objective": 3273.5774898143595
+   },
+   {
+    "ctx": "diabetes/full/r2029/f4",
+    "events": 1027,
+    "gradient_inf_norm": 1.1013818898675254e-05,
+    "gradient_per_row": 1.032513255711564e-09,
+    "key": "diabetes/full/r2029/f4/sig/legacy/c1/alpha_1p0",
+    "n": 10667,
+    "objective": 3250.5290361226043
+   },
+   {
+    "ctx": "diabetes/full/r2029/f4",
+    "events": 1009,
+    "gradient_inf_norm": 1.314976340438534e-05,
+    "gradient_per_row": 1.232751795667511e-09,
+    "key": "diabetes/full/r2029/f4/sig/nest/c2/alpha_0p5",
+    "n": 10667,
+    "objective": 3253.9456749303877
+   },
+   {
+    "ctx": "diabetes/full/r2029/f4",
+    "events": 1512,
+    "gradient_inf_norm": 1.3254959895903085e-05,
+    "gradient_per_row": 8.284349934939428e-10,
+    "key": "diabetes/full/r2029/f4/sig/final/alpha_1p0",
+    "n": 16000,
+    "objective": 4817.916796940794
+   },
+   {
+    "ctx": "diabetes/full/r2029/f4",
+    "events": 1512,
+    "gradient_inf_norm": 1.673321121131721e-05,
+    "gradient_per_row": 1.0458257007073256e-09,
+    "key": "diabetes/full/r2029/f4/sig/add/final",
+    "n": 16000,
+    "objective": 4853.763479424365
+   }
+  ],
+  "exceeding": 154,
+  "max_gradient": 0.00039473154687641454
+ },
+ "sigmoid_gradient_gate_pass": false,
+ "utc_start": "2026-12-04T00:15:57Z"
+}

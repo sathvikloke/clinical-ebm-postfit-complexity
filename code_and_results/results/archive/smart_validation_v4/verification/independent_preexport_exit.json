@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout_tail": "{\n \"stage\": \"preexport\",\n \"utc\": \"2026-11-29T07:40:06.106304+00:00\",\n \"status\": \"PASS\",\n \"n_checks\": 215,\n \"n_fail\": 0,\n \"shared_dependencies\": [\n  \"ecg_smart_interactions.data\",\n  \"ecg_smart_interactions.plan.Manifests\",\n  \"ecg_smart_reciprocal.data._parse_numeric/row_vector_hashes\",\n  \"sklearn _SigmoidCalibration/roc_auc_score/average_precision_score\",\n  \"joblib\"\n ],\n \"not_performed\": [\n  \"refitting\",\n  \"bag regeneration (needs frozen v2 seed helper)\",\n  \"latency re-measurement\",\n  \"external outcome access or any external metric\"\n ],\n \"accepted_fits\": 1448,\n \"stability_cells\": 120\n}\n",
+  "stderr_tail": ""
+}

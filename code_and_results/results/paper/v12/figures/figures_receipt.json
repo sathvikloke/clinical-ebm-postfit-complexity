@@ -1,0 +1,64 @@
+{
+  "figures": [
+    "operation",
+    "comparison",
+    "arrhythmia",
+    "s1_context_contributions",
+    "s2_sparsity_loss"
+  ],
+  "formats": [
+    "pdf",
+    "svg",
+    "png@300dpi"
+  ],
+  "inputs_sha256": {
+    "configs/regularized_head_v10.json": "12b5f9d0517ad69b271b648d8a3c45ca414c15c99996e2772d8d49c45df2c865",
+    "configs/termwise_v11.json": "0ff88a4ddeb8b74f8cee5093c49f368674cf3988dc6a8e2ba045d4d1f80dc42a",
+    "results/evidence/manuscript_strengthening_v10/diagnostics/METHOD_DETAILS.md": "1d0b12456a54a1c21d30890e140d13d035ccfd3e875537d37a4e5bd9af194019",
+    "results/evidence/manuscript_strengthening_v10/diagnostics/loss_context.csv": "9e6dbc9fd1106588ae2f03f0d036d638403b262d44e7ff1ccb6c3fb259843ced",
+    "results/evidence/manuscript_strengthening_v10/termwise/SOURCE_COMPARISON.md": "6e26cb82fbad1be398ada49c24db25176b1ccf27d876c7b076ca93ccb45848ed",
+    "results/evidence/regularized_head_analysis_v10/tables/relative_bce.csv": "17ac0d807b25c4e39e12e0116026bce84d68562fa97d44377d7cdaf71dfbf07e",
+    "results/evidence/regularized_head_v10/METHOD_AND_REPRODUCTION.md": "a6a3355e3eddd880388c637c4f483f0c4b554f2d96795dab854479282fd12603",
+    "results/evidence/termwise_analysis_v11/CODEX_ANALYSIS.md": "5031f03538bb5e71033d7873c97d09e7c5d26954c96668ed1706f1908f769557",
+    "results/evidence/termwise_analysis_v11/tables/arm_summary.csv": "5cc5619294e3cd405247f1f9693cba0738d5a3797627ebb7793fee004058990b",
+    "results/evidence/termwise_analysis_v11/tables/relative_bce.csv": "03052b01b4afb0f1c03c2009a71fdd9de3855b0f1e1ef418c49777beab3fcd71",
+    "results/evidence/termwise_comparison_v11/fit_summary.csv": "4e67de90571f3de40cfec30026afcfc0287cec3b81ceee426bd3e053888a83b4",
+    "results/evidence/two_component_analysis_v9/tables/relative_bce.csv": "3cebe3617442e892ba208c3a8414e82f522fc6eb4c84fc26053985dc1b40a4ca",
+    "results/evidence/two_component_calibration_v9/alias_references.csv": "0aca1edcde3ca05c73c85500b99a5b971b946047bd677b0e64c11399126ae505",
+    "results/paper/manuscript_v3_snapshot/FIGURE_SOURCE_MAP.json": "1136180266f066281e285176ec6d6cb671e5d255952c225b4243e3c9cd680cfd"
+  },
+  "matplotlib": "3.10.0",
+  "module": "scripts/release_v12/figures.py",
+  "notes": [
+    "S1 highlight contribution: observed 0.06360423189693312, expected 0.06360423189693312, abs discrepancy 0.0, tolerance 1e-12 relative, PASS",
+    "S1 net weighted difference: observed 0.08148426269631485, expected 0.08148426269631484, abs discrepancy 1.3877787807814457e-17, tolerance 1e-12 relative, PASS",
+    "S1 highlight share percent: observed 78.05707481698751, expected 78.05707481698752, abs discrepancy 1.4210854715202004e-14, tolerance 1e-12 relative, PASS",
+    "S1 context signs: 15 favor FREE_MI (d_mean<0), 15 favor selected scalar (d_mean>0), 0 ties",
+    "S1 highlighted context inherited scalar alpha: 1.0 (EXACT_A100)",
+    "S2 smart_transport/full: median 47/124 over 3 final heads, expected 47/124, PASS",
+    "S2 smart_development/full: median 40/124 over 15 final heads, expected 40/124, PASS",
+    "S2 smart_development/half: median 20.5/124 over 30 final heads (range 5-39, not plotted)",
+    "S2 ctg/full: median 20/71 over 15 final heads, expected 20/71, PASS",
+    "S2 ctg/half: median 15/71 over 30 final heads (range 10-26, not plotted)",
+    "S2 arrhythmia/full: median 10/329 over 15 final heads, expected 10/329, PASS",
+    "S2 arrhythmia/half: median 12/329 over 30 final heads (range 1-28, not plotted)",
+    "S2 diabetes/full: median 5/97 over 15 final heads, expected 5/97, PASS",
+    "S2 diabetes/half: median 5/97 over 30 final heads (range 1-7, not plotted)",
+    "v3 FIGURE_SOURCE_MAP comparison: 48/48 records fully match, 144 plotted values, max plotted discrepancy 8.881784197001252e-16, max numeric-field discrepancy 8.881784197001252e-16, mismatches 0"
+  ],
+  "operations": {
+    "evaluation_row_reads": 0,
+    "fits": 0,
+    "inference": 0,
+    "model_loads": 0,
+    "optimizer_calls": 0,
+    "resampling": 0
+  },
+  "points_rows": {
+    "arrhythmia": 37,
+    "comparison": 114,
+    "operation": 21,
+    "s1_context_contributions": 154,
+    "s2_sparsity_loss": 54
+  }
+}

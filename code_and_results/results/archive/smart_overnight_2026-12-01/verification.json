@@ -1,0 +1,63 @@
+{
+ "protected_inputs_unchanged": false,
+ "protected_inputs": {
+  "docs/superpowers/plans/2026-12-01-claude-smart-overnight-nine-hour-supplement.md": true,
+  "docs/CLAUDE_SMART_OVERNIGHT_2026-12-01_MANIFEST.json": false,
+  "docs/results/smart_methods_evidence_2026-12-01/return.md": true,
+  "docs/results/smart_methods_evidence_2026-12-01/gaps_and_proposals.md": true,
+  "docs/results/smart_methods_evidence_2026-12-01/literature/closest_work_notes.md": true,
+  "docs/results/smart_methods_evidence_2026-12-01/literature/contradictions.md": true,
+  "docs/results/smart_methods_evidence_2026-12-01/experiment_proposals/CARD_A_term_specific_reweighting.md": true,
+  "docs/results/smart_methods_evidence_2026-12-01/package_receipt.json": true
+ },
+ "first_packet_receipt_unchanged": true,
+ "gap_rows": [
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5",
+  "G6",
+  "G7"
+ ],
+ "source_ledger_rows": 24,
+ "o1_extractions": 15,
+ "metadata_inventory": {
+  "fits": 180,
+  "contexts": 45,
+  "feature_digest_checked": "all 180 match manifest (in-code check)",
+  "model_loading": false
+ },
+ "synthetic": {
+  "pytest": "39 passed in 0.43s",
+  "runs": 16,
+  "all_converged": true,
+  "reference_note": "correlated rho=0.999 lambda=0: reference reports success with KKT 2.0e-3; prototype KKT 3.6e-8, lower objective"
+ },
+ "reviews": {
+  "O4_code_contract_review": "3 DEFECTs + 14 CONCERNs; all defects repaired in cycle 1 (review/repair_log.md); separate Claude instance, same model family",
+  "O1_self_claim_checks": 15,
+  "coordinator_claim_checks": 10
+ },
+ "failed_checks_retained": [
+  "first separability heuristic failed its new test (repair_log.md)",
+  "pre-repair ledger and synthetic results in review/pre_repair_cycle1/"
+ ],
+ "privacy": {
+  "binary_or_fulltext_files_in_packet": [],
+  "row_level_csvs": []
+ },
+ "forbidden_label_scan": [
+  "docs/results/smart_overnight_2026-12-01/literature/qualifications.md"
+ ],
+ "boundaries": {
+  "clinical_fits": 0,
+  "clinical_inference_calls": 0,
+  "clinical_outcome_reads": 0,
+  "new_statistical_analysis": 0,
+  "model_pickles_loaded": 0
+ },
+ "protected_inputs_note": "Only docs/CLAUDE_SMART_OVERNIGHT_2026-12-01_MANIFEST.json changed: concurrent delivery-record commit a5ff946 (2026-12-02T04:11:25Z, delivery fields only). Supplement master hash unchanged (df1ecc52...); all scientific/first-packet inputs unchanged.",
+ "protected_inputs_unchanged_excluding_benign_manifest_update": true,
+ "forbidden_label_scan_note": "qualifications.md Q11 quotes the SMART paper's own reported AUROC (95% CI) for its classifiers; this is a source fact, not a label applied to this project's descriptive bands."
+}

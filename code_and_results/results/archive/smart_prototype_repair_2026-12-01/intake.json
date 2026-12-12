@@ -1,0 +1,30 @@
+{
+ "assignment": "docs/CLAUDE_SYNTHETIC_REPAIR_AND_CONFERENCE_DIAGNOSTICS_2026-12-01.md",
+ "assignment_sha256": "365a3476f53bdf5e4841d8f9985af2397e9d44536b2961267c8434836e7a3cc2",
+ "assignment_sha256_verified": true,
+ "conference_outline": "docs/paper/CONFERENCE_EVIDENCE_OUTLINE_2026-12-01.md",
+ "conference_outline_sha256": "718ea7396a825df56df177561386df86cb75dcb9674246e642dc78c98280f124",
+ "acknowledged_utc": "2026-12-02T05:45:51Z",
+ "two_hour_cap_utc": "2026-12-02T07:45:51Z",
+ "head_at_acknowledgment": "7c87c78",
+ "working_tree_at_acknowledgment": "clean",
+ "historical_code_commit": "1e08642",
+ "historical_code_sha256_at_1e08642": {
+  "src/ecg_smart_term_reweighting_prototype/optimizer.py": "ec327bb1375d9495e8903d9f6bb794a5779c00a62050ad134f4cc80d56b8a8ff",
+  "tests/test_smart_term_reweighting_synthetic.py": "b571c6cfb967534aabfdc43577505361cc32d1842bea46653cd4b9eef14f5b5f",
+  "scripts/smart_term_reweighting_synthetic.py": "39c319a29d66c379a06640fcd1f9dc3a7b2d2706d1dcb9d4dd50184661f76c1f"
+ },
+ "historical_note": "These hashes identify the prototype code as committed at 1e08642; the overnight package receipt is not rewritten to match repaired source.",
+ "pre_repair_source_extracted_to": "artifacts/smart_prototype_repair/2026-12-01/old_src/ (git-ignored scratch; byte-identical to 1e08642)",
+ "diagnosis_source_root": "docs/results/smart_conference_failure_diagnosis_2026-12-01/",
+ "diagnosis_package_receipt_sha256": "db9732c8a862d6ea0acc44c063ad52996f71f02ccd2314e872745c37a42e2f4d",
+ "scope": {
+  "clinical_fits": 0,
+  "clinical_inference_calls": 0,
+  "clinical_outcome_reads": 0,
+  "new_statistical_analyses": 0,
+  "model_pickles_loaded": 0,
+  "statistical_scripts_rerun": 0
+ },
+ "workers": "coordinator plus one separate reviewer subagent (same model family; not independent human review)"
+}

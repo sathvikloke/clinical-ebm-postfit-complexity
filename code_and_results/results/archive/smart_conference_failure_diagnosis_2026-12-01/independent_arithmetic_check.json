@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "reviewer": "Separate read-only Codex worker",
+  "scope": "Independent CSV/std-lib reconstruction of conservative rule summaries and all fixed-alpha raw/calibrated BCE means; no producer-script imports or clinical arrays",
+  "max_ratio_discrepancy": 6.98e-13,
+  "baseline_eligibility_full": 15,
+  "baseline_eligibility_half": 29,
+  "alpha_075_calibrated_full_delta": -0.001377911,
+  "alpha_075_calibrated_half_delta": -0.000260494,
+  "limitation": "Post-result profiles; no independently validated new choice or causal calibration attribution."
+}

@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-30T02:00:36Z",
+  "files": {
+    "arm_alias.csv": "0bf7013f7c1968aa4a74c9a7f0c0a08e07fdc34474f6b822ee5533f6c1dfba1f",
+    "arm_metrics.csv": "ceaa907d78f004530dbfc1336246f1fcc2ead4a6d14bf49dc5169df5ca28e26b",
+    "component_magnitudes.csv": "66cd35f0f9b457fc093a1d37afa7909937fc6e786f3a2357eb40c2c748b40c77",
+    "contrasts.csv": "cfb686ea6b5d15d0c5bf94bed8f1f78754957a55f16ada969ec8dafd87fe3c0c",
+    "event_cohort_summary.csv": "fef01ea6acf14eee26a3fd7e91a46c9b34bb8809b6a61cfc3aab397d6d4bb695",
+    "half_agreement.csv": "5a9e484a59a71e26dc689f61b2b27710c46593f38bfc6b9d6334ddee38169c82",
+    "policy_counts.csv": "312ab1747d6c6034f3ba8fa74e80fda2a5db6fe621949df801fd10ed760c55f5",
+    "profile_curve_contrasts.csv": "c0c29faf129879c3b8c499de4672dce492bf8c67ec5c7bf7cbdf7563db08568c",
+    "profile_inventory.csv": "dd3f740a5784a9e7cfa3563070282a48ebf91c30b16cf098bbfea754838ef6b4",
+    "profile_metrics.csv": "cd8826092145a22e51517bd8053769787d9d1baa5ba4998f52f67dc41fd5d7e6",
+    "routing.json": "5541600ac0faa29b86d207f2485ea6b0607f5ee26874ace12086056bc9350b93",
+    "selected_alpha.csv": "1598307f68c532cb8592af203d44f578a4f1fd58ab776fc2c2588e0c6aebca4f",
+    "subgroup_metrics.csv": "cd21f2f51239311d2ddca78b5575c9f6e7587eaf930d3a246e458edfba5de504",
+    "training_controls.csv": "46692c65d922767ba13fd9b02eb3044e80c6504816569a23db518bbd20d4ff5a"
+  }
+}

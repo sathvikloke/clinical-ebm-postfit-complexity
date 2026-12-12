@@ -1,0 +1,44 @@
+element,x,y,text,source,data_type,alpha,t,beta_M,beta_I
+text,0.044999999999999998,0.93999999999999995,Calibration of fixed EBM components,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.044999999999999998,0.89300000000000002,The comparison changes the calibration head; parent-model terms and inherited α choices stay fixed.,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.044999999999999998,0.80000000000000004,A   Decompose the native logit,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.044999999999999998,0.70999999999999996,$z(x)=M(x)+I(x)$,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.044999999999999998,0.625,"$I(x)=\sum_{j<k} f_{jk}(x_j,x_k)$",configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.044999999999999998,0.55000000000000004,$M(x)=z(x)-I(x)$,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.044999999999999998,0.46500000000000002,"M retains the intercept and main terms.
+I sums the stored pairwise terms.
+No parent EBM is refitted.",configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.35999999999999999,0.80000000000000004,B   Fit on the same training OOF components,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.35999999999999999,0.72799999999999998,Exact scalar head,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.35999999999999999,0.67200000000000004,$\hat p_{\alpha}(x)=\sigma\!\left(c+t[M(x)+\alpha I(x)]\right)$,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.35999999999999999,0.60899999999999999,"$(\beta_M,\beta_I)=(t,\alpha t)$",configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.35999999999999999,0.56100000000000005,Fixed inherited α; fit intercept c and signed slope t.,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.35999999999999999,0.49299999999999999,Free component head,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.35999999999999999,0.437,$\hat p_{\rm FREE}(x)=\sigma\!\left(b+\beta_M M(x)+\beta_I I(x)\right)$,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.35999999999999999,0.379,"Fit b, βM and βI; all coefficients may be signed.",configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.75800000000000001,0.80000000000000004,C   Coefficient freedom,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.755,0.34999999999999998,"Lines: α ∈ {0, ¼, ½, ¾, 1}.
+Geometry only; no fitted values shown.",configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.050000000000000003,0.25,Training components,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.050000000000000003,0.218,"Frozen training OOF M and I.
+Same smoothed targets for both heads.
+OOF to parents; in sample to heads.",configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.375,0.25,Selection and freezing,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.375,0.218,"Inherit the historical selected α.
+Freeze heads and training-based cutoffs.
+No evaluation-driven reselection.",configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.69999999999999996,0.25,Evaluation,configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.69999999999999996,0.218,"Score saved evaluation memberships.
+Compare paired probability BCE.
+Outcomes were previously exposed.",configs/two_component_calibration_v9.json,method_definition,,,,
+text,0.044999999999999998,0.044999999999999998,σ is the logistic function. Calibration is unpenalized; the inherited scalar α is not estimated by the free head.,configs/two_component_calibration_v9.json,method_definition,,,,
+coefficient_constraint_endpoint,,,,,algebraic_schematic_not_fitted_coefficients,0,-1,-1,-0
+coefficient_constraint_endpoint,,,,,algebraic_schematic_not_fitted_coefficients,0,1,1,0
+coefficient_constraint_endpoint,,,,,algebraic_schematic_not_fitted_coefficients,0.25,-1,-1,-0.25
+coefficient_constraint_endpoint,,,,,algebraic_schematic_not_fitted_coefficients,0.25,1,1,0.25
+coefficient_constraint_endpoint,,,,,algebraic_schematic_not_fitted_coefficients,0.5,-1,-1,-0.5
+coefficient_constraint_endpoint,,,,,algebraic_schematic_not_fitted_coefficients,0.5,1,1,0.5
+coefficient_constraint_endpoint,,,,,algebraic_schematic_not_fitted_coefficients,0.75,-1,-1,-0.75
+coefficient_constraint_endpoint,,,,,algebraic_schematic_not_fitted_coefficients,0.75,1,1,0.75
+coefficient_constraint_endpoint,,,,,algebraic_schematic_not_fitted_coefficients,1,-1,-1,-1
+coefficient_constraint_endpoint,,,,,algebraic_schematic_not_fitted_coefficients,1,1,1,1

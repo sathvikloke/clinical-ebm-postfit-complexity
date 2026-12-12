@@ -1,0 +1,11 @@
+lane,alpha,selected_count,observed_best_count
+full,0.0,0,2
+full,0.25,1,5
+full,0.5,5,3
+full,0.75,4,4
+full,1.0,5,1
+half,0.0,2,1
+half,0.25,1,6
+half,0.5,3,5
+half,0.75,11,6
+half,1.0,13,12

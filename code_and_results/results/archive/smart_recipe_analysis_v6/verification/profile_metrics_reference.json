@@ -1,0 +1,6 @@
+{
+  "checks": 2250,
+  "max_abs_error": 1.1102230246251565e-16,
+  "reference": "independent sklearn saved-probability calculation",
+  "passed": true
+}

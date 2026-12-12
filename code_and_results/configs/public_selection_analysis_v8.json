@@ -1,0 +1,549 @@
+{
+  "study_id": "public_selection_analysis_v8",
+  "config_path": "configs/public_selection_analysis_v8.json",
+  "source_commit": "0501995",
+  "output_root": "artifacts/public_selection_analysis/v8",
+  "tracked_root": "docs/results/public_selection_analysis_v8",
+  "input_manifest": "docs/results/public_selection_v8_recovery_a1/ANALYSIS_INPUTS.json",
+  "smart_groups": "artifacts/smart_validation/v4/external/private/overlap_flags.parquet",
+  "source_bindings": {
+    "docs/results/public_selection_v8_recovery_a1/ANALYSIS_INPUTS.json": "5433f7aa7708a11a43adcfa5b57fffee86cb7534bc663100b91f608535e73fc2",
+    "configs/public_selection_v8.json": "a175067b5ae9497e2ad3dbb7a8edc075785d2802fe73cea17c1b7c4e6b813edd",
+    "configs/public_selection_v8_recovery_a1.json": "ec2d21cb5dbc3d808eee195ba9016ec6e9dc005d53d5202c1177e0b27bd19e16",
+    "artifacts/public_selection/v8/recovery_a1/A1_amendment.json": "ed70ca3fd5eb57bac39e24760e5e9959cbf0f0403747efa4dbe0b03d6360b5c7",
+    "artifacts/public_selection/v8/freezes/F0_common.json": "669d52b56e5a8e1b07790883d560cd62d37924785be663b75df1d56bcf83b293",
+    "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/ACTIVE.json": "11463f8dd2d965a30bb09781de98f737be64d34601db0826ba40418fe03689a8",
+    "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/gen_1/F2.json": "293835515a71d84e1798e15d4327d81bd70a9659e7688887b1adb39b5f8bc820",
+    "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/gen_1/ARTIFACT_INDEX.json": "20fc261481270f86c1e79e88c73750b7485b1ab2a063d28165d4dc2c170a90af",
+    "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/gen_1/completion.json": "98ecb60dab23146f74f12e4da90d96b493921b591583dd19fa5722c249343626",
+    "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/gen_1/post_publication_verification.json": "7eb8413243cbdc1801c497d9c16844bf822dcc1c4e16a0aa883e8e20b9300fc6",
+    "artifacts/public_selection/v8/recovery_a1/lanes/smart_transport/exports/arm_references.csv": "5b6e185bc441fc75851d9a5d69080660884bdc3d4ecb37c13fe8624d281d3425",
+    "artifacts/public_selection/v8/recovery_a1/verification/smart_transport/check.json": "c5b515b0af70c000f3adcd1843f3f7e83211f72ab47db693559987716fc7b2e2",
+    "artifacts/public_selection/v8/recovery_a1/lanes/smart_transport/exports/selectors.csv": "99a0f52dc3debf320b2ec8fbc4987b48ed8ba26b0a9914c867d15f88811b9be5",
+    "artifacts/public_selection/v8/recovery_a1/lanes/smart_transport/exports/cost.json": "8c6f8da359d4b79bada2c0145b0de24eee6d8c6ad6e65364f77c141051733d13",
+    "artifacts/public_readiness/acs/SMART_External_validation_dataset.csv": "dc35bc719624b16487e9a0863eaf13e162f3e2eceeae1640c2999b46b516071d",
+    "artifacts/public_selection/v8/recovery_a1/closures/ctg/ACTIVE.json": "05bedfc9844e51fb28f924e2c1fd0b21b6e568dbb746a4b83b07bda209b08d44",
+    "artifacts/public_selection/v8/recovery_a1/closures/ctg/gen_2/F2.json": "783c2f6455ecc0865f54774daaa90d5d4df1a7e968b334ab05777a1a60d8818a",
+    "artifacts/public_selection/v8/recovery_a1/closures/ctg/gen_2/ARTIFACT_INDEX.json": "3641855e2655f6be6a60e91cafbdb974a82218cd966af526f13e46a7bfb2871b",
+    "artifacts/public_selection/v8/recovery_a1/closures/ctg/gen_2/completion.json": "c01f4d61a82cc67ed8292bb76a47907f48b0562ccf0dcf176b7381716987b423",
+    "artifacts/public_selection/v8/recovery_a1/closures/ctg/gen_2/post_publication_verification.json": "bee4134a1584ce6fc879331184c6a815ed8593702cc64518af4f32c2637f5bf8",
+    "artifacts/public_selection/v8/recovery_a1/lanes/ctg/exports/arm_references.csv": "0f5e6771d6e5156ebc3727f48fb38f903a73aea0fece218dd589b22bcb42090b",
+    "artifacts/public_selection/v8/recovery_a1/verification/ctg/check.json": "9ef21600fc520aab1ed701badfea64a4315e5c6f0d9a37f1ef6c55a4add1ee63",
+    "artifacts/public_selection/v8/recovery_a1/lanes/ctg/exports/selectors.csv": "a34e896a39fb948a6d6db5af4e1eb856d2e31d22a8b4b047ade9d3a3aa460d08",
+    "artifacts/public_selection/v8/recovery_a1/lanes/ctg/exports/cost.json": "9a820f3d52c317fcb3ddf87b320716d9fe8bfb5912b9bfda5d87c1d236df0250",
+    "artifacts/public_selection/v8/intake/ctg/private/evaluation_labels.parquet": "d266cfe786bf02213d6da7972064dcedc6795e2a1ba18f46329ca019054ff644",
+    "artifacts/public_selection/v8/intake/ctg/private/cohort.parquet": "08016815170978b66e73d30c4d52863c73b0b2ba6267a6ceb561f67bfc2f37a8",
+    "artifacts/public_selection/v8/intake/ctg/private/memberships.parquet": "ade486fa4f624607410c2fe433871137d0762b1d8a33c13c6167190a896e2dfd",
+    "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/ACTIVE.json": "2c7e7c4639054f7776c2e1f808212585c810aa1df653333f8972e28a2bdd2e84",
+    "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/gen_2/F2.json": "cd2b9a389c8f5d00540a6d0919065b633daec63e216483c1eec910ca430445d3",
+    "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/gen_2/ARTIFACT_INDEX.json": "dde74c0ad6378ebed3cc27c61b02d5ab558d603d2b3f8258ce1856cd4b6675aa",
+    "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/gen_2/completion.json": "7b04e3f5417afcf9ad5674da480d500892900f7dd2bec081be02a9561a02f42f",
+    "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/gen_2/post_publication_verification.json": "1c1765effab98ce48729064eabb49e07529d6ff17b8221bb595d6d95df93fb92",
+    "artifacts/public_selection/v8/recovery_a1/lanes/arrhythmia/exports/arm_references.csv": "ba306cff90e2cdbcbe9771506a5e2603668b56f1fb71deacfa7e9ed0f00b465e",
+    "artifacts/public_selection/v8/recovery_a1/verification/arrhythmia/check.json": "d03784459a4b9ae908f44a0db6752af5e98bf5eba433e9a94d4e6f7603df3deb",
+    "artifacts/public_selection/v8/recovery_a1/lanes/arrhythmia/exports/selectors.csv": "8fdcab38d025294a0ffcc850499b46e0b3f97be959ce05fc380ad7dbee567558",
+    "artifacts/public_selection/v8/recovery_a1/lanes/arrhythmia/exports/cost.json": "fa0e4cc87b917ac7b16efe8520310743cd2ebecf7a63001bd1144076357bb882",
+    "artifacts/public_selection/v8/intake/arrhythmia/private/evaluation_labels.parquet": "845b01b9d414e08c58105ec4e353daa5edcb2be63ed316c99a7decc0ea6371e2",
+    "artifacts/public_selection/v8/intake/arrhythmia/private/cohort.parquet": "1aea25100c375fe5e76a921f861e0184aaab34ab3dc2323bd285047cead72498",
+    "artifacts/public_selection/v8/intake/arrhythmia/private/memberships.parquet": "0ae9b4ac3bab930ee5cf913ca071209a60e5ba001c696fcc19988bac95d38e59",
+    "artifacts/public_selection/v8/recovery_a1/closures/diabetes/ACTIVE.json": "2a02f831d3433217ed4e2f1447e46413bbd761adff4665baf5718c15605f226a",
+    "artifacts/public_selection/v8/recovery_a1/closures/diabetes/gen_2/F2.json": "a6a8f626a76ea6ecad4c5233520d84a09e485c5a0e11d6a6e76f3df5916de91a",
+    "artifacts/public_selection/v8/recovery_a1/closures/diabetes/gen_2/ARTIFACT_INDEX.json": "a7fdbc7f033d7e9c1ed16995b4961c5704aa9efffe7b45fecb67a4dc76df42e4",
+    "artifacts/public_selection/v8/recovery_a1/closures/diabetes/gen_2/completion.json": "ef7f3b2e6614854bbf3dbc18eb5d03dfb5235ee81cdb23089ccb75c84be7d572",
+    "artifacts/public_selection/v8/recovery_a1/closures/diabetes/gen_2/post_publication_verification.json": "be8668f34521874bf5b6aa04ccb387b085692b35b4138fd509831f67ac79871e",
+    "artifacts/public_selection/v8/recovery_a1/lanes/diabetes/exports/arm_references.csv": "fc41e01a21a18088900b60fd0ac2aa626a1e89c17de352babac4e42ff56221f6",
+    "artifacts/public_selection/v8/recovery_a1/verification/diabetes/check.json": "fc4fb36731414c8d66ec321c0f349951d9f83c054c5f690e5c203d996c5297bb",
+    "artifacts/public_selection/v8/recovery_a1/lanes/diabetes/exports/selectors.csv": "131d07cf3dffa8a49de1f9dec3eb4847d79f42612ee873e8a638b76e64e632c9",
+    "artifacts/public_selection/v8/recovery_a1/lanes/diabetes/exports/cost.json": "b326bf15272d2300ba450df235353691527c18896c9c6c63dce72db5bc0d812b",
+    "artifacts/public_selection/v8/intake/diabetes/private/evaluation_labels.parquet": "e1573ec4d347d9ce8c73cf00c96ae692cb3a5641c3d60ef3c83f42047e904518",
+    "artifacts/public_selection/v8/intake/diabetes/private/cohort.parquet": "9a5e69ac414e4db6cbbba4fbb0efbe9ec39daab3eaeebf389f424267ddee64dc",
+    "artifacts/public_selection/v8/intake/diabetes/private/memberships.parquet": "c2c98288b2bedd81d42bb7ded740717077fb1376d3f30e347ac177112ee81906",
+    "artifacts/smart_validation/v4/external/private/overlap_flags.parquet": "582e50d94e021e3a0b19aeda14f0f68e47435409337f8deb9e0b9e5802c480e6"
+  },
+  "lanes": {
+    "smart_transport": {
+      "active": "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/ACTIVE.json",
+      "f2": "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/gen_1/F2.json",
+      "index": "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/gen_1/ARTIFACT_INDEX.json",
+      "references": "artifacts/public_selection/v8/recovery_a1/lanes/smart_transport/exports/arm_references.csv",
+      "checker": "artifacts/public_selection/v8/recovery_a1/verification/smart_transport/check.json",
+      "evidence_status": "verified",
+      "seed": 2026120401,
+      "families": [
+        "full"
+      ],
+      "arms": [
+        "RAW_BCE_MIN",
+        "LEGACY_CAL_MIN",
+        "LEGACY_CAL_ABS1SE",
+        "LEGACY_CAL_PAIRED",
+        "NEST_CAL_MIN",
+        "NEST_CAL_PAIRED",
+        "GLOBAL",
+        "ADD_F",
+        "HGB4_F"
+      ],
+      "contrasts": [
+        [
+          "NEST_CAL_MIN",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "LEGACY_CAL_PAIRED"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "NEST_CAL_MIN"
+        ],
+        [
+          "LEGACY_CAL_PAIRED",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "RAW_BCE_MIN",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "HGB4_F"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "ADD_F"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "HGB4_F"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "ADD_F"
+        ],
+        [
+          "LEGACY_CAL_ABS1SE",
+          "GLOBAL"
+        ],
+        [
+          "LEGACY_CAL_MIN",
+          "GLOBAL"
+        ],
+        [
+          "LEGACY_CAL_PAIRED",
+          "GLOBAL"
+        ],
+        [
+          "RAW_BCE_MIN",
+          "GLOBAL"
+        ]
+      ],
+      "primary": {
+        "candidate": "NEST_CAL_MIN",
+        "comparator": "GLOBAL",
+        "view": "calibrated",
+        "metric": "bce",
+        "family": "transport_full"
+      }
+    },
+    "ctg": {
+      "active": "artifacts/public_selection/v8/recovery_a1/closures/ctg/ACTIVE.json",
+      "f2": "artifacts/public_selection/v8/recovery_a1/closures/ctg/gen_2/F2.json",
+      "index": "artifacts/public_selection/v8/recovery_a1/closures/ctg/gen_2/ARTIFACT_INDEX.json",
+      "references": "artifacts/public_selection/v8/recovery_a1/lanes/ctg/exports/arm_references.csv",
+      "checker": "artifacts/public_selection/v8/recovery_a1/verification/ctg/check.json",
+      "evidence_status": "verified",
+      "seed": 2026120402,
+      "families": [
+        "full",
+        "half"
+      ],
+      "arms": [
+        "RAW_BCE_MIN",
+        "LEGACY_CAL_MIN",
+        "LEGACY_CAL_ABS1SE",
+        "LEGACY_CAL_PAIRED",
+        "NEST_CAL_MIN",
+        "NEST_CAL_PAIRED",
+        "GLOBAL",
+        "ADD_FIXED",
+        "HGB4",
+        "HGB4_BCE"
+      ],
+      "contrasts": [
+        [
+          "NEST_CAL_MIN",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "LEGACY_CAL_PAIRED"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "NEST_CAL_MIN"
+        ],
+        [
+          "LEGACY_CAL_PAIRED",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "RAW_BCE_MIN",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "HGB4"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "ADD_FIXED"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "HGB4"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "ADD_FIXED"
+        ],
+        [
+          "LEGACY_CAL_ABS1SE",
+          "GLOBAL"
+        ],
+        [
+          "LEGACY_CAL_MIN",
+          "GLOBAL"
+        ],
+        [
+          "LEGACY_CAL_PAIRED",
+          "GLOBAL"
+        ],
+        [
+          "RAW_BCE_MIN",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "HGB4_BCE"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "HGB4_BCE"
+        ],
+        [
+          "HGB4_BCE",
+          "HGB4"
+        ]
+      ],
+      "primary": {
+        "candidate": "NEST_CAL_PAIRED",
+        "comparator": "GLOBAL",
+        "view": "calibrated",
+        "metric": "bce",
+        "family": "full"
+      }
+    },
+    "arrhythmia": {
+      "active": "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/ACTIVE.json",
+      "f2": "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/gen_2/F2.json",
+      "index": "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/gen_2/ARTIFACT_INDEX.json",
+      "references": "artifacts/public_selection/v8/recovery_a1/lanes/arrhythmia/exports/arm_references.csv",
+      "checker": "artifacts/public_selection/v8/recovery_a1/verification/arrhythmia/check.json",
+      "evidence_status": "verified",
+      "seed": 2026120403,
+      "families": [
+        "full",
+        "half"
+      ],
+      "arms": [
+        "RAW_BCE_MIN",
+        "LEGACY_CAL_MIN",
+        "LEGACY_CAL_ABS1SE",
+        "LEGACY_CAL_PAIRED",
+        "NEST_CAL_MIN",
+        "NEST_CAL_PAIRED",
+        "GLOBAL",
+        "ADD_FIXED",
+        "HGB4",
+        "HGB4_BCE"
+      ],
+      "contrasts": [
+        [
+          "NEST_CAL_MIN",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "LEGACY_CAL_PAIRED"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "NEST_CAL_MIN"
+        ],
+        [
+          "LEGACY_CAL_PAIRED",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "RAW_BCE_MIN",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "HGB4"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "ADD_FIXED"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "HGB4"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "ADD_FIXED"
+        ],
+        [
+          "LEGACY_CAL_ABS1SE",
+          "GLOBAL"
+        ],
+        [
+          "LEGACY_CAL_MIN",
+          "GLOBAL"
+        ],
+        [
+          "LEGACY_CAL_PAIRED",
+          "GLOBAL"
+        ],
+        [
+          "RAW_BCE_MIN",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "HGB4_BCE"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "HGB4_BCE"
+        ],
+        [
+          "HGB4_BCE",
+          "HGB4"
+        ]
+      ],
+      "primary": {
+        "candidate": "NEST_CAL_PAIRED",
+        "comparator": "GLOBAL",
+        "view": "calibrated",
+        "metric": "bce",
+        "family": "full"
+      }
+    },
+    "diabetes": {
+      "active": "artifacts/public_selection/v8/recovery_a1/closures/diabetes/ACTIVE.json",
+      "f2": "artifacts/public_selection/v8/recovery_a1/closures/diabetes/gen_2/F2.json",
+      "index": "artifacts/public_selection/v8/recovery_a1/closures/diabetes/gen_2/ARTIFACT_INDEX.json",
+      "references": "artifacts/public_selection/v8/recovery_a1/lanes/diabetes/exports/arm_references.csv",
+      "checker": "artifacts/public_selection/v8/recovery_a1/verification/diabetes/check.json",
+      "evidence_status": "as_executed_numerical_gate_failed",
+      "seed": 2026120404,
+      "families": [
+        "full",
+        "half"
+      ],
+      "arms": [
+        "RAW_BCE_MIN",
+        "LEGACY_CAL_MIN",
+        "LEGACY_CAL_ABS1SE",
+        "LEGACY_CAL_PAIRED",
+        "NEST_CAL_MIN",
+        "NEST_CAL_PAIRED",
+        "GLOBAL",
+        "ADD_FIXED",
+        "HGB4",
+        "HGB4_BCE"
+      ],
+      "contrasts": [
+        [
+          "NEST_CAL_MIN",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "LEGACY_CAL_PAIRED"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "NEST_CAL_MIN"
+        ],
+        [
+          "LEGACY_CAL_PAIRED",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "RAW_BCE_MIN",
+          "LEGACY_CAL_MIN"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "HGB4"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "ADD_FIXED"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "HGB4"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "ADD_FIXED"
+        ],
+        [
+          "LEGACY_CAL_ABS1SE",
+          "GLOBAL"
+        ],
+        [
+          "LEGACY_CAL_MIN",
+          "GLOBAL"
+        ],
+        [
+          "LEGACY_CAL_PAIRED",
+          "GLOBAL"
+        ],
+        [
+          "RAW_BCE_MIN",
+          "GLOBAL"
+        ],
+        [
+          "NEST_CAL_MIN",
+          "HGB4_BCE"
+        ],
+        [
+          "NEST_CAL_PAIRED",
+          "HGB4_BCE"
+        ],
+        [
+          "HGB4_BCE",
+          "HGB4"
+        ]
+      ],
+      "primary": {
+        "candidate": "NEST_CAL_PAIRED",
+        "comparator": "GLOBAL",
+        "view": "calibrated",
+        "metric": "bce",
+        "family": "full"
+      }
+    }
+  },
+  "repeats": [
+    2027,
+    2028,
+    2029
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "views": [
+    "raw",
+    "calibrated"
+  ],
+  "metrics": [
+    "pauc",
+    "ap",
+    "auroc",
+    "bce",
+    "brier"
+  ],
+  "rates": [
+    "sensitivity",
+    "specificity",
+    "ppv",
+    "npv",
+    "flagged"
+  ],
+  "outcome_opening_receipt": "artifacts/public_selection_analysis/v8/OUTCOME_OPENING.json",
+  "analysis_plan": "docs/superpowers/plans/2026-12-03-codex-public-selection-analysis-v8.md",
+  "bootstrap": {
+    "draws": 10000,
+    "chunk_size": 128,
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "quantile_method": "linear",
+    "minimum_valid_draws": 9900,
+    "redraw_invalid": false,
+    "distribution": "unstratified multinomial resampling of globally sorted unique original groups; each group multiplicity shared across all arms, repeats, folds, halves, views and policies within a dataset",
+    "independent_between_datasets": true
+  },
+  "aggregation": "public: equal two-half metric mean within fold, then equal5foldmean, then equal3repeatmean; SMART equal3repeatmodelmetric on same cohort. No averaging model probabilities.",
+  "relative_bce_definition": "100*(candidate-comparator)/comparator; ratio of mean metric, not mean of ratios; negative favors candidate",
+  "interval_label": "95% descriptive fixed-prediction group reweighting range; conditional on trained models/selections/splits; not population confidence interval",
+  "diabetes_disposition": "Analyze all original cells as separately flagged as-executed sensitivity. Frozen numericalgate remains failed; no dropping affected cells, replacing scores or relaxing threshold. No validated cross-dataset claim from this lane.",
+  "verification": {
+    "weighted_reference_draws": 3,
+    "reference_tolerance": 1e-10,
+    "all_cell_points_against_sklearn": true
+  },
+  "no_new_fits": true,
+  "no_new_inference": true,
+  "no_pvalues": true,
+  "no_cross_dataset_endpoint_pooling": true,
+  "no_manuscript": true,
+  "no_push": true,
+  "additional_descriptives": [
+    "all fixedthreshold policy rates and contrasts",
+    "halfminusfull contrastchanges",
+    "half predictionagreement",
+    "selectorfrequency",
+    "existingfitcosts"
+  ],
+  "expected": {
+    "cells": 1377,
+    "cell_metric_values": 13770,
+    "arm_metric_summaries": 690,
+    "contrast_metric_summaries": 1230,
+    "relative_bce_summaries": 246
+  }
+}

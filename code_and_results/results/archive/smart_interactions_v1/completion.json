@@ -1,0 +1,52 @@
+{
+  "utc": "2026-11-27T04:45:50Z",
+  "terminal_category": "EXECUTION_READY_FOR_CODEX",
+  "meaning": "all mandatory outputs present and verified; not a scientific success label",
+  "counts": {
+    "development_cells": {
+      "expected": 354,
+      "completed": 354
+    },
+    "screening_contexts": {
+      "expected_max": 246,
+      "completed": 246
+    },
+    "final_models": {
+      "expected": 27,
+      "completed": 27
+    },
+    "external_exports": {
+      "expected": 27,
+      "completed": 27
+    },
+    "robustness_scoring_cells": {
+      "expected": 240,
+      "completed": 240
+    },
+    "profiling_timed_calls": {
+      "expected": 2700,
+      "completed": 2700
+    },
+    "profiling_warmups": {
+      "expected": 540,
+      "completed": 540
+    }
+  },
+  "fits": {
+    "base": 4188,
+    "screening": 3198,
+    "total": 7386,
+    "retries": 0,
+    "failures": 0
+  },
+  "active_hours_graph": 0.643,
+  "active_hours_total_estimate": 0.7,
+  "cap_hours": 96,
+  "verification": "verification.json 16/16 PASS",
+  "freeze_receipt": "external/freeze_receipt.json",
+  "external_opening_receipt": "external/external_opening_receipt.json",
+  "recipe_finding": "FAST all-zero rankings and zero pair-term scores confined to half-sample (E3) and 2/6 adequacy models; see tables/degeneracy_summary.json",
+  "owned_processes_alive": false,
+  "external_outcomes_loaded_by_claude": false,
+  "next_owner": "Codex"
+}

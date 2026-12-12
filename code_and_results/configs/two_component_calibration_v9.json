@@ -1,0 +1,267 @@
+{
+  "assignment": "two_component_calibration_v9_2026_12_05",
+  "execution_owner": "Claude",
+  "analysis_owner": "Codex",
+  "checkout": "<RESEARCH_CHECKOUT_REDACTED>",
+  "base_commit": "35035ea8380c65a6f6b824f50663b0259bdb0dea",
+  "master": "docs/superpowers/plans/2026-12-05-claude-two-component-head-v9.md",
+  "appendix": "docs/superpowers/plans/2026-12-05-claude-two-component-head-v9-verification-appendix.md",
+  "artifact_root": "artifacts/two_component_calibration/v9",
+  "tracked_root": "docs/results/two_component_calibration_v9",
+  "source_sha256": {
+    "configs/public_selection_v8.json": "a175067b5ae9497e2ad3dbb7a8edc075785d2802fe73cea17c1b7c4e6b813edd",
+    "configs/public_selection_v8_diabetes_a2.json": "f498df30ceb828c3b75874c2cc3e9afff3f5cdf436b140121c3cd41f11f0b3ef",
+    "docs/results/public_selection_v8_recovery_a1/ANALYSIS_INPUTS.json": "5433f7aa7708a11a43adcfa5b57fffee86cb7534bc663100b91f608535e73fc2",
+    "docs/results/public_selection_analysis_v8/CODEX_ANALYSIS.md": "e56c559ebc27f702c64852c4afd826cbb2e33a7fc8fd73fb55a4598f514a16a7",
+    "docs/results/public_selection_v8_diabetes_a2_analysis/CODEX_ANALYSIS.md": "762abc6e303d311277cd6347a8d645e3c41c2334cc89d66e0b3789322849e2ea",
+    "docs/results/smart_nested_analysis_v7/CODEX_ANALYSIS.md": "460f430e4a3cdee00b9b9160be4fa41b8bca4aa19bed452f666b114ecbcec1f1",
+    "src/ecg_smart_recipe_v6/pipeline.py": "009231b494904603570db3a46808bfa960dbea10259f9616ed2d58fcd8c60aba",
+    "src/ecg_smart_interactions/estimators.py": "c201e753215251bc4f3f313c005819d1fc49b67b751355f7da40a1f6edf450e4",
+    "src/ecg_smart_reciprocal/metrics.py": "5fdc95e01ae0f99d69fa9cdbed60acefbe5b49eed264722ee793ffe7617976d2",
+    "src/ecg_public_selection_v8/data.py": "26adccde92e2cfce662cc3eb82e84e0cbd0361c7b029040a5ca7d9e2d2aee171",
+    "src/ecg_public_selection_v8/work.py": "ccdb04f55fb744bd5db79a63751df46eb258262d61652c6a0b5973d93d6c2585",
+    "src/ecg_public_selection_v8_diabetes_a2/inputs.py": "4af79fe32e7ab60809e82189d2d092ca805a33cc56e718f3b8d671665e386266",
+    "src/ecg_public_selection_v8_diabetes_a2/solver.py": "83e90cba07c84d972370f1e206a7a9fd865cb4ca25b4d380a941de4a43bdb396",
+    "src/ecg_smart_nested_v7/sources.py": "e67770e16a015551e5e0b609da842d34641ce60bb2fe8fc2c87cc65b09770426",
+    "src/ecg_smart_nested_v7/common.py": "9b0a29820f47e05e9ec8ee2f908c3441b7743ea55cd7a15339db9112ccc180dd",
+    "artifacts/smart_recipe_shrinkage/v6/intake/source_manifest.jsonl": "3cb97d388de3026c0f198c35e2fffbfee976aba53026b3d241ea05ddca93336f",
+    "artifacts/smart_nested_selection/v7/intake/registry.jsonl": "883332ed112e206b789572b050187d513c56651543ec96dd32cceb4c83602c95",
+    "artifacts/public_selection_analysis/v8/ANALYSIS_FREEZE.json": "d973c12963bef5e693796c76384410f8ae0db1d80b4bb8445011b99af773402a",
+    "artifacts/public_selection/v8_diabetes_numerical_sensitivity_a2/seal/ACTIVE.json": "c166554c204ebb031c5ad5ad250e06f35467056d7f87a9d7300d5c99f85b272d",
+    "artifacts/public_selection/v8/recovery_a1/closures/smart_transport/ACTIVE.json": "11463f8dd2d965a30bb09781de98f737be64d34601db0826ba40418fe03689a8",
+    "artifacts/public_selection/v8/recovery_a1/closures/ctg/ACTIVE.json": "05bedfc9844e51fb28f924e2c1fd0b21b6e568dbb746a4b83b07bda209b08d44",
+    "artifacts/public_selection/v8/recovery_a1/closures/arrhythmia/ACTIVE.json": "2c7e7c4639054f7776c2e1f808212585c810aa1df653333f8972e28a2bdd2e84",
+    "artifacts/public_selection/v8/recovery_a1/closures/diabetes/ACTIVE.json": "2a02f831d3433217ed4e2f1447e46413bbd761adff4665baf5718c15605f226a",
+    "configs/smart_nested_analysis_v7.json": "6ed944420f5270e680f2c5b82429ffa5f63e1ed6ca841f0cf9a0aad02c4955cc",
+    "docs/results/smart_nested_selection_v7_a2/package_receipt.json": "b9dee08c8da2e356bfdba06b3bec7ed24c93a9f5eec4becd50af1a9cdc8b702d",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/arm_references.csv": "18f9182e5b2e1eb2309b54d3d5a91e89caac525bed11194ef7b95bef136c51e4",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/freezes/F0.json": "35af0e069247c828575770fa12e824fb2cb9f01b4696f094db22ce6018900d03",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/freezes/F2.json": "b5b6d1b017ff9ba839459a4f2cb4257fc06ce3f8542115b905e3d3841810b776",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/ARTIFACT_INDEX.json": "db66e7ad13ea8ae46492734b879f9042fada414800522a72262c47e5c8889071",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/completion.json": "68f1f1ee2ab58499d322cee78144004da591d9bffe70a44100bd3542b3077ee8",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/profile_references.csv": "f346e3d22669a966ba0a6124f2a4a60528cb1ae23fec33b4ec08ba77b1c45af4",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/selectors.csv": "1094d8c0e6e81a0b36789ab1c51892b5c0c93c0394a6b2a026e02676a3ff998b",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/training_control_losses.csv": "a0501584f454066077dfdf1da2a5c3a6f0229e10fd14fda39859f968263b9f7b",
+    "artifacts/smart_nested_selection/v7_bag_support_a2/private/contexts/half/r2029/f0/h0/selector_freeze.json": "2a1588a85e9691b1e72e163287e497002c3f12b3178a286499b174f680c0c362"
+  },
+  "source_routing": "Authenticate accepted attempts and each ACTIVE pointer generation. Paths and hashes are anchors, not substitutes for complete per-context intake.",
+  "blocks": [
+    {
+      "dataset": "smart_transport",
+      "full": 3,
+      "half": 0,
+      "role": "retrospective_geographic_evaluation"
+    },
+    {
+      "dataset": "ctg",
+      "full": 15,
+      "half": 30,
+      "role": "distinct_endpoint_method_replication"
+    },
+    {
+      "dataset": "arrhythmia",
+      "full": 15,
+      "half": 30,
+      "role": "distinct_endpoint_method_replication"
+    },
+    {
+      "dataset": "diabetes",
+      "full": 15,
+      "half": 30,
+      "role": "distinct_endpoint_method_replication"
+    },
+    {
+      "dataset": "smart_development",
+      "full": 15,
+      "half": 30,
+      "role": "exploratory_development_sensitivity"
+    }
+  ],
+  "profiles": [
+    {
+      "name": "FREE_MI",
+      "family": "free",
+      "alpha": null
+    },
+    {
+      "name": "EXACT_A000",
+      "family": "exact",
+      "alpha": 0
+    },
+    {
+      "name": "EXACT_A025",
+      "family": "exact",
+      "alpha": 0.25
+    },
+    {
+      "name": "EXACT_A050",
+      "family": "exact",
+      "alpha": 0.5
+    },
+    {
+      "name": "EXACT_A075",
+      "family": "exact",
+      "alpha": 0.75
+    },
+    {
+      "name": "EXACT_A100",
+      "family": "exact",
+      "alpha": 1
+    },
+    {
+      "name": "CLIPPED_A000",
+      "family": "clipped",
+      "alpha": 0
+    },
+    {
+      "name": "CLIPPED_A025",
+      "family": "clipped",
+      "alpha": 0.25
+    },
+    {
+      "name": "CLIPPED_A050",
+      "family": "clipped",
+      "alpha": 0.5
+    },
+    {
+      "name": "CLIPPED_A075",
+      "family": "clipped",
+      "alpha": 0.75
+    },
+    {
+      "name": "CLIPPED_A100",
+      "family": "clipped",
+      "alpha": 1
+    }
+  ],
+  "components": {
+    "native_total": "z_base",
+    "pair_sum": "I_raw",
+    "main_sum": "z_base - I_raw",
+    "scalar": "z_base + (alpha - 1) * I_raw",
+    "alpha_one": "exact copy of z_base",
+    "clipped_input": "logit(clip(expit(scalar), 1e-15, 1-1e-15))"
+  },
+  "solver": {
+    "dtype": "float64",
+    "objective": "summed unpenalized class-count-smoothed logistic cross entropy",
+    "positive_target": "(n1+1)/(n1+2)",
+    "negative_target": "1/(n0+2)",
+    "coefficient_constraints": "none",
+    "design_order": [
+      "intercept",
+      "centered_RMS_scaled_features"
+    ],
+    "centering": "training arithmetic mean",
+    "scaling": "sqrt(mean((x-mean(x))**2))",
+    "initialization": "intercept logit(mean(T)); slopes exactly zero",
+    "rank_relative_threshold": 1e-12,
+    "rank_failure_policy": "retain failure; no ridge, feature deletion, pseudoinverse or fallback",
+    "gradient_inf_sum_max": 1e-08,
+    "newton_decrement_squared_mean_max": 1e-12,
+    "newton_decrement_squared_mean": "(g.T @ solve(H,g))/n with summed g,H",
+    "max_accepted_iterations": 100,
+    "max_backtracking_trials": 32,
+    "armijo_c1": 0.0001,
+    "step_factor": 0.5,
+    "roundoff_eps_multiplier": 16,
+    "roundoff_rule": "Lnew<=Lold+slack AND abs(c1*step*g_dot_d)<=slack AND ginf_new<ginf_old",
+    "hessian": "finite positive definite; direct solve; no jitter",
+    "objective_nesting_mean_slack": 1e-10,
+    "raw_standardized_logit_atol": 1e-10,
+    "raw_standardized_logit_rtol": 1e-12,
+    "synthetic_reference_optimizer_only": true,
+    "alternative_real_solvers": false,
+    "canonical_prediction_arithmetic": "standardized-coordinate matrix multiplication; raw-coordinate coefficients are verification/interpretation only",
+    "intercept_objective_upper_bound": "both exact and clipped scalar heads within1e-10 mean loss"
+  },
+  "policy": {
+    "api": "ecg_smart_reciprocal.metrics.design_threshold",
+    "target_training_specificity": 0.9,
+    "comparison": "probability >= float(cutoff_repr)",
+    "sentinel": "nextafter(max_training_probability,+inf)",
+    "freeze_before_evaluation": true,
+    "in_sample_to_head": true
+  },
+  "limits": {
+    "contexts": 183,
+    "calibration_identities": 2013,
+    "max_attempts_per_identity": 2,
+    "calibration_attempts_max": 4026,
+    "new_ebm_fits": 0,
+    "new_hgb_fits": 0,
+    "new_datasets": 0,
+    "scientific_parent_inference_identities": 138,
+    "scientific_parent_inference_attempts_max": 276,
+    "reload_verification_passes": 4,
+    "parent_inference_attempts_total_max": 280,
+    "smart_development_parent_inference": 0,
+    "analytic_intercept_audits": 183,
+    "cutoffs_max": 2013,
+    "wall_hours": 9,
+    "cleanup_minutes": 30,
+    "workers_max": 4,
+    "paid_compute": false
+  },
+  "freezes": {
+    "F0": "Before any real optimization, bind procedure/config/code/source intake/runtime.",
+    "F1": "After all identity terminal dispositions, before evaluation feature scoring or cache transformation; bind heads/cutoffs/aliases.",
+    "F0_repair_amendments": "Pre-F1 only, append-only binding original F0/code correction/regression/affected identities/unchanged config; preserve budgets and original attempts."
+  },
+  "prediction_schema": {
+    "row_key": "string",
+    "logit": "float64",
+    "probability": "float64",
+    "policy_positive": "bool"
+  },
+  "aliases": "Historical selected alpha only; explicitly inherited selector choices; no reselection.",
+  "analysis_reserved_for_codex": {
+    "primary": "historical frozen probability-based BCE definition",
+    "primary_contrasts": [
+      "FREE_MI minus inherited-primary EXACT alpha",
+      "FREE_MI minus EXACT_A100"
+    ],
+    "relative_difference": "100*(candidate_mean-reference_mean)/reference_mean",
+    "secondary": [
+      "Brier",
+      "AUROC",
+      "average_precision",
+      "pAUROC_FPR_le_0.10_historical_normalization",
+      "training_cutoff_policy_metrics"
+    ],
+    "eta_BCE": "separate sensitivity, not substitute for matched historical metric",
+    "bootstrap_draws": 10000,
+    "bootstrap_seed_if_new_draws_required": 20261205,
+    "bootstrap": "paired unstratified group reweightings; shared multiplicities; source frozen aggregation",
+    "exposure": "All evaluation outcomes previously exposed. Exploratory post-analysis comparison.",
+    "full_half": "separate; complementary half metrics aggregated using historical procedure; no new ensemble",
+    "dataset_pooling": false
+  },
+  "completion_categories": [
+    "EXECUTION_READY_FOR_CODEX",
+    "PARTIAL_VERIFIED_FOR_CODEX",
+    "PARTIAL_TIME_BOUND",
+    "BLOCKED_PROVENANCE"
+  ],
+  "prohibitions": [
+    "new parent training",
+    "new alpha selection",
+    "penalty search",
+    "new nested selectors",
+    "evaluation-label joins by Claude",
+    "outcome analysis by Claude",
+    "source overwrite",
+    "patient-level tracking",
+    "push",
+    "public release edits",
+    "manuscript drafting by Claude"
+  ],
+  "smart_development_alias_source": {
+    "arm_references": "artifacts/smart_nested_selection/v7_bag_support_a2/arm_references.csv",
+    "selector_freeze_overrides": {
+      "half/r2029/f0/h0::NEST_CAL_MIN": "artifacts/smart_nested_selection/v7_bag_support_a2/private/contexts/half/r2029/f0/h0/selector_freeze.json",
+      "half/r2029/f0/h0::NEST_CAL_PAIRED": "artifacts/smart_nested_selection/v7_bag_support_a2/private/contexts/half/r2029/f0/h0/selector_freeze.json"
+    },
+    "parent_components_unchanged": true
+  }
+}

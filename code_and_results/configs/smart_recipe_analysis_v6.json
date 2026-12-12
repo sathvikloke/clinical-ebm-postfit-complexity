@@ -1,0 +1,172 @@
+{
+  "study_id": "smart_recipe_analysis_v6",
+  "source_execution_commit": "36bb27d",
+  "source_root": "artifacts/smart_recipe_shrinkage/v6",
+  "output_root": "artifacts/smart_recipe_analysis/v6",
+  "tracked_output_root": "docs/results/smart_recipe_analysis_v6",
+  "source_F2_sha256": "37ae657661dafefd4e25aa90c4994612dc77e5db55f8f844b21d779df40f1469",
+  "source_master_sha256": "55cdc1ee1ae3e851fd56e16b9487d58f77fc8fdacb8659012b4ef1be7c69ffb9",
+  "source_config_sha256": "571784e17b68e5de3de19e459be9ca9d99a27de59a00c47e331c5d35c8cc3a70",
+  "groups_path": "artifacts/smart_reciprocal/v1/intake/private/groups.parquet",
+  "groups_sha256": "415e51ec9362dbcae7227ad4c6415428c1eaa5927db18bd4bd094e700ce1fd74",
+  "splits_path": "artifacts/smart_reciprocal/v1/intake/private/splits.parquet",
+  "splits_sha256": "6956f2c5fea1ac878f682a6d3858576c6eeea9bfb08049176842e30f3ea39edc",
+  "record_count": 4026,
+  "event_count": 210,
+  "vector_groups": 4023,
+  "repeats": [
+    2027,
+    2028,
+    2029
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "full_arms": [
+    "GLOBAL",
+    "RAW_ZERO",
+    "RAW_ADAPT",
+    "RAW_1SE_BASELINE",
+    "ADD_F",
+    "HGB4_F"
+  ],
+  "half_arms": [
+    "GLOBAL",
+    "RAW_ZERO",
+    "RAW_ADAPT",
+    "RAW_1SE_BASELINE",
+    "ADD_F",
+    "HGB4_F"
+  ],
+  "contrasts": [
+    [
+      "RAW_1SE_BASELINE",
+      "GLOBAL"
+    ],
+    [
+      "RAW_ADAPT",
+      "GLOBAL"
+    ],
+    [
+      "RAW_1SE_BASELINE",
+      "RAW_ADAPT"
+    ],
+    [
+      "RAW_ZERO",
+      "GLOBAL"
+    ],
+    [
+      "RAW_ADAPT",
+      "RAW_ZERO"
+    ],
+    [
+      "RAW_1SE_BASELINE",
+      "RAW_ZERO"
+    ],
+    [
+      "RAW_1SE_BASELINE",
+      "ADD_F"
+    ],
+    [
+      "RAW_1SE_BASELINE",
+      "HGB4_F"
+    ],
+    [
+      "RAW_ADAPT",
+      "ADD_F"
+    ],
+    [
+      "RAW_ADAPT",
+      "HGB4_F"
+    ]
+  ],
+  "primary": {
+    "family": "full",
+    "candidate": "RAW_1SE_BASELINE",
+    "comparator": "GLOBAL",
+    "view": "calibrated",
+    "metric": "bce"
+  },
+  "metrics": [
+    "pauc",
+    "ap",
+    "auroc",
+    "bce",
+    "brier"
+  ],
+  "views": [
+    "raw",
+    "calibrated"
+  ],
+  "policy_rates": [
+    "sensitivity",
+    "specificity",
+    "ppv",
+    "npv",
+    "flagged_fraction"
+  ],
+  "aggregation": "Evaluate each original fold separately; mean both half metrics within fold for half lane; equal five-fold mean then equal three-repeat mean. Do not average probabilities or drop undefined folds.",
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 2026113006,
+    "chunk_size": 128,
+    "distribution": "Unstratified multinomial: sample G exact-vector group IDs with replacement G times per draw using numpy default_rng. Sorted unique group order. Every row in a sampled group gets its multiplicity. Same draw everywhere.",
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "quantile_method": "linear",
+    "minimum_valid_draws": 9900,
+    "redraw_invalid": false
+  },
+  "interval_label": "Pointwise 2.5th\u201397.5th percentile group-reweighting band; not a population confidence interval",
+  "exposure": "Specified after Claude v6 point results and previous v4 external outcomes and v5 development results were inspected. Exploratory post-result descriptive analysis, not confirmation.",
+  "limits": "Fixed scores only; does not propagate fitting, hyperparameter/alpha selection, overlapping training-set dependence, historical adaptive selection or unknown patient/site clustering. No nominal population coverage or multiplicity control claimed.",
+  "additional_summaries": "All225 fixed-alpha point profiles,45selectionreceipts,360repeated-foldsummarypoints,frozenpolicies,45half-stabilitycontexts;20trainingamountinteractionbands. No newsubgroup/alpha/modelselection.",
+  "forbidden": [
+    "model_fitting",
+    "model_loading",
+    "new_inference",
+    "external_data_access",
+    "p_values",
+    "probability_of_winning",
+    "retuning",
+    "manuscript"
+  ],
+  "verification": {
+    "point_vs_sklearn_abs": 1e-10,
+    "point_vs_producer_abs": 1e-10,
+    "weighted_reference_abs": 1e-10,
+    "weighted_reference_draws": 3
+  },
+  "source_master_path": "docs/superpowers/plans/2026-11-29-claude-smart-recipe-shrinkage-v6.md",
+  "source_config_path": "configs/smart_recipe_shrinkage_v6.json",
+  "training_amount_candidates": [
+    "RAW_ADAPT",
+    "RAW_1SE_BASELINE"
+  ],
+  "stability_arms": [
+    "GLOBAL",
+    "RAW_ADAPT",
+    "RAW_1SE_BASELINE"
+  ],
+  "expected": {
+    "contexts": 45,
+    "cells": 270,
+    "profiles": 225,
+    "controls": 90,
+    "point_metric_checks": 4950,
+    "metric_contrast_bands": 200,
+    "policy_contrast_bands": 100,
+    "arm_bands": 120,
+    "repeat_points": 360,
+    "training_amount_bands": 20
+  },
+  "analysis_plan_path": "docs/superpowers/plans/2026-11-30-codex-smart-recipe-analysis-v6.md",
+  "source_integrity_path": "artifacts/smart_recipe_analysis/v6/verification/source_integrity_independent.json",
+  "source_index_count": 774
+}

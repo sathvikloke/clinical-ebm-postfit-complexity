@@ -1,0 +1,19 @@
+{
+  "version": "v6.schema.1",
+  "source_manifest.jsonl": "one row per expected parent; key parent_id; hashes only",
+  "control_inventory.jsonl": "key (context, arm); hashes only",
+  "fit_events.jsonl": "append-only ledger; key (kind, identity, attempt_id, event); private",
+  "contexts/<pid>/profile_predictions.parquet": "key (profile_key,row_index); raw, calibrated, policy; private",
+  "contexts/<pid>/eval_labels.parquet": "key row_index; label separate from predictions; private",
+  "arm_metrics.csv": "key (context, arm, view, metric); value, n, events, nonevents, undefined_reason",
+  "profile_metrics.csv": "key (context, profile_key, view, metric)",
+  "contrasts.csv": "key (lane, a, b, view, metric, level, repeat, fold); direction a minus b",
+  "repeat_metrics.csv": "key (lane, arm, view, metric, level, repeat)",
+  "training_amount_interactions.csv": "key (intervention, view, metric, level, repeat, fold); (half - GLOBAL) - (full - GLOBAL)",
+  "selected_alpha.csv": "key context; training-only selector arithmetic + descriptive outer best",
+  "policy_counts.csv": "key (context, arm); tp fp tn fn + rates; null + reason when undefined",
+  "policy_rates.csv": "key (lane, arm); macro rates by fold/half/repeat structure + pooled totals",
+  "half_stability.csv": "key (repeat, fold, arm)",
+  "routing.json": "mechanical reporting aid",
+  "null_policy": "explicit null with reason; never NaN-as-zero"
+}

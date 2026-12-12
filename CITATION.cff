@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite this versioned code and aggregate-results release when reusing it. This is a software/evidence release, not an accepted conference paper."
+type: software
+title: "Evaluating Post-Fit Complexity in Clinical Explainable Boosting Machines: Code and Aggregate Results"
+version: 12.0.0
+date-released: 2026-12-11
+authors:
+  - family-names: Hota
+    given-names: Mishka
+  - family-names: Loke
+    given-names: Sathvik
+  - family-names: Shah
+    given-names: Aarav
+  - family-names: Raut
+    given-names: Sagar
+  - family-names: Krishnamoorthy
+    given-names: Adhrit
+repository-code: "https://github.com/sathvikloke/clinical-ebm-postfit-complexity"
+url: "https://github.com/sathvikloke/clinical-ebm-postfit-complexity/releases/tag/v12.0.0"
+license: MIT
+keywords:
+  - explainable boosting machines
+  - calibration
+  - model complexity
+  - clinical prediction

@@ -1,0 +1,5 @@
+{
+  "rows_compared": 360,
+  "max_abs_difference": 1.1102230246251565e-16,
+  "scope": "v3 expanded-HGB inner scores at the 4 historical v1 candidates vs saved v1 inner scores, same inner folds; v1 seed purpose differs but HGB without early stopping is seed-inert"
+}

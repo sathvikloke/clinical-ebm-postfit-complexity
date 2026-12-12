@@ -1,0 +1,14 @@
+{
+  "scope": "presentation-only; existing aggregate results",
+  "sources": {
+    "tables/dataset_table.md": "c37d523845b99072b59414588c06a2344ab8e03580eb2790162309604ea71ec7",
+    "tables/principal_results.md": "e36a8a6b1b49febdc196b80a64008cc2631292a915ad4dd32b3c73c1945186c5",
+    "figures/method_diagram.svg": "3fecc1c4519adbb89826a4cd86692399aa04b855bf27e07f718a9cdda20d74aa",
+    "figures/results_overview.svg": "8331e078dfde364b8c7da922fb1fd3dcf39e4a770be1335e17b5fb81e067dfa6"
+  },
+  "outputs": {
+    "index.html": "fa3b74dcead65bcf8119a1d4beca986cdc92824b078ffe020696a297af2cc459",
+    "README.md": "c83187b4c19514ef0df4b2fde2315c38e5cdb3a930bb134f027dfa90640e9808"
+  },
+  "builder_sha256": "1e6b4b985ecb4b834b07bcb3f213107d5b92eb92203926dfaff83e4a1f6e84aa"
+}

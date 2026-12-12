@@ -1,0 +1,226 @@
+{
+ "lane": "ctg",
+ "ctx": "ctg/half/r2027/f0/h0",
+ "clean_control_pass": true,
+ "clean_control": {
+  "pass": true
+ },
+ "original_cases": [
+  {
+   "name": "held_row_in_ancestor",
+   "rejected": true,
+   "code": "ancestry",
+   "expected_code": "ancestry",
+   "as_intended": true,
+   "reason": "[ancestry] ctg/half/r2027/f0/h0: nested W c0w0 contains rows outside D_j (held-row ancestor)"
+  },
+  {
+   "name": "opposite_half_row",
+   "rejected": true,
+   "code": "ancestry",
+   "expected_code": "ancestry",
+   "as_intended": true,
+   "reason": "[ancestry] ctg/half/r2027/f0/h0: nested W folds do not cover D_1 exactly once"
+  },
+  {
+   "name": "swapped_category_map",
+   "applicable": false
+  },
+  {
+   "name": "wrong_source_hash",
+   "rejected": true,
+   "code": "membership",
+   "expected_code": "membership",
+   "as_intended": true,
+   "reason": "[membership] ctg/half/r2027/f0/h0: outer/half membership differs from recomputed split"
+  },
+  {
+   "name": "invalid_stopping_bag",
+   "rejected": true,
+   "code": "bags",
+   "expected_code": "bags",
+   "as_intended": true,
+   "reason": "[bags] ctg/half/r2027/f0/h0/ebm/main/clone/c0: stopping bags differ from the A2 first-supported-fold rule"
+  },
+  {
+   "name": "alpha1_profile_altered",
+   "rejected": true,
+   "code": "prediction",
+   "expected_code": "prediction",
+   "as_intended": true,
+   "reason": "[prediction] alpha_1p0.parquet: calibrated values differ from frozen calibrator (9.309305226690157e-07)"
+  },
+  {
+   "name": "changed_row_order",
+   "rejected": true,
+   "code": "row_order",
+   "expected_code": "row_order",
+   "as_intended": true,
+   "reason": "[row_order] alpha_0p5.parquet: prediction row order differs from the evaluation membership"
+  },
+  {
+   "name": "modified_cutoff",
+   "rejected": true,
+   "code": "threshold",
+   "expected_code": "threshold",
+   "as_intended": true,
+   "reason": "[threshold] ctg/half/r2027/f0/h0: alpha_0p75 cutoff differs from the training design"
+  },
+  {
+   "name": "missing_loss_cell",
+   "rejected": true,
+   "code": "grid",
+   "expected_code": "grid",
+   "as_intended": true,
+   "reason": "[grid] ctg/half/r2027/f0/h0: NEST_CAL/alpha_0p5 incomplete in the freeze"
+  },
+  {
+   "name": "selector_wrong_grid",
+   "rejected": true,
+   "code": "selector",
+   "expected_code": "selector",
+   "as_intended": true,
+   "reason": "[selector] ctg/half/r2027/f0/h0: NEST_CAL_MIN recorded on grid LEGACY_CAL"
+  },
+  {
+   "name": "foreign_baseline_reference",
+   "rejected": true,
+   "code": "arm_ref",
+   "expected_code": "arm_ref",
+   "as_intended": true,
+   "reason": "[arm_ref] ctg/half/r2027/f0/h0: arm HGB4 does not reference its frozen profile HGB_cand2"
+  },
+  {
+   "name": "target_in_manifest",
+   "rejected": true,
+   "code": "schema",
+   "expected_code": "schema",
+   "as_intended": true,
+   "reason": "[schema] feature order differs from the configured passport"
+  },
+  {
+   "name": "duplicated_registry_key",
+   "rejected": true,
+   "code": "registry",
+   "expected_code": "registry",
+   "as_intended": true,
+   "reason": "[registry] duplicate ebm identity in registry"
+  },
+  {
+   "name": "swapped_feature_order",
+   "rejected": true,
+   "code": "schema",
+   "expected_code": "schema",
+   "as_intended": true,
+   "reason": "[schema] feature order differs from the configured passport"
+  },
+  {
+   "name": "artifact_changed_after_freeze",
+   "rejected": true,
+   "code": "artifact_hash",
+   "expected_code": "artifact_hash",
+   "as_intended": true,
+   "reason": "[artifact_hash] ebm__main__parent/model.joblib changed after acceptance"
+  },
+  {
+   "name": "missing_half",
+   "rejected": true,
+   "code": "missing_context",
+   "expected_code": "missing_context",
+   "as_intended": true,
+   "reason": "[missing_context] ctg/half/r2027/f0/h0: no context freeze"
+  }
+ ],
+ "a1_cases": [
+  {
+   "name": "wrong_f0_binding",
+   "rejected": true,
+   "code": "f0_binding",
+   "expected_code": "f0_binding",
+   "as_intended": true,
+   "reason": "[f0_binding] ctg/half/r2027/f0/h0/ebm/main/parent: identity bound to F0 000000000000, expected lane F0"
+  },
+  {
+   "name": "wrong_learner_seed",
+   "rejected": true,
+   "code": "seed",
+   "expected_code": "seed",
+   "as_intended": true,
+   "reason": "[seed] ctg/half/r2027/f0/h0/ebm/main/parent: learner seed differs from purpose/slot derivation"
+  },
+  {
+   "name": "wrong_recipe",
+   "rejected": true,
+   "code": "recipe",
+   "expected_code": "recipe",
+   "as_intended": true,
+   "reason": "[recipe] ctg/half/r2027/f0/h0/ebm/main/parent: resolved constructor differs from the frozen recipe"
+  },
+  {
+   "name": "incomplete_nominal_keys",
+   "applicable": false,
+   "reason": "lane has no nominal predictors"
+  },
+  {
+   "name": "corrupted_matrix_digest",
+   "rejected": true,
+   "code": "matrix",
+   "expected_code": "matrix",
+   "as_intended": true,
+   "reason": "[matrix] ctg/half/r2027/f0/h0/ebm/main/parent: encoded matrix digest differs from the independent rebuild"
+  },
+  {
+   "name": "foreign_arm_path",
+   "rejected": true,
+   "code": "arm_ref",
+   "expected_code": "arm_ref",
+   "as_intended": true,
+   "reason": "[arm_ref] ctg/half/r2027/f0/h0: HGB4 resolved file bytes differ from its bound digest"
+  },
+  {
+   "name": "nonfinite_calibrated",
+   "rejected": true,
+   "code": "nonfinite",
+   "expected_code": "nonfinite",
+   "as_intended": true,
+   "reason": "[nonfinite] alpha_0p5.parquet calibrated: nonfinite value"
+  },
+  {
+   "name": "nonfinite_sigmoid",
+   "rejected": true,
+   "code": "nonfinite",
+   "expected_code": "nonfinite",
+   "as_intended": true,
+   "reason": "[nonfinite] ctg/half/r2027/f0/h0 final alpha_0p25: nonfinite value"
+  },
+  {
+   "name": "reload_baseline_mismatch",
+   "rejected": true,
+   "code": "reload",
+   "expected_code": "reload",
+   "as_intended": true,
+   "reason": "[reload] ctg/half/r2027/f0/h0/ADD_FIXED: reloaded raw differs (max 9.999999717180685e-10)"
+  },
+  {
+   "name": "stale_receipt",
+   "rejected": true,
+   "code": "stale_receipt",
+   "expected_code": "stale_receipt",
+   "as_intended": true,
+   "reason": "[stale_receipt] 1 bound inputs changed after the check"
+  },
+  {
+   "name": "freeze_F0_tampered",
+   "rejected": true,
+   "code": "f0",
+   "expected_code": "f0",
+   "as_intended": true,
+   "reason": "[f0] registry.json differs from its lane F0 binding"
+  }
+ ],
+ "applicable": 25,
+ "all_rejected_as_intended": true,
+ "checker_sha256": "3289cd111205f0dbdd1ae68de4692194b4e00ac30de79d80344105fc9d7a7586",
+ "original_checker_sha256": "4cd37f860ee5dae2e7b3796e7b3a5caab8ef413a5a435e319875c9b3fbfc51ee",
+ "utc": "2026-12-04T00:15:54Z"
+}
